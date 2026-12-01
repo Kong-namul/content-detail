@@ -46,14 +46,13 @@ layouts/<유형>/<종류>/NN-slug.css       이 패턴 전용 CSS
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="../../../shared/base.css?v=5">
+  <link rel="stylesheet" href="../../../shared/base.css?v=6">
   <link rel="stylesheet" href="../../colors_and_type.css?v=4">
-  <link rel="stylesheet" href="../../components.css?v=4">
+  <link rel="stylesheet" href="../../components.css?v=5">
   <link rel="stylesheet" href="01-full-bleed-title.css?v=1">
 </head>
 <body>
   <header class="bar">
-    <a class="bar__back" href="../../../blocks.html#cover">← 프로젝트 상세 블록 · 커버</a>
     <h1 class="bar__title">커버 01 풀블리드 제목</h1>
     <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="01-full-bleed-title.html" hreflang="en" lang="en">ENG</a></p>
   </header>
@@ -102,6 +101,7 @@ layouts/<유형>/<종류>/NN-slug.css       이 패턴 전용 CSS
         </nav>
       </div>
     </section>
+    <a class="edge-back" href="../../../blocks.html#cover" aria-label="목록으로: 프로젝트 상세 블록 · 커버"><span aria-hidden="true">↖</span></a>
     <nav class="edge-nav" aria-label="패턴 앞뒤 이동">
       <a class="edge-nav__prev" href="15-….ko.html" aria-label="이전 패턴: 15 …"><span aria-hidden="true">←</span></a>
       <a class="edge-nav__next" href="02-….ko.html" aria-label="다음 패턴: 02 …"><span aria-hidden="true">→</span></a>
@@ -119,7 +119,7 @@ layouts/<유형>/<종류>/NN-slug.css       이 패턴 전용 CSS
 | `<title>` | `커버 01 풀블리드 제목 — 프로젝트 상세 블록` | `Cover 01 Full-bleed title — Project blocks` |
 | `rel="alternate"` | `hreflang="en" href="01-full-bleed-title.html"` | `hreflang="ko" href="01-full-bleed-title.ko.html"` |
 | Pretendard `<link>` | 있음 | **없음** (구글 폰트 한 줄만) |
-| 뒤로 가기 | `← 프로젝트 상세 블록 · 커버` | `← Project blocks · Cover` |
+| 뒤로 가기 (`.edge-back` aria-label) | `목록으로: 프로젝트 상세 블록 · 커버` | `Back to list: Project blocks · Cover` |
 | h1 | `커버 01 풀블리드 제목` | `Cover 01 Full-bleed title` |
 | 언어 전환 | `<b aria-current="true">KOR</b> \| <a href="….html" hreflang="en" lang="en">ENG</a>` | `<a href="….ko.html" hreflang="ko" lang="ko">KOR</a> \| <b aria-current="true">ENG</b>` |
 | `aria-label` | `재현` · `노트` · `패턴 이동` | `Demo` · `Notes` · `Pattern navigation` |
@@ -185,6 +185,7 @@ h1 형식은 `<종류 이름> NN <패턴 이름>` 그대로. 목록 페이지(`t
 - **참고 사이트** `<ul class="refs">`: 1~3개. `<a class="ref__link" href="https://…" target="_blank" rel="noopener noreferrer">이름</a> — 무엇을 보면 되는지 한 줄.` 실제 도메인 링크는 이것만 허용된다.
 - **쓸 때 주의** `<ul class="watch">`: 2~3개.
 - **페이저** `<nav class="pager">`: `pager__prev` · `pager__list` · `pager__next`. 같은 종류·같은 언어 안에서 번호 순, 끝↔처음 순환 (01의 이전 = 마지막, 마지막의 다음 = 01). 링크 글자는 상대 페이지 h1의 `NN 이름` 그대로, 앞에 `← ` 또는 뒤에 ` →`. 목록 링크는 `../../../<유형>.html#<종류>`, 글자 `목록` / `List`.
+- **뒤로 가기** `<a class="edge-back">` (`edge-nav` 바로 앞): 왼쪽 위 모서리에 고정, 마우스가 근처에 오면 은은하게 나타나는 `↖`. href 는 목록 `../../../<유형>.html#<종류>`, aria-label 은 `목록으로: <유형> · <종류>` / `Back to list: <Category> · <Kind>`. 상단 바에는 뒤로 가기 글자 링크를 두지 않는다 (가운데 제목 · 오른쪽 언어만).
 - **좌우 이동 화살표** `<nav class="edge-nav">` (`</main>` 바로 앞): `edge-nav__prev` · `edge-nav__next` 의 href 는 페이저 이전 · 다음과 같다. aria-label 은 `이전 패턴: NN 이름` · `다음 패턴: NN 이름` / `Previous pattern: …` · `Next pattern: …`, 안은 `<span aria-hidden="true">←</span>` · `→`. 화면 양옆 가운데에 고정되고, 마우스가 근처에 오면 은은하게 나타난다(모양은 `shared/base.css` — 상세 페이지 템플릿 5종도 같은 화살표를 쓴다). 마우스가 없는 터치 기기에서만 숨는다 (창 폭과는 상관없음).
 
 ---

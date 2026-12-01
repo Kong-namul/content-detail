@@ -113,24 +113,26 @@ button {
 .r-9x16 { aspect-ratio: 9 / 16; }
 
 /* --------------------------------------------------------------------------
-   좌우 이동 화살표 .edge-nav (2026-12-01 사용자 요청)
+   가장자리 이동: 좌우 화살표 .edge-nav + 왼쪽 위 뒤로 가기 .edge-back (2026-12-01 사용자 요청)
    상세 페이지 템플릿 5종과 레이아웃 라이브러리 패턴 페이지 모두 </main> 바로 앞에 둔다.
+   <a class="edge-back" href="(목록)" aria-label="목록으로: …"><span aria-hidden="true">↖</span></a>
    <nav class="edge-nav" aria-label="…">
      <a class="edge-nav__prev" href="…" aria-label="이전 …: …"><span aria-hidden="true">←</span></a>
      <a class="edge-nav__next" href="…" aria-label="다음 …: …"><span aria-hidden="true">→</span></a>
    </nav>
-   - 화면 왼쪽 · 오른쪽 가운데에 고정. 평소에는 안 보이고, 마우스가 근처(그림자 둘레 48px까지)에
-     오면 --dur-fade 동안 은은하게 나타난다.
-   - 버튼 없이 화살표만. 뒤에 가장자리가 흐린(블러) 동그란 어두운 그림자 --shade.
-     그림자는 지름 240px, 중심이 화면 가장자리에 걸려 반쯤 화면 밖으로 숨는다.
-     화살표는 가장자리에서 48px — 그림자의 진한 부분(가장자리에서 60px까지) 안.
+   - 평소에는 안 보이고, 마우스가 근처(그림자 둘레 48px까지)에 오면 --dur-fade 동안 은은하게 나타난다.
+   - 버튼 없이 화살표만. 뒤에 가장자리가 흐린(블러) 동그란 어두운 그림자 --shade, 지름 240px.
+     좌우 화살표: 화면 왼쪽 · 오른쪽 가운데, 그림자 중심이 가장자리에 걸려 반쯤 화면 밖.
+     뒤로 가기: 그림자 중심이 왼쪽 위 모서리에 걸려 4분의 1만 화면 안. 누르면 목록 페이지로.
+     화살표는 그림자의 진한 부분(중심에서 60px까지) 안에 둔다.
    - 마우스가 없는 기기(터치)에서만 숨긴다. 창 폭과는 상관없다.
+     (터치에서는 패턴 페이지 맨 아래 페이저의 목록 링크와 브라우저 뒤로 가기를 쓴다.)
    - 크기는 스타일과 무관하게 같으므로 여기서 정한다 (스타일마다 --space-* 이름이 달라 쓸 수 없다).
    -------------------------------------------------------------------------- */
 .edge-nav__prev,
-.edge-nav__next {
+.edge-nav__next,
+.edge-back {
   position: fixed;
-  top: 50%;
   z-index: 15;
   display: grid;
   place-items: center;
@@ -143,18 +145,28 @@ button {
   font-weight: 300;
   line-height: 1;
   opacity: 0;
-  transform: translateY(-50%);
   transition: opacity var(--dur-fade) ease;
+}
+
+.edge-nav__prev,
+.edge-nav__next {
+  top: 50%;
+  transform: translateY(-50%);
 }
 
 .edge-nav__prev { left: -120px; }
 .edge-nav__next { right: -120px; }
+.edge-back { top: -120px; left: -120px; }
+
+/* 화살표 자리: 가장자리에서 48px. 모서리에서는 대각선으로 22px씩 — 템플릿 로고(왼쪽 위 32px~)와 겹치지 않게 */
 .edge-nav__prev span { transform: translateX(48px); }
 .edge-nav__next span { transform: translateX(-48px); }
+.edge-back span { transform: translate(22px, 22px); }
 
 /* 마우스가 다가오는 범위를 그림자 둘레로 넓힌다 (보이지 않는 영역) */
 .edge-nav__prev::before,
-.edge-nav__next::before {
+.edge-nav__next::before,
+.edge-back::before {
   content: "";
   position: absolute;
   inset: -48px;
@@ -162,18 +174,22 @@ button {
 
 .edge-nav__prev:hover,
 .edge-nav__next:hover,
+.edge-back:hover,
 .edge-nav__prev:focus-visible,
-.edge-nav__next:focus-visible {
+.edge-nav__next:focus-visible,
+.edge-back:focus-visible {
   opacity: 1;
 }
 
 @media (hover: none) {
-  .edge-nav { display: none; }
+  .edge-nav,
+  .edge-back { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .edge-nav__prev,
-  .edge-nav__next { transition: none; }
+  .edge-nav__next,
+  .edge-back { transition: none; }
 }
 
 /* --------------------------------------------------------------------------

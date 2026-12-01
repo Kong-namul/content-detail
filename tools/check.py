@@ -95,6 +95,9 @@ LIST_TEXT = {"ko": "목록", "en": "List"}
 # 좌우 이동 화살표 <nav class="edge-nav"> 의 aria-label (2026-12-01)
 EDGE_TEXT = {"ko": ("패턴 앞뒤 이동", "이전 패턴", "다음 패턴"),
              "en": ("Previous and next pattern", "Previous pattern", "Next pattern")}
+# 왼쪽 위 뒤로 가기 <a class="edge-back"> 의 aria-label 앞부분 · 상세 페이지 목록 이름
+BACK_TEXT = {"ko": "목록으로", "en": "Back to list"}
+DETAIL_LIST_TEXT = {"ko": "상세 페이지", "en": "Detail pages"}
 EDGE_DETAIL_TEXT = {"ko": ("상세 페이지 앞뒤 이동", "이전 상세 페이지", "다음 상세 페이지"),
                     "en": ("Previous and next detail page", "Previous detail page", "Next detail page")}
 
@@ -565,6 +568,21 @@ def local_sheets(tags):
             if t == "link" and "stylesheet" in a.get("rel", "") and not a.get("href", "").startswith("http")]
 
 
+def check_edge_back(path, root, href, label):
+    """왼쪽 위 모서리 뒤로 가기 (shared/base.css .edge-back). 목록 페이지로 간다."""
+    backs = root.find_all("a", "edge-back")
+    if len(backs) != 1:
+        err(path, f"needs exactly one <a class=\"edge-back\" href=\"{href}\"> (top-left back to the list)")
+        return
+    a = backs[0]
+    if a.attrs.get("href") != href:
+        err(path, f"edge-back must point at {href}, got '{a.attrs.get('href')}'")
+    if a.attrs.get("aria-label") != label:
+        err(path, f"edge-back aria-label must be '{label}'")
+    if a.text() != "↖":
+        err(path, "edge-back must contain only <span aria-hidden=\"true\">↖</span>")
+
+
 def check_page(style, cfg):
     path = ROOT / style / cfg["page"]
     tags = parse_html(path)
@@ -583,6 +601,10 @@ def check_page(style, cfg):
         if link not in hrefs:
             err(path, f"missing required link to {link}")
     check_switch(path, tags, cfg["lang"], cfg["switch"])
+
+    # 왼쪽 위 뒤로 가기: 첫 탭 목록으로
+    check_edge_back(path, parse_tree(path), "../index.html",
+                    f"{BACK_TEXT[cfg['lang']]}: {DETAIL_LIST_TEXT[cfg['lang']]}")
 
     # 좌우 이동 화살표: 상세 페이지 템플릿 A→E 순서, 같은 언어 안에서 끝 ↔ 처음 순환
     order = [(st, c["page"]) for st, cfgs in STYLES.items() for c in cfgs if c["lang"] == cfg["lang"]]
@@ -803,11 +825,8 @@ def check_pattern_page(cat, kind, nn, slug, lang, patterns, draft):
     if bar is None:
         err(path, "missing <header class=\"bar\">")
     else:
-        back = bar.find("a", "bar__back")
-        if back is None or back.attrs.get("href") != list_href:
-            err(path, f"bar back link must be <a class=\"bar__back\" href=\"{list_href}\">")
-        elif back.text() != f"← {cat_name} · {kind_name}":
-            err(path, f"bar back link text must be '← {cat_name} · {kind_name}', got '{back.text()}'")
+        if bar.find("a", "bar__back") is not None:
+            err(path, "bar__back was replaced by the shared <a class=\"edge-back\"> (top-left corner) — remove it")
         if bar.find("p", "lang-switch") is None:
             err(path, "bar needs <p class=\"lang-switch\">")
     h1s = root.find_all("h1")
@@ -928,6 +947,9 @@ def check_pattern_page(cat, kind, nn, slug, lang, patterns, draft):
         nxt = order[(idx + 1) % len(order)]
         if f"{nxt}{suffix}" not in hrefs:
             err(path, f"missing required link to the next pattern {nxt}{suffix}")
+
+    # 왼쪽 위 뒤로 가기: 목록의 이 종류 자리로
+    check_edge_back(path, root, list_href, f"{BACK_TEXT[lang]}: {cat_name} · {kind_name}")
 
     # 좌우 이동 화살표: 페이저 이전 · 다음과 같은 곳으로
     edge = root.find("nav", "edge-nav")

@@ -1,6 +1,6 @@
 /* ==========================================================================
    레이아웃 라이브러리 — 공통 틀 (SSOT)
-   상단 바 · 재현 영역 · 기본 데모 히어로 · 12칸 그리드 .sec 와 공통 하위 요소 .sec__* ·
+   상단 바(가운데 제목 · 오른쪽 언어 — 뒤로 가기는 shared/base.css .edge-back) · 재현 영역 · 기본 데모 히어로 · 12칸 그리드 .sec 와 공통 하위 요소 .sec__* ·
    노트 · 도식 · 측정표 · 참고 링크 · 쓸 때 주의 · 페이저.
    좌우 이동 화살표 .edge-nav 는 모든 상세 페이지가 같이 쓰므로 shared/base.css 에 있다.
    값은 colors_and_type.css 토큰만 쓴다. 이 파일을 바꾸면 이 파일을 링크한 모든 페이지의 ?v= 를 올린다.
@@ -39,10 +39,9 @@ body {
   font-size: var(--fs-label);
 }
 
-.bar__back { color: var(--fg-muted); justify-self: start; }
-.bar__back:hover { color: var(--fg); }
-.bar__title { font-size: var(--fs-h1); font-weight: var(--fw-medium); }
-.bar .lang-switch { justify-self: end; }
+/* 뒤로 가기는 모든 상세 페이지 공통 .edge-back (shared/base.css, 왼쪽 위 모서리) — 바 왼쪽 칸은 비워 둔다 */
+.bar__title { grid-column: 2; font-size: var(--fs-h1); font-weight: var(--fw-medium); }
+.bar .lang-switch { grid-column: 3; justify-self: end; }
 
 .lang-switch { margin: 0; font-size: var(--fs-label); color: var(--fg-muted); white-space: nowrap; }
 .lang-switch b { font-weight: var(--fw-medium); color: var(--fg); }
@@ -244,14 +243,14 @@ body {
 /* ---- 모바일 ---- */
 @media (max-width: 768px) {
   .bar {
-    grid-template-columns: 1fr auto;
-    grid-template-areas: "back lang" "title title";
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "title lang";
+    align-items: start;
+    column-gap: var(--space-16);
     height: auto;
     padding-top: var(--space-12);
     padding-bottom: var(--space-12);
-    row-gap: var(--space-4);
   }
-  .bar__back { grid-area: back; }
   .bar .lang-switch { grid-area: lang; }
   .bar__title { grid-area: title; }
 
