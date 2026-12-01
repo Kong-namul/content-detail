@@ -1,0 +1,70 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 본문 07 큰 번호 챕터 — 참고: Work & Co
+   라벨 1~3칸 → 번호 1~4칸 + 같은 크기 제목 5~12칸 → 하위 줄(라벨 1~3칸 · 세리프 본문 5~12칸) → 다음 챕터 머리
+   ========================================================================== */
+.pat {
+  --chapter-gap: var(--space-72);       /* 라벨 → 챕터 머리 → 하위 줄 */
+  --chapter-row-gap: var(--space-48);   /* 하위 줄 사이 */
+  --chapter-next-gap: var(--space-120); /* 다음 챕터 머리 앞 */
+}
+
+.narrative--07 { align-items: start; }
+
+.narrative--07 .sec__label {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+}
+
+.narrative--07 .narrative__num,
+.narrative--07 .sec__statement {
+  margin-top: var(--chapter-gap);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+
+.narrative--07 .narrative__sublabel {
+  margin-top: var(--chapter-gap);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-body);
+}
+.narrative--07 .narrative__sublabel ~ .narrative__sublabel { margin-top: var(--chapter-row-gap); }
+
+.narrative--07 .narrative__body {
+  margin-top: var(--chapter-gap);
+  font-family: var(--font-serif);
+  font-size: var(--fs-24);
+  line-height: var(--lh-body);
+  text-wrap: pretty;
+}
+.narrative--07 .narrative__body ~ .narrative__sublabel,
+.narrative--07 .narrative__body ~ .narrative__body { margin-top: var(--chapter-row-gap); }
+
+.narrative--07 .narrative__num--next,
+.narrative--07 .narrative__title--next { margin-top: var(--chapter-next-gap); }
+
+@media (min-width: 769px) {
+  .narrative--07 .sec__label { grid-column: 1 / 4; }
+  .narrative--07 .narrative__num { grid-column: 1 / 5; }
+  .narrative--07 .sec__statement { grid-column: 5 / -1; }
+  .narrative--07 .narrative__sublabel { grid-column: 1 / 4; }
+  .narrative--07 .narrative__body { grid-column: 5 / -1; }
+}
+
+@media (max-width: 768px) {
+  .narrative--07 .narrative__num,
+  .narrative--07 .sec__statement {
+    font-size: var(--fs-32);
+  }
+  .narrative--07 .narrative__num { margin-top: var(--chapter-row-gap); }
+  .narrative--07 .sec__statement { margin-top: var(--space-8); }
+  .narrative--07 .narrative__sublabel,
+  .narrative--07 .narrative__sublabel ~ .narrative__sublabel { margin-top: var(--chapter-row-gap); }
+  .narrative--07 .narrative__body,
+  .narrative--07 .narrative__body ~ .narrative__body { margin-top: var(--space-8); }
+  .narrative--07 .narrative__num--next { margin-top: var(--chapter-next-gap); }
+  .narrative--07 .narrative__title--next { margin-top: var(--space-8); }
+  .narrative--07 .sec__statement br { display: none; }
+}

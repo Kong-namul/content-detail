@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Numbers 15 One score beside a quote — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="15-score-quote.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="15-score-quote.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#stats">← Homepage sections · Numbers</a>
+    <h1 class="bar__title">Numbers 15 One score beside a quote</h1>
+    <p class="lang-switch"><a href="15-score-quote.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec stats stats--15">
+        <p class="stats__score"><span class="stats__num">9.4</span><span class="stats__unit">/ 10</span></p>
+        <p class="stats__cap">Client satisfaction score from an <br>independent survey, June 2026.</p>
+        <p class="stats__quote">“From the first meeting they tried to understand our customers before we did. Their questions became the yardstick for every decision we made in the boardroom.”</p>
+        <p class="stats__who"><b>Jiyoon Han</b><span>Head of Digital Channels, Tamo Bank</span></p>
+        <a class="sec__btn" href="#">Next review</a>
+        <p class="stats__next">Work · See the Tamo Bank app</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when the studio's headline figure is a client satisfaction score and you want a real client's words right beside it. It merges the stats and testimonials sections into one.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A big score figure with a small '/ 10' sits in columns 2 to 5 on the left, with a two-line source note beneath. On the right, in columns 7 to 12, a four-line quote is vertically centred, followed by the name, the title and a button. A line leading to the next section closes the block.">
+          <rect class="dg-text" x="40" y="40" width="64" height="40"/>
+          <rect class="dg-text" x="106" y="58" width="24" height="22"/>
+          <rect class="dg-sub" x="40" y="88" width="100" height="4"/>
+          <rect class="dg-sub" x="40" y="96" width="84" height="4"/>
+          <rect class="dg-text" x="168" y="56" width="136" height="8"/>
+          <rect class="dg-text" x="168" y="68" width="130" height="8"/>
+          <rect class="dg-text" x="168" y="80" width="136" height="8"/>
+          <rect class="dg-text" x="168" y="92" width="90" height="8"/>
+          <rect class="dg-label" x="168" y="114" width="40" height="5"/>
+          <rect class="dg-sub" x="168" y="122" width="80" height="4"/>
+          <rect class="dg-label" x="168" y="136" width="44" height="8"/>
+          <rect class="dg-label" x="16" y="184" width="140" height="5"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">ustwo — Home</th><td>Score 173.8px / 700 condensed, '/ 10' 72px / 700, note 18px / 300, quote 28.3px / 400</td><td>Score 0.8, quote 33.9px</td><td>Score and note from 13.1%, 411px; quote from 50.8%, 629px, 164px below the score's top (vertically centred); shuffle button at the right end</td><td>Dark 'Our approach' section</td><td>Browser</td></tr>
+              <tr><th scope="row">Merge — Home</th><td>Score 32px / 500, '65+' in a 14px round badge</td><td>48px</td><td>One centred line (logo, score, four faces, 65+), 48px serif title centred right below</td><td>Video testimonial cards</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://ustwo.com/" target="_blank" rel="noopener noreferrer">ustwo — Home</a> — The band after the work list: a giant '9.6' with a small '/10' on the left and a two-line source note beneath, and one client quote with name and title vertically centred on the right half. A button shuffles the quote.</li>
+          <li><a class="ref__link" href="https://merge.rocks/" target="_blank" rel="noopener noreferrer">Merge — Home</a> — A one-line chip, 'Clutch 4.9 + four faces + 65+', sits centred right above the testimonials title: the same score-then-quote order shrunk to a chip.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Always state the score's source (who surveyed, and when) right under the figure. A satisfaction score without one reads as advertising.</li>
+          <li>The real 174px score is larger than the biggest shared token --fs-display-1 (about 122px). Use the token maximum and size '/ 10' at about 40% of it (--fs-48).</li>
+          <li>Show one quote at a time. Several side by side lose the set-up of one score backing one voice.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="14-number-sentence.html">← 14 A headline built from numbers</a>
+          <a class="pager__list" href="../../../home.html#stats">List</a>
+          <a class="pager__next" href="16-growth-line.html">16 Three big numbers on a growth line →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hero 02 Wordmark at the foot with a work card — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="02-wordmark-foot-card.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="02-wordmark-foot-card.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← Homepage sections · Hero</a>
+    <h1 class="bar__title">Hero 02 Wordmark at the foot with a work card</h1>
+    <p class="lang-switch"><a href="02-wordmark-foot-card.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec hero hero--02">
+        <div class="hero__screen">
+          <div class="hero__nav">
+            <p class="hero__logo"><a href="#">Ondo Studio</a></p>
+            <ul class="hero__menu"><li><a href="#">Work</a></li><li><a href="#">Studio</a></li><li><a href="#">Contact</a></li></ul>
+          </div>
+          <div class="hero__card">
+            <div class="ph r-16x9 sec__media" role="img" aria-label="Campaign video placeholder">CAMPAIGN · 16:9</div>
+            <p class="hero__card-client">Tamo Bank</p>
+            <p class="hero__card-title">A bank that makes money talk simple</p>
+          </div>
+          <p class="sec__statement">We design new brands, from the first screen <br>to the package in your hand.</p>
+          <p class="hero__mark">ONDO</p>
+        </div>
+        <p class="sec__label hero__next-label">Latest work</p>
+        <p class="hero__next-text">Meridian Rail — timetables made easy to read again →</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when the name should be big but the first screen should also show one current project. The wordmark presses on the bottom edge and a small card at top right carries the latest campaign.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Logo and menu at the top. A small 16:9 work card with a two-line caption in columns 10–12 at top right. A two-line sentence in columns 1–6 at bottom left, with a huge wordmark right below it on the bottom edge. Below the first screen, a label and one project line.">
+          <rect class="dg-label" x="16" y="6" width="32" height="4"/>
+          <rect class="dg-label" x="248" y="6" width="56" height="4"/>
+          <rect class="dg-media" x="232" y="18" width="72" height="40"/>
+          <rect class="dg-sub" x="232" y="62" width="40" height="3"/>
+          <rect class="dg-label" x="232" y="68" width="60" height="3"/>
+          <rect class="dg-text" x="16" y="108" width="110" height="8"/>
+          <rect class="dg-text" x="16" y="120" width="96" height="8"/>
+          <rect class="dg-text" x="16" y="136" width="190" height="38"/>
+          <rect class="dg-label" x="16" y="188" width="32" height="4"/>
+          <rect class="dg-sub" x="88" y="188" width="150" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Position / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">INNOCEAN</th><td>Sentence 30px / 600, wordmark image 1360×194px, card caption about 14px (estimate)</td><td>Sentence 45px (1.5)</td><td>Card x 1067 · y 70 · 333×208, sentence x 40 · y 528–573, wordmark x 40 · y 658 (94% wide)</td><td>Client name + campaign name under the card, two lines</td><td>On scroll the card grows into a full-screen campaign video, with a 48px “View Our All Work” link at bottom right</td><td>Browser · Estimate</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.innocean.com/" target="_blank" rel="noopener noreferrer">INNOCEAN</a> — On a white first screen: a 333×208px campaign video card with a two-line caption at top right, two lines of 30px Korean at bottom left, and a full-width wordmark (1360×194px) along the foot.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The wordmark cannot fill the full width ('ONDO' at --fs-display-0 is about 65%). The empty space on the right is balanced by the card at top right, on the diagonal.</li>
+          <li>Show only the one project you most want to show. With two or more cards the card row is read before the wordmark.</li>
+          <li>On the real site the card grows to full screen as you scroll. The demo shows only the starting frame.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="01-wordmark-band.html">← 01 Wordmark band over a reel card</a>
+          <a class="pager__list" href="../../../home.html#hero">List</a>
+          <a class="pager__next" href="03-word-sandwich.html">03 Two big words with a thin row between →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

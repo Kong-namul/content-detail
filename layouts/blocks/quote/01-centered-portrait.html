@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote 01 Centered with portrait row — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="01-centered-portrait.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="01-centered-portrait.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← Project blocks · Quote</a>
+    <h1 class="bar__title">Quote 01 Centered with portrait row</h1>
+    <p class="lang-switch"><a href="01-centered-portrait.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec quote quote--01">
+        <div class="ph r-16x9 sec__media" role="img" aria-label="Project film placeholder">PROJECT FILM · 16:9</div>
+        <p class="sec__statement">“The way we work changed <br>before the numbers did. We had <br>never had a partner like this.”</p>
+        <div class="quote__by">
+          <div class="ph r-1x1 quote__photo" role="img" aria-label="Portrait placeholder"></div>
+          <div class="quote__who">
+            <p class="quote__name">Seoyun Han</p>
+            <p class="quote__role">Head of Product, Tamo Bank</p>
+          </div>
+        </div>
+        <a class="sec__btn" href="#">Visit the live site</a>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when one client's words close the story. The photo and name sit in one row so the speaker is clear, and the button below picks up from there.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A film placeholder spans all 12 columns. Below it, three lines of centered serif quote sit in columns 3–10, then a round photo with a two-line name and title in one centered row, and a pill button centered at the bottom.">
+          <rect class="dg-media" x="16" y="8" width="288" height="64"/>
+          <rect class="dg-text" x="64" y="84" width="192" height="12"/>
+          <rect class="dg-text" x="72" y="100" width="176" height="12"/>
+          <rect class="dg-text" x="108" y="116" width="104" height="12"/>
+          <rect class="dg-media" x="116" y="140" width="12" height="12"/>
+          <rect class="dg-label" x="132" y="141" width="56" height="4"/>
+          <rect class="dg-sub" x="132" y="148" width="72" height="3"/>
+          <rect class="dg-label" x="136" y="172" width="48" height="10"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Type size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Credit style</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Instrument · Oura</th><td>Quote 64px serif / 400, five lines. Name 15px, title 10px uppercase</td><td>72px (1.13)</td><td>Starts at 19%, 62% wide (columns 3–10), centered. Photo is a 64px circle</td><td>Round photo + name and title in one centered row</td><td>‘Visit OuraRing.com’ pill button, then the gallery. 48px below the film</td><td>Browser</td></tr>
+              <tr><th scope="row">Instrument · Uber for Business and five more</th><td>Same module; only the type step changes (display-1, headline-3, headline-4)</td><td>—</td><td>grid-column 3 / span 8, centered</td><td>quote__image max-width 64px, border-radius 50%</td><td>—</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.instrument.com/work/oura-smart-ring" target="_blank" rel="noopener noreferrer">Instrument — Oura</a> — A centered serif quote in columns 3–10 right after the film, a round photo with name and title in one row, then the live-site button.</li>
+          <li><a class="ref__link" href="https://www.instrument.com/work/uber-for-business" target="_blank" rel="noopener noreferrer">Instrument — Uber for Business</a> — The same centered standalone quote module; only the type size changes from case to case.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>A 72px centered serif gets hard to read past five lines. Keep the quote under about 40 words or drop to 48px.</li>
+          <li>Keep photo, name and title as one centered unit. Stacking the photo above the name makes the credit taller than it should be.</li>
+          <li>Without a button after it, leave at least --space-96 below so the quote reads as the end of the block.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="17-interview-credits.html">← 17 Interview with team credits</a>
+          <a class="pager__list" href="../../../blocks.html#quote">List</a>
+          <a class="pager__next" href="02-centered-mark.html">02 Big mark, centered →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

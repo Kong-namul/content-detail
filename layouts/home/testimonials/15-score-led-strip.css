@@ -1,0 +1,121 @@
+/* ==========================================================================
+   홈페이지 섹션 · 후기 15 점수가 주인공인 넓은 카드 줄 — 참고: Outcrowd
+   가운데 정렬 라벨 + 두 줄 문장(끝에 플랫폼 로고 자리) → 넓은 카드 3장, 가운데만 온전하고 양쪽은 화면 끝에서 잘림
+   ========================================================================== */
+.pat {
+  --strip-card-w: 600px;
+  --strip-card-h: 404px;
+  --strip-quote-max: 26em;
+  --strip-mark: 0.8em;
+  --strip-mark-shift: -0.05em;
+  --strip-mark-gap: 0.15em;
+}
+
+.testimonials--15 .testimonials__count {
+  text-align: center;
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+}
+.testimonials--15 .sec__statement {
+  margin-top: var(--space-24);
+  text-align: center;
+  font-size: var(--fs-72);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+  text-wrap: balance;
+}
+.testimonials--15 .testimonials__mark {
+  display: inline-block;
+  width: var(--strip-mark);
+  height: var(--strip-mark);
+  margin-left: var(--strip-mark-gap);
+  vertical-align: var(--strip-mark-shift);
+  background: var(--bg-inverse);
+  border-radius: var(--radius-card);
+}
+
+.testimonials--15 .testimonials__strip {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-12);
+  margin-top: var(--space-72);
+  margin-inline: calc(var(--gutter) * -1);
+  overflow: hidden;
+}
+.testimonials--15 .testimonials__card {
+  flex: 0 0 min(var(--strip-card-w), 100%);
+  display: flex;
+  flex-direction: column;
+  min-height: var(--strip-card-h);
+  padding: var(--space-48);
+  background: var(--surface);
+  border-radius: var(--radius-media);
+}
+.testimonials--15 .testimonials__name {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+}
+.testimonials--15 .testimonials__role {
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.testimonials--15 .testimonials__score {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-12);
+  margin-top: auto;
+}
+.testimonials--15 .testimonials__score > span:first-child {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.testimonials--15 .testimonials__stars { font-size: var(--fs-18); }
+.testimonials--15 .testimonials__quote {
+  max-width: var(--strip-quote-max);
+  margin-top: var(--space-24);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+  text-wrap: pretty;
+}
+.testimonials--15 .testimonials__more {
+  justify-self: center;
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+
+@media (min-width: 769px) {
+  .testimonials--15 .sec__statement { grid-column: 3 / 11; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .testimonials--15 .sec__statement {
+    grid-column: 1 / -1;
+    font-size: var(--fs-48);
+  }
+}
+
+@media (max-width: 1200px) {
+  .testimonials--15 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .testimonials--15 .sec__statement { font-size: var(--fs-48); }
+  .testimonials--15 .testimonials__strip {
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-inline: 0;
+    overflow: visible;
+  }
+  .testimonials--15 .testimonials__card {
+    flex: none;
+    width: 100%;
+    min-height: 0;
+    padding: var(--space-32);
+  }
+  .testimonials--15 .testimonials__score { margin-top: var(--space-32); }
+}

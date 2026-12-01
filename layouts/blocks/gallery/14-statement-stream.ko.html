@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이미지 갤러리 14 문장이 끼어드는 스트림 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="14-statement-stream.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="14-statement-stream.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← 프로젝트 상세 블록 · 이미지 갤러리</a>
+    <h1 class="bar__title">이미지 갤러리 14 문장이 끼어드는 스트림</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="14-statement-stream.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec gallery gallery--14">
+        <div class="ph r-16x9 sec__media" role="img" aria-label="새 열람실 사진 자리">PHOTO · 16:9</div>
+        <p class="sec__statement">새 간판을 달기 전에 우리는 <br>사서 열두 명과 한 달 동안 <br>대출 데스크에 앉아 있었습니다.</p>
+        <div class="ph r-1x1 sec__media" role="img" aria-label="대출 데스크 사진 자리">PHOTO · 1:1</div>
+        <div class="ph r-1x1 sec__media" role="img" aria-label="반납함 사진 자리">PHOTO · 1:1</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">캡션 없이 이미지를 길게 보이다가 맥락을 한 번 건넬 때 쓴다. 미디어 줄 사이 오른쪽 반에 32px 문장 하나를 끼운다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="1~12칸 와이드 미디어 한 장 아래, 7~12칸에 문장 세 줄이 끼어들고, 그 아래 1~6칸과 7~12칸에 정사각 미디어 두 장이 나란히 놓인다.">
+          <rect class="dg-media" x="16" y="8" width="288" height="64"/>
+          <rect class="dg-text" x="160" y="84" width="140" height="8"/>
+          <rect class="dg-text" x="160" y="96" width="128" height="8"/>
+          <rect class="dg-text" x="160" y="108" width="96" height="8"/>
+          <rect class="dg-media" x="16" y="128" width="140" height="68"/>
+          <rect class="dg-media" x="164" y="128" width="140" height="68"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Pentagram (BFI)</th><td>문장 32px / 미디어 1392×783 · 690×785</td><td>행간 38.4 (1.2), 미디어와 위 55 · 아래 57</td><td>x726 / 폭 약 660 (오른쪽 반)</td><td>없음</td><td>2단 690×785</td><td>브라우저</td></tr>
+              <tr><th scope="row">Ragged Edge</th><td>문단 20px / 미디어 1416×797</td><td>—</td><td>x263 / 폭 451 (3~5칸)</td><td>30px 섹션 제목 x263 폭 913</td><td>풀폭 영상</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.pentagram.com/work/bfi-london-film-festival" target="_blank" rel="noopener noreferrer">Pentagram — BFI London Film Festival</a> — 1단·2단 미디어 줄 사이에 32px 문장(행간 1.2)이 오른쪽 반(x726)에 끼어든다. 위아래 55~57px.</li>
+          <li><a class="ref__link" href="https://raggededge.com/partnerships/granola" target="_blank" rel="noopener noreferrer">Ragged Edge — Granola</a> — 풀폭 미디어 사이에 20px 작은 문단이 3칸 지점(x263, 폭 451)에 한 단락씩 들어간다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>문장은 세 줄 안팎, 40단어 안쪽. 길어지면 갤러리가 아니라 본문 블록이 된다.</li>
+          <li>문장은 늘 같은 자리(오른쪽 반)에 둔다. 위치가 바뀌면 어디서 읽어야 할지 매번 찾게 된다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="13-sticky-screen-steps.ko.html">← 13 고정 화면 + 번호 캡션</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">목록</a>
+          <a class="pager__next" href="15-grid-captions.ko.html">15 칸 맞춤 + 작은 캡션 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

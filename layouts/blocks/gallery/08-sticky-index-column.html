@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery 08 Sticky index column — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="08-sticky-index-column.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="08-sticky-index-column.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← Project blocks · Gallery</a>
+    <h1 class="bar__title">Gallery 08 Sticky index column</h1>
+    <p class="lang-switch"><a href="08-sticky-index-column.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec gallery gallery--08">
+        <div class="gallery__index">
+          <p class="gallery__name">Tamo Bank</p>
+          <p class="gallery__line">Everyday money, made lighter</p>
+          <p class="gallery__meta">Banking · 2026</p>
+          <ul class="gallery__chapters">
+              <li><a href="#">Challenge</a></li>
+              <li><a href="#" aria-current="true">Graphic system</a></li>
+              <li><a href="#">Illustration</a></li>
+              <li><a href="#">Digital</a></li>
+              <li><a href="#">Launch</a></li>
+          </ul>
+        </div>
+        <div class="gallery__col">
+          <div class="ph r-16x9 sec__media" role="img" aria-label="Logo animation placeholder">LOGO LOOP · 16:9</div>
+          <div class="gallery__pair">
+            <div class="ph r-3x4 sec__media" role="img" aria-label="Card design placeholder">CARD · 3:4</div>
+            <div class="ph r-3x4 sec__media" role="img" aria-label="App home screen placeholder">APP · 3:4</div>
+          </div>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="Illustration system placeholder">ILLUSTRATION SYSTEM · 16:9</div>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when the gallery is the page itself, as in a many-chapter rebrand. The name and index stay pinned in a narrow left column while only the media scroll on the right.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="In columns 1 to 3 on the left, a name, a line, meta and a five-item index stack and stay pinned (the second item is current). In columns 4 to 12, one landscape sits on top with two portraits side by side below it.">
+          <rect class="dg-text" x="16" y="16" width="56" height="8"/>
+          <rect class="dg-sub" x="16" y="28" width="60" height="6"/>
+          <rect class="dg-label" x="16" y="40" width="40" height="4"/>
+          <rect class="dg-label" x="16" y="58" width="52" height="4"/>
+          <rect class="dg-text" x="16" y="66" width="52" height="4"/>
+          <rect class="dg-label" x="16" y="74" width="52" height="4"/>
+          <rect class="dg-label" x="16" y="82" width="52" height="4"/>
+          <rect class="dg-label" x="16" y="90" width="52" height="4"/>
+          <rect class="dg-media" x="88" y="16" width="216" height="96"/>
+          <rect class="dg-media" x="88" y="116" width="106" height="80"/>
+          <rect class="dg-media" x="198" y="116" width="106" height="80"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Gap</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Koto (Nubank)</th><td>Sidebar 320×900 / media 1072×603 (16:9), 532×665 (4:5)</td><td>Media gap 8, index line gap 36</td><td>Sidebar x16 · media x352 (at 24%)</td><td>Name and line 24px, meta 11px uppercase, chapters 16px</td><td>Sidebar stays, next chapter's media follow</td><td>Browser</td></tr>
+              <tr><th scope="row">Koto (Microsoft 50th)</th><td>1073×604 / 533×666 + 533×329 ×2</td><td>8</td><td>x351</td><td>Same sidebar</td><td>Next chapter</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://koto.com/projects/nubank" target="_blank" rel="noopener noreferrer">Koto — Nubank</a> — A 320px sidebar (name, line, meta, chapter list) stays on screen while media scroll past in a 1072px column with 8px gaps.</li>
+          <li><a class="ref__link" href="https://koto.com/projects/microsoft-50th" target="_blank" rel="noopener noreferrer">Koto — Microsoft 50th</a> — Same frame, mixing full-width 16:9 with the big-plus-stack group.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Sticky only holds while the left column is shorter than the right. Make the media column at least two screens long.</li>
+          <li>A very tight gap like 8px makes the media column read as one long board. Widen it and the link to the index weakens.</li>
+          <li>Mark the current item by tone only (--fg against --fg-muted), not with an accent colour.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="07-big-plus-stack.html">← 07 Big plus stack</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">List</a>
+          <a class="pager__next" href="09-staggered-phones.html">09 Text with staggered phones →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

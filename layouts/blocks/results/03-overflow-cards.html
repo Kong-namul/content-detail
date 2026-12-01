@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Results 03 Overflowing card row — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="03-overflow-cards.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="03-overflow-cards.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#results">← Project blocks · Results</a>
+    <h1 class="bar__title">Results 03 Overflowing card row</h1>
+    <p class="lang-switch"><a href="03-overflow-cards.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec results results--03">
+        <p class="sec__label">Impact</p>
+        <div class="results__head">
+          <p class="sec__statement">Buying a ticket <br>became the start of the trip.</p>
+          <p class="sec__sub">What changed in the year after booking, seat changes and refunds became one flow.</p>
+        </div>
+        <ul class="results__track">
+          <li class="results__card"><p class="results__fig"><span class="results__num">↑</span></p><div class="results__body"><p class="results__title">Trust in delay notices</p><p class="results__desc">Complaints dropped sharply once delays were announced ahead of time.</p></div></li>
+          <li class="results__card"><p class="results__fig"><span class="results__num">46</span><span class="results__unit">%</span></p><div class="results__body"><p class="results__title">Share of mobile bookings</p><p class="results__desc">Bookings completed in the app or on mobile web</p></div></li>
+          <li class="results__card"><p class="results__fig"><span class="results__num">2.1</span><span class="results__unit">×</span></p><div class="results__body"><p class="results__title">Seat changes before departure</p><p class="results__desc">Changes made without going to a counter</p></div></li>
+          <li class="results__card"><p class="results__fig"><span class="results__num">180</span><span class="results__unit">K</span></p><div class="results__body"><p class="results__title">Service alert subscribers</p><p class="results__desc">People who chose to get delay and change alerts</p></div></li>
+          <li class="results__card"><p class="results__fig"><span class="results__num">4.7</span><span class="results__unit">★</span></p><div class="results__body"><p class="results__title">Average app rating</p><p class="results__desc">First six months after launch</p></div></li>
+        </ul>
+        <p class="results__next">Press</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for four or more results that each need a sentence of explanation. Cards running off the screen signal that there is more, and a qualitative first card acts as a cover for the set.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A label in columns 2 to 6, headline and paragraph in columns 7 to 11. Below, a row of tall cards runs to the right edge and the fourth card is cut off.">
+          <rect class="dg-label" x="40" y="16" width="40" height="4"/>
+          <rect class="dg-text" x="172" y="14" width="112" height="8"/>
+          <rect class="dg-text" x="172" y="26" width="96" height="8"/>
+          <rect class="dg-sub" x="172" y="40" width="120" height="4"/>
+          <rect class="dg-sub" x="40" y="64" width="76" height="112"/>
+          <rect class="dg-sub" x="120" y="64" width="76" height="112"/>
+          <rect class="dg-sub" x="200" y="64" width="76" height="112"/>
+          <rect class="dg-sub" x="280" y="64" width="40" height="112"/>
+          <rect class="dg-text" x="48" y="72" width="20" height="14"/>
+          <rect class="dg-text" x="128" y="72" width="26" height="14"/>
+          <rect class="dg-text" x="208" y="72" width="26" height="14"/>
+          <rect class="dg-text" x="288" y="72" width="24" height="14"/>
+          <rect class="dg-sub" x="48" y="156" width="56" height="4"/>
+          <rect class="dg-sub" x="48" y="164" width="44" height="3"/>
+          <rect class="dg-sub" x="128" y="156" width="56" height="4"/>
+          <rect class="dg-sub" x="208" y="156" width="56" height="4"/>
+          <rect class="dg-label" x="40" y="188" width="48" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">COLLINS · Robinhood</th><td>Figures 95px / 500 (32cqw, scales with card width), first-card arrow 83px, title and description 16px</td><td>Description 1.3</td><td>'Impact' 36px at 15.6%, five 362×493 cards · 16 gap · starting at 15.6%, the fourth cut off at 94.3%, radius 16, card ratio 36:41</td><td>h2 'Impact' above the card row</td><td>Press card</td><td>Browser · Source CSS</td></tr>
+              <tr><th scope="row">Fantasy · Royal Caribbean</th><td>Figures 83px (10rem, 1rem = 8.33px) · unit 42px (.5em, set at the top), title 17px, description 15px muted</td><td>1.0</td><td>'The Impact' 15px at 3.5% · headline 29px and paragraph 17px at 50.6%, three 375×533 cards (3.5% · 30.7% · 57.9%), radius 8</td><td>Small eyebrow on the left</td><td>Next chapter</td><td>Browser · Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://wearecollins.com/case-studies/robinhood/" target="_blank" rel="noopener noreferrer">COLLINS — Robinhood</a> — Under 'Impact', five tall cards run in one row and the fourth is cut off at the right edge. The first card shows an arrow icon instead of a number.</li>
+          <li><a class="ref__link" href="https://fantasy.co/work/royal-caribbean" target="_blank" rel="noopener noreferrer">Fantasy — Royal Caribbean</a> — A small 'The Impact' label on the left, headline and paragraph on the right half, then a row of tall cards (figure plus half-size unit).</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Without scripts, the overflowing cards can only be reached by horizontal scroll. Put the figures that matter in the first three.</li>
+          <li>On mobile the cards stack vertically to pass the shared 375px no-overflow check. A sideways row like the real sites would need an exception to that rule.</li>
+          <li>A qualitative first card (the arrow) works as a cover for the number cards. Five number cards in a row read like a table.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="02-tall-card-trio.html">← 02 Big heading + three tall cards</a>
+          <a class="pager__list" href="../../../blocks.html#results">List</a>
+          <a class="pager__next" href="04-half-split-pair.html">04 Half split + two figures →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

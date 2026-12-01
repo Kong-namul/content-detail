@@ -1,0 +1,53 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 커버 09 문장 먼저 — 참고: Ragged Edge (Granola)
+   클라이언트 1~4칸 → 결과 문장 4줄 1~12칸(72px) → 화면 폭 16:9 미디어(접힌 선 아래) → 48px 큰 문단 1~10칸
+   ========================================================================== */
+.pat {
+  --media-gap: 240px;
+  --media-gap-m: var(--space-72);
+}
+
+.cover--09 { padding: var(--space-72) var(--gutter) var(--space-120); }
+
+.cover--09 .cover__client {
+  font-size: var(--fs-22);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.cover--09 .sec__statement {
+  margin-top: var(--space-96);
+  font-size: var(--fs-intro-l);
+  line-height: var(--lh-tight);
+}
+.cover--09 .sec__media {
+  margin: var(--media-gap) calc(-1 * var(--gutter)) 0;
+  width: auto;
+}
+.cover--09 .cover__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+
+@media (min-width: 769px) {
+  .cover--09 .cover__client { grid-column: 1 / 5; }
+  .cover--09 .sec__statement { grid-column: 1 / -1; }
+  .cover--09 .sec__media { grid-column: 1 / -1; }
+  .cover--09 .cover__next { grid-column: 1 / 11; }
+}
+
+/* 영문은 72px에서 문장 한 줄이 12칸에 안 들어간다. 1200px 이하도 마찬가지 */
+.cover--09 .sec__statement:lang(en) br { display: none; }
+@media (max-width: 1200px) {
+  .cover--09 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .cover--09 { padding-top: var(--space-48); }
+  .cover--09 .sec__statement { margin-top: var(--space-48); }
+  .cover--09 .sec__media { margin-top: var(--media-gap-m); }
+  .cover--09 .cover__next { margin-top: var(--space-72); font-size: var(--fs-32); }
+}
+
+.cover--09 .sec__statement { overflow-wrap: break-word; }

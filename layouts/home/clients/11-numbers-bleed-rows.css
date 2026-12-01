@@ -1,0 +1,136 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 11 숫자 + 화면 밖으로 흐르는 여러 줄 — 참고: UXIS, North Kingdom
+   어두운 면 · 문장 1~5칸 + 숫자 셋 7~12칸(같은 줄) → 로고 세 줄 화면 양끝까지(줄마다 반 칸 엇갈림) → 다음 문장
+   ========================================================================== */
+.pat {
+  --flow-row-h: 64px;
+}
+
+.clients--11 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.clients--11 .sec__statement {
+  color: var(--fg-inverse);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+
+.clients--11 .clients__stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+}
+.clients--11 .clients__num {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.clients--11 .clients__unit {
+  margin-left: var(--space-4);
+  font-size: var(--fs-24);
+}
+.clients--11 .clients__stat-cap {
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+.clients--11 .clients__flow {
+  display: grid;
+  row-gap: var(--space-48);
+  margin-top: var(--space-120);
+  margin-inline: calc(var(--gutter) * -1);
+}
+.clients--11 .clients__row {
+  display: grid;
+  column-gap: var(--space-72);
+  align-items: center;
+  min-height: var(--flow-row-h);
+}
+.clients--11 .clients__row:nth-child(odd) {
+  grid-template-columns: minmax(0, .5fr) repeat(6, minmax(0, 1fr)) minmax(0, .5fr);
+}
+.clients--11 .clients__row:nth-child(even) {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.clients--11 .clients__logo {
+  text-align: center;
+  color: var(--fg-inverse);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+  overflow-wrap: anywhere;
+}
+.clients--11 .clients__logo--serif {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-regular);
+}
+.clients--11 .clients__logo--caps {
+  font-size: var(--fs-18);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.clients--11 .clients__cut--start {
+  display: flex;
+  justify-content: flex-end;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.clients--11 .clients__cut--start span { flex: none; }
+.clients--11 .clients__cut--end { overflow: hidden; }
+.clients--11 .clients__cut--end span { display: block; white-space: nowrap; }
+
+.clients--11 .clients__next {
+  margin-top: var(--space-120);
+  color: var(--fg-inverse);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .clients--11 .sec__statement { grid-column: 1 / 6; grid-row: 1; }
+  .clients--11 .clients__stats { grid-column: 7 / -1; grid-row: 1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .clients--11 .sec__statement { grid-column: 1 / -1; grid-row: auto; }
+  .clients--11 .clients__stats { grid-column: 1 / -1; grid-row: auto; margin-top: var(--space-48); }
+  .clients--11 .clients__row { column-gap: var(--space-32); }
+  .clients--11 .clients__row:nth-child(odd) {
+    grid-template-columns: minmax(0, .5fr) repeat(4, minmax(0, 1fr)) minmax(0, .5fr);
+  }
+  .clients--11 .clients__row:nth-child(odd) > li:nth-child(6),
+  .clients--11 .clients__row:nth-child(odd) > li:nth-child(7) { display: none; }
+  .clients--11 .clients__row:nth-child(even) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .clients--11 .clients__row:nth-child(even) > li:nth-child(n+5) { display: none; }
+}
+
+@media (max-width: 768px) {
+  .clients--11 .clients__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: var(--space-24);
+    margin-top: var(--space-48);
+  }
+  .clients--11 .clients__num { font-size: var(--fs-32); }
+  .clients--11 .clients__flow { margin-inline: 0; margin-top: var(--space-72); row-gap: var(--space-32); }
+  .clients--11 .clients__row,
+  .clients--11 .clients__row:nth-child(odd),
+  .clients--11 .clients__row:nth-child(even) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--space-16);
+    min-height: 0;
+  }
+  .clients--11 .clients__cut--start,
+  .clients--11 .clients__cut--end { display: none; }
+  .clients--11 .clients__row:nth-child(odd) > li:nth-child(n+5),
+  .clients--11 .clients__row:nth-child(even) > li:nth-child(n+4) { display: none; }
+  .clients--11 .clients__logo,
+  .clients--11 .clients__logo--caps { font-size: var(--fs-14); }
+  .clients--11 .clients__next { margin-top: var(--space-72); }
+}

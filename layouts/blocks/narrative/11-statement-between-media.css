@@ -1,0 +1,48 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 본문 11 미디어 사이 문장 — 참고: Pentagram
+   이미지 둘 1~6칸 · 7~12칸 → 오른쪽 7~12칸 문장 (따옴표는 글 왼쪽 바깥에 걸림) → 풀폭 이미지
+   ========================================================================== */
+.pat {
+  --between-gap: var(--space-32);       /* 이미지 사이 = 문장 위아래 */
+  --between-quote-hang: -100%;
+  --between-quote-pad: var(--space-4);
+}
+
+.narrative--11 .sec__media { border-radius: var(--radius-card); margin-top: var(--between-gap); }
+.narrative--11 .sec__media:first-child { margin-top: 0; }
+
+.narrative--11 .sec__statement {
+  position: relative;
+  margin-top: var(--between-gap);
+  padding: var(--between-gap) 0;
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.narrative--11 .sec__statement::before {
+  content: "“";
+  margin-right: var(--between-quote-pad);
+}
+
+@media (min-width: 769px) {
+  .narrative--11 .sec__media:nth-child(1) { grid-column: 1 / 7; }
+  .narrative--11 .sec__media:nth-child(2) { grid-column: 7 / -1; margin-top: 0; }
+  .narrative--11 .sec__statement {
+    grid-column: 7 / -1;
+    font-size: var(--fs-32);
+    margin-top: 0;
+  }
+  .narrative--11 .sec__statement::before {
+    position: absolute;
+    left: 0;
+    top: var(--between-gap);
+    margin-right: 0;
+    transform: translateX(var(--between-quote-hang));
+  }
+  .narrative--11 .sec__media:nth-child(4) { grid-column: 1 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .narrative--11 .sec__statement br { display: none; }
+}
+.narrative--11 .sec__statement:lang(en) br { display: none; }

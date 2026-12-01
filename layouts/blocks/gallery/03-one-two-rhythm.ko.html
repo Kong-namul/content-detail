@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이미지 갤러리 03 1단·2단 리듬 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="03-one-two-rhythm.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="03-one-two-rhythm.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← 프로젝트 상세 블록 · 이미지 갤러리</a>
+    <h1 class="bar__title">이미지 갤러리 03 1단·2단 리듬</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="03-one-two-rhythm.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec gallery gallery--03">
+        <p class="sec__label">아이덴티티</p>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="아이덴티티 대표 이미지 자리">IDENTITY · 16:9</div>
+        <div class="ph r-1x1 sec__media" role="img" aria-label="개관 포스터 자리">POSTER · 1:1</div>
+        <div class="ph r-1x1 sec__media" role="img" aria-label="도서관 카드 자리">LIBRARY CARD · 1:1</div>
+        <div class="ph r-21x9 sec__media" role="img" aria-label="외벽 사이니지 자리">SIGNAGE · 21:9</div>
+        <p class="sec__sub">같은 글자 하나가 카드에서 건물 외벽까지 <br>크기만 바꿔 쓰입니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">적용 사례 사진이 많고 사진끼리 크기 차이가 필요 없을 때의 기본값이다. 한 장, 두 장, 한 장을 좁은 간격 하나로 쌓는다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="라벨 아래 와이드 이미지 한 장이 1~12칸, 정사각 두 장이 1~6칸·7~12칸, 시네마 이미지 한 장이 1~12칸으로 쌓이고 뒤 문단이 7~12칸에 온다.">
+          <rect class="dg-label" x="16" y="8" width="64" height="4"/>
+          <rect class="dg-media" x="16" y="18" width="288" height="62"/>
+          <rect class="dg-media" x="16" y="84" width="140" height="62"/>
+          <rect class="dg-media" x="164" y="84" width="140" height="62"/>
+          <rect class="dg-media" x="16" y="150" width="288" height="36"/>
+          <rect class="dg-sub" x="160" y="192" width="144" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">크기</th><th scope="col">간격</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Pentagram (Alpha Bank)</th><td>1392×783 (16:9) / 690×690 (1:1)</td><td>가로 12 · 세로 24</td><td>x24 / 96.7%, 반쪽 x24 · x726</td><td>없음</td><td>같은 리듬 반복, 사이에 반쪽 지그재그</td><td>브라우저</td></tr>
+              <tr><th scope="row">Wolff Olins</th><td>1316×877 (3:2) / 648×882 (약 3:4)</td><td>가로·세로 20</td><td>x62 / 91.4%</td><td>없음</td><td>같은 리듬 반복</td><td>브라우저</td></tr>
+              <tr><th scope="row">Base Design</th><td>1374×772 (16:9) / 670×894 (3:4)</td><td>가로·세로 34</td><td>x33 / 95.4%</td><td>없음</td><td>1단 두 장 연속 후 끝</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.pentagram.com/work/alpha-bank" target="_blank" rel="noopener noreferrer">Pentagram — Alpha Bank</a> — 1392×783 한 장과 690×690 두 장을 반복한다. 가로 간격 12, 세로 간격 24, 캡션 없음.</li>
+          <li><a class="ref__link" href="https://www.wolffolins.com/work/blank-street" target="_blank" rel="noopener noreferrer">Wolff Olins — Blank Street</a> — 3:2 한 장(1316×877)과 세로 두 장(648×882)을 가로·세로 같은 20px 간격으로 붙인다.</li>
+          <li><a class="ref__link" href="https://www.basedesign.com/projects/ace-tate" target="_blank" rel="noopener noreferrer">Base Design — Ace &amp; Tate</a> — 16:9 한 장(1374×772)과 3:4 두 장(670×894)을 34px 간격으로 번갈아 쌓는다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>가로 간격과 세로 간격을 같은 값으로 둔다. 세로만 넓히면 줄마다 따로 떨어진 블록처럼 보인다.</li>
+          <li>2단 두 장은 같은 비율로 맞춘다. 비율이 다르면 아랫선이 어긋나 04 크기 대비 2단처럼 읽힌다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="02-centered-inset.ko.html">← 02 가운데 인셋</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">목록</a>
+          <a class="pager__next" href="04-scale-contrast-pair.ko.html">04 크기 대비 2단 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

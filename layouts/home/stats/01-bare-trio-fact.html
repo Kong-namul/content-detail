@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Numbers 01 Bare three-up + word fact — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="01-bare-trio-fact.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="01-bare-trio-fact.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#stats">← Homepage sections · Numbers</a>
+    <h1 class="bar__title">Numbers 01 Bare three-up + word fact</h1>
+    <p class="lang-switch"><a href="01-bare-trio-fact.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec stats stats--01">
+        <ul class="stats__list">
+          <li><span class="stats__num">38</span><span class="stats__label">People on the team</span></li>
+          <li><span class="stats__num">12</span><span class="stats__label">Years in business</span></li>
+          <li><span class="stats__num">240+</span><span class="stats__label">Projects shipped</span></li>
+        </ul>
+        <p class="stats__fact"><span class="stats__num">Seongsu · Yeongdo</span><span class="stats__label">Two studios</span></p>
+        <p class="stats__next">People · 21 designers, 11 engineers, 6 strategists</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to show the studio's size in three plain figures and add one fact that is not a number, such as the studio cities, at the same size. With no cards or rules it is the quietest stats section.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Three figures stand in three columns of four (columns 1 to 4, 5 to 8, 9 to 12) with their labels beneath; a word fact at the same size follows across roughly columns 1 to 8, and a thin rule with the next section line closes the block.">
+          <rect class="dg-text" x="16" y="30" width="58" height="28"/>
+          <rect class="dg-label" x="16" y="64" width="72" height="5"/>
+          <rect class="dg-text" x="112" y="30" width="40" height="28"/>
+          <rect class="dg-label" x="112" y="64" width="64" height="5"/>
+          <rect class="dg-text" x="208" y="30" width="64" height="28"/>
+          <rect class="dg-label" x="208" y="64" width="70" height="5"/>
+          <rect class="dg-text" x="16" y="96" width="190" height="28"/>
+          <rect class="dg-label" x="16" y="130" width="64" height="5"/>
+          <rect class="dg-sub" x="16" y="170" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="180" width="140" height="5"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Font size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Clay — About</th><td>Figures 120px / 740 (letter-spacing -6px), label 22px / 500, fact word 120px</td><td>Figures 1.0, label 29.7px</td><td>Three columns of 430px (29.9%) at 5.1% · 35.1% · 64.9%; label 12px under the figure; second row (the word) from 5.2%, 1290px wide, rows 284px apart</td><td>None (starts straight on the figures, no section title)</td><td>A horizontally running strip of team photos</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://clay.global/about" target="_blank" rel="noopener noreferrer">Clay — About</a> — The first section under the photo: three 120px figures in three bare columns, then a city name (headquarters) set at the same size on the next row instead of a number.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep the three figures at the same weight and size. Enlarging one turns three facts into one highlight.</li>
+          <li>The word fact is longer than a number. At 375px check that it wraps cleanly at a space, as in 'Seongsu · Yeongdo'.</li>
+          <li>The real weight 740 is not on the scale, so --fw-semibold is used. Use --fw-bold for a heavier look.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="18-overlap-capsules.html">← 18 Overlapping capsule row</a>
+          <a class="pager__list" href="../../../home.html#stats">List</a>
+          <a class="pager__next" href="02-rule-titled-trio.html">02 Titled rule + centred three →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

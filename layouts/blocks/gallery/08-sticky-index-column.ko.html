@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이미지 갤러리 08 고정 목차 + 미디어 칼럼 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="08-sticky-index-column.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="08-sticky-index-column.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← 프로젝트 상세 블록 · 이미지 갤러리</a>
+    <h1 class="bar__title">이미지 갤러리 08 고정 목차 + 미디어 칼럼</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="08-sticky-index-column.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec gallery gallery--08">
+        <div class="gallery__index">
+          <p class="gallery__name">Tamo Bank</p>
+          <p class="gallery__line">매일 쓰는 돈을 가볍게</p>
+          <p class="gallery__meta">금융 · 2026</p>
+          <ul class="gallery__chapters">
+              <li><a href="#">과제</a></li>
+              <li><a href="#" aria-current="true">그래픽 시스템</a></li>
+              <li><a href="#">일러스트레이션</a></li>
+              <li><a href="#">디지털</a></li>
+              <li><a href="#">출시</a></li>
+          </ul>
+        </div>
+        <div class="gallery__col">
+          <div class="ph r-16x9 sec__media" role="img" aria-label="로고 애니메이션 자리">LOGO LOOP · 16:9</div>
+          <div class="gallery__pair">
+            <div class="ph r-3x4 sec__media" role="img" aria-label="카드 디자인 자리">CARD · 3:4</div>
+            <div class="ph r-3x4 sec__media" role="img" aria-label="앱 첫 화면 자리">APP · 3:4</div>
+          </div>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="일러스트레이션 시스템 자리">ILLUSTRATION SYSTEM · 16:9</div>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">챕터가 많은 리브랜딩처럼 갤러리가 곧 페이지 몸통일 때 쓴다. 왼쪽 좁은 칼럼의 이름과 목차는 화면에 붙어 있고 오른쪽에서 미디어만 흐른다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="1~3칸 왼쪽에 이름, 한 줄, 메타, 목차 다섯 줄이 쌓여 화면에 붙어 있다 (둘째 줄이 현재 항목). 4~12칸에는 가로 이미지 한 장이 위에, 그 아래 세로 이미지 두 장이 나란히 놓인다.">
+          <rect class="dg-text" x="16" y="16" width="56" height="8"/>
+          <rect class="dg-sub" x="16" y="28" width="60" height="6"/>
+          <rect class="dg-label" x="16" y="40" width="40" height="4"/>
+          <rect class="dg-label" x="16" y="58" width="52" height="4"/>
+          <rect class="dg-text" x="16" y="66" width="52" height="4"/>
+          <rect class="dg-label" x="16" y="74" width="52" height="4"/>
+          <rect class="dg-label" x="16" y="82" width="52" height="4"/>
+          <rect class="dg-label" x="16" y="90" width="52" height="4"/>
+          <rect class="dg-media" x="88" y="16" width="216" height="96"/>
+          <rect class="dg-media" x="88" y="116" width="106" height="80"/>
+          <rect class="dg-media" x="198" y="116" width="106" height="80"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">크기</th><th scope="col">간격</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Koto (Nubank)</th><td>사이드바 320×900 / 미디어 1072×603 (16:9), 532×665 (4:5)</td><td>미디어 간격 8, 목차 줄 간격 36</td><td>사이드바 x16 · 미디어 x352 (24% 지점)</td><td>이름·한 줄 24px, 메타 11px 대문자, 챕터 16px</td><td>사이드바 그대로, 다음 챕터 미디어</td><td>브라우저</td></tr>
+              <tr><th scope="row">Koto (Microsoft 50th)</th><td>1073×604 / 533×666 + 533×329 ×2</td><td>8</td><td>x351</td><td>같은 사이드바</td><td>다음 챕터</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://koto.com/projects/nubank" target="_blank" rel="noopener noreferrer">Koto — Nubank</a> — 왼쪽 320px 사이드바(이름 · 한 줄 · 메타 · 챕터 목차)가 화면에 붙어 있고 오른쪽 1072px 칼럼에서 미디어만 8px 간격으로 흐른다.</li>
+          <li><a class="ref__link" href="https://koto.com/projects/microsoft-50th" target="_blank" rel="noopener noreferrer">Koto — Microsoft 50th</a> — 같은 틀에 1단 16:9와 큰 한 장 + 두 장 쌓기를 섞는다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>sticky는 왼쪽 칼럼이 오른쪽보다 짧을 때만 붙어 있다. 오른쪽 미디어는 화면 2개 이상 길이로 둔다.</li>
+          <li>미디어 간격을 8px처럼 아주 좁게 두면 오른쪽 칼럼이 한 장의 긴 판처럼 읽힌다. 넓히면 목차와 미디어의 관계가 약해진다.</li>
+          <li>목차 현재 항목은 굵기 대신 진하기(--fg 대 --fg-muted)로만 구분한다. 액센트 색은 쓰지 않는다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="07-big-plus-stack.ko.html">← 07 큰 한 장 + 두 장 쌓기</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">목록</a>
+          <a class="pager__next" href="09-staggered-phones.ko.html">09 글 + 엇갈린 폰 화면 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

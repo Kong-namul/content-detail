@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>본문 12 들여쓴 단락 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="12-indented-paragraph.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="12-indented-paragraph.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#narrative">← 프로젝트 상세 블록 · 본문</a>
+    <h1 class="bar__title">본문 12 들여쓴 단락</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="12-indented-paragraph.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec narrative narrative--12">
+        <div class="ph r-21x9 sec__media" role="img" aria-label="앱 개요 이미지 자리">APP OVERVIEW · 21:9</div>
+        <div class="narrative__text">
+          <p>오늘장 앱 리뉴얼은 ‘장을 본다’는 말에서 출발했습니다. <br>사람들은 시장에서 물건만 사지 않고, 가게 주인과 말을 나누고, 그날 좋은 것을 추천받습니다. <br>새 앱은 이 대화를 화면 위로 옮기는 데 집중했습니다.</p>
+          <p>가게마다 ‘오늘의 한 줄’을 적을 수 있게 하고, 주문 화면에는 단골 손님의 메모를 먼저 보여 줍니다. <br>배달 기사가 가게 앞에서 기다리는 시간을 줄이기 위해, 상인용 화면에는 남은 픽업 시간을 크게 띄웠습니다.</p>
+        </div>
+        <div class="ph r-21x9 sec__media" role="img" aria-label="상인용 화면 이미지 자리">STALL SCREEN · 21:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">풀폭 이미지가 길게 이어지는 국내 구축 사례에서 설명 단락을 사이사이 놓을 때 쓴다. 왼쪽으로 들여 놓아 이미지 가장자리와 글이 겹쳐 보이지 않는다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="위아래에 풀폭 이미지가 있고 그 사이에 3~10칸 너비로 들여쓴 두 단락. 첫 단락은 세 줄, 둘째 단락은 두 줄이며 문장마다 줄이 바뀐다.">
+          <rect class="dg-media" x="16" y="12" width="288" height="64"/>
+          <rect class="dg-sub" x="64" y="92" width="190" height="5"/>
+          <rect class="dg-sub" x="64" y="101" width="176" height="5"/>
+          <rect class="dg-sub" x="64" y="110" width="140" height="5"/>
+          <rect class="dg-sub" x="64" y="124" width="192" height="5"/>
+          <rect class="dg-sub" x="64" y="133" width="168" height="5"/>
+          <rect class="dg-media" x="16" y="152" width="288" height="44"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">바이널씨</th><td>18px/500 (0.25rem, rem = 5vw)</td><td>31.5px (1.75)</td><td>1350px 상자 안 왼쪽 277px · 오른쪽 120px 여백 → 화면 22% 지점부터 66% 폭</td><td>없음, 문장마다 br</td><td>풀폭 이미지 (모듈 사이 180px)</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.vinylc.com/ko/works/gw00000122" target="_blank" rel="noopener noreferrer">바이널씨</a> — 더현대Hi 작업 상세. 풀폭 이미지 사이에 18px 국문 단락이 화면 왼쪽 22% 지점부터 66% 폭으로 놓이고, 문장마다 직접 줄을 바꾼다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>단락에 제목을 붙이지 않는다. 제목이 필요하면 01 옆 라벨 줄이나 05 라벨 왼쪽 반을 쓴다.</li>
+          <li>문장마다 줄을 바꾸면 한 줄이 짧아야 한다. 8칸 폭에서 한 문장이 두 줄을 넘으면 br을 빼고 자연스럽게 흐르게 한다.</li>
+          <li>같은 페이지에서 들여쓰기 위치를 바꾸지 않는다. 단락마다 시작점이 다르면 의도가 아니라 실수처럼 보인다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="11-statement-between-media.ko.html">← 11 미디어 사이 문장</a>
+          <a class="pager__list" href="../../../blocks.html#narrative">목록</a>
+          <a class="pager__next" href="13-two-equal-columns.ko.html">13 같은 폭 두 단 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

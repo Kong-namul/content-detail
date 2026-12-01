@@ -1,0 +1,86 @@
+/* ==========================================================================
+   홈페이지 섹션 · 서비스·역량 13 둥근 패널: 큰 이름 + 태그 + 정사각 미디어 — 참고: Kota
+   회색 판 위 큰 머리 두 줄(3~12칸, 둘째 줄 들여쓰기) → 흰 둥근 패널 쌓기: 왼쪽 이름 · 태그 · 설명 · 버튼 / 오른쪽 정사각 미디어(한 모서리만 크게 둥글게)
+   ========================================================================== */
+.pat {
+  --big-shift: 9%;
+  --panel-r: 48px;
+  --panel-corner: 160px;
+}
+
+.services--13 { background: var(--surface); }
+
+.services--13 .services__big {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  text-transform: uppercase;
+}
+.services--13 .services__big span { display: block; }
+.services--13 .services__big span + span { padding-left: var(--big-shift); }
+
+.services--13 .services__panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: var(--space-72);
+  align-items: center;
+  padding: var(--space-48) var(--space-72);
+  background: var(--bg);
+  border-radius: var(--panel-r);
+}
+.services--13 .services__big + .services__panel { margin-top: var(--space-72); }
+.services--13 .services__panel + .services__panel { margin-top: var(--space-16); }
+
+.services--13 .services__text { min-width: 0; }
+.services--13 .services__name {
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  overflow-wrap: break-word;
+}
+.services--13 .sec__chips { margin-top: var(--space-32); }
+.services--13 .sec__chip {
+  border-color: var(--fg);
+  color: var(--fg);
+  font-size: var(--fs-18);
+}
+.services--13 .services__desc {
+  margin-top: var(--space-24);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body-l);
+}
+.services--13 .sec__btn { display: flex; width: fit-content; margin-top: var(--space-32); }
+
+.services--13 .sec__media { border-radius: 0 var(--panel-corner) 0 0; }
+
+.services--13 .services__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-24);
+}
+
+@media (min-width: 769px) {
+  .services--13 .services__big { grid-column: 3 / -1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .services--13 .services__panel { padding: var(--space-48); column-gap: var(--space-32); }
+  .services--13 .services__name { font-size: var(--fs-48); }
+}
+@media (min-width: 769px) and (max-width: 1000px) {
+  .services--13 .services__panel { padding: var(--space-32); }
+  .services--13 .services__name { font-size: var(--fs-32); }
+}
+
+@media (max-width: 768px) {
+  .services--13 .services__big span + span { padding-left: 0; }
+  .services--13 .services__panel {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-32);
+    padding: var(--space-24);
+    border-radius: var(--radius-media);
+  }
+  .services--13 .services__name { font-size: var(--fs-display-2); }
+  .services--13 .sec__media { border-radius: 0 var(--radius-media) 0 0; }
+}

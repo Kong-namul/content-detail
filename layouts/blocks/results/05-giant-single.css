@@ -1,0 +1,59 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 성과 숫자 05 오른쪽 반 거대 숫자 하나 — 참고: BASIC/DEPT
+   제목 1~6칸 · 한 문장 7~12칸 · 거대 숫자와 라벨 7~12칸(왼쪽 반 비움) · 뒤: 다음 프로젝트 1~9칸 + 버튼 10~12칸
+   ========================================================================== */
+.pat {
+  --label-w: 300px;
+}
+
+.results--05 .results__title {
+  margin-bottom: var(--space-24);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  text-transform: uppercase;
+}
+.results--05 .sec__statement {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+.results--05 .results__num {
+  margin-top: var(--space-72);
+  font-size: var(--fs-72);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.results--05 .results__label {
+  max-width: var(--label-w);
+  margin-top: var(--space-24);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  text-transform: uppercase;
+}
+
+.results--05 .results__next {
+  margin-top: var(--space-72);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-32);
+  line-height: var(--lh-tight);
+}
+.results--05 .sec__btn { margin-top: var(--space-24); }
+
+.results--05 .sec__statement:lang(en) br { display: none; }
+
+@media (min-width: 769px) {
+  .results--05 .results__title { grid-column: 1 / 7; margin-bottom: 0; font-size: var(--fs-48); }
+  .results--05 .sec__statement { grid-column: 7 / -1; font-size: var(--fs-32); }
+  .results--05 .results__num { grid-column: 7 / -1; margin-top: var(--space-96); font-size: var(--fs-display-0); }
+  .results--05 .results__label { grid-column: 7 / -1; font-size: var(--fs-22); }
+  .results--05 .results__next { grid-column: 1 / 10; margin-top: var(--space-120); font-size: var(--fs-48); }
+  .results--05 .sec__btn { grid-column: 10 / -1; justify-self: end; align-self: end; margin-top: var(--space-120); }
+}
+
+@media (max-width: 1200px) {
+  .results--05 .sec__statement br { display: none; }
+}

@@ -1,0 +1,124 @@
+/* ==========================================================================
+   홈페이지 섹션 · 히어로 04 인물 사진 + 흐르는 이름 — 참고: Dennis Snellenberg
+   회색 바탕 · 가운데 정사각 인물 3~10칸(화면 아래 끝) · 왼쪽 끝 위치 알약 · 오른쪽 직함 9~12칸 · 이름 한 줄이 양끝 밖으로 (멈춘 한 장면)
+   ========================================================================== */
+.pat {
+  --hero-h: 100vh;
+  --hero-h-m: 88svh;
+  --marquee-shift: -22%;
+  --globe-d: 48px;
+}
+
+.hero--04 {
+  position: relative;
+  padding-top: 0;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.hero--04 .hero__screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+  min-height: var(--hero-h-m);
+}
+.hero--04 .hero__screen > :not(.sec__media) {
+  position: relative;
+  z-index: 1;
+}
+
+.hero--04 .hero__nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-8) var(--space-24);
+  padding-top: var(--space-24);
+  font-size: var(--fs-14);
+}
+.hero--04 .hero__menu {
+  display: flex;
+  gap: var(--space-24);
+}
+.hero--04 .hero__menu a:hover { color: var(--fg-muted); }
+
+.hero--04 .hero__place {
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: var(--space-16);
+  margin-left: calc(var(--gutter) * -1);
+  padding: var(--space-16) var(--space-16) var(--space-16) var(--space-24);
+  border-radius: 0 var(--radius-pill) var(--radius-pill) 0;
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+.hero--04 .hero__globe {
+  flex: none;
+  width: var(--globe-d);
+  height: var(--globe-d);
+  border-radius: 50%;
+  background: var(--fg-inverse-muted);
+}
+
+.hero--04 .hero__role {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.hero--04 .hero__arrow {
+  display: block;
+  font-size: var(--fs-24);
+}
+
+.hero--04 .hero__marquee {
+  margin-top: auto;
+  padding-bottom: var(--space-24);
+  white-space: nowrap;
+  font-size: var(--fs-display-0);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  transform: translateX(var(--marquee-shift));
+}
+
+.hero--04 .hero__next-label,
+.hero--04 .hero__next-text { margin-top: var(--space-96); }
+.hero--04 .hero__next-text {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .hero--04 .hero__screen {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-template-rows: auto 1fr auto;
+    gap: 0;
+    min-height: var(--hero-h);
+  }
+  .hero--04 .hero__screen > .sec__media {
+    grid-column: 3 / 11;
+    grid-row: 1 / -1;
+    align-self: end;
+    z-index: 0;
+  }
+  .hero--04 .hero__nav { grid-column: 1 / -1; grid-row: 1; }
+  .hero--04 .hero__place { grid-column: 1 / 4; grid-row: 2; align-self: center; justify-self: start; }
+  .hero--04 .hero__role { grid-column: 9 / -1; grid-row: 2; align-self: center; font-size: var(--fs-32); }
+  .hero--04 .hero__marquee { grid-column: 1 / -1; grid-row: 3; margin-top: 0; }
+  .hero--04 .hero__next-label { grid-column: 1 / 4; }
+  .hero--04 .hero__next-text { grid-column: 4 / 11; font-size: var(--fs-32); }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .hero--04 .hero__role { font-size: var(--fs-24); }
+  .hero--04 .hero__role br { display: none; }
+  .hero--04 .hero__next-text br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .hero--04 .hero__next-text br { display: none; }
+}

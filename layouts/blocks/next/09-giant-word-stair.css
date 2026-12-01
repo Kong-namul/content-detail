@@ -1,0 +1,60 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 09 거대 단어 계단 — 참고: 펜타브리드 (Pentabreed)
+   어두운 패널 · PREV 4~8칸 → NEXT 6~10칸 (2칸 밀린 계단, 두 줄 맞붙음) · 단어 옆 작은 이름
+   ========================================================================== */
+.next--09 {
+  padding-top: var(--space-48);
+  padding-bottom: var(--space-48);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.next--09 .next__credit {
+  padding-bottom: var(--space-16);
+  margin-bottom: var(--space-120);
+  border-bottom: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+.next--09 .next__word {
+  display: block;
+  color: var(--fg-inverse);
+}
+.next--09 .next__word-text {
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.next--09 .next__word-name {
+  display: inline-block;
+  margin-left: var(--space-16);
+  vertical-align: top;
+  font-size: var(--fs-14);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-body);
+  color: var(--fg-inverse-muted);
+}
+.next--09 .next__word:hover .next__word-name { color: var(--fg-inverse); }
+
+.next--09 .next__foot {
+  margin-top: var(--space-120);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .next--09 .next__credit { grid-column: 1 / -1; grid-row: 1; }
+  .next--09 .next__word--prev { grid-column: 4 / 9; grid-row: 2; }
+  .next--09 .next__word--next { grid-column: 6 / 11; grid-row: 3; }
+  .next--09 .next__foot { grid-column: 1 / -1; grid-row: 4; }
+}
+
+@media (max-width: 768px) {
+  .next--09 .next__credit { margin-bottom: var(--space-72); }
+  .next--09 .next__word--next { padding-left: var(--space-48); }
+  .next--09 .next__foot { margin-top: var(--space-72); }
+}

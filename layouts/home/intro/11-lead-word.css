@@ -1,0 +1,83 @@
+/* ==========================================================================
+   홈페이지 섹션 · 인트로 11 작은 리드 + 거대 단어 — 참고: Hello Monday
+   기본 히어로 없음. 가운데 일러스트(1:1, --illust-w) → 18px 앞문장 → 거대 세리프 단어 → 바꿔 끼우는 단어 줄(14px 회색)
+   → 120px 뒤 프로젝트 목록 3줄(22px, 위아래 1px 선)
+   ========================================================================== */
+.intro--11 {
+  justify-items: center;
+  text-align: center;
+}
+
+.intro--11 .intro__illust {
+  width: var(--illust-w);
+  border-radius: 50%;
+}
+
+.intro--11 .sec__statement {
+  margin-top: var(--space-32);
+  letter-spacing: normal;
+}
+.intro--11 .intro__lead {
+  display: block;
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.intro--11 .intro__word {
+  display: block;
+  margin-top: var(--space-8);
+  font-family: var(--font-serif);
+  font-size: var(--fs-display-1);
+  /* Instrument Serif 는 400 한 굵기뿐이라 영문은 그대로, 국문(Pretendard)만 가늘어져 Hello Monday의 가는 세리프 느낌에 가까워진다 */
+  font-weight: var(--fw-light);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-heading);
+}
+
+.intro--11 .intro__alts {
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.intro--11 .intro__alt:first-child { color: var(--fg); }
+
+.intro--11 .intro__list {
+  justify-self: stretch;
+  margin-top: var(--space-120);
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.intro--11 .intro__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-16);
+  padding: var(--space-24) 0;
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.intro--11 .intro__row-name { flex-basis: 100%; }
+.intro--11 .intro__row-meta,
+.intro--11 .intro__row-year { color: var(--fg-muted); }
+.intro--11 .intro__row:hover .intro__row-name { text-decoration: underline; text-decoration-thickness: 1px; }
+
+@media (min-width: 769px) {
+  .intro--11 .intro__illust,
+  .intro--11 .sec__statement,
+  .intro--11 .intro__alts,
+  .intro--11 .intro__list { grid-column: 1 / -1; }
+  /* 목록 줄 안쪽도 같은 12칸: 이름 1~6 · 분야 7~10 · 연도 11~12 */
+  .intro--11 .intro__row {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: var(--grid-gap);
+  }
+  .intro--11 .intro__row-name { grid-column: 1 / 7; }
+  .intro--11 .intro__row-meta { grid-column: 7 / 11; }
+  .intro--11 .intro__row-year { grid-column: 11 / -1; text-align: right; }
+}
+
+@media (max-width: 768px) {
+  /* 이름 아래 둘째 줄로 내려오는 분야·연도는 한 단계 작게 */
+  .intro--11 .intro__row-meta,
+  .intro--11 .intro__row-year { font-size: var(--fs-18); }
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narrative 04 Headline and body split — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="04-headline-body-split.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="04-headline-body-split.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#narrative">← Project blocks · Narrative</a>
+    <h1 class="bar__title">Narrative 04 Headline and body split</h1>
+    <p class="lang-switch"><a href="04-headline-body-split.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec narrative narrative--04">
+        <p class="sec__statement">When field notes <br>become research</p>
+        <div class="narrative__body">
+          <p>Fieldnote is a notebook app for anthropologists and ecologists working in the field. The project began by pulling paper notebooks, voice recordings and photos, once scattered, into one timeline.</p>
+          <p>We paged through the notebooks of twelve researchers and turned the symbols and shorthand they already used into features of the app.</p>
+        </div>
+        <p class="sec__statement">An app that works <br>offline first</p>
+        <div class="narrative__body">
+          <p>Researchers write the most where there is no signal. So every feature was designed offline first, and syncs quietly once a connection returns.</p>
+        </div>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="Field kit image placeholder">FIELD KIT · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when each chapter pairs one short headline with one or two paragraphs. Reading only the left headlines gives a summary of the project.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Two pairs sit one above the other. Each pairs a two-line headline in columns 1 to 5 with two or three lines of body in columns 7 to 12, tops aligned. An image placeholder fills columns 1 to 12 at the bottom.">
+          <rect class="dg-text" x="16" y="22" width="112" height="10"/>
+          <rect class="dg-text" x="16" y="36" width="84" height="10"/>
+          <rect class="dg-sub" x="168" y="23" width="136" height="5"/>
+          <rect class="dg-sub" x="168" y="32" width="132" height="5"/>
+          <rect class="dg-sub" x="168" y="41" width="136" height="5"/>
+          <rect class="dg-sub" x="168" y="50" width="90" height="5"/>
+          <rect class="dg-sub" x="168" y="62" width="136" height="5"/>
+          <rect class="dg-sub" x="168" y="71" width="110" height="5"/>
+          <rect class="dg-text" x="16" y="96" width="104" height="10"/>
+          <rect class="dg-text" x="16" y="110" width="76" height="10"/>
+          <rect class="dg-sub" x="168" y="97" width="136" height="5"/>
+          <rect class="dg-sub" x="168" y="106" width="130" height="5"/>
+          <rect class="dg-sub" x="168" y="115" width="104" height="5"/>
+          <rect class="dg-media" x="16" y="140" width="288" height="56"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Wolff Olins</th><td>Headline 35px, serif body 20px</td><td>Headline 1.0, body 1.2</td><td>Headline cols 1-5, body cols 7-12, tops aligned</td><td>None (the headline acts as the label)</td><td>Body → 45px serif quote → next Split</td><td>Source CSS</td></tr>
+              <tr><th scope="row">Koto</th><td>Headline 24px condensed 300, body 16px grey</td><td>1.2 / 1.25</td><td>Left half of 12 columns (headline max 360px) · right half</td><td>1px rule above</td><td>16:9 image</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://wolffolins.com/work/bergdorf-goodman" target="_blank" rel="noopener noreferrer">Wolff Olins</a> — Bergdorf Goodman's Split blocks: a 35px headline in columns 1-5, 20px serif body in 7-12, tops aligned; used twice.</li>
+          <li><a class="ref__link" href="https://koto.com/projects/nubank" target="_blank" rel="noopener noreferrer">Koto</a> — Nubank's first chapter: a 24px light condensed headline on the left half, 16px grey body on the right, 1px rule above.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep headlines to two lines. Past three lines in five columns they outgrow the body and tip the balance.</li>
+          <li>Align the tops of headline and body. Centering the body vertically makes the two halves drift apart.</li>
+          <li>Leave column 6 empty. Starting the body at column 6 glues it to the headline.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="03-claim-center-column.html">← 03 Claim, then center column</a>
+          <a class="pager__list" href="../../../blocks.html#narrative">List</a>
+          <a class="pager__next" href="05-label-left-stack-right.html">05 Label left, stack right →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

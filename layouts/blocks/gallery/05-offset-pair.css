@@ -1,0 +1,24 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 이미지 갤러리 05 엇갈린 2단 — 참고: Instrument (Oura)
+   왼쪽 1:1 (1~6칸, 96px 아래서 시작) + 오른쪽 3:4 (7~12칸, 위에서 시작). 시작선·끝선 모두 어긋남
+   ========================================================================== */
+.gallery--05 .sec__label { margin-bottom: var(--space-48); }
+.gallery--05 .sec__media { align-self: start; }
+.gallery--05 .sec__sub { margin-top: var(--space-72); }
+
+@media (min-width: 769px) {
+  .gallery--05 .sec__label { grid-column: 1 / 7; grid-row: 1; }
+  .gallery--05 .r-1x1 { grid-column: 1 / 7; grid-row: 2; margin-top: var(--space-96); }
+  .gallery--05 .r-3x4 { grid-column: 7 / -1; grid-row: 2; }
+  .gallery--05 .sec__sub { grid-column: 1 / 7; grid-row: 3; }
+}
+
+@media (max-width: 1200px) {
+  .gallery--05 .sec__sub br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .gallery--05 .sec__label { margin-bottom: var(--space-24); }
+  .gallery--05 .r-1x1 { margin-bottom: var(--space-24); }
+  .gallery--05 .sec__sub { margin-top: var(--space-48); }
+}

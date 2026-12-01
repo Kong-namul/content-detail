@@ -1,0 +1,50 @@
+/* ==========================================================================
+   홈페이지 섹션 · 인트로 09 풀폭 문단 + 괘선 그리드 — 참고: Mother Design
+   문단 1~12칸 꽉(72px, 행간 1.0, 한 단어 밑줄) → 라벨 → 1px 괘선 2×2 그리드, 칸마다 거대 단어 하나 가운데
+   ========================================================================== */
+.intro--09 .sec__statement {
+  font-size: var(--fs-intro-l);
+  line-height: var(--lh-none);
+}
+
+.intro--09 .sec__label {
+  margin-top: var(--space-120);
+  margin-bottom: var(--space-16);
+}
+
+.intro--09 .intro__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid var(--line);
+}
+.intro--09 .intro__cell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-48) var(--space-24);
+  border-bottom: 1px solid var(--line);
+}
+.intro--09 .intro__cell-num {
+  position: absolute;
+  top: var(--space-16);
+  left: var(--space-16);
+  font-size: var(--fs-label);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+.intro--09 .intro__cell-word {
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+
+@media (min-width: 769px) {
+  .intro--09 .sec__statement,
+  .intro--09 .sec__label,
+  .intro--09 .intro__grid { grid-column: 1 / -1; }
+  .intro--09 .intro__grid { grid-template-columns: repeat(2, 1fr); }
+  .intro--09 .intro__cell { min-height: var(--cell-h); }
+  .intro--09 .intro__cell:nth-child(odd) { border-right: 1px solid var(--line); }
+}

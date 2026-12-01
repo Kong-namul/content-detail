@@ -1,0 +1,72 @@
+/* ==========================================================================
+   홈페이지 섹션 · 숫자·성과 04 큰 선언 + 오른쪽 숫자 기둥 — 참고: SPINX Digital
+   선언 · 단어 줄 · 문단 1~8칸 / 숫자 기둥 9~12칸 (윗선을 선언에 맞춤) → 뒤: 다음 섹션 첫 줄
+   ========================================================================== */
+.stats--04 .sec__statement {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.stats--04 .stats__words {
+  margin-top: var(--space-24);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+}
+.stats--04 .sec__sub { margin-top: var(--space-32); }
+
+.stats--04 .stats__list {
+  display: grid;
+  row-gap: var(--space-48);
+}
+.stats--04 .stats__num {
+  display: block;
+  font-size: var(--fs-48);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.stats--04 .stats__label {
+  display: block;
+  margin-top: var(--space-4);
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+}
+.stats--04 .stats__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+}
+
+@media (min-width: 769px) {
+  .stats--04 .sec__statement { grid-column: 1 / 9; grid-row: 1; }
+  .stats--04 .stats__words { grid-column: 1 / 9; grid-row: 2; }
+  .stats--04 .sec__sub { grid-column: 1 / 8; grid-row: 3; }
+  .stats--04 .stats__list {
+    grid-column: 9 / -1;
+    grid-row: 1 / 4;
+    align-self: start;
+    padding-top: var(--space-12);
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .stats--04 .sec__statement,
+  .stats--04 .stats__words,
+  .stats--04 .sec__sub { grid-column: 1 / -1; }
+  .stats--04 .stats__list {
+    grid-row: 4;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+    margin-top: var(--space-72);
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .stats--04 .stats__words { font-size: var(--fs-32); }
+  .stats--04 .stats__words br { display: none; }
+  .stats--04 .stats__list { margin-top: var(--space-48); row-gap: var(--space-32); }
+}

@@ -1,0 +1,73 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 13 아바타 칩 — 참고: Awwwards
+   전부 가운데 정렬: 날짜 줄 · 디스플레이 크기 프로젝트 이름 · "제작" + 원형 아바타 칩 · 사이트 화면 2~11칸
+   ========================================================================== */
+.pat {
+  --avatar: 32px;
+  --avatar-s: 36px;
+  --avatar-overlap: -12px;
+}
+
+.credits--13 { text-align: center; }
+
+.credits--13 .credits__date {
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.credits--13 .credits__project {
+  margin: var(--space-16) 0 var(--space-32);
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+
+.credits--13 .credits__chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-16);
+}
+.credits--13 .credits__by {
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+}
+.credits--13 .credits__chip,
+.credits--13 .credits__stack {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+.credits--13 .credits__chip a {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.credits--13 .credits__chip a:hover { color: var(--fg-muted); }
+
+.credits--13 .credits__avatar,
+.credits--13 .credits__avatar-s {
+  flex: none;
+  padding: 0;
+  border-radius: var(--radius-pill);
+}
+.credits--13 .credits__avatar { width: var(--avatar); }
+.credits--13 .credits__avatar-s {
+  width: var(--avatar-s);
+  border: 2px solid var(--bg);
+}
+.credits--13 .credits__avatar-s + .credits__avatar-s { margin-left: var(--avatar-overlap); }
+.credits--13 .credits__count {
+  margin-left: var(--space-8);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.credits--13 .sec__media { margin-top: var(--space-72); }
+
+@media (min-width: 769px) {
+  .credits--13 .credits__chips { grid-column: 1 / -1; }
+  .credits--13 .sec__media { grid-column: 2 / 12; }
+}

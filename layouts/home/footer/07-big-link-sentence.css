@@ -1,0 +1,106 @@
+/* ==========================================================================
+   홈페이지 섹션 · 푸터 07 큰 문장 링크 + 작은 열 — 참고: Makemepulse
+   라벨 줄 1~2 · 3~4 · 5~6칸 + 문장 라벨 7~12칸 → 작은 열 셋 + 72px 문장 링크 (7~12칸, 안쪽으로 들임) → 바닥 소셜 · 저작권
+   ========================================================================== */
+.pat {
+  --sent-indent: var(--space-48);
+}
+
+.footer--07 { background: var(--surface); }
+
+.footer--07 .footer__label {
+  margin-top: var(--space-48);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.footer--07 .footer__label--cta { margin-top: 0; }
+
+.footer--07 .footer__sentence {
+  display: block;
+  margin-top: var(--space-16);
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: var(--ul-offset);
+}
+
+.footer--07 .footer__item + .footer__item { margin-top: var(--space-32); }
+.footer--07 .footer__col { margin-top: var(--space-16); }
+.footer--07 .footer__place {
+  font-size: var(--fs-22);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.footer--07 .footer__small {
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+.footer--07 .footer__small a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.footer--07 .footer__social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8) var(--space-24);
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  text-transform: uppercase;
+}
+.footer--07 .footer__copy {
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.footer--07 .footer__label--follow { margin-top: var(--space-96); }
+
+@media (min-width: 769px) {
+  .footer--07 .footer__label--cta { grid-column: 7 / -1; grid-row: 1; margin-left: var(--sent-indent); }
+  .footer--07 .footer__sentence { grid-column: 7 / -1; grid-row: 2; align-self: start; margin-top: var(--space-72); margin-left: var(--sent-indent); }
+
+  .footer--07 .footer__label--1 { grid-column: 1 / 3; grid-row: 1; margin-top: 0; }
+  .footer--07 .footer__label--2 { grid-column: 3 / 5; grid-row: 1; margin-top: 0; }
+  .footer--07 .footer__label--3 { grid-column: 5 / 7; grid-row: 1; margin-top: 0; }
+  .footer--07 .footer__col { grid-row: 2; margin-top: var(--space-72); }
+  .footer--07 .footer__col--1 { grid-column: 1 / 3; }
+  .footer--07 .footer__col--2 { grid-column: 3 / 5; }
+  .footer--07 .footer__col--3 { grid-column: 5 / 7; }
+
+  .footer--07 .footer__label--follow { grid-column: 1 / 3; grid-row: 3; margin-top: var(--space-120); }
+  .footer--07 .footer__social { grid-column: 3 / 9; grid-row: 3; margin-top: var(--space-120); }
+  .footer--07 .footer__copy { grid-column: 9 / -1; grid-row: 3; justify-self: end; margin-top: var(--space-120); }
+}
+
+/* 769~1200px: 문장을 위로, 작은 열은 그 아래 세 칸씩 */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .footer--07 .footer__label--cta { grid-column: 1 / -1; margin-left: 0; }
+  .footer--07 .footer__sentence { grid-column: 1 / -1; margin-left: 0; margin-top: var(--space-16); }
+
+  .footer--07 .footer__label--1 { grid-column: 1 / 5; grid-row: 3; margin-top: var(--space-72); }
+  .footer--07 .footer__label--2 { grid-column: 5 / 9; grid-row: 3; margin-top: var(--space-72); }
+  .footer--07 .footer__label--3 { grid-column: 9 / 13; grid-row: 3; margin-top: var(--space-72); }
+  .footer--07 .footer__col { grid-row: 4; margin-top: var(--space-16); }
+  .footer--07 .footer__col--1 { grid-column: 1 / 5; }
+  .footer--07 .footer__col--2 { grid-column: 5 / 9; }
+  .footer--07 .footer__col--3 { grid-column: 9 / 13; }
+
+  .footer--07 .footer__label--follow { grid-row: 5; margin-top: var(--space-96); }
+  .footer--07 .footer__social { grid-row: 5; margin-top: var(--space-96); }
+  .footer--07 .footer__copy { grid-row: 5; margin-top: var(--space-96); }
+}
+
+@media (max-width: 1200px) {
+  .footer--07 .footer__sentence br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .footer--07 .footer__sentence { font-size: var(--fs-48); }
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Credits 12 Tile header — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="12-tile-header.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="12-tile-header.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#credits">← Project blocks · Credits</a>
+    <h1 class="bar__title">Credits 12 Tile header</h1>
+    <p class="lang-switch"><a href="12-tile-header.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec credits credits--12">
+        <ul class="credits__tiles">
+          <li class="credits__tile credits__tile--title">Parang Theatre Identity</li>
+          <li class="credits__tile"><span class="credits__key">discipline:</span> performing arts</li>
+          <li class="credits__tile"><span class="credits__key">outcomes:</span> identity, posters, website, signage</li>
+          <li class="credits__tile"><span class="credits__key">commissioner:</span> Parang Theatre</li>
+          <li class="credits__tile"><span class="credits__key">designers:</span> Han Seoyun, Oh Haram</li>
+          <li class="credits__tile"><span class="credits__key">planning:</span> Seo Dain <br><span class="credits__key">spatial design:</span> Studio Dam</li>
+          <li class="credits__tile"><span class="credits__key">year:</span> 2026</li>
+        </ul>
+        <div class="ph r-21x9 sec__media" role="img" aria-label="Image slide placeholder">IMAGE SLIDE · 21:9</div>
+        <div class="ph r-4x3 sec__media" role="img" aria-label="Project image placeholder">IMAGE · 4:3</div>
+        <div class="ph r-4x3 sec__media" role="img" aria-label="Project image placeholder">IMAGE · 4:3</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to hang every fact and credit in one top row and let the rest of the page be images. Seven equal grey tiles read like the header of a table, matching the studio's index.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Seven equal grey tiles in one top row, only the long ones growing taller; a wide slide image below, then two 4:3 images side by side.">
+          <rect class="dg-sub" x="16" y="8" width="38" height="12"/>
+          <rect class="dg-sub" x="58" y="8" width="38" height="12"/>
+          <rect class="dg-sub" x="99" y="8" width="38" height="18"/>
+          <rect class="dg-sub" x="141" y="8" width="38" height="12"/>
+          <rect class="dg-sub" x="183" y="8" width="38" height="12"/>
+          <rect class="dg-sub" x="225" y="8" width="38" height="18"/>
+          <rect class="dg-sub" x="266" y="8" width="38" height="12"/>
+          <rect class="dg-media" x="16" y="32" width="288" height="110"/>
+          <rect class="dg-media" x="16" y="148" width="142" height="46"/>
+          <rect class="dg-media" x="162" y="148" width="142" height="46"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Type size</th><th scope="col">Line height</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Workroom</th><td>12px</td><td>18px (1.5)</td><td>Fixed to the top (42px down), seven tiles 196px each · 8px gap · tile padding 3.5px 7px, grey tile background, one column at 1120px and below</td><td>disciplines: · outcomes: · commissioners: · designers: · planning: (lowercase + colon)</td><td>Horizontal image slider</td><td>Browser · Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://workroom.kr/?p=271114" target="_blank" rel="noopener noreferrer">Workroom</a> — Seven grey tiles fixed to the top: title, disciplines, outcomes, commissioners, designers, collaborators (planning, spatial design), year.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Workroom fixes this row to the top of the screen. The demo keeps it static so it does not cover the page bar.</li>
+          <li>With seven fixed tiles only the long ones wrap. Do not equalise heights; align to the top.</li>
+          <li>This pattern builds its own seven columns inside the 12-column grid. At 1440px a tile is about 190px, so keep values around three words.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="11-intro-row.html">← 11 Intro row credits</a>
+          <a class="pager__list" href="../../../blocks.html#credits">List</a>
+          <a class="pager__next" href="13-avatar-chips.html">13 Avatar chips →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

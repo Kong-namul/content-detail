@@ -1,0 +1,32 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 09 문단 끝 한 줄 — 참고: Immersive Garden · Hoverstat.es
+   화면 이미지 2~11칸 → 마지막 문단 2~5칸, 빈 줄 뒤 '크레딧:'·'수상:' 문장이 같은 크기로 이어진다 → 다음 프로젝트 줄
+   ========================================================================== */
+.credits--09 .sec__media { margin-bottom: var(--space-120); }
+
+.credits--09 .credits__text {
+  font-size: var(--fs-22);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-body-l);
+  color: var(--fg);
+  text-wrap: pretty;
+}
+
+.credits--09 .credits__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.credits--09 .credits__next a { text-decoration: underline; text-decoration-thickness: 1px; }
+
+@media (min-width: 769px) {
+  .credits--09 .sec__media { grid-column: 2 / 12; }
+  .credits--09 .credits__text { grid-column: 2 / 6; }
+  .credits--09 .credits__next { grid-column: 1 / -1; }
+}
+
+@media (max-width: 768px) {
+  .credits--09 .sec__media { margin-bottom: var(--space-48); }
+  .credits--09 .credits__text { font-size: var(--fs-18); line-height: var(--lh-body); }
+  .credits--09 .credits__next { font-size: var(--fs-18); }
+}

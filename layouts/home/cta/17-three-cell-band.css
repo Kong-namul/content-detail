@@ -1,0 +1,83 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 17 세 칸 색 띠 — 참고: Mucho
+   양옆 8px 안쪽 검정 띠 한 장(높이 400) → 세로선으로 세 칸: 문장 32 · 문장 24 · 선 알약 버튼. 아래 푸터 첫 줄.
+   ========================================================================== */
+.pat {
+  --band-h: 400px;
+}
+
+.cta--17 {
+  padding-top: var(--space-72);
+  padding-inline: var(--space-8);
+  padding-bottom: var(--space-72);
+}
+.cta--17 .cta__band {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  min-height: var(--band-h);
+  padding: var(--space-12);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.cta--17 .cta__cell {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin-left: var(--space-12);
+  padding-left: var(--space-12);
+  border-left: 1px solid var(--fg-inverse);
+}
+.cta--17 .cta__cell:first-child { margin-left: 0; }
+.cta--17 .cta__cell:nth-child(1) p {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+}
+.cta--17 .cta__cell:nth-child(2) p {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+}
+.cta--17 .cta__cell .sec__btn {
+  align-self: flex-start;
+  padding: var(--space-4) var(--space-12);
+  border-color: var(--fg-inverse);
+  font-size: var(--fs-24);
+  text-transform: uppercase;
+}
+.cta--17 .cta__cell .sec__btn:hover {
+  background: var(--fg-inverse);
+  border-color: var(--fg-inverse);
+  color: var(--bg-inverse);
+}
+.cta--17 .cta__next {
+  display: flex;
+  gap: var(--space-24);
+  margin-top: var(--space-72);
+  padding-inline: var(--gutter);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+
+@media (max-width: 1200px) {
+  .cta--17 .cta__cell p br { display: none; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cta--17 .cta__cell:nth-child(1) p { font-size: var(--fs-24); }
+  .cta--17 .cta__cell:nth-child(2) p { font-size: var(--fs-18); }
+  .cta--17 .cta__cell .sec__btn { font-size: var(--fs-18); }
+}
+
+@media (max-width: 768px) {
+  .cta--17 { padding-inline: var(--space-8); }
+  .cta--17 .cta__band { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .cta--17 .cta__cell {
+    margin-left: 0;
+    padding-block: var(--space-24);
+    padding-left: 0;
+    border-left: 0;
+  }
+  .cta--17 .cta__cell + .cta__cell { border-top: 1px solid var(--fg-inverse-muted); }
+  .cta--17 .cta__next { padding-inline: var(--gutter); }
+}

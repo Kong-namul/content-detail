@@ -1,0 +1,66 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 15 왼쪽 제목칸 + 세로 카드 — 참고: Studio Dumbar
+   검정 배경 · 제목 + 링크 1~3칸 · 3:4 세로 카드 세 장 4~6 · 7~9 · 10~12칸 (회색 캡션), 위아래 여백 240px
+   ========================================================================== */
+.pat {
+  --pad-y: calc(var(--space-120) * 2);
+  --pad-y-m: var(--space-96);
+}
+
+.next--15 {
+  padding-top: var(--space-72);
+  padding-bottom: var(--space-48);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.next--15 .next__credits {
+  margin-bottom: var(--pad-y);
+  padding-bottom: var(--space-16);
+  border-bottom: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+.next--15 .next__foot {
+  margin-top: var(--pad-y);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+.next--15 .next__heading {
+  display: block;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.next--15 .next__all {
+  display: block;
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+.next--15 .next__all:hover { color: var(--fg-inverse); }
+.next--15 .next__card { display: block; }
+.next--15 .next__cap {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  color: var(--fg-inverse-muted);
+}
+.next--15 .next__card:hover .next__cap { color: var(--fg-inverse); }
+
+@media (min-width: 769px) {
+  .next--15 .next__side { grid-column: 1 / 4; align-self: start; }
+  .next--15 .next__card:nth-of-type(1) { grid-column: 4 / 7; }
+  .next--15 .next__card:nth-of-type(2) { grid-column: 7 / 10; }
+  .next--15 .next__card:nth-of-type(3) { grid-column: 10 / -1; }
+}
+
+@media (max-width: 768px) {
+  .next--15 .next__credits { margin-bottom: var(--pad-y-m); }
+  .next--15 .next__foot { margin-top: var(--pad-y-m); }
+  .next--15 .next__side { margin-bottom: var(--space-32); }
+  .next--15 .next__card + .next__card { margin-top: var(--space-32); }
+}

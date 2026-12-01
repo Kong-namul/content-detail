@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work list 14 Name list over a backdrop — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="14-names-over-backdrop.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="14-names-over-backdrop.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#work">← Homepage sections · Work list</a>
+    <h1 class="bar__title">Work list 14 Name list over a backdrop</h1>
+    <p class="lang-switch"><a href="14-names-over-backdrop.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec work work--14">
+        <span class="work__backdrop ph ph--fill" role="img" aria-label="Backdrop image placeholder">WORK · SCENE</span>
+        <p class="sec__label">Selected cases</p>
+        <ul class="work__list">
+          <li class="work__row"><span class="work__year">2024 — Ongoing</span><a class="work__name" href="#">Northmere Library</a></li>
+          <li class="work__row"><span class="work__year">2025</span><a class="work__name" href="#">Meridian Rail</a></li>
+          <li class="work__row work__row--active"><span class="work__year">2023 — Today</span><a class="work__name" href="#">Tamo Bank</a></li>
+          <li class="work__row"><span class="work__year">2022</span><a class="work__name" href="#">Pebble Audio</a></li>
+          <li class="work__row"><span class="work__year">2021 — Ongoing</span><a class="work__name" href="#">Gaon Books</a></li>
+          <li class="work__row"><span class="work__year">2020</span><a class="work__name" href="#">Hanbit Museum</a></li>
+        </ul>
+        <p class="work__next">About — Ondo Studio makes brands and interfaces</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to call out a few long-running clients by name and year while the chosen case fills the whole screen behind. Thin names, big backdrop — the scene is the star.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A backdrop image covers the whole section (columns 1 to 12). The label and six name rows start at column 3 and the years hang to their left in columns 1 and 2.">
+          <rect class="dg-media" x="0" y="0" width="320" height="200"/>
+          <rect class="dg-label" x="64" y="14" width="48" height="4"/>
+          <rect class="dg-label" x="26" y="32" width="32" height="4"/>
+          <rect class="dg-text" x="64" y="26" width="200" height="16"/>
+          <rect class="dg-label" x="38" y="58" width="20" height="4"/>
+          <rect class="dg-text" x="64" y="52" width="164" height="16"/>
+          <rect class="dg-label" x="22" y="84" width="36" height="4"/>
+          <rect class="dg-text" x="64" y="78" width="140" height="16"/>
+          <rect class="dg-label" x="38" y="110" width="20" height="4"/>
+          <rect class="dg-text" x="64" y="104" width="150" height="16"/>
+          <rect class="dg-label" x="26" y="136" width="32" height="4"/>
+          <rect class="dg-text" x="64" y="130" width="130" height="16"/>
+          <rect class="dg-label" x="38" y="162" width="20" height="4"/>
+          <rect class="dg-text" x="64" y="156" width="170" height="16"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Dogstudio</th><td>Names 6rem = 84px (html 87.5% = 14px), 80px at 1460px and below, 70px at 1030px and below; year 10px capitals, tracking 0.36em; section title 8px serif capitals, tracking 0.5em</td><td>Names 60px (row height 140px)</td><td>List padding-top calc(50vh − 45px), bottom calc(50vh − 85px); row height 140px; year translateX(−100% − 70px), hanging left of the name; backdrop 100vh, sticky, full width; 7 cases</td><td>Small serif capital title, −65px above the list</td><td>—</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://dogstudio.co/" target="_blank" rel="noopener noreferrer">Dogstudio</a> — The homepage case list: 84px light names stacked on 140px rows over a full-screen backdrop that changes per case, with the year hanging outside to the left in small capitals.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep names light (--fw-light). The original sets them at weight 200 in a pale colour that lets the scene show through; bold names would cover it.</li>
+          <li>Hang the year right-aligned in the two columns left of the name. Above the name it turns the list into a table.</li>
+          <li>The original has pale blue-to-white names on a dark photo. The demo uses only greyscale tokens: grey and black names on a light placeholder. The original 84px maps to --fs-display-2 (about 92px).</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="13-centered-names.html">← 13 Centred names, image between words</a>
+          <a class="pager__list" href="../../../home.html#work">List</a>
+          <a class="pager__next" href="15-shelf-rail.html">15 Bottom-aligned card shelf →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

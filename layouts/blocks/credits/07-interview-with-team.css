@@ -1,0 +1,50 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 07 인터뷰 + 참여자 — 참고: 이모션글로벌
+   인터뷰 + 역할 | 이름 목록 1~6칸 · 팀 사진 7~12칸 (목록 마지막 줄에 아래 맞춤) → 전체 프로젝트 버튼 1~12칸
+   ========================================================================== */
+.credits--07 .credits__title {
+  margin-bottom: var(--space-48);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.credits--07 .credits__quote {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg);
+  text-wrap: pretty;
+}
+.credits--07 .credits__list { margin-top: var(--space-48); }
+.credits--07 .credits__list li {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--grid-gap);
+  padding: var(--space-4) 0;
+}
+.credits--07 .credits__role {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+.credits--07 .credits__role:lang(en) {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.credits--07 .credits__name {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+.credits--07 .sec__media { margin-top: var(--space-32); }
+
+@media (min-width: 769px) {
+  .credits--07 .credits__text { grid-column: 1 / 7; }
+  .credits--07 .sec__media { grid-column: 7 / -1; align-self: end; margin-top: 0; }
+  .credits--07 .sec__btn { grid-column: 1 / -1; margin-top: var(--space-120); }
+}
+
+@media (max-width: 768px) {
+  .credits--07 .sec__btn { margin-top: var(--space-48); }
+}

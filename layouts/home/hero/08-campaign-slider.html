@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hero 08 Campaign slide with a bottom-left title — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="08-campaign-slider.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="08-campaign-slider.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← Homepage sections · Hero</a>
+    <h1 class="bar__title">Hero 08 Campaign slide with a bottom-left title</h1>
+    <p class="lang-switch"><a href="08-campaign-slider.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec hero hero--08">
+        <div class="hero__screen">
+          <div class="hero__slides">
+            <div class="ph ph--fill sec__media" role="img" aria-label="Campaign film placeholder">CAMPAIGN FILM</div>
+            <div class="ph ph--fill hero__peek" role="img" aria-label="Next slide placeholder">NEXT</div>
+          </div>
+          <div class="hero__nav"><p class="hero__logo"><a href="#">Ondo <br>Studio</a></p><ul class="hero__menu"><li><a href="#">Work</a></li><li><a href="#">About</a></li><li><a href="#">Contact</a></li></ul></div>
+          <div class="hero__caption">
+            <p class="hero__office">+BUSAN</p>
+            <p class="hero__client">Meridian Rail</p>
+            <p class="hero__title">Making the wait part of the journey</p>
+          </div>
+          <p class="hero__count">02 — 12</p>
+        </div>
+        <p class="sec__label hero__next-label">Latest work</p>
+        <p class="hero__next-text">Fieldnote — a notes app for people who keep records</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when campaign work is the core and the first screen is a slider of flagship pieces. The title sits as one line at bottom left; the counter and the slice of the next slide on the right say there is more to swipe.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A campaign video covers 96% of the width with a narrow slice of the next slide at the right edge. A two-line logo at top left; an office tag, client and one-line title in columns 1–8 at bottom left; a counter at bottom right. Below the first screen, a label and one line.">
+          <rect class="dg-media" x="0" y="0" width="306" height="176"/>
+          <rect class="dg-media" x="310" y="0" width="10" height="176"/>
+          <rect class="dg-label" x="16" y="6" width="24" height="4"/>
+          <rect class="dg-label" x="16" y="12" width="24" height="4"/>
+          <rect class="dg-label" x="232" y="6" width="64" height="4"/>
+          <rect class="dg-label" x="160" y="132" width="16" height="3"/>
+          <rect class="dg-sub" x="16" y="138" width="40" height="4"/>
+          <rect class="dg-text" x="16" y="146" width="170" height="12"/>
+          <rect class="dg-label" x="262" y="150" width="30" height="6"/>
+          <rect class="dg-label" x="16" y="188" width="32" height="4"/>
+          <rect class="dg-sub" x="88" y="188" width="150" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Font size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Wieden+Kennedy</th><td>Title 58px / 300, office tag 16px</td><td>69px (1.19)</td><td>Video x 0 · width 1384 (96%) · height 900, next slide from x 1384, title x 50 · y 767 · width 926, tag y 736 · right edge x 1016</td><td>Two-line logo top left + search and menu top right</td><td>Work list of two staggered campaign cards</td><td>Browser</td></tr>
+              <tr><th scope="row">Wolff Olins</th><td>Client 20px / 400, description 35px / 400, counter 30px</td><td>Description 38.5px (1.1)</td><td>Slide y 88 · 1440×810 (16:9), client x 64 · y 798, description y 828, counter x 1303 · y 821</td><td>Client logo in the middle of the slide</td><td>'Our Ambition' run-in label + a serif statement</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.wk.com/" target="_blank" rel="noopener noreferrer">Wieden+Kennedy</a> — A campaign video 96% wide with the next slide showing at the right edge; a 58px light campaign title at bottom left with a 16px office tag above it.</li>
+          <li><a class="ref__link" href="https://www.wolffolins.com/" target="_blank" rel="noopener noreferrer">Wolff Olins</a> — A 16:9 slide (1440×810) under the menu, with a 20px client name and a 35px one-line description at bottom left and a 30px '02/12' counter at bottom right.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The counter only means something with autoplay. With a single slide, drop it and keep the caption.</li>
+          <li>The 4% slice of the next slide on the right is the quietest hint that you can swipe (W+K). Remove it on mobile where the screen is narrow.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="07-play-disc-reel.html">← 07 Reel with a centred play disc</a>
+          <a class="pager__list" href="../../../home.html#hero">List</a>
+          <a class="pager__next" href="09-centred-title-dots.html">09 Centred title with dot pagination →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

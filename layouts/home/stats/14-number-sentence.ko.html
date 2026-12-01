@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>숫자·성과 14 숫자가 든 큰 문장 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="14-number-sentence.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="14-number-sentence.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#stats">← 홈페이지 섹션 · 숫자·성과</a>
+    <h1 class="bar__title">숫자·성과 14 숫자가 든 큰 문장</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="14-number-sentence.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec stats stats--14">
+        <p class="sec__label">소개</p>
+        <p class="sec__statement">38명의 온도 스튜디오는 <br>디자이너 21명, 엔지니어 11명, <br>전략가 6명이 <br>한 팀으로 일합니다.</p>
+        <p class="sec__sub">성수와 영도 두 스튜디오가 같은 프로젝트를 나눠 맡습니다. 직급보다 역할로 나누고, 세 직군이 첫날부터 함께 들어갑니다.</p>
+        <a class="sec__btn" href="#">팀 소개</a>
+        <p class="stats__next">수상 · 31번의 수상과 그 뒷이야기</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">숫자를 따로 떼어 카드로 세우기보다, 팀 구성을 한 문장으로 소개하면서 숫자가 그 안에서 자연스럽게 읽히게 하고 싶을 때 쓴다. 인원 구성처럼 숫자끼리 합이 맞는 정보에 잘 맞는다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="왼쪽 위에 알약 라벨, 그 아래 1~10칸에 큰 문장 네 줄이 놓인다. 문장 아래 오른쪽 9~12칸에 짧은 문단 세 줄과 버튼이 있고, 맨 아래에 가는 선과 다음 연결 줄이 있다.">
+          <rect class="dg-label" x="16" y="18" width="22" height="8"/>
+          <rect class="dg-text" x="16" y="34" width="180" height="16"/>
+          <rect class="dg-text" x="16" y="54" width="196" height="16"/>
+          <rect class="dg-text" x="16" y="74" width="120" height="16"/>
+          <rect class="dg-text" x="16" y="94" width="150" height="16"/>
+          <rect class="dg-sub" x="232" y="86" width="72" height="4"/>
+          <rect class="dg-sub" x="232" y="94" width="66" height="4"/>
+          <rect class="dg-sub" x="232" y="102" width="70" height="4"/>
+          <rect class="dg-label" x="232" y="114" width="40" height="8"/>
+          <rect class="dg-sub" x="16" y="160" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="170" width="130" height="5"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Big Human — Home</th><td>알약 라벨 14px, 문장 79px / 400</td><td>90.85px(1.15)</td><td>3.1%부터 946px(65.7%), 네 줄, 숫자도 같은 크기 · 같은 색</td><td>소개 문단 → 'Services' 알약 목록</td><td>브라우저</td></tr>
+              <tr><th scope="row">Cheil Worldwide — Home</th><td>오른쪽 문단 22.2px / 400</td><td>31px(1.4)</td><td>왼쪽 3.8%부터 541px SVG 타이포 제목, 오른쪽 58.3%부터 545px 문단, 마지막 문장에 숫자 넷</td><td>'Work' 작업 목록</td><td>브라우저 · 원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.bighuman.com/" target="_blank" rel="noopener noreferrer">Big Human — Home</a> — 'About' 알약 라벨 아래 79px 문장 하나가 팀 인원과 직군별 인원을 모두 말하는 모양을 본다. 숫자를 따로 키우거나 색을 바꾸지 않고 문장 속에 그대로 둔다.</li>
+          <li><a class="ref__link" href="https://www.cheil.com/kr" target="_blank" rel="noopener noreferrer">Cheil Worldwide — Home</a> — 왼쪽 큰 타이포 제목, 오른쪽 22px 소개 문단의 마지막 문장에 지역 · 거점 · 자회사 · 인원 숫자 넷이 이어지는 모양을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>숫자를 굵게 하거나 크게 하지 않는다. 문장 속 숫자를 꾸미면 문장이 끊겨 읽히고 이 패턴의 장점(자연스러운 소개)이 사라진다.</li>
+          <li>문장 속 숫자끼리 합이 맞아야 한다(21 + 11 + 6 = 38). 맞지 않으면 바로 눈에 띈다.</li>
+          <li>영문은 72px · 8칸에서 줄이 더 길어지므로 &lt;br&gt;을 끄고 자연스럽게 흘린다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="13-map-numbers.ko.html">← 13 지도 위 숫자 세 줄</a>
+          <a class="pager__list" href="../../../home.html#stats">목록</a>
+          <a class="pager__next" href="15-score-quote.ko.html">15 점수 하나 + 후기 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

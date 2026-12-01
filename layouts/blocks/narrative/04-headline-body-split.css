@@ -1,0 +1,39 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 본문 04 제목·본문 좌우 — 참고: Wolff Olins, Koto
+   짝 2개: 제목 1~5칸 · 본문 7~12칸(세리프), 위 끝 맞춤, 6칸은 비움 → 이미지 1~12칸
+   ========================================================================== */
+.narrative--04 .sec__statement {
+  font-size: var(--fs-32);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-heading);
+}
+.narrative--04 .narrative__body {
+  margin-top: var(--space-16);
+  font-family: var(--font-serif);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.narrative--04 .narrative__body p + p { margin-top: var(--space-24); }
+.narrative--04 .narrative__body ~ .sec__statement { margin-top: var(--space-72); }
+.narrative--04 .sec__media { margin-top: var(--space-72); }
+
+@media (min-width: 769px) {
+  .narrative--04 { align-items: start; }
+  .narrative--04 .sec__statement { grid-column: 1 / 6; }
+  .narrative--04 .narrative__body {
+    grid-column: 7 / -1;
+    margin-top: 0;
+    padding-top: var(--space-4);
+  }
+  .narrative--04 .narrative__body ~ .sec__statement { margin-top: var(--space-120); }
+  .narrative--04 .narrative__body ~ .sec__statement ~ .narrative__body { margin-top: var(--space-120); }
+  .narrative--04 .sec__media { grid-column: 1 / -1; margin-top: var(--space-120); }
+}
+
+@media (max-width: 1200px) {
+  .narrative--04 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .narrative--04 .sec__statement { font-size: var(--fs-24); }
+}

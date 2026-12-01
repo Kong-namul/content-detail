@@ -1,0 +1,74 @@
+/* ==========================================================================
+   홈페이지 섹션 · 서비스·역량 02 라벨 · 소개 · 긴 목록 3단 — 참고: Mother Design
+   라벨 + 정사각 이미지 1~3칸 · 소개 4~6칸 · 큰 글자 목록 14줄 7~12칸 · 다음 줄도 같은 3단 틀
+   ========================================================================== */
+.services--02 .sec__label { font-size: var(--fs-18); }
+
+.services--02 .services__aside {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-24);
+}
+.services--02 .services__peek { width: 100%; }
+
+.services--02 .services__intro { margin-top: var(--space-24); }
+.services--02 .services__intro p {
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.services--02 .services__intro p + p { margin-top: var(--space-16); }
+.services--02 .services__more {
+  display: inline-block;
+  margin-top: var(--space-32);
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.services--02 .services__more:hover { color: var(--fg); }
+
+.services--02 .services__list { margin-top: var(--space-48); }
+.services--02 .services__list li {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+  color: var(--fg-muted);
+  overflow-wrap: anywhere;
+}
+.services--02 .services__list li[aria-current] { color: var(--fg); }
+
+.services--02 .services__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+}
+.services--02 .services__next-text {
+  margin-top: var(--space-8);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .services--02 .services__aside { grid-column: 1 / 4; grid-row: 1; align-self: stretch; }
+  .services--02 .services__intro { grid-column: 4 / 7; grid-row: 1; align-self: start; margin-top: 0; }
+  .services--02 .services__list { grid-column: 7 / -1; grid-row: 1; align-self: start; margin-top: 0; }
+  .services--02 .services__list li,
+  .services--02 .services__list li[aria-current] { color: var(--fg); }
+  .services--02 .services__next {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .services--02 .services__next .sec__label { grid-column: 1 / 4; }
+  .services--02 .services__next-text { grid-column: 4 / 10; margin-top: 0; }
+}
+
+@media (min-width: 1201px) {
+  .services--02 .services__list li { font-size: var(--fs-48); }
+}
+
+@media (max-width: 768px) {
+  .services--02 .services__peek { display: none; }
+}

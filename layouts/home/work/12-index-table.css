@@ -1,0 +1,93 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 12 표 목록 + 보기 전환 — 참고: 일상의실천 (Everyday Practice), Workroom
+   분류 칩 1~8칸 + 보기 전환 9~12칸 → 열 이름 줄(프로젝트 1~5 · 분야 6~8 · 연도 9 · 클라이언트 10~12) + 표 줄 여덟 개 → 전체 건수 · 뒤: 다음 섹션 줄
+   ========================================================================== */
+.work--12 .work__view {
+  display: flex;
+  gap: var(--space-12);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.work--12 .work__view [aria-current] { color: var(--fg); }
+
+.work--12 .work__head {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  margin-top: var(--space-48);
+  padding-bottom: var(--space-8);
+  border-bottom: 1px solid var(--fg);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.work--12 .work__tr {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  padding: var(--space-16) 0;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.work--12 .work__title { color: var(--fg); }
+.work--12 .work__type { color: var(--fg-muted); }
+.work--12 .work__tr:hover .work__title { color: var(--fg-muted); }
+
+.work--12 .work__count {
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.work--12 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .work--12 .sec__chips { grid-column: 1 / 9; }
+  .work--12 .work__view { grid-column: 9 / -1; justify-self: end; align-self: center; }
+  .work--12 .work__h--title,
+  .work--12 .work__title { grid-column: 1 / 6; }
+  .work--12 .work__h--type,
+  .work--12 .work__type { grid-column: 6 / 9; }
+  .work--12 .work__h--year,
+  .work--12 .work__year { grid-column: 9 / 10; }
+  .work--12 .work__h--client,
+  .work--12 .work__client { grid-column: 10 / -1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .work--12 .work__h--year,
+  .work--12 .work__year { grid-column: 9 / 11; }
+  .work--12 .work__h--client,
+  .work--12 .work__client { grid-column: 11 / -1; }
+}
+
+@media (min-width: 769px) and (max-width: 960px) {
+  .work--12 .work__tr { font-size: var(--fs-14); }
+}
+
+@media (max-width: 768px) {
+  .work--12 .work__view { margin-top: var(--space-16); }
+  .work--12 .work__head { display: none; }
+  .work--12 .work__table { margin-top: var(--space-32); border-top: 1px solid var(--fg); }
+  .work--12 .work__tr {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: var(--space-8);
+  }
+  .work--12 .work__title { flex-basis: 100%; }
+  .work--12 .work__type,
+  .work--12 .work__year,
+  .work--12 .work__client {
+    font-size: var(--fs-14);
+    color: var(--fg-muted);
+  }
+  .work--12 .work__year::before,
+  .work--12 .work__client::before { content: "·"; margin-right: var(--space-8); }
+}

@@ -1,0 +1,46 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 이미지 갤러리 08 고정 목차 + 미디어 칼럼 — 참고: Koto (Nubank)
+   왼쪽 1~3칸 이름·한 줄·메타·목차 고정(sticky) · 오른쪽 4~12칸 미디어만 8px 간격으로 흐름
+   ========================================================================== */
+.gallery--08 { padding-top: var(--space-48); }
+
+.gallery--08 .gallery__name,
+.gallery--08 .gallery__line {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.gallery--08 .gallery__name { font-weight: var(--fw-medium); }
+.gallery--08 .gallery__line { color: var(--fg-muted); }
+.gallery--08 .gallery__meta {
+  margin-top: var(--space-12);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+.gallery--08 .gallery__chapters { margin-top: var(--space-48); font-size: var(--fs-18); line-height: var(--lh-snug); }
+.gallery--08 .gallery__chapters li + li { margin-top: var(--space-12); }
+.gallery--08 .gallery__chapters a { color: var(--fg-muted); }
+.gallery--08 .gallery__chapters a:hover,
+.gallery--08 .gallery__chapters a[aria-current] { color: var(--fg); }
+
+.gallery--08 .gallery__col { display: grid; gap: var(--space-8); }
+.gallery--08 .gallery__pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-8); }
+
+@media (min-width: 769px) {
+  .gallery--08 .gallery__index {
+    grid-column: 1 / 4;
+    grid-row: 1;
+    align-self: start;
+    position: sticky;
+    top: var(--space-24);
+  }
+  .gallery--08 .gallery__col { grid-column: 4 / -1; grid-row: 1; }
+}
+
+@media (max-width: 768px) {
+  .gallery--08 { padding-top: var(--space-24); }
+  .gallery--08 .gallery__index { margin-bottom: var(--space-32); }
+  .gallery--08 .gallery__chapters { margin-top: var(--space-24); display: flex; flex-wrap: wrap; gap: var(--space-12); }
+  .gallery--08 .gallery__chapters li + li { margin-top: 0; }
+}

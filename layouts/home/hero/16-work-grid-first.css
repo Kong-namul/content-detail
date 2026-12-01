@@ -1,0 +1,72 @@
+/* ==========================================================================
+   홈페이지 섹션 · 히어로 16 작업 그리드로 시작 — 참고: Base Design · Bureau Borsche · Order
+   문구 없음. 위 얇은 막대(로고 상자 · 도구 상자) → 16:9 썸네일 세 열 두 줄 + 이름 → 끝에 필터 · 정렬 막대
+   ========================================================================== */
+.pat {
+  --tile-gap: 32px;
+}
+
+.hero--16 {
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-24);
+}
+
+.hero--16 .hero__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  padding-bottom: var(--space-8);
+  border-bottom: 1px solid var(--fg);
+  font-size: var(--fs-14);
+}
+.hero--16 .hero__tools,
+.hero--16 .hero__filters { display: flex; gap: var(--space-4); }
+
+.hero--16 .hero__logo a,
+.hero--16 .hero__tools a,
+.hero--16 .hero__filters a,
+.hero--16 .hero__sort a {
+  display: inline-block;
+  padding: var(--space-4) var(--space-8);
+  border: 1px solid var(--fg);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.hero--16 .hero__logo a:hover,
+.hero--16 .hero__tools a:hover,
+.hero--16 .hero__filters a:hover,
+.hero--16 .hero__sort a:hover,
+.hero--16 .hero__tools a[aria-current] {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+.hero--16 .hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-32) var(--tile-gap);
+  margin-top: var(--space-32);
+}
+.hero--16 .hero__tile-name {
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+
+.hero--16 .hero__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: var(--space-48);
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--fg);
+  font-size: var(--fs-14);
+}
+
+@media (min-width: 769px) {
+  .hero--16 .hero__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: var(--space-48);
+  }
+}

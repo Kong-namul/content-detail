@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>다음 프로젝트 05 얇은 띠 배너 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="05-thin-banner.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="05-thin-banner.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#next">← 프로젝트 상세 블록 · 다음 프로젝트</a>
+    <h1 class="bar__title">다음 프로젝트 05 얇은 띠 배너</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="05-thin-banner.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec next next--05">
+        <p class="next__credits">크레딧 — 디자인 리드 김하윤 · 개발 박서준</p>
+        <div class="ph ph--fill sec__media" role="img" aria-label="다음 프로젝트 배너 이미지 자리">NEXT PROJECT · BAND</div>
+        <a class="next__band-text" href="#">
+          <span class="sec__label">다음 프로젝트</span>
+          <span class="next__title">장보는 순간을 읽는 동네 시장 앱 <br>오늘장 앱 리뉴얼</span>
+        </a>
+        <p class="next__footer">온도 스튜디오 · 서울 성수 · 부산 영도</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">다음 프로젝트를 알리되 페이지 끝을 길게 끌고 싶지 않을 때 쓴다. 한 화면의 3분의 1도 안 되는 띠 하나로 이미지와 제목을 같이 보여 준다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="화면 폭 전체를 덮는 얇은 띠 미디어 하나. 가운데 줄 3~10칸에 라벨과 두 줄 제목이 얹힌다.">
+          <rect class="dg-media" x="0" y="64" width="320" height="72"/>
+          <rect class="dg-label" x="64" y="86" width="40" height="5"/>
+          <rect class="dg-text" x="64" y="96" width="150" height="7"/>
+          <rect class="dg-text" x="64" y="106" width="110" height="7"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">바이널씨</th><td>라벨 19.5px / 500 · 제목 24px / 500</td><td>제목 36px (1.5)</td><td>띠 0% / 100%, 높이 270px. 글 22% 시작 / 폭 55%. 배경 이미지는 1927×271로 가로로 잘려 깔림</td><td>Next Project 영문 라벨 + 국문 제목</td><td>띠 바로 아래 회사 슬로건 푸터</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.vinylc.com/ko/works/gw00000122" target="_blank" rel="noopener noreferrer">바이널씨 (VinylC)</a> — 높이 270px 화면 폭 띠에 다음 프로젝트 이미지를 가로로 길게 깔고, 22% 지점에 Next Project 라벨과 국문 제목을 얹는 방식.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>띠 높이는 250~300px. 더 높으면 한 화면짜리 다음 프로젝트와 구분이 안 되고, 더 낮으면 글자가 이미지에 끼인다.</li>
+          <li>배경 이미지는 가로로 아주 길게(약 5:1) 잘린다. 대표컷 중 주제가 가운데 있는 컷을 고른다.</li>
+          <li>국문 제목은 2줄까지. 영문은 <br>을 끄고 자연스럽게 흘린다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="04-dark-screen-panel.ko.html">← 04 한 화면 어두운 패널</a>
+          <a class="pager__list" href="../../../blocks.html#next">목록</a>
+          <a class="pager__next" href="06-text-arrow-link.ko.html">06 글자와 화살표 링크 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

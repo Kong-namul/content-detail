@@ -1,0 +1,132 @@
+/* ==========================================================================
+   홈페이지 섹션 · 히어로 18 둥근 인셋 패널 + 안쪽 글 — 참고: ESTsoft · Cuberto
+   위 메뉴 → 화면 끝에서 안쪽으로 띄운 둥근 영상 패널(첫 화면 높이): 왼쪽 제품명 · 태그라인 · 설명, 오른쪽 위 목록, 오른쪽 아래 일시정지 원
+   → 패널 아래 '소개' 라벨 1~3칸 + 두 줄 문장 4~10칸
+   ========================================================================== */
+.pat {
+  --hero-h: 100vh;
+  --hero-h-m: 80svh;
+  --pause-d: 72px;
+  --panel-inset: 8px;
+}
+
+.hero--18 { padding-top: var(--space-16); }
+
+.hero--18 .hero__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8) var(--space-24);
+  font-size: var(--fs-14);
+}
+.hero--18 .hero__logo { font-size: var(--fs-18); font-weight: var(--fw-bold); }
+.hero--18 .hero__menu { display: flex; flex-wrap: wrap; gap: var(--space-8) var(--space-24); }
+.hero--18 .hero__menu a:hover { color: var(--fg-muted); }
+
+.hero--18 .hero__panel {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  column-gap: var(--grid-gap);
+  margin-top: var(--space-16);
+  padding: var(--space-48) var(--space-24) var(--space-120);
+  min-height: var(--hero-h-m);
+  overflow: hidden;
+  border-radius: var(--radius-media);
+}
+.hero--18 .hero__panel > * { position: relative; z-index: 1; color: var(--fg); }
+.hero--18 .hero__panel > .sec__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: auto;
+}
+
+.hero--18 .hero__product {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+.hero--18 .hero__tagline {
+  margin-top: var(--space-32);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+.hero--18 .hero__desc {
+  margin-top: var(--space-32);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.hero--18 .hero__desc .sec__muted { color: var(--fg-muted); }
+.hero--18 .hero__list {
+  margin-top: var(--space-32);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+.hero--18 .hero__list [aria-current] { color: var(--fg); }
+.hero--18 .hero__list a:hover { color: var(--fg); }
+
+.hero--18 .hero__pause {
+  position: absolute;
+  right: var(--space-24);
+  bottom: var(--space-24);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--pause-d);
+  height: var(--pause-d);
+  border-radius: 50%;
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  font-size: var(--fs-14);
+  line-height: var(--lh-none);
+}
+
+.hero--18 .hero__next-label { margin-top: var(--space-96); }
+.hero--18 .hero__next-text {
+  margin-top: var(--space-8);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.hero--18 .hero__next-text br,
+.hero--18 .hero__tagline br,
+.hero--18 .hero__desc br { display: none; }
+
+@media (min-width: 769px) {
+  .hero--18 .hero__panel {
+    margin-inline: calc(var(--gutter) * -1 + var(--panel-inset));
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    min-height: calc(var(--hero-h) - var(--space-96));
+    padding: var(--space-96) var(--space-48) var(--space-48);
+  }
+  .hero--18 .hero__product,
+  .hero--18 .hero__tagline,
+  .hero--18 .hero__desc { grid-column: 1; }
+  .hero--18 .hero__list { grid-column: 2; grid-row: 1 / 4; justify-self: end; margin-top: 0; }
+  .hero--18 .hero__pause { right: var(--space-48); bottom: var(--space-48); }
+
+  .hero--18 .hero__next-label { grid-column: 1 / 4; margin-top: var(--space-96); }
+  .hero--18 .hero__next-text {
+    grid-column: 4 / 11;
+    margin-top: var(--space-96);
+    font-size: var(--fs-32);
+  }
+}
+
+@media (min-width: 1201px) {
+  .hero--18 .hero__tagline { font-size: var(--fs-48); }
+  .hero--18 .hero__tagline br,
+  .hero--18 .hero__next-text br,
+  .hero--18 .hero__desc br { display: inline; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .hero--18 .hero__next-text { grid-column: 4 / -1; }
+}

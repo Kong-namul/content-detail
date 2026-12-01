@@ -1,0 +1,97 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 인용 15 같은 크기 흐린 출처 → 숫자 — 참고: Fantasy Fubo
+   어두운 섹션, 1~8칸: 라벨 · 한 문장 · 따옴표 · 인용(48px) + 같은 크기 흐린 출처, 뒤 숫자 3열(1/5 · 5/9 · 9/13)
+   ========================================================================== */
+.pat {
+  --stats-gap-m: 32px;        /* 모바일 숫자 사이 간격 */
+}
+
+.quote--15 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.quote--15 .quote__label {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-body);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--fg-inverse-muted);
+}
+.quote--15 .quote__text {
+  margin-top: var(--space-16);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  color: var(--fg-inverse);
+}
+.quote--15 .quote__mark {
+  margin-top: var(--space-120);
+  font-family: var(--font-serif);
+  font-size: var(--fs-48);
+  line-height: var(--lh-none);
+  color: var(--fg-inverse-muted);
+}
+.quote--15 .sec__statement,
+.quote--15 .quote__credit {
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+.quote--15 .sec__statement {
+  margin-top: var(--space-16);
+  color: var(--fg-inverse);
+}
+.quote--15 .quote__credit {
+  margin-top: var(--space-8);
+  font-weight: var(--fw-regular);
+  color: var(--fg-inverse-muted);
+}
+.quote--15 .quote__stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: var(--grid-gap);
+  margin-top: var(--space-120);
+}
+.quote--15 .quote__stats li {
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--fg-inverse-muted);
+}
+.quote--15 .quote__figure {
+  display: block;
+  font-size: var(--fs-72);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  color: var(--fg-inverse);
+}
+.quote--15 .quote__caption {
+  display: block;
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .quote--15 .quote__label,
+  .quote--15 .quote__text,
+  .quote--15 .quote__mark,
+  .quote--15 .sec__statement,
+  .quote--15 .quote__credit { grid-column: 1 / 9; }
+  .quote--15 .quote__stats { grid-column: 1 / -1; }
+}
+
+.quote--15 .sec__statement:lang(en) br { display: none; }
+@media (max-width: 1200px) {
+  .quote--15 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .quote--15 .quote__mark { margin-top: var(--space-72); font-size: var(--fs-32); }
+  .quote--15 .sec__statement,
+  .quote--15 .quote__credit { font-size: var(--fs-32); }
+  .quote--15 .quote__stats {
+    grid-template-columns: 1fr;
+    row-gap: var(--stats-gap-m);
+    margin-top: var(--space-72);
+  }
+}

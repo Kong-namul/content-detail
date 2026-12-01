@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clients 16 Client names inside the big statement — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="16-inline-names-statement.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="16-inline-names-statement.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#clients">← Homepage sections · Clients</a>
+    <h1 class="bar__title">Clients 16 Client names inside the big statement</h1>
+    <p class="lang-switch"><a href="16-inline-names-statement.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec clients clients--16">
+        <p class="sec__statement">Ondo Studio designs brands and interfaces from Seoul and Busan. Lately we have been working with <br><a class="clients__name" href="#">Tamo Bank</a>, <a class="clients__name" href="#">Meridian Rail</a> and <a class="clients__name" href="#">Onuljang</a>.</p>
+        <div class="ph r-3x4 clients__peek" role="img" aria-label="Project photo placeholder">WORK · 3:4</div>
+        <div class="clients__next">
+          <p>Selected <br>work</p>
+          <a href="#">View all</a>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when one intro sentence should also say who you have worked with, instead of a separate logo section. Two or three names become the closing evidence of the sentence.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="One large sentence runs over several lines across columns 1 to 12. The first name, at the start of the last line, is dark and the other two names are grey. A small portrait photo overlaps the top of the first name in columns 1 to 3 of the same cell. Below, a two-line heading &#x27;Selected work&#x27; sits on the left over columns 1 to 12 with a small link at the far right.">
+          <rect class="dg-text" x="16" y="20" width="288" height="14"/>
+          <rect class="dg-text" x="16" y="38" width="280" height="14"/>
+          <rect class="dg-text" x="16" y="56" width="240" height="14"/>
+          <rect class="dg-sub" x="16" y="74" width="60" height="14"/>
+          <rect class="dg-text" x="80" y="74" width="10" height="14"/>
+          <rect class="dg-sub" x="94" y="74" width="80" height="14"/>
+          <rect class="dg-text" x="178" y="74" width="30" height="14"/>
+          <rect class="dg-sub" x="212" y="74" width="60" height="14"/>
+          <rect class="dg-media" x="30" y="48" width="26" height="34"/>
+          <rect class="dg-text" x="16" y="150" width="70" height="12"/>
+          <rect class="dg-text" x="16" y="166" width="50" height="12"/>
+          <rect class="dg-label" x="260" y="150" width="44" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Font size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Mouthwash Studio</th><td>Sentence 62px / 400, leading 52.7px (0.85), tracking -2.17px</td><td>0.85</td><td>From 4.2%, 1320px (almost full width), the three names on the last line</td><td>Name colour rgb(155,156,150), black on hover</td><td>'Selected Work' heading + 'View all' + industry filter</td><td>Browser</td></tr>
+              <tr><th scope="row">Mouthwash Studio</th><td>Popping photo about 100×120</td><td>—</td><td>Overlaps the top left of the name</td><td>Mouse-over state</td><td>—</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://mouthwash.studio/" target="_blank" rel="noopener noreferrer">Mouthwash Studio</a> — The last clause of the 62px intro under the hero names three clients in grey. Hovering a name turns it black and pops a small project photo over it.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>62px with 0.85 leading is not in the tokens. Use --fs-intro-l (72) and --lh-none (1.0) and accept that the text may run one line longer. Below 1200px it steps down to --fs-intro-m.</li>
+          <li>Three names is the limit. Beyond that the sentence turns into a list and pattern 15 (name list) is better.</li>
+          <li>Keep the photo as a sibling of the <p>, overlapping in the same grid cell. A div inside a <p> breaks the HTML. One line break before the first name keeps the photo above it.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="15-name-columns.html">← 15 Names only, four columns</a>
+          <a class="pager__list" href="../../../home.html#clients">List</a>
+          <a class="pager__next" href="17-featured-engagements.html">17 Featured client engagements row →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

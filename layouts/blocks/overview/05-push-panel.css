@@ -1,0 +1,65 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 개요·메타 05 밀어 여는 패널 — 참고: Pentagram (Alpha Bank)
+   열린 상태 재현: 제목 1~9칸 · 설명+칩 1~7칸 · 버튼 10~12칸 → 미디어 1~6칸(4:3 두 장) + 패널 7~12칸(선 + 본문 + 메타 2칸)
+   ========================================================================== */
+.pat {
+  --panel-pad: 24px;
+}
+
+.overview--05 { padding-top: var(--space-72); }
+
+.overview--05 .sec__statement {
+  font-size: var(--fs-32);
+  line-height: var(--lh-tight);
+}
+
+.overview--05 .overview__intro { margin-top: var(--space-24); }
+.overview--05 .overview__desc { font-size: var(--fs-18); }
+.overview--05 .sec__chips { margin-top: var(--space-12); }
+.overview--05 .sec__chip:hover { color: var(--fg-muted); border-color: var(--line); }
+.overview--05 .sec__btn { margin-top: var(--space-16); }
+
+.overview--05 .overview__panel {
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.overview--05 .overview__panel p + p { margin-top: var(--space-16); }
+
+.overview--05 .overview__meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--grid-gap);
+  margin-top: var(--space-48);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.overview--05 .overview__meta-col div + div { margin-top: var(--space-16); }
+.overview--05 .overview__meta-col dt { color: var(--fg-muted); }
+.overview--05 .overview__meta-col dd { margin: 0; }
+
+.overview--05 .overview__media {
+  display: grid;
+  gap: var(--grid-gap);
+  margin-top: var(--space-48);
+}
+
+@media (min-width: 769px) {
+  .overview--05 .sec__statement { grid-column: 1 / 10; grid-row: 1; font-size: var(--fs-48); }
+  .overview--05 .overview__intro { grid-column: 1 / 8; grid-row: 2; }
+  .overview--05 .sec__btn {
+    grid-column: 10 / -1;
+    grid-row: 2;
+    justify-self: end;
+    align-self: end;
+    margin-top: 0;
+  }
+  .overview--05 .overview__panel {
+    grid-column: 7 / -1;
+    grid-row: 3;
+    align-self: start;
+    padding-left: var(--panel-pad);
+    border-left: 1px solid var(--line);
+  }
+  .overview--05 .overview__media { grid-column: 1 / 7; grid-row: 3; }
+}

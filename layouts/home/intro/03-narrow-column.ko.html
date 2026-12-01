@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인트로 03 오른쪽 좁은 칼럼 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="03-narrow-column.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="03-narrow-column.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#intro">← 홈페이지 섹션 · 인트로</a>
+    <h1 class="bar__title">인트로 03 오른쪽 좁은 칼럼</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="03-narrow-column.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec intro intro--03">
+        <p class="intro__hero"><span class="intro__hero-line">온기를</span> <span class="intro__hero-line">디자인</span> <span class="intro__hero-line">합니다</span></p>
+        <div class="ph r-3x4 sec__media" role="img" aria-label="3D 장면 자리">3D SCENE · 3:4</div>
+        <div class="intro__col">
+          <p class="sec__statement">온도 스튜디오는 브랜드와 인터페이스 사이에서 일하는 서울의 디자인 스튜디오입니다.</p>
+          <p class="sec__sub">우리의 목표는 사람들이 다시 찾게 되는 경험을 만드는 것입니다.</p>
+          <ul class="sec__links">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Behance</a></li>
+            <li><a href="#">뉴스레터</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">히어로 글자가 이미 화면을 꽉 채울 때 쓴다. 인트로는 작게 줄여 오른쪽 좁은 칼럼으로 비켜 놓고, 소셜 링크 한 줄로 마무리한다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="거대 세리프 히어로 3줄이 1칸, 4칸, 7칸에서 계단처럼 시작하고 3~6칸 미디어 위에 겹친다. 그 아래 8~11칸 좁은 칼럼에 인트로 문장, 흐린 설명, 링크 한 줄이 놓인다.">
+          <rect class="dg-media" x="64" y="10" width="96" height="96"/>
+          <rect class="dg-text" x="16" y="22" width="28" height="24"/>
+          <rect class="dg-text" x="88" y="50" width="64" height="24"/>
+          <rect class="dg-text" x="160" y="78" width="72" height="24"/>
+          <rect class="dg-text" x="184" y="124" width="96" height="5"/>
+          <rect class="dg-text" x="184" y="133" width="92" height="5"/>
+          <rect class="dg-text" x="184" y="142" width="60" height="5"/>
+          <rect class="dg-sub" x="184" y="156" width="96" height="4"/>
+          <rect class="dg-sub" x="184" y="164" width="72" height="4"/>
+          <rect class="dg-label" x="184" y="180" width="22" height="4"/>
+          <rect class="dg-label" x="212" y="180" width="22" height="4"/>
+          <rect class="dg-label" x="240" y="180" width="30" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Dogstudio</th><td>23px / 300, 3줄 (작다). 설명 16px 회색. 왼쪽은 120px 세리프 히어로</td><td>—</td><td>57% / 23%</td><td>없음</td><td>소셜 링크 한 줄</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://dogstudio.co/" target="_blank" rel="noopener noreferrer">Dogstudio</a> — 120px 세리프 히어로 옆으로 비켜 선 23px 소개 칼럼과, 그 아래 소셜 링크 한 줄을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>히어로 글자가 크고 무거울 때만 통한다. 히어로가 작으면 좁은 칼럼의 작은 인트로는 각주처럼 묻힌다.</li>
+          <li>칼럼은 3~4칸, 한 줄 30~40자 안팎으로 둔다. 좁은 폭에서 국문은 keep-all(어절 단위 줄바꿈)을 주지 않으면 단어 중간에서 끊긴다.</li>
+          <li>Instrument Serif에는 한글이 없어 국문 히어로는 고딕(Pretendard)으로 보인다. 국문에도 세리프 느낌이 필요하면 한글 세리프 폰트를 따로 정해야 한다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="02-diagonal-split.ko.html">← 02 대각 2단</a>
+          <a class="pager__list" href="../../../home.html#intro">목록</a>
+          <a class="pager__next" href="04-media-caption.ko.html">04 미디어 캡션 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

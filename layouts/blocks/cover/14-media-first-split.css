@@ -1,0 +1,80 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 커버 14 미디어 먼저 + 두 단 소개 — 참고: Wolff Olins (Blank Street), Hello Monday (Bearaby)
+   3:2 미디어 1~12칸 → 아래 왼쪽 1~6칸 이름·사실·숫자 / 오른쪽 7~12칸 헤드라인·본문
+   ========================================================================== */
+.pat {
+  --media-ratio-m: 4 / 3;
+}
+
+.cover--14 { padding-top: var(--space-72); }
+
+.cover--14 .sec__media { border-radius: var(--radius-card); }
+
+.cover--14 .cover__left,
+.cover--14 .cover__right { margin-top: var(--space-72); }
+
+.cover--14 .sec__statement {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+}
+
+.cover--14 .cover__facts { margin-top: var(--space-24); }
+.cover--14 .cover__facts li + li { margin-top: var(--space-12); }
+.cover--14 .cover__fact-label {
+  font-size: var(--fs-label);
+  font-weight: var(--fw-semibold);
+}
+.cover--14 .cover__fact-value {
+  display: block;
+  font-size: var(--fs-label);
+  line-height: var(--lh-body);
+}
+
+.cover--14 .cover__stat { margin-top: var(--space-48); }
+.cover--14 .cover__stat-num {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.cover--14 .cover__stat-text {
+  display: block;
+  margin-top: var(--space-8);
+  font-size: var(--fs-label);
+  color: var(--fg-muted);
+}
+
+.cover--14 .cover__headline {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  text-wrap: pretty;
+}
+.cover--14 .sec__sub {
+  margin-top: var(--space-24);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg);
+}
+.cover--14 .sec__sub + .sec__sub { margin-top: var(--space-16); }
+
+@media (min-width: 769px) {
+  .cover--14 .cover__left { grid-column: 1 / 7; }
+  .cover--14 .cover__right { grid-column: 7 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .cover--14 .cover__headline br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .cover--14 .sec__media { aspect-ratio: var(--media-ratio-m); }
+  .cover--14 { padding-top: var(--space-24); }
+  .cover--14 .cover__left,
+  .cover--14 .cover__right { margin-top: var(--space-48); }
+  .cover--14 .sec__statement { font-size: var(--fs-32); }
+}
+
+.cover--14 .sec__statement { overflow-wrap: break-word; }

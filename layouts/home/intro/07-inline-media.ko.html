@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인트로 07 인라인 이미지 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="07-inline-media.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="07-inline-media.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#intro">← 홈페이지 섹션 · 인트로</a>
+    <h1 class="bar__title">인트로 07 인라인 이미지</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="07-inline-media.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec intro intro--07">
+        <p class="sec__label">Our Approach</p>
+        <p class="sec__statement">작은 손짓 하나도, <br>처음 보는 <span class="ph intro__inline r-16x9" role="img" aria-label="인터페이스 영상 자리">▶</span> 화면에서 <br>따뜻하게 느껴지도록.</p>
+        <a class="sec__btn" href="#">작업 방식 보기</a>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">보여줄 수 있는 것을 말하는 문장에 쓴다. 단어 자리에 작은 영상이나 사진을 끼워서, 한 줄을 읽으면서 동시에 보게 만든다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="작은 라벨 아래 1~10칸에 굵은 문장 3줄이 놓인다. 둘째 줄 단어 사이에 작은 16:9 미디어가 끼고, 아래에 알약 버튼이 있다.">
+          <rect class="dg-label" x="16" y="16" width="40" height="5"/>
+          <rect class="dg-text" x="16" y="36" width="176" height="18"/>
+          <rect class="dg-text" x="16" y="62" width="64" height="18"/>
+          <rect class="dg-media" x="88" y="62" width="32" height="18"/>
+          <rect class="dg-text" x="128" y="62" width="96" height="18"/>
+          <rect class="dg-text" x="16" y="88" width="144" height="18"/>
+          <rect class="dg-sub" x="16" y="128" width="88" height="24"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">이노션</th><td>88px / 굵게, 국문 3줄</td><td>—</td><td>3% / 약 65%</td><td>문장 위, 작은 영문 라벨</td><td>둘째 줄 단어 사이에 162×91 영상, 아래 알약 버튼</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.innocean.com/" target="_blank" rel="noopener noreferrer">이노션</a> — 둘째 줄 단어 사이에 끼는 영상과, 인트로를 마무리하는 알약 버튼을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>미디어 크기는 글자에서 뽑는다. 글자 높이의 0.8배 안팎, 16:9. 줄보다 높아지면 행간이 무너진다.</li>
+          <li>문장 하나에 미디어는 하나. 둘이 되면 문장으로 읽히지 않는다.</li>
+          <li>영문은 국문보다 줄이 일찍 꺾여서 미디어가 줄 처음이나 끝에 놓일 수 있다. 폭마다 어디에 떨어지는지 확인한다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="06-manifesto.ko.html">← 06 선언문</a>
+          <a class="pager__list" href="../../../home.html#intro">목록</a>
+          <a class="pager__next" href="08-run-in-label.ko.html">08 런인 라벨 + 밑줄 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

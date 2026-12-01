@@ -1,0 +1,41 @@
+/* ==========================================================================
+   홈페이지 섹션 · 숫자·성과 11 화면 폭 거대 숫자 줄 — 참고: Instrument — About
+   1~12칸 전체 폭 줄 넷 (왼쪽 숫자 산세리프 + 단어 세리프, 오른쪽 끝 좁은 설명 칸, 줄마다 가는 선) → 뒤: 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --desc-w: 220px;
+}
+
+.stats--11 .stats__rows { border-top: 1px solid var(--line); }
+.stats--11 .stats__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(var(--desc-w), 100%);
+  align-items: center;
+  column-gap: var(--grid-gap);
+  padding-block: var(--space-12);
+  border-bottom: 1px solid var(--line);
+}
+.stats--11 .stats__big {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.stats--11 .stats__num { font-family: var(--font-sans); }
+.stats--11 .stats__word { font-family: var(--font-serif); }
+.stats--11 .stats__desc {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+.stats--11 .stats__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-22);
+}
+
+@media (max-width: 768px) {
+  .stats--11 .stats__row { grid-template-columns: minmax(0, 1fr); padding-block: var(--space-16); }
+  .stats--11 .stats__desc { margin-top: var(--space-8); }
+  .stats--11 .stats__next { margin-top: var(--space-72); }
+}

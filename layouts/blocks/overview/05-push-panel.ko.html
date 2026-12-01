@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>개요·메타 05 밀어 여는 패널 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="05-push-panel.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="05-push-panel.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#overview">← 프로젝트 상세 블록 · 개요·메타</a>
+    <h1 class="bar__title">개요·메타 05 밀어 여는 패널</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="05-push-panel.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec overview overview--05">
+        <p class="sec__statement">Meridian Rail</p>
+        <div class="overview__intro">
+          <p class="overview__desc">열두 개 노선을 하나로 묶는 철도 아이덴티티와 역 사인 시스템.</p>
+          <ul class="sec__chips">
+            <li><span class="sec__chip">아이덴티티</span></li>
+            <li><span class="sec__chip">역 사인</span></li>
+            <li><span class="sec__chip">노선도</span></li>
+            <li><span class="sec__chip">교통</span></li>
+          </ul>
+        </div>
+        <a class="sec__btn sec__btn--solid" href="#" role="button" aria-expanded="true" aria-controls="overview-panel">소개 닫기 ×</a>
+        <div class="overview__panel" id="overview-panel">
+          <p>메리디안 레일은 남부 해안 도시들을 잇는 지역 철도입니다. 노선마다 다른 회사가 운영하던 시절의 색과 표지가 그대로 남아 있었습니다.</p>
+          <p>온도 스튜디오는 열두 노선을 하나의 선 체계로 정리했습니다. 노선 색은 바다에서 산으로 갈수록 짙어지고, 역 이름은 멀리서도 읽히는 한 가지 글꼴로 맞췄습니다.</p>
+          <p>첫 적용은 부산 영도역입니다. 승강장 기둥과 바닥 띠, 매표 화면까지 같은 선이 이어집니다.</p>
+          <div class="overview__meta">
+            <dl class="overview__meta-col">
+              <div><dt>클라이언트</dt><dd>메리디안 레일</dd></div>
+              <div><dt>분야</dt><dd>교통</dd></div>
+              <div><dt>범위</dt><dd>아이덴티티, 사인, 예매 화면</dd></div>
+            </dl>
+            <dl class="overview__meta-col">
+              <div><dt>오피스</dt><dd>부산 영도</dd></div>
+              <div><dt>파트너</dt><dd>한서진</dd></div>
+              <div><dt>프로젝트 팀</dt><dd>오가람, 류민재, 정해솔</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="overview__media">
+          <div class="ph r-4x3 sec__media" role="img" aria-label="역 사인 사진 자리">STATION SIGNAGE · 4:3</div>
+          <div class="ph r-4x3 sec__media" role="img" aria-label="노선도 이미지 자리">LINE MAP · 4:3</div>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">이미지가 주인공인 아이덴티티 · 공간 프로젝트인데, 읽을 사람을 위한 긴 설명도 있을 때 쓴다. 평소엔 미디어가 화면 폭을 쓰고, 버튼을 누르면 설명이 반쪽을 밀고 들어온다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="맨 위 왼쪽 1~9칸에 큰 제목, 그 아래 한 줄 설명과 칩 네 개, 오른쪽 끝 10~12칸에 채운 버튼이 있다. 그 아래 왼쪽 1~6칸에 이미지 자리 두 장이 세로로 쌓이고, 7~12칸에는 가는 세로선을 따라 본문 네 줄과 라벨·값 두 칸짜리 메타가 열려 있다.">
+          <rect class="dg-text" x="16" y="14" width="160" height="12"/>
+          <rect class="dg-sub" x="16" y="32" width="150" height="4"/>
+          <rect class="dg-label" x="16" y="40" width="24" height="5"/>
+          <rect class="dg-label" x="44" y="40" width="36" height="5"/>
+          <rect class="dg-label" x="84" y="40" width="28" height="5"/>
+          <rect class="dg-label" x="116" y="40" width="20" height="5"/>
+          <rect class="dg-sub" x="248" y="36" width="56" height="10"/>
+          <rect class="dg-media" x="16" y="56" width="140" height="64"/>
+          <rect class="dg-media" x="16" y="124" width="140" height="64"/>
+          <rect class="dg-sub" x="160" y="56" width="1" height="136"/>
+          <rect class="dg-sub" x="166" y="58" width="138" height="4"/>
+          <rect class="dg-sub" x="166" y="66" width="130" height="4"/>
+          <rect class="dg-sub" x="166" y="74" width="138" height="4"/>
+          <rect class="dg-sub" x="166" y="82" width="100" height="4"/>
+          <rect class="dg-sub" x="166" y="92" width="138" height="4"/>
+          <rect class="dg-sub" x="166" y="100" width="120" height="4"/>
+          <rect class="dg-sub" x="166" y="108" width="138" height="4"/>
+          <rect class="dg-label" x="166" y="130" width="30" height="3"/>
+          <rect class="dg-sub" x="166" y="136" width="50" height="3"/>
+          <rect class="dg-label" x="166" y="144" width="24" height="3"/>
+          <rect class="dg-sub" x="166" y="150" width="40" height="3"/>
+          <rect class="dg-label" x="238" y="130" width="28" height="3"/>
+          <rect class="dg-sub" x="238" y="136" width="48" height="3"/>
+          <rect class="dg-label" x="238" y="144" width="30" height="3"/>
+          <rect class="dg-sub" x="238" y="150" width="56" height="3"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Pentagram — Alpha Bank</th><td>제목 52px / 400, 설명 16px, 칩 13px(배경 검정 7%, 모서리 4px), 버튼 16px 179×36(모서리 4px)</td><td>제목 54.6px(1.05), 설명 20px</td><td>제목·설명 x 24, 버튼 오른쪽 끝 x 1237. 열기 전 미디어 폭 1392 → 연 뒤 690, 본문 칼럼 x 738부터, 메타 두 칸 x 738 · x 1083</td><td>Client · Sector · Discipline | Office · Partner · Project team — 본문 끝 2칸, 라벨 16px</td><td>미디어 스트림(사이사이 32px 인용 문장)</td><td>브라우저 · 원본 CSS</td></tr>
+              <tr><th scope="row">Collins — Robinhood</th><td>버튼 14px</td><td>—</td><td>첫 문단 아래 버튼 → dialog.sheet 안에 본문 전체</td><td>—</td><td>시트 닫기 → 갤러리</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.pentagram.com/work/alpha-bank" target="_blank" rel="noopener noreferrer">Pentagram — Alpha Bank</a> — 제목 아래 한 줄 설명 + 분야 칩, 오른쪽 끝 About the project 버튼. 누르면 미디어 칼럼이 반으로 줄고 오른쪽 반에 본문과 2칸 메타(Client · Sector · Discipline | Office · Partner · Project team)가 열린다.</li>
+          <li><a class="ref__link" href="https://www.wearecollins.com/case-studies/robinhood" target="_blank" rel="noopener noreferrer">Collins — Robinhood</a> — Read the full story 버튼이 아래에서 올라오는 시트를 열어 본문 전체를 보여 준다. 첫 화면에는 첫 문단만.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>닫힌 상태에서도 한 줄 설명과 칩은 보여야 한다. 버튼만 있으면 열어 보기 전엔 무슨 프로젝트인지 모른다.</li>
+          <li>패널이 열리면 미디어 폭이 반으로 준다. 세로 이미지보다 4:3 · 16:9가 반 폭에서 버틴다.</li>
+          <li>버튼 글자는 지금 상태를 말한다(열기 ↔ 닫기). 재현은 열린 상태라 '닫기'로 둔다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="04-folded-story.ko.html">← 04 접힌 본문</a>
+          <a class="pager__list" href="../../../blocks.html#overview">목록</a>
+          <a class="pager__next" href="06-sidebar-index.ko.html">06 고정 사이드바 목차 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

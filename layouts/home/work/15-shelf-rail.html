@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work list 15 Bottom-aligned card shelf — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="15-shelf-rail.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="15-shelf-rail.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#work">← Homepage sections · Work list</a>
+    <h1 class="bar__title">Work list 15 Bottom-aligned card shelf</h1>
+    <p class="lang-switch"><a href="15-shelf-rail.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec work work--15">
+        <p class="work__kicker">Case studies</p>
+        <p class="work__tagline">We make brands <br>that stay warm</p>
+        <a class="sec__btn sec__btn--solid" href="#">Explore</a>
+        <div class="work__shelf">
+          <ul class="work__cards">
+          <li class="work__item work__item--a"><a class="work__card" href="#"><div class="ph r-3x4 sec__media" role="img" aria-label="Work image placeholder">WORK · 2:3</div><p class="work__name">Northmere Library</p></a></li>
+          <li class="work__item work__item--b"><a class="work__card" href="#"><div class="ph r-3x4 sec__media" role="img" aria-label="Work image placeholder">WORK · 3:4</div><p class="work__name">Tamo Bank</p></a></li>
+          <li class="work__item work__item--c"><a class="work__card" href="#"><div class="ph r-3x4 sec__media" role="img" aria-label="Work image placeholder">WORK · 4:5</div><p class="work__name">Meridian Rail</p></a></li>
+          <li class="work__item work__item--a"><a class="work__card" href="#"><div class="ph r-3x4 sec__media" role="img" aria-label="Work image placeholder">WORK · 2:3</div><p class="work__name">Odd Weather</p></a></li>
+          <li class="work__item work__item--b"><a class="work__card" href="#"><div class="ph r-3x4 sec__media" role="img" aria-label="Work image placeholder">WORK · 3:4</div><p class="work__name">Gaon Books</p></a></li>
+          </ul>
+        </div>
+        <p class="work__next">Arts and culture — our non-profit work</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to line up several portrait key projects under a short intro, with a hint that more continue to the side. Ratios differ but the bottoms align, like books on a shelf.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="An intro in two lines and a button sit at the left in columns 1 to 7. Below, equal-width portrait cards of different heights share one bottom line and the last one is cut off at the right edge.">
+          <rect class="dg-label" x="16" y="8" width="40" height="5"/>
+          <rect class="dg-text" x="16" y="20" width="150" height="10"/>
+          <rect class="dg-text" x="16" y="33" width="110" height="10"/>
+          <rect class="dg-sub" x="16" y="50" width="44" height="12"/>
+          <rect class="dg-media" x="16" y="74" width="72" height="108"/>
+          <rect class="dg-media" x="94" y="86" width="72" height="96"/>
+          <rect class="dg-media" x="172" y="92" width="72" height="90"/>
+          <rect class="dg-media" x="250" y="74" width="70" height="108"/>
+          <rect class="dg-label" x="16" y="186" width="40" height="4"/>
+          <rect class="dg-label" x="94" y="186" width="32" height="4"/>
+          <rect class="dg-label" x="172" y="186" width="44" height="4"/>
+          <rect class="dg-label" x="250" y="186" width="38" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Collins</th><td>Title 17px, line 40px (leading 72px)</td><td>—</td><td>Shelf grid auto-flow column, gap 1rem (16px), align-items end, grid padding both sides; card width 3 columns + 2 gaps, about 362px (calculated) from max-width 1244px, 10 columns, 16px gap; ratios 0.667 · 0.75 · 0.8 repeating, 0.8 below 768px; 9 cards</td><td>Case Studies + one line + Explore button</td><td>Arts &amp; Culture section</td><td>Source CSS · Estimate</td></tr>
+              <tr><th scope="row">Basic/Dept</th><td>Name in capitals, summary 1.4rem capitals (max 2 columns wide)</td><td>1.25</td><td>Horizontal-scroll ul flex; li width 4 columns − gap (1280px and up), gap 2rem, side margins 8rem; images 720×900 (4:5); about 413px at 1440px (calculated); 3 cards</td><td>—</td><td>—</td><td>Source CSS · Estimate</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://wearecollins.com/" target="_blank" rel="noopener noreferrer">Collins</a> — Case Studies: under a 17px title, a 40px line and an Explore button, equal-width portrait cards cycling 2:3, 3:4 and 4:5 run sideways on a shared bottom line.</li>
+          <li><a class="ref__link" href="https://www.basicagency.com/" target="_blank" rel="noopener noreferrer">Basic/Dept</a> — The homepage case study rail: 4:5 cards four of twelve columns wide in a sideways-scrolling row, with name and summary set in capitals.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Align cards to the bottom (align-items flex-end). Top alignment leaves a ragged floor and the shelf reads as a broken row.</li>
+          <li>Let the last card be cut off at the right edge (wrapper overflow hidden) to signal more to the side. On mobile fold into two columns because of the no-overflow rule.</li>
+          <li>2:3 and 4:5 are not .ph ratio classes, so override aspect-ratio in the pattern CSS. Wrap the card width as min(362px, 100%).</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="14-names-over-backdrop.html">← 14 Name list over a backdrop</a>
+          <a class="pager__list" href="../../../home.html#work">List</a>
+          <a class="pager__next" href="16-fixed-height-rail.html">16 Equal-height rail →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

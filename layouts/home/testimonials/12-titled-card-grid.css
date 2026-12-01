@@ -1,0 +1,93 @@
+/* ==========================================================================
+   홈페이지 섹션 · 후기 12 한 줄 제목 단 카드 3×2 — 참고: UX studio
+   연한 바탕 · 라벨 → 흰 카드 3열 2줄 (굵은 한 줄 제목 → 인용 → 선 → 이름 · 직함 · 회사 + 원형 따옴표 배지) · 뒤: 가운데 알약 버튼
+   ========================================================================== */
+.pat {
+  --tc-card-h: 345px;
+  --tc-badge: 48px;
+}
+
+.testimonials--12 { background: var(--surface); }
+
+.testimonials--12 .sec__label {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+
+.testimonials--12 .testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-16);
+  margin-top: var(--space-32);
+}
+.testimonials--12 .testimonials__card {
+  display: flex;
+  flex-direction: column;
+  min-height: var(--tc-card-h);
+  padding: var(--space-32);
+  background: var(--bg);
+  border-radius: var(--radius-media);
+}
+.testimonials--12 .testimonials__title {
+  font-size: var(--fs-22);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+.testimonials--12 .testimonials__quote {
+  margin-top: var(--space-8);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  text-wrap: pretty;
+}
+.testimonials--12 .testimonials__by {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: var(--space-16);
+  margin-top: auto;
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+}
+.testimonials--12 .testimonials__quote + .testimonials__by { margin-top: auto; }
+.testimonials--12 .testimonials__card { gap: 0; }
+.testimonials--12 .testimonials__by { position: relative; }
+.testimonials--12 .testimonials__name {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+}
+.testimonials--12 .testimonials__role { font-size: var(--fs-14); }
+.testimonials--12 .testimonials__company {
+  justify-self: start;
+  font-size: var(--fs-14);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+.testimonials--12 .testimonials__badge {
+  display: grid;
+  place-items: center;
+  grid-column: 2;
+  grid-row: 1 / 4;
+  align-self: end;
+  width: var(--tc-badge);
+  height: var(--tc-badge);
+  border-radius: 50%;
+  background: var(--surface);
+  font-family: var(--font-serif);
+  font-size: var(--fs-24);
+  line-height: var(--lh-none);
+}
+.testimonials--12 .testimonials__by > :not(.testimonials__badge) { grid-column: 1; }
+.testimonials--12 .sec__btn {
+  justify-self: center;
+  margin-top: var(--space-48);
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .testimonials--12 .testimonials__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .testimonials--12 .testimonials__grid { grid-template-columns: 1fr; }
+  .testimonials--12 .testimonials__card { min-height: 0; padding: var(--space-24); gap: var(--space-24); }
+}

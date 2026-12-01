@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>커버 15 미디어 먼저 + 큰 헤드라인 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="15-media-first-headline.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="15-media-first-headline.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#cover">← 프로젝트 상세 블록 · 커버</a>
+    <h1 class="bar__title">커버 15 미디어 먼저 + 큰 헤드라인</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="15-media-first-headline.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec cover cover--15">
+        <div class="ph r-21x9 sec__media" role="img" aria-label="대표 영상 자리">COVER VIDEO · 21:9</div>
+        <p class="cover__meta"><span class="cover__client">Harbour Week</span><span class="cover__period">2025년부터</span></p>
+        <p class="sec__statement">닷새짜리 항구 축제를 <br>일 년 내내 보이는 브랜드로</p>
+        <ul class="cover__services">
+          <li class="cover__services-label">서비스</li>
+          <li>아이덴티티</li>
+          <li>웹사이트</li>
+          <li>사인 시스템</li>
+        </ul>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">미디어가 먼저 분위기를 잡고, 그다음 한 문장으로 무엇이 바뀌었는지 말하고 싶을 때 쓴다. 이름은 작은 메타로 내리고 헤드라인을 크게 둔다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="위쪽 화면 폭 21:9 미디어. 그 아래 1~6칸에 작은 클라이언트·기간 메타, 1~10칸에 두 줄 큰 헤드라인, 그 아래 서비스 라벨과 항목 한 줄.">
+          <rect class="dg-media" x="0" y="0" width="320" height="137"/>
+          <rect class="dg-label" x="16" y="144" width="40" height="4"/>
+          <rect class="dg-label" x="62" y="144" width="30" height="4"/>
+          <rect class="dg-text" x="16" y="154" width="240" height="14"/>
+          <rect class="dg-text" x="16" y="172" width="180" height="14"/>
+          <rect class="dg-label" x="16" y="192" width="28" height="4"/>
+          <rect class="dg-label" x="64" y="192" width="36" height="4"/>
+          <rect class="dg-label" x="112" y="192" width="30" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">AREA 17 — Fondation Cartier</th><td>메타 16px, 헤드라인 55px / 500</td><td>헤드라인 60.5px (1.1)</td><td>영상 0 · 0 · 1440×720 (2:1). 메타 y 736 (x 16 · 157), 헤드라인 x 16 · y 770 · 폭 1171 (81%) · 두 줄</td><td>클라이언트 이름 + 'Since 2025'</td><td>'Explore this partnership' 번호 목차 (28% 지점)</td><td>브라우저</td></tr>
+              <tr><th scope="row">Mother Design — air up</th><td>이름·프레이밍 60px / 400, 목록 16px</td><td>60px (1.0)</td><td>영상 화면 전체(1602×902로 넘치게). 이름 x 20 · y 920 · 폭 48%, 프레이밍 y 980 두 줄, 'What we did' y 1201, 본문 x 375 (26%)</td><td>'What we did' 16px / 600</td><td>왼쪽 목록 + 26% 지점 본문</td><td>브라우저</td></tr>
+              <tr><th scope="row">Studio Dumbar — Van Gogh Museum</th><td>제목 80px / 400 두 줄, 서비스 20px</td><td>제목 84px (1.05)</td><td>이미지 x 179 · y 113 · 1076×675 (75%, 가운데). 제목 x 20 · y 915, 서비스 줄 y 1203 (x 20 · 374 · 548)</td><td>'Our services' 20px</td><td>78% 폭 이미지 (왼쪽 정렬)</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://area17.com/clients/fondation-cartier" target="_blank" rel="noopener noreferrer">AREA 17 — Fondation Cartier</a> — 맨 위 화면 폭 2:1 영상, 아래에 16px 클라이언트 이름 · 'Since 2025' 한 줄, 그 아래 55px 두 줄 헤드라인이 81% 폭으로.</li>
+          <li><a class="ref__link" href="https://www.motherdesign.com/work/air-up" target="_blank" rel="noopener noreferrer">Mother Design — air up</a> — 첫 화면 전체 영상, 그 아래 60px 이름과 같은 크기의 프레이밍 두 줄(48% 폭), 이어서 What we did 목록과 본문.</li>
+          <li><a class="ref__link" href="https://studiodumbar.com/work/24-vincent-van-gogh-museum" target="_blank" rel="noopener noreferrer">Studio Dumbar — Van Gogh Museum</a> — 가운데 75% 폭 이미지가 먼저, 그 아래 80px 두 줄 제목과 'Our services' 한 줄.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>헤드라인은 두 줄까지. 세 줄이 넘으면 첫 화면에서 미디어와 글이 둘 다 잘려 보인다.</li>
+          <li>이름이 작아지는 대신 메타 줄이 빠지면 무슨 프로젝트인지 모른다. 클라이언트 이름은 꼭 남긴다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="14-media-first-split.ko.html">← 14 미디어 먼저 + 두 단 소개</a>
+          <a class="pager__list" href="../../../blocks.html#cover">목록</a>
+          <a class="pager__next" href="16-caption-row.ko.html">16 미디어 먼저 + 작은 캡션 줄 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

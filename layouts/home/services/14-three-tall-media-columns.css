@@ -1,0 +1,71 @@
+/* ==========================================================================
+   홈페이지 섹션 · 서비스·역량 14 세로 이미지 3단 + 갈래 이름 — 참고: DFY
+   어두운 판 · 라벨 → 세로 이미지 3장(화면 끝에서 12px) + 갈래 이름 · 항목 → 가운데 전체 보기 링크
+   ========================================================================== */
+.services--14 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.services--14 .sec__label {
+  color: var(--fg-inverse);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-regular);
+  text-transform: uppercase;
+}
+
+.services--14 .services__cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--space-8);
+  margin-top: var(--space-96);
+  margin-inline: calc(var(--space-12) - var(--gutter));
+}
+
+.services--14 .services__cat {
+  margin-top: var(--space-12);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-regular);
+  text-transform: uppercase;
+}
+.services--14 .services__items {
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  color: var(--fg-inverse);
+}
+
+.services--14 .services__all {
+  justify-self: center;
+  margin-top: var(--space-96);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  text-transform: uppercase;
+  color: var(--fg-inverse);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+.services--14 .services__all:hover { color: var(--fg-inverse-muted); }
+
+.services--14 .services__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-18);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .services--14 .services__cat,
+  .services--14 .services__items { font-size: var(--fs-14); }
+}
+
+@media (max-width: 768px) {
+  .services--14 .services__cols {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-48);
+    margin-inline: 0;
+    margin-top: var(--space-48);
+  }
+  .services--14 .ph { aspect-ratio: 4 / 3; }
+  .services--14 .services__all { margin-top: var(--space-72); font-size: var(--fs-24); }
+  .services--14 .services__next { margin-top: var(--space-72); }
+}

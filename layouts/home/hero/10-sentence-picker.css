@@ -1,0 +1,98 @@
+/* ==========================================================================
+   홈페이지 섹션 · 히어로 10 고르는 문장 + 대표 작업 — 참고: Pentagram
+   위 로고+메뉴 · 화면 폭 21:9 대표 작업 한가운데 흰 문장 알약 + 왼쪽 아래 캡션 · 바로 밑 어두운 띠에서 다음 섹션 제목
+   ========================================================================== */
+.pat {
+  --pick-r: 4px;
+  --band-text-w: 560px;
+}
+
+.hero--10 { padding-top: var(--space-16); padding-bottom: 0; }
+
+.hero--10 .hero__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8) var(--space-24);
+}
+.hero--10 .hero__logo { font-family: var(--font-serif); font-size: var(--fs-24); }
+.hero--10 .hero__menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8) var(--space-24);
+  font-size: var(--fs-14);
+}
+
+.hero--10 .hero__feature {
+  position: relative;
+  margin-top: var(--space-16);
+  margin-inline: calc(var(--gutter) * -1);
+}
+.hero--10 .hero__feature .sec__media { aspect-ratio: 4 / 3; }
+
+.hero--10 .hero__sentence {
+  margin-top: var(--space-16);
+  padding: var(--space-8) var(--gutter);
+  background: var(--bg);
+  color: var(--fg);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.hero--10 .hero__pick {
+  display: inline-block;
+  padding: var(--space-4) var(--space-8);
+  background: var(--surface);
+  border-radius: var(--pick-r);
+  font-weight: var(--fw-medium);
+}
+.hero--10 .hero__pick:hover { background: var(--fg); color: var(--bg); }
+
+.hero--10 .hero__cap {
+  padding: var(--space-16) var(--gutter) 0;
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+.hero--10 .hero__cap-name { font-weight: var(--fw-semibold); }
+
+.hero--10 .hero__band {
+  margin-inline: calc(var(--gutter) * -1);
+  padding: var(--space-48) var(--gutter) var(--space-72);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.hero--10 .hero__band-title {
+  font-size: var(--fs-32);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.hero--10 .hero__band-text {
+  max-width: min(var(--band-text-w), 100%);
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .hero--10 .hero__feature .sec__media { aspect-ratio: 21 / 9; }
+  .hero--10 .hero__sentence {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-top: 0;
+    padding: var(--space-8) var(--space-12);
+    border-radius: var(--pick-r);
+    white-space: nowrap;
+  }
+  .hero--10 .hero__cap {
+    position: absolute;
+    left: var(--gutter);
+    bottom: var(--space-24);
+    max-width: 64%;
+    padding: 0;
+  }
+  .hero--10 .hero__band { padding: var(--space-48) var(--gutter) var(--space-96); }
+  .hero--10 .hero__band-title { font-size: var(--fs-48); }
+}

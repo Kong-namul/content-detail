@@ -1,0 +1,68 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 인용 01 가운데 정렬 + 인물 행 — 참고: Instrument (Oura)
+   앞 영상 1~12칸 → 세리프 72px 인용 2~11칸 가운데(48px 아래) → 원형 사진 + 이름 · 직함 한 줄(3~10칸) → 알약 버튼
+   ========================================================================== */
+.pat {
+  --avatar: 64px;
+}
+
+.quote--01 { padding-top: var(--space-72); }
+
+.quote--01 .sec__statement {
+  margin-top: var(--space-48);
+  font-family: var(--font-serif);
+  font-size: var(--fs-72);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.quote--01 .quote__by {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-16);
+  margin-top: var(--space-32);
+}
+.quote--01 .quote__photo {
+  flex: none;
+  width: var(--avatar);
+  padding: 0;
+  border-radius: 50%;
+}
+.quote--01 .quote__who { text-align: left; }
+.quote--01 .quote__name {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.quote--01 .quote__role {
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+.quote--01 .sec__btn { margin-top: var(--space-48); }
+
+@media (min-width: 769px) {
+  .quote--01 .sec__media { grid-column: 1 / -1; }
+  .quote--01 .sec__statement { grid-column: 2 / 12; }
+  .quote--01 .quote__by { grid-column: 3 / 11; }
+  .quote--01 .sec__btn { grid-column: 1 / -1; justify-self: center; }
+}
+
+@media (max-width: 1200px) {
+  .quote--01 .sec__statement br { display: none; }
+}
+@media (max-width: 1024px) {
+  .quote--01 .sec__statement { font-size: var(--fs-48); }
+}
+
+@media (max-width: 768px) {
+  .quote--01 { padding-top: var(--space-48); }
+  .quote--01 .sec__statement:lang(ko) { font-size: var(--fs-32); }
+  .quote--01 .sec__btn { justify-self: center; }
+}

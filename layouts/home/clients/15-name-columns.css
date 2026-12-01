@@ -1,0 +1,44 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 15 이름만 4단 목록 — 참고: Heydays
+   제목 1~12칸 → 이름 32개를 4단(칸 3개씩)으로 흘림, 1200px 이하 3단 · 모바일 2단 → 다음 섹션 첫 줄
+   ========================================================================== */
+.clients--15 .sec__statement {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+}
+
+.clients--15 .clients__names {
+  margin-top: var(--space-72);
+  column-count: 4;
+  column-gap: var(--grid-gap);
+}
+.clients--15 .clients__names li {
+  padding-bottom: var(--space-8);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+  break-inside: avoid;
+}
+
+.clients--15 .clients__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+
+@media (max-width: 1200px) {
+  .clients--15 .clients__names { column-count: 3; }
+}
+
+@media (max-width: 768px) {
+  .clients--15 .sec__statement { font-size: var(--fs-24); }
+  .clients--15 .clients__names {
+    margin-top: var(--space-48);
+    column-count: 2;
+    column-gap: var(--space-16);
+  }
+  .clients--15 .clients__names li { font-size: var(--fs-18); }
+  .clients--15 .clients__next { font-size: var(--fs-24); }
+}

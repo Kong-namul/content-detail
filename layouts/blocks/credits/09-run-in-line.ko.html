@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>크레딧·팀 09 문단 끝 한 줄 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="09-run-in-line.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="09-run-in-line.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#credits">← 프로젝트 상세 블록 · 크레딧·팀</a>
+    <h1 class="bar__title">크레딧·팀 09 문단 끝 한 줄</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="09-run-in-line.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec credits credits--09">
+        <div class="ph r-16x9 sec__media" role="img" aria-label="사이트 화면 자리">SITE SCREEN · 16:9</div>
+        <p class="credits__text">Fieldnote 웹사이트는 노트를 한 장씩 넘기는 감각을 화면으로 옮기는 데 집중했습니다. 스크롤을 조금 늦춰 종이의 결과 손글씨 메모가 겹쳐 보이게 했습니다. <br><br>크레딧: 스튜디오 리프, 바름 타입. <br>수상: 그리드 어워드 오늘의 사이트, 인터페이스 애뉴얼 우수상.</p>
+        <p class="credits__next">다음 프로젝트 — <a href="#">Northmere Library</a></p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">협업사가 한두 곳뿐이라 표를 만들기 아까울 때 쓴다. 마지막 문단 끝에 '크레딧:'과 '수상:'을 문장처럼 붙여, 블록 하나 없이 크레딧을 남긴다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="2~11칸에 와이드 화면 이미지, 그 아래 2~5칸에 같은 크기의 글줄이 이어지고 중간에 빈 줄 하나를 두어 마지막 두 줄(크레딧·수상)이 문단 끝에 붙는다.">
+          <rect class="dg-media" x="40" y="8" width="236" height="100"/>
+          <rect class="dg-text" x="40" y="120" width="92" height="5"/>
+          <rect class="dg-text" x="40" y="128" width="92" height="5"/>
+          <rect class="dg-text" x="40" y="136" width="92" height="5"/>
+          <rect class="dg-text" x="40" y="144" width="62" height="5"/>
+          <rect class="dg-text" x="40" y="160" width="72" height="5"/>
+          <rect class="dg-text" x="40" y="168" width="92" height="5"/>
+          <rect class="dg-text" x="40" y="176" width="40" height="5"/>
+          <rect class="dg-label" x="16" y="192" width="96" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Immersive Garden</th><td>22px (본문과 같음)</td><td>30.8px (1.4)</td><td>x 135(9.4%) 폭 340, 마지막 텍스트 블록</td><td>Credits: 문장 첫 단어</td><td>다음 프로젝트 버튼</td><td>브라우저 · 원본 CSS</td></tr>
+              <tr><th scope="row">Hoverstat.es</th><td>설명 18.6px · 크레딧 줄 12.5px 대문자</td><td>17.4px</td><td>x 426(29.6%) 폭 588, 설명 바로 아래 한 줄</td><td>Credits →</td><td>다음 피처</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://immersive-g.com/projects/cartier-in-time/" target="_blank" rel="noopener noreferrer">Immersive Garden</a> — 마지막 텍스트 블록 끝에 빈 줄 하나 두고 'Credits: …' 한 문장, 이어서 수상 한 문장. 라벨·표 없이 본문과 같은 크기.</li>
+          <li><a class="ref__link" href="https://www.hoverstat.es/features/anorak-film/" target="_blank" rel="noopener noreferrer">Hoverstat.es</a> — 피처 설명 바로 아래 작은 대문자 한 줄 'Credits →' 뒤에 이름을 쉼표와 &로 잇는다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>같은 크기·같은 색이라 문단과 구분이 약하다. 빈 줄(br 두 번)을 꼭 넣어 문단과 떼어 놓는다.</li>
+          <li>협업사가 네 곳을 넘으면 문장이 길어져 읽히지 않는다. 그때는 01이나 03으로.</li>
+          <li>Hoverstat.es처럼 설명 아래 작은 라벨 한 줄('크레딧 →')로 써도 같은 패턴이다. 그때는 14px 라벨 크기로 내린다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="08-hairline-cells.ko.html">← 08 괘선 아래 균등 칸</a>
+          <a class="pager__list" href="../../../blocks.html#credits">목록</a>
+          <a class="pager__next" href="10-toggle-panel.ko.html">10 펼치는 크레딧 패널 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work list 13 Centred names, image between words — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="13-centered-names.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="13-centered-names.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#work">← Homepage sections · Work list</a>
+    <h1 class="bar__title">Work list 13 Centred names, image between words</h1>
+    <p class="lang-switch"><a href="13-centered-names.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec work work--13">
+        <p class="sec__label">Featured work</p>
+        <ul class="work__list">
+          <li class="work__row"><span class="work__no">01</span><a class="work__name" href="#">Northmere Library</a></li>
+          <li class="work__row work__row--active"><span class="work__no">02</span><a class="work__name" href="#"><span>Meridian</span><span class="work__inline ph ph--fill" role="img" aria-label="Work image placeholder">WORK</span><span>Rail</span></a></li>
+          <li class="work__row"><span class="work__no">03</span><a class="work__name" href="#">Tamo Bank</a></li>
+          <li class="work__row"><span class="work__no">04</span><a class="work__name" href="#">Odd Weather</a></li>
+          <li class="work__row"><span class="work__no">05</span><a class="work__name" href="#">All work <span class="sec__muted work__count">24</span></a></li>
+        </ul>
+        <p class="work__next">Ondo in numbers — 12 years, 140 projects</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to stand four or five key projects up like a poster, by name alone. Images stay hidden and open only between the words of the chosen row.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Five name rows stack between thin rules, each centred across the 12 columns. The second row splits its name in two with an image in between.">
+          <rect class="dg-label" x="16" y="6" width="40" height="4"/>
+          <rect class="dg-sub" x="16" y="16" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="20" width="8" height="4"/>
+          <rect class="dg-text" x="64" y="26" width="192" height="22"/>
+          <rect class="dg-sub" x="16" y="56" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="60" width="8" height="4"/>
+          <rect class="dg-text" x="48" y="66" width="84" height="22"/>
+          <rect class="dg-media" x="136" y="66" width="48" height="22"/>
+          <rect class="dg-text" x="188" y="66" width="68" height="22"/>
+          <rect class="dg-sub" x="16" y="96" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="100" width="8" height="4"/>
+          <rect class="dg-text" x="92" y="106" width="136" height="22"/>
+          <rect class="dg-sub" x="16" y="136" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="140" width="8" height="4"/>
+          <rect class="dg-text" x="80" y="146" width="160" height="22"/>
+          <rect class="dg-sub" x="16" y="176" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="180" width="8" height="4"/>
+          <rect class="dg-text" x="112" y="184" width="80" height="12"/>
+          <rect class="dg-label" x="196" y="186" width="16" height="6"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Locomotive</th><td>Names 7.639vw = 110px at 1440px, 40px at 699px and below; row number 24–26px</td><td>1</td><td>List margin-top 7px; each row has a top rule + 20px padding; last row has a bottom rule; number absolute top 7px, left 0; name centred; on hover the image between the name halves opens from 0 to 1.5em wide (1em high) and other rows fade to 0.3; external links get ↗ at top right</td><td>Featured work</td><td>Last row All Work (-cta, blinking emoji)</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://locomotive.ca/en" target="_blank" rel="noopener noreferrer">Locomotive</a> — Featured work: between thin rules each row centres a name at 7.6vw (110px at 1440px); on hover the name splits, a small image opens between its two words and the other rows fade to 0.3.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Set names in --fs-display-1 (about 122px), the shared size closest to the original 110px. English names longer than three words wrap, so choose short ones.</li>
+          <li>Only one row opens an image, placed between the two spans of a split name. Other rows drop to --fg-muted (the original uses opacity 0.3).</li>
+          <li>Pin the row number small at top left against the rule. On the name's baseline it makes the centring look off.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="12-index-table.html">← 12 Index table with view toggle</a>
+          <a class="pager__list" href="../../../home.html#work">List</a>
+          <a class="pager__next" href="14-names-over-backdrop.html">14 Name list over a backdrop →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

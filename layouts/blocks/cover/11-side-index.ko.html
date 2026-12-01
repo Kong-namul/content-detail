@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>커버 11 옆 칸 목차 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="11-side-index.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="11-side-index.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#cover">← 프로젝트 상세 블록 · 커버</a>
+    <h1 class="bar__title">커버 11 옆 칸 목차</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="11-side-index.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec cover cover--11">
+        <div class="cover__side">
+          <p class="sec__statement">Yeongdo Ferry</p>
+          <p class="cover__framing">섬과 도시를 잇는 열다섯 분</p>
+          <ol class="cover__toc">
+            <li><a href="#" aria-current="true">과제</a></li>
+            <li><a href="#">이름</a></li>
+            <li><a href="#">그래픽 시스템</a></li>
+            <li><a href="#">사인</a></li>
+            <li><a href="#">앱</a></li>
+            <li><a href="#">출시</a></li>
+            <li><a href="#">성과</a></li>
+          </ol>
+        </div>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="대표 영상 자리">COVER VIDEO · 16:9</div>
+        <p class="cover__h">배는 그대로, 경험은 새로</p>
+        <p class="cover__body">영도와 남포를 오가는 배는 하루 마흔 번 뜹니다. 표를 사고 기다리는 시간을 배 위의 시간만큼 편하게 만드는 일이 과제였습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">챕터가 많은 긴 케이스에서 처음부터 전체 목차를 보여 주고 싶을 때 쓴다. 이름과 목차를 왼쪽 좁은 칸에 붙잡아 두고 오른쪽을 미디어와 본문에 준다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="왼쪽 1~3칸에 이름·태그라인과 그 아래 목차 7줄. 오른쪽 4~12칸 맨 위에 16:9 미디어. 미디어 아래 4~7칸에 챕터 헤드라인, 8~12칸에 본문.">
+          <rect class="dg-text" x="16" y="8" width="50" height="6"/>
+          <rect class="dg-sub" x="16" y="18" width="60" height="6"/>
+          <rect class="dg-label" x="16" y="40" width="30" height="4"/>
+          <rect class="dg-label" x="16" y="48" width="22" height="4"/>
+          <rect class="dg-label" x="16" y="56" width="52" height="4"/>
+          <rect class="dg-label" x="16" y="64" width="20" height="4"/>
+          <rect class="dg-label" x="16" y="72" width="16" height="4"/>
+          <rect class="dg-label" x="16" y="80" width="24" height="4"/>
+          <rect class="dg-label" x="16" y="88" width="28" height="4"/>
+          <rect class="dg-media" x="88" y="4" width="216" height="122"/>
+          <rect class="dg-text" x="88" y="140" width="80" height="6"/>
+          <rect class="dg-sub" x="184" y="140" width="120" height="4"/>
+          <rect class="dg-sub" x="184" y="148" width="110" height="4"/>
+          <rect class="dg-sub" x="184" y="156" width="90" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Koto — Nubank</th><td>이름·태그라인 24px 콘덴스드 / 300, 목차 16px / 350</td><td>24px 줄 28.8px, 목차 20px (항목 간격 36px)</td><td>옆 칸 x 28 · 폭 296 (21%). 이름 y 124, 목차 y 253~541 (9개). 영상 x 352 (24%) · y 16 · 1072×603 (16:9). 첫 헤드라인 x 376 · y 652, 본문 x 892 (62%)</td><td>목차 항목이 라벨 역할 (Challenge … Outcome)</td><td>24px 헤드라인 + 16px 본문 2단</td><td>브라우저</td></tr>
+              <tr><th scope="row">PORTO ROCHA — Upwork</th><td>이름·설명 14px / 400</td><td>17.5px</td><td>왼쪽 패널 폭 25%. 이름 x 495 (34%) · y 23, 이미지 x 403 (28%) · y 8 · 1029×686 (3:2)</td><td>없음 (패널에 다른 프로젝트 목록)</td><td>같은 칼럼에 3:2 이미지가 이어서 쌓임</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://koto.com/projects/nubank" target="_blank" rel="noopener noreferrer">Koto — Nubank</a> — 왼쪽 21% 칸에 24px 이름과 태그라인, 그 아래 챕터 목록 9개(16px). 오른쪽 74%는 위 끝부터 16:9 영상. 본문은 영상 아래 오른쪽에서 시작.</li>
+          <li><a class="ref__link" href="https://www.portorocha.com/upwork" target="_blank" rel="noopener noreferrer">PORTO ROCHA — Upwork</a> — 왼쪽 25% 패널(다른 프로젝트 목록)이 고정되고, 오른쪽 71% 칼럼 맨 위에 14px 이름·설명 한 줄, 바로 3:2 이미지가 이어진다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>목차는 실제 챕터와 같은 이름·같은 순서여야 한다. 누르면 그 챕터로 가야 의미가 있다 (데모는 href=&quot;#&quot;).</li>
+          <li>옆 칸이 sticky라 본문이 짧으면 목차만 길게 남는다. 챕터 4개 이상일 때만 쓴다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="10-title-media-strip.ko.html">← 10 제목 + 미디어 줄</a>
+          <a class="pager__list" href="../../../blocks.html#cover">목록</a>
+          <a class="pager__next" href="12-two-column-text.ko.html">12 두 단 글 커버 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

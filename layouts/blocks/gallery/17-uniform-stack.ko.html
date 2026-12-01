@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이미지 갤러리 17 같은 크기 세로 쌓기 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="17-uniform-stack.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="17-uniform-stack.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← 프로젝트 상세 블록 · 이미지 갤러리</a>
+    <h1 class="bar__title">이미지 갤러리 17 같은 크기 세로 쌓기</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="17-uniform-stack.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec gallery gallery--17">
+        <p class="sec__label">키비주얼</p>
+        <div class="ph r-3x2 sec__media" role="img" aria-label="오늘장 키비주얼 자리">KEY VISUAL · 3:2</div>
+        <div class="ph r-3x2 sec__media" role="img" aria-label="새벽 시장 상인 사진 자리">MARKET · 3:2</div>
+        <div class="ph r-3x2 sec__media" role="img" aria-label="배송 상자 사진 자리">PACKAGING · 3:2</div>
+        <p class="sec__sub">사진은 모두 성수동 새벽 시장에서 <br>해가 뜨기 전에 찍었습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">사진 품질이 고르고 순서대로 넘겨 보면 되는 갤러리에 쓴다. 같은 폭·같은 비율 이미지를 한 칼럼으로 일정한 간격에 쌓는다. 국내 스튜디오 사이트에서 가장 흔하다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="어두운 배경 위, 2~11칸에 같은 크기 미디어 세 장이 같은 간격으로 한 칼럼에 쌓여 있다. 맨 위 2~7칸에 라벨, 맨 아래 2~7칸에 문단이 놓인다.">
+          <rect class="dg-sub" x="0" y="0" width="320" height="200"/>
+          <rect class="dg-label" x="40" y="10" width="64" height="4"/>
+          <rect class="dg-media" x="40" y="22" width="236" height="50"/>
+          <rect class="dg-media" x="40" y="80" width="236" height="50"/>
+          <rect class="dg-media" x="40" y="138" width="236" height="50"/>
+          <rect class="dg-label" x="40" y="194" width="96" height="3"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">studio fnt</th><td>1362×908 (3:2) ×12</td><td>48</td><td>x39 / 94.6%</td><td>없음, 검은 배경</td><td>하단 크레딧</td><td>브라우저</td></tr>
+              <tr><th scope="row">BKID</th><td>970×546 (16:9) 위주, 끝에 400×579 세로 2장</td><td>21~22</td><td>x235 / 67% (가운데 칼럼)</td><td>제목 16px 하나</td><td>세로 2장 왼쪽 정렬</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://studiofnt.com/Samyang-Group-100th-Anniversary-Identity" target="_blank" rel="noopener noreferrer">studio fnt — 삼양그룹 100주년</a> — 검은 배경에 3:2 같은 크기(1362×908) 이미지 12장을 48px 간격으로 한 칼럼에 쌓는다. 캡션 없음.</li>
+          <li><a class="ref__link" href="https://bkid.co/work/n-pay-connect-2/" target="_blank" rel="noopener noreferrer">BKID — N Pay Connect</a> — 가운데 970px 칼럼(x235)에 이미지를 21~22px 간격으로 쌓고 제목은 16px로 작게.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>비율을 하나로 통일해야 이 패턴이 된다. 섞이면 1단·2단 리듬이나 그냥 나열로 보인다.</li>
+          <li>장수가 많으면(fnt 12장) 중간에 쉬는 지점이 없다. 다섯 장을 넘기면 사이에 문장(14)이나 2단을 한 번 끼우는 걸 검토한다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="16-contact-sheet.ko.html">← 16 3열 밀착 그리드</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">목록</a>
+          <a class="pager__next" href="18-overlapping-deck.ko.html">18 겹친 카드 더미 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

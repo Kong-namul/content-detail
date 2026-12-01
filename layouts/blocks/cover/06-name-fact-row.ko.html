@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>커버 06 이름 + 사실 줄 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="06-name-fact-row.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="06-name-fact-row.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#cover">← 프로젝트 상세 블록 · 커버</a>
+    <h1 class="bar__title">커버 06 이름 + 사실 줄</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="06-name-fact-row.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec cover cover--06">
+        <p class="sec__statement">Sora Clinic</p>
+        <ul class="cover__facts">
+          <li class="cover__fact"><span class="cover__fact-label">프로젝트 유형</span><span class="cover__fact-value">웹 · 앱</span></li>
+          <li class="cover__fact"><span class="cover__fact-label">단계</span><span class="cover__fact-value">성장기</span></li>
+          <li class="cover__fact"><span class="cover__fact-label">결과물</span><span class="cover__fact-value">웹 디자인, 모션 시스템, UI 디자인</span></li>
+        </ul>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="대표 이미지 자리">COVER IMAGE · 16:9</div>
+        <p class="cover__next">병원 예약을 열 번 누르던 일을 세 번으로 줄였습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">이름 다음에 '무엇을 했는지'를 라벨 붙은 사실 몇 개로 바로 보여 주고 싶을 때 쓴다. 이름과 미디어 사이에 얇은 사실 줄 하나를 끼운다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="어두운 바탕. 위쪽 1~12칸에 큰 가는 이름, 그 아래 사실 세 칸(1~6칸, 7~8칸, 9~12칸)에 라벨과 값. 그 아래 화면 폭 미디어가 첫 화면 아래 절반을 채운다.">
+          <rect class="dg-sub" x="0" y="0" width="320" height="200"/>
+          <rect class="dg-text" x="16" y="28" width="170" height="28"/>
+          <rect class="dg-label" x="16" y="80" width="40" height="4"/>
+          <rect class="dg-label" x="16" y="88" width="20" height="4"/>
+          <rect class="dg-label" x="160" y="80" width="22" height="4"/>
+          <rect class="dg-label" x="160" y="88" width="28" height="4"/>
+          <rect class="dg-label" x="208" y="80" width="34" height="4"/>
+          <rect class="dg-label" x="208" y="88" width="90" height="4"/>
+          <rect class="dg-media" x="0" y="100" width="320" height="100"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">MetaLab — Headspace</th><td>이름 140px / 300, 라벨 16px / 500, 값 16px / 400</td><td>이름 168px (1.2), 라벨·값 22px</td><td>이름 x 24 · y 141 · 폭 47%. 사실 줄 y 381: 라벨 x 24 · 732 (51%) · 968 (67%). 미디어 y 450 · 1440×838 (1.72)</td><td>Project Type · Stage · Deliverables</td><td>화면 폭 미디어 (첫 화면 아래 절반)</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.metalab.com/work/headspace" target="_blank" rel="noopener noreferrer">MetaLab — Headspace</a> — 어두운 바탕에 140px 가는 이름, 그 아래 라벨·값 세 칸(프로젝트 유형 · 단계 · 결과물), 바로 이어 화면 폭 미디어가 첫 화면 아래 절반을 채운다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>사실은 세 칸까지. 네 칸이 넘으면 개요 블록이 할 일을 커버가 하게 된다.</li>
+          <li>라벨 없이 값만 두지 않는다. '성장기'만 있으면 무슨 단계인지 모른다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="05-title-stack-inset.ko.html">← 05 제목 묶음 + 인셋 미디어</a>
+          <a class="pager__list" href="../../../blocks.html#cover">목록</a>
+          <a class="pager__next" href="07-band-overlap.ko.html">07 색 띠 + 걸친 미디어 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

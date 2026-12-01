@@ -1,0 +1,76 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 인용 09 위 따옴표 + 넓은 행간 — 참고: Clearleft (UAL)
+   도입 1~8칸 → 작은 따옴표 1칸 → 인용 1~9칸(32px / 행간 1.6, 65ch) → 이름 · 소속 두 줄 → 다음 챕터 라벨 + 큰 제목
+   ========================================================================== */
+.pat {
+  --measure: 65ch;
+  --mark-gap: -0.25em;
+}
+
+.quote--09 .quote__body {
+  font-size: var(--fs-22);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+.quote--09 .quote__mark {
+  margin-top: var(--space-96);
+  margin-bottom: var(--mark-gap);
+  font-family: var(--font-serif);
+  font-size: var(--fs-72);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+}
+.quote--09 .sec__statement {
+  max-width: var(--measure);
+  margin-top: var(--space-12);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-body);
+}
+
+.quote--09 .quote__name {
+  margin-top: var(--space-24);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-body);
+}
+.quote--09 .quote__role {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+.quote--09 .quote__label {
+  margin-top: var(--space-120);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-body);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.quote--09 .quote__next {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+
+@media (min-width: 769px) {
+  .quote--09 .quote__body { grid-column: 1 / 9; }
+  .quote--09 .quote__mark { grid-column: 1 / 2; }
+  .quote--09 .sec__statement,
+  .quote--09 .quote__name,
+  .quote--09 .quote__role { grid-column: 1 / 10; }
+}
+
+@media (max-width: 1200px) {
+  .quote--09 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .quote--09 .quote__body { font-size: var(--fs-18); }
+  .quote--09 .quote__mark { margin-top: var(--space-72); }
+  .quote--09 .sec__statement { font-size: var(--fs-24); }
+  .quote--09 .quote__next { font-size: var(--fs-32); }
+}

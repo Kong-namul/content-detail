@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery 10 Scrolling strip — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="10-scrolling-strip.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="10-scrolling-strip.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← Project blocks · Gallery</a>
+    <h1 class="bar__title">Gallery 10 Scrolling strip</h1>
+    <p class="lang-switch"><a href="10-scrolling-strip.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec gallery gallery--10">
+        <p class="sec__label">Field photos</p>
+        <div class="gallery__strip">
+          <div class="ph r-3x2 sec__media" role="img" aria-label="Hiker on a ridge photo placeholder">FIELD · 3:2</div>
+          <div class="ph r-3x4 sec__media" role="img" aria-label="Backpack detail photo placeholder">DETAIL · 3:4</div>
+          <div class="ph r-3x4 sec__media" role="img" aria-label="Inside the tent photo placeholder">DETAIL · 3:4</div>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="Lakeside camp photo placeholder">FIELD · 16:9</div>
+          <div class="ph r-1x1 sec__media" role="img" aria-label="Map and gear photo placeholder">FLAT LAY · 1:1</div>
+        </div>
+        <p class="sec__sub">Every photo was taken over three days <br>walking with four real customer groups.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for many photos whose order does not matter, such as a campaign set. Fix the height, mix the widths, line them up sideways and let the right end run off-screen.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A label in columns 1 to 6. Below it four images of equal height run sideways from the column 1 line: a wide landscape, two narrow portraits, and a fourth cut off by the right screen edge. A paragraph sits in columns 7 to 12 at the bottom.">
+          <rect class="dg-label" x="16" y="12" width="64" height="4"/>
+          <rect class="dg-media" x="16" y="28" width="120" height="80"/>
+          <rect class="dg-media" x="140" y="28" width="60" height="80"/>
+          <rect class="dg-media" x="204" y="28" width="60" height="80"/>
+          <rect class="dg-media" x="268" y="28" width="52" height="80"/>
+          <rect class="dg-sub" x="160" y="126" width="144" height="6"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Gap</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Collins (Robinhood)</th><td>Height 547 / widths 899 · 410 · 410 · 821, 16px corners</td><td>16</td><td>From x98 (6.8%), scroll width 3226</td><td>None</td><td>Overlapping cards in a white panel</td><td>Browser</td></tr>
+              <tr><th scope="row">Instrument (Uber)</th><td>Width 373 / heights 467 · 374 alternating</td><td>64</td><td>From x48, top-aligned</td><td>None</td><td>Screen-width video</td><td>Browser</td></tr>
+              <tr><th scope="row">AREA 17</th><td>Seven identical 577×722 (4:5) tiles</td><td>16</td><td>x16 to x3576</td><td>16px credit caption 8px below / a Pause button on each video</td><td>Single video 1408×912</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://wearecollins.com/case-studies/robinhood/" target="_blank" rel="noopener noreferrer">Collins — Robinhood</a> — Height fixed at 547px, widths mixed (899, 410, 410, 821), 16px gaps, running off the right edge.</li>
+          <li><a class="ref__link" href="https://www.instrument.com/work/uber-for-business" target="_blank" rel="noopener noreferrer">Instrument — Uber for Business</a> — 373px-wide cards alternating 4:5 (467) and 1:1 (374) heights, aligned only at the top.</li>
+          <li><a class="ref__link" href="https://area17.com/clients/fondation-cartier" target="_blank" rel="noopener noreferrer">AREA 17 — Fondation Cartier</a> — Identical 4:5 tiles (577×722) run off-screen with 16px gaps and a one-line credit below.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The last image must be visibly cut by the screen edge, or nobody knows there is more to scroll.</li>
+          <li>A fixed height makes portraits narrow. Avoid more than two 3:4 images in a row.</li>
+          <li>Check at 375px that only the strip scrolls sideways and the page itself does not overflow.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="09-staggered-phones.html">← 09 Text with staggered phones</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">List</a>
+          <a class="pager__next" href="11-peek-slider.html">11 Peek slider →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

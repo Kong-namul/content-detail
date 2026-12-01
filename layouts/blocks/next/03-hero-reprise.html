@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Next project 03 Hero reprise — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="03-hero-reprise.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="03-hero-reprise.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#next">← Project blocks · Next project</a>
+    <h1 class="bar__title">Next project 03 Hero reprise</h1>
+    <p class="lang-switch"><a href="03-hero-reprise.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec next next--03">
+        <p class="next__credits">Credits — Design lead Hayun Kim · Development Seojun Park</p>
+        <p class="sec__label">Next project</p>
+        <p class="next__cue"><span class="next__cue-text">Scroll down ↓</span><span class="next__bar"><span class="next__bar-fill"></span></span></p>
+        <p class="sec__statement"><a href="#">Fieldnote</a></p>
+        <p class="next__year">©2026</p>
+        <p class="next__meta">Digital product <br>Seoul, Korea</p>
+        <a class="next__media" href="#"><div class="ph r-3x2 sec__media" role="img" aria-label="Next project image placeholder">NEXT PROJECT · 3:2</div></a>
+        <p class="next__footer">Ondo Studio · Seongsu, Seoul · Yeongdo, Busan</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to preview the next case study's opening screen on the same grid and at the same size, so scrolling on feels like walking straight into the next case.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Top row: label in columns 1-6, scroll cue and progress bar in 7-12. Below it a huge name across 1-12, and a last row with year in 1-3, category in 4-6 and the image in 7-12.">
+          <rect class="dg-label" x="16" y="16" width="48" height="6"/>
+          <rect class="dg-label" x="160" y="16" width="52" height="6"/>
+          <rect class="dg-sub" x="216" y="17" width="88" height="4"/>
+          <rect class="dg-text" x="16" y="40" width="200" height="30"/>
+          <rect class="dg-label" x="16" y="96" width="24" height="5"/>
+          <rect class="dg-label" x="88" y="96" width="48" height="5"/>
+          <rect class="dg-label" x="88" y="104" width="36" height="5"/>
+          <rect class="dg-media" x="160" y="96" width="144" height="96"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Locomotive</th><td>Label, scroll cue, year, category all 26px / 400. Name uses the source CSS `--font-size-huge`</td><td>1.2 (31.2px)</td><td>Label 3%, scroll cue 51%, year 3%, category and city 27% (2 lines), image 51% / 47%, 670×423 (about 3:2)</td><td>Next Project plus Scroll Down↓ at 51% on the same line, plus a progress bar (source CSS scaleX(var(--progress)))</td><td>Source CSS: the block is 200vh tall, the text group sticks, and scrolling to the end moves on to the next case</td><td>Browser · Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://locomotive.ca/en/work/scout-motors" target="_blank" rel="noopener noreferrer">Locomotive</a> — The case-study hero grid reused for the next project: label, scroll cue with progress bar, huge name, year and category, image on the right.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Use the same grid and type sizes as the current page's cover, so the hand-over to the next page reads as one continuous screen.</li>
+          <li>Only show the progress bar when scrolling really advances to the next page. On a static page swap `Scroll down` for a `Take a look →` link.</li>
+          <li>Display-size names only work for one word (two at most). Drop long names to --fs-72.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="02-title-over-wide-image.html">← 02 Title over wide image</a>
+          <a class="pager__list" href="../../../blocks.html#next">List</a>
+          <a class="pager__next" href="04-dark-screen-panel.html">04 Full-screen dark panel →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intro 13 Slot sentence — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="13-slot-sentence.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="13-slot-sentence.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#intro">← Homepage sections · Intro</a>
+    <h1 class="bar__title">Intro 13 Slot sentence</h1>
+    <p class="lang-switch"><a href="13-slot-sentence.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec intro intro--13">
+        <div class="intro__row">
+          <p class="sec__statement intro__lead">We build brands with</p>
+          <ul class="intro__slot">
+            <li>Fieldnote</li>
+            <li>Meridian Rail</li>
+            <li aria-current="true">Tamo Bank</li>
+            <li>Northmere Library</li>
+            <li>Onuljang App Renewal</li>
+          </ul>
+        </div>
+        <a class="sec__btn" href="#">View all clients</a>
+        <p class="intro__next">Selected work — Tamo Bank, Meridian Rail and 10 more</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when one sentence has several right endings, such as who you work with. The candidates stand in a column at the same size, a frozen moment of a spinning slot.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A fixed phrase on one line at columns 1 to 4. At columns 5 to 12 a column of five candidates stands, only the third in full strength on the phrase's line, the others fading above and below. Below, a button at left, then a 1px rule and a small line at the very bottom.">
+          <rect class="dg-text" x="16" y="84" width="92" height="16"/>
+          <rect class="dg-sub" x="116" y="44" width="70" height="10"/>
+          <rect class="dg-sub" x="116" y="64" width="96" height="12"/>
+          <rect class="dg-text" x="116" y="84" width="112" height="16"/>
+          <rect class="dg-sub" x="116" y="106" width="104" height="12"/>
+          <rect class="dg-sub" x="116" y="126" width="80" height="10"/>
+          <rect class="dg-label" x="16" y="150" width="64" height="12"/>
+          <rect class="dg-sub" x="16" y="182" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="188" width="150" height="5"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">AREA 17</th><td>55px / 500, letter-spacing -0.825px (-0.015em)</td><td>60.5px (1.1), candidate rows also 60.5px</td><td>Fixed phrase at x 16px (1.1%); candidate list at x 413px (28.7%), right after the phrase. The current candidate sits on the phrase's line. Opacity from the top: 0.2, 0.5, 1, 0.5</td><td>None</td><td>16px 'View all clients' at lower left, then a white second statement (55px)</td><td>Browser</td></tr>
+              <tr><th scope="row">Pentagram</th><td>16px / 400, pill 491×44, 4px radius, 80% grey background</td><td>20px, one candidate row 44px</td><td>Centred over the hero image (x 474–965px). On scroll it pins to the bottom centre (311×47, 8px radius)</td><td>None</td><td>Work card grid (filtered by the chosen field)</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://area17.com/" target="_blank" rel="noopener noreferrer">AREA 17</a> — Second screen of the home page: five client names stand in a vertical column after a fixed phrase, the current one on the phrase's line at full strength, the others fading in two steps above and below.</li>
+          <li><a class="ref__link" href="https://www.pentagram.com/" target="_blank" rel="noopener noreferrer">Pentagram</a> — The small pill sentence over the hero image: each blank holds a vertical reel of options in 44px rows, clipped above and below. The same idea at UI size.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>It only reads as a slot if the current candidate sits on the fixed phrase's line. Keep an odd number of candidates (five), each on one line (nowrap). If a long name overflows between 769px and 1200px, drop that range to --fs-32.</li>
+          <li>Fade with three colour tokens (--fg, --fg-muted, --line), not opacity. The real AREA 17 uses opacity 1, 0.5 and 0.2.</li>
+          <li>AREA 17 sets this sentence in white over a dark full-bleed video. The demo uses a white background; combining it with pattern 14 gets closer to the original.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="12-header-line.html">← 12 Header-line intro</a>
+          <a class="pager__list" href="../../../home.html#intro">List</a>
+          <a class="pager__next" href="14-media-three-zones.html">14 Three zones on media →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

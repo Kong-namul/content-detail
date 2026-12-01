@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overview &amp; meta 08 Meta strip — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="08-meta-strip.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="08-meta-strip.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#overview">← Project blocks · Overview &amp; meta</a>
+    <h1 class="bar__title">Overview &amp; meta 08 Meta strip</h1>
+    <p class="lang-switch"><a href="08-meta-strip.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Cover image placeholder">COVER IMAGE</div>
+        <p class="demo-hero__title">Pebble Health</p>
+      </div>
+      <div class="sec overview overview--08">
+        <div class="overview__strip">
+          <div class="overview__cell overview__cell--link"><a class="overview__strip-link sec__u" href="#">View project</a></div>
+          <div class="overview__cell overview__cell--type"><p class="overview__meta-label">Type</p><p class="overview__meta-value">Platform, Experience</p></div>
+          <div class="overview__cell overview__cell--client"><p class="overview__meta-label">Client</p><p class="overview__meta-value">Pebble Health</p></div>
+          <div class="overview__cell overview__cell--scope"><p class="overview__meta-label">Scope</p><p class="overview__meta-value">Research, App design, Motion, Data visualisation</p></div>
+        </div>
+        <p class="overview__headline">The paths you walk every day <br>become your health record.</p>
+        <div class="overview__text">
+          <p>Pebble Health is a health app that records the paths you walk, not the steps you count. It began with the idea that ten thousand steps up a hill and through a park leave different marks on the body.</p>
+          <p>Ondo Studio put the lines that build up on the map at the centre of the app, and folded a year of walks into a pebble-shaped report.</p>
+        </div>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="App report screen placeholder">APP REPORT · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when the meta is four short values or fewer and should hang under the cover image like a caption. The headline and text start again below the strip.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A cover image sits on top with a thin rule and a horizontal meta strip directly below it. The dotted link takes columns 1 to 3 and three values take columns 4 to 6, 7 to 9 and 10 to 12. Below, the headline is in columns 1 to 4 and the text in columns 6 to 12.">
+          <rect class="dg-media" x="16" y="8" width="288" height="64"/>
+          <rect class="dg-sub" x="16" y="80" width="288" height="1"/>
+          <rect class="dg-text" x="16" y="87" width="3" height="3"/>
+          <rect class="dg-label" x="22" y="86" width="40" height="3"/>
+          <rect class="dg-label" x="88" y="86" width="20" height="3"/>
+          <rect class="dg-sub" x="88" y="92" width="40" height="3"/>
+          <rect class="dg-label" x="160" y="86" width="28" height="3"/>
+          <rect class="dg-sub" x="160" y="92" width="36" height="3"/>
+          <rect class="dg-label" x="232" y="86" width="20" height="3"/>
+          <rect class="dg-sub" x="232" y="92" width="60" height="3"/>
+          <rect class="dg-text" x="16" y="118" width="88" height="8"/>
+          <rect class="dg-text" x="16" y="129" width="72" height="8"/>
+          <rect class="dg-sub" x="136" y="118" width="168" height="4"/>
+          <rect class="dg-sub" x="136" y="126" width="160" height="4"/>
+          <rect class="dg-sub" x="136" y="134" width="168" height="4"/>
+          <rect class="dg-sub" x="136" y="142" width="120" height="4"/>
+          <rect class="dg-sub" x="136" y="154" width="168" height="4"/>
+          <rect class="dg-sub" x="136" y="162" width="100" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">MetaLab — Uber</th><td>Title 14rem (140px) / 300; label 1.6rem (16px) / 500; value 1.6rem grey</td><td>140%</td><td>At the foot of the title area (position absolute, bottom 0) on a 6-column grid: columns 1–2 · 4 · 5–6, gutter between cells</td><td>Project Type · Stage · Deliverables</td><td>Full-width image (height 58.2vw)</td><td>Source CSS</td></tr>
+              <tr><th scope="row">Hello Monday — Zipline</th><td>Meta 12px (tracking 0.9px, label opacity 0.5); link 14px underlined; title 35px / 300; body 18px / 300</td><td>Title 1.16, body 1.38</td><td>Info row: link 35.3% · meta 64.7% (side by side, 60px right of each cell), 96px below. Title 29.3% · body 64.7% (6% left offset)</td><td>Type: · Client: · Deliverables: — labels with a colon</td><td>Case content module (video)</td><td>Source CSS</td></tr>
+              <tr><th scope="row">14islands — Cartier365</th><td>Meta 0.81vw (min 12px) uppercase, label opacity 0.5; title below 19.68vw</td><td>1.4</td><td>Industry 6 columns · Awards 6 columns of 12</td><td>Industry · Awards</td><td>Giant title → full-screen media</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.metalab.com/work/uber" target="_blank" rel="noopener noreferrer">MetaLab — Uber</a> — Project Type, Stage and Deliverables sit side by side on a 6-column grid at the foot of the 140px title area, label above and grey value below.</li>
+          <li><a class="ref__link" href="https://www.hellomonday.com/work/zipline" target="_blank" rel="noopener noreferrer">Hello Monday — Zipline</a> — Under the hero image, a Launch project link (35%) and Type, Client, Deliverables (65%) share one line; 96px below, a 29% title and 65% body.</li>
+          <li><a class="ref__link" href="https://www.14islands.com/work/cartier365" target="_blank" rel="noopener noreferrer">14islands — Cartier365</a> — Industry and an Awards list split 6 and 6 in small caps, with a full-width giant title below.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Four cells at most. With five or more, values wrap to two lines even at 1440px and the strip turns ragged.</li>
+          <li>Labels and values share 14px and differ only in colour. Different sizes make the strip as heavy as a table header.</li>
+          <li>Attach the strip directly under the cover image. With a gap, it is unclear which image the meta belongs to.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="07-numbered-contents.html">← 07 Intro + numbered contents</a>
+          <a class="pager__list" href="../../../blocks.html#overview">List</a>
+          <a class="pager__next" href="09-link-headline.html">09 Link headline →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

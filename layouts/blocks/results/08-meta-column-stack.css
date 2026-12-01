@@ -1,0 +1,66 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 성과 숫자 08 개요 열 속 숫자 쌓기 — 참고: Wolff Olins (Blank Street)
+   왼쪽 1~6칸 이름 → 메타 → 숫자 3개 → 버튼 · 오른쪽 7~12칸 제목 + 세리프 본문 · 뒤: 21:9 이미지 1~12칸
+   ========================================================================== */
+.pat {
+  --meta-dt-w: 96px;
+}
+
+.results--08 .results__name,
+.results--08 .results__num {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+.results--08 .results__num { line-height: var(--lh-none); }
+
+.results--08 .results__meta { margin-top: var(--space-24); }
+.results--08 .results__pair {
+  display: grid;
+  grid-template-columns: var(--meta-dt-w) 1fr;
+  column-gap: var(--space-16);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+.results--08 .results__pair + .results__pair { margin-top: var(--space-8); }
+.results--08 .results__pair dt { font-weight: var(--fw-medium); }
+.results--08 .results__pair dd { color: var(--fg-muted); }
+
+.results--08 .results__stats { margin-top: var(--space-48); }
+.results--08 .results__stats li + li { margin-top: var(--space-32); }
+.results--08 .results__cap {
+  margin-top: var(--space-4);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+.results--08 .results__stats + .sec__btn { margin-top: var(--space-32); }
+
+.results--08 .results__h {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.results--08 .results__body {
+  font-family: var(--font-serif);
+  font-size: var(--fs-22);
+  line-height: var(--lh-body-l);
+}
+.results--08 .results__h + .results__body { margin-top: var(--space-24); }
+.results--08 .results__body + .results__body { margin-top: var(--space-16); }
+
+.results--08 .sec__media { margin-top: var(--space-120); }
+
+@media (min-width: 769px) {
+  .results--08 .results__side { grid-column: 1 / 7; }
+  .results--08 .results__main { grid-column: 7 / -1; }
+  .results--08 .sec__media { grid-column: 1 / -1; }
+}
+
+@media (max-width: 768px) {
+  .results--08 .results__name,
+  .results--08 .results__num { font-size: var(--fs-32); }
+  .results--08 .results__main { margin-top: var(--space-48); }
+}

@@ -1,0 +1,52 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 06 흩어진 캔버스 — 참고: Immersive Garden
+   줄마다 시작 칸이 다름: 이미지 2~7 + 글 9~11 → 세로 8~11 → 글 3~5 → 16:9 6~11 → 4:3 2~5 → 뒤: 다음 섹션 첫 줄
+   ========================================================================== */
+.work--06 .work__desc {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.work--06 .work__name {
+  display: block;
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.work--06 .work__type {
+  margin-top: var(--space-4);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.work--06 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .work--06 .work__img--1 { grid-column: 2 / 8; grid-row: 1; }
+  .work--06 .work__note--1 { grid-column: 9 / 12; grid-row: 1; align-self: center; }
+  .work--06 .work__img--2 { grid-column: 8 / 12; grid-row: 2; margin-top: var(--space-96); }
+  .work--06 .work__note--2 { grid-column: 3 / 6; grid-row: 3; margin-top: var(--space-96); }
+  .work--06 .work__img--3 { grid-column: 6 / 12; grid-row: 4; margin-top: var(--space-48); }
+  .work--06 .work__img--4 { grid-column: 2 / 6; grid-row: 5; margin-top: var(--space-96); }
+  .work--06 .work__next { grid-row: 6; }
+}
+
+/* 3칸 글 덩이가 좁아지는 폭: 글을 넓힌다 */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .work--06 .work__note--1 { grid-column: 9 / -1; }
+  .work--06 .work__note--2 { grid-column: 2 / 7; }
+}
+
+@media (max-width: 768px) {
+  .work--06 > * + * { margin-top: var(--space-48); }
+  .work--06 > .work__next { margin-top: var(--space-120); }
+}

@@ -1,0 +1,72 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 성과 숫자 13 미디어 옆 성과 한 줄 — 참고: 플레이디 PlayD
+   미디어 1~7칸(화면 왼쪽 끝 붙음) · 정보 패널 8~12칸(성과는 정보 행 한 줄) → 썸네일 6개 1~12칸
+   ========================================================================== */
+.pat {
+  --icon: 28px;
+  --icon-m: 24px;
+}
+
+.results--13 { padding-top: var(--space-48); }
+
+.results--13 .sec__media { border-radius: 0; }
+
+.results--13 .results__panel { align-self: start; padding-top: var(--space-32); }
+.results--13 .results__name {
+  margin-top: var(--space-8);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+
+.results--13 .results__info {
+  margin-top: var(--space-24);
+  padding: var(--space-24) 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.results--13 .results__row {
+  display: grid;
+  grid-template-columns: var(--icon-m) 1fr;
+  column-gap: var(--space-16);
+  align-items: center;
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.results--13 .results__row + .results__row { margin-top: var(--space-12); }
+.results--13 .results__row dd { margin: 0; }
+.results--13 .results__row--result { font-weight: var(--fw-semibold); }
+.results--13 .results__icon {
+  width: var(--icon-m);
+  height: var(--icon-m);
+  border: 1px solid var(--fg);
+  border-radius: 50%;
+}
+
+.results--13 .results__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.results--13 .sec__btn { margin-top: var(--space-48); }
+
+.results--13 .results__thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-8);
+  margin-top: var(--space-32);
+}
+.results--13 .results__thumbs li:first-child .ph { outline: 2px solid var(--fg); outline-offset: -2px; }
+
+@media (min-width: 769px) {
+  .results--13 .sec__media { grid-column: 1 / 8; grid-row: 1; margin-left: calc(var(--gutter) * -1); }
+  .results--13 .results__panel { grid-column: 8 / -1; grid-row: 1; padding-top: 0; }
+  .results--13 .results__name { font-size: var(--fs-32); }
+  .results--13 .results__row { grid-template-columns: var(--icon) 1fr; }
+  .results--13 .results__icon { width: var(--icon); height: var(--icon); }
+  .results--13 .results__thumbs { grid-column: 1 / -1; grid-template-columns: repeat(6, 1fr); margin-top: var(--space-48); }
+}

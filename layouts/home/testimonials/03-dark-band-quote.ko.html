@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>후기 03 어두운 띠 + 오른쪽 8칸 인용 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="03-dark-band-quote.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="03-dark-band-quote.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#testimonials">← 홈페이지 섹션 · 후기</a>
+    <h1 class="bar__title">후기 03 어두운 띠 + 오른쪽 8칸 인용</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="03-dark-band-quote.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec testimonials testimonials--03">
+        <div class="testimonials__band">
+          <p class="sec__statement">“우리도 몰랐던 브랜드의 목소리를 <br>온도 스튜디오가 먼저 찾아냈습니다.”</p>
+          <p class="testimonials__by">정다온, 오늘장 공동창업자</p>
+        </div>
+        <p class="testimonials__next">최근 프로젝트 8개</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">작업 목록 사이에 한 사람의 말을 숨 고르듯 끼워 넣을 때 쓴다. 띠 하나, 인용 하나, 이름 하나뿐이다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="화면 폭 전체의 어두운 띠 안에서 1~4칸은 비어 있고 5~12칸에 인용 두 줄과 이름이 놓인다. 띠 아래 가운데에 작은 한 줄이 이어진다.">
+          <rect class="dg-sub" x="0" y="24" width="320" height="92"/>
+          <rect class="dg-text" x="108" y="44" width="196" height="10"/>
+          <rect class="dg-text" x="112" y="58" width="150" height="10"/>
+          <rect class="dg-label" x="112" y="76" width="72" height="5"/>
+          <rect class="dg-label" x="120" y="150" width="80" height="5"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Pentagram · 홈</th><td>인용 32px / 400, 이름 16px</td><td>인용 38.4px (1.2)</td><td>띠 화면 폭 · 높이 259, 배경 #222; 인용 34.2% · 폭 828~872(5~12칸), 띠 위에서 47px</td><td>인용 아래 16px에 이름 한 줄(직함 없음)</td><td>흰 바탕 가운데 '8 latest … projects' 필터 줄</td><td>브라우저</td></tr>
+              <tr><th scope="row">Pentagram · 홈</th><td>f-heading-4</td><td>—</td><td>sm:w-8-cols sm:ml-4-cols, block--dark · quote · breakout · keyline-t</td><td>blockquote > p.workQuote__text + cite</td><td>—</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.pentagram.com/" target="_blank" rel="noopener noreferrer">Pentagram</a> — 작업 목록 사이 화면 폭 어두운 띠: 왼쪽 4칸을 비우고 5~12칸에 32px 인용(여는 따옴표 내어 씀), 바로 아래 이름만. 띠가 끝나면 흰 바탕 '8 latest … projects' 필터 줄이 이어진다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>Pentagram은 이 띠에 파트너의 말을 싣는다. 고객 후기로 쓸 때도 한 번에 한 명, 두 줄 안으로.</li>
+          <li>왼쪽 4칸을 비워 두는 것이 이 배치의 전부다. 라벨 · 로고를 채우고 싶어도 비워 둔다.</li>
+          <li>여는 따옴표를 내어 써야 인용 글자가 5칸 선에 똑바로 선다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="02-press-headline-media.ko.html">← 02 반 화면 언론 인용 + 영상</a>
+          <a class="pager__list" href="../../../home.html#testimonials">목록</a>
+          <a class="pager__next" href="04-centered-single.ko.html">04 가운데 한 명씩 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,97 @@
+/* ==========================================================================
+   홈페이지 섹션 · 인트로 15 작업 옆 소개 패널 — 참고: 일상의실천(Everyday Practice), Porto Rocha
+   칩 + 작업 그리드 3열 1~8칸(아래 끝 맞춤) · 세로선 + sticky 소개 패널 9~12칸
+   ========================================================================== */
+.pat {
+  --facts-key-w: 96px;
+}
+
+.intro--15 {
+  padding: var(--space-24) var(--gutter) var(--space-120);
+  row-gap: var(--space-24);
+}
+
+.intro--15 .intro__tabs {
+  display: flex;
+  gap: var(--space-16);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+.intro--15 .intro__tabs li[aria-current="true"] { color: var(--fg); }
+.intro--15 .intro__tabs a:hover { color: var(--fg); }
+
+.intro--15 .sec__statement {
+  margin-top: var(--space-24);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  letter-spacing: normal;
+}
+
+.intro--15 .intro__facts {
+  display: grid;
+  grid-template-columns: min(var(--facts-key-w), 40%) minmax(0, 1fr);
+  gap: var(--space-4) var(--space-16);
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.intro--15 .intro__facts dt { color: var(--fg-muted); }
+
+.intro--15 .intro__ask {
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+}
+.intro--15 .intro__panel .sec__btn { margin-top: var(--space-16); }
+
+.intro--15 .intro__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-48) var(--grid-gap);
+  align-items: end;
+}
+.intro--15 .intro__title {
+  margin-top: var(--space-12);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-body);
+}
+.intro--15 .intro__tags {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .intro--15 .intro__panel {
+    grid-column: 9 / -1;
+    grid-row: 1 / span 2;
+    align-self: start;
+    position: sticky;
+    top: var(--space-24);
+    padding-left: var(--space-24);
+    border-left: 1px solid var(--line);
+  }
+  .intro--15 .sec__chips { grid-column: 1 / 9; grid-row: 1; }
+  .intro--15 .intro__grid { grid-column: 1 / 9; grid-row: 2; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .intro--15 .intro__panel { grid-column: 8 / -1; }
+  .intro--15 .sec__chips,
+  .intro--15 .intro__grid { grid-column: 1 / 8; }
+  .intro--15 .intro__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .intro--15 .intro__tabs { font-size: var(--fs-18); }
+}
+
+@media (max-width: 768px) {
+  .intro--15 .intro__panel {
+    padding-bottom: var(--space-32);
+    border-bottom: 1px solid var(--line);
+  }
+  .intro--15 .intro__tabs { font-size: var(--fs-18); }
+  .intro--15 .intro__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-32) var(--space-16);
+  }
+}

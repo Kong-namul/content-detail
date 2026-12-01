@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>작업 목록 01 두 칸 3:2 그리드 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="01-two-up-grid.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="01-two-up-grid.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#work">← 홈페이지 섹션 · 작업 목록</a>
+    <h1 class="bar__title">작업 목록 01 두 칸 3:2 그리드</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="01-two-up-grid.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec work work--01">
+        <p class="sec__label">선택한 작업</p>
+        <a class="work__all" href="#">전체 작업 보기 <span class="sec__muted">24</span></a>
+        <ul class="work__grid">
+          <li><a class="work__card" href="#">
+            <div class="ph r-3x2 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 3:2</div>
+            <p class="work__cap"><span class="work__name">Northmere Library</span><span class="work__dash" aria-hidden="true"></span><span class="work__field">문화</span></p>
+          </a></li>
+          <li><a class="work__card" href="#">
+            <div class="ph r-3x2 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 3:2</div>
+            <p class="work__cap"><span class="work__name">Tamo Bank</span><span class="work__dash" aria-hidden="true"></span><span class="work__field">금융</span></p>
+          </a></li>
+          <li><a class="work__card" href="#">
+            <div class="ph r-3x2 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 3:2</div>
+            <p class="work__cap"><span class="work__name">Fieldnote</span><span class="work__dash" aria-hidden="true"></span><span class="work__field">디지털 제품</span></p>
+          </a></li>
+          <li><a class="work__card" href="#">
+            <div class="ph r-3x2 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 3:2</div>
+            <p class="work__cap"><span class="work__name">Meridian Rail</span><span class="work__dash" aria-hidden="true"></span><span class="work__field">교통</span></p>
+          </a></li>
+          <li><a class="work__card" href="#">
+            <div class="ph r-3x2 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 3:2</div>
+            <p class="work__cap"><span class="work__name">오늘장 앱 리뉴얼</span><span class="work__dash" aria-hidden="true"></span><span class="work__field">커머스</span></p>
+          </a></li>
+          <li><a class="work__card" href="#">
+            <div class="ph r-3x2 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 3:2</div>
+            <p class="work__cap"><span class="work__name">Pebble Audio</span><span class="work__dash" aria-hidden="true"></span><span class="work__field">소비재</span></p>
+          </a></li>
+        </ul>
+        <p class="work__next">서비스 — 브랜드 · 디지털 제품 · 공간</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">작업을 모두 같은 크기로 공평하게 보여 주고 싶을 때 쓴다. 한 줄에 두 장이라 썸네일이 충분히 크고, 캡션은 이름과 분야 한 줄로 짧게 끝난다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="머리 줄에 라벨이 1~6칸, 전체 작업 보기 링크가 7~12칸에 선다. 아래로 3:2 이미지 두 장이 1~6칸과 7~12칸을 채우고 각각 아래에 한 줄 캡션이 붙으며, 같은 크기의 둘째 줄이 이어진다.">
+          <rect class="dg-label" x="16" y="10" width="56" height="5"/>
+          <rect class="dg-label" x="248" y="10" width="56" height="5"/>
+          <rect class="dg-media" x="16" y="22" width="142" height="95"/>
+          <rect class="dg-text" x="16" y="122" width="46" height="6"/>
+          <rect class="dg-sub" x="66" y="125" width="10" height="1"/>
+          <rect class="dg-sub" x="80" y="122" width="30" height="6"/>
+          <rect class="dg-media" x="162" y="22" width="142" height="95"/>
+          <rect class="dg-text" x="162" y="122" width="40" height="6"/>
+          <rect class="dg-sub" x="206" y="125" width="10" height="1"/>
+          <rect class="dg-sub" x="220" y="122" width="26" height="6"/>
+          <rect class="dg-media" x="16" y="138" width="142" height="62"/>
+          <rect class="dg-media" x="162" y="138" width="142" height="62"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">14islands</th><td>캡션 max(20px, 1.85vw) ≈ 26.7px, 자간 -0.04em</td><td>1.3</td><td>12칸 중 6칸씩 2열, 칸 사이 max(10px, 0.58vw) = 10px, 줄 사이 1.74vw ≈ 25px, 이미지→캡션 25px, 3:2(--aspect-ratio 1.5), 모서리 약 4px, 카드 20장</td><td>라벨 없음 — 히어로 아래 바로 그리드</td><td>푸터 문의 문장</td><td>원본 CSS</td></tr>
+              <tr><th scope="row">Lusion</th><td>이름 3vw ≈ 43px, 분야 줄 0.9vw ≈ 13px 대문자</td><td>이름 1em 높이로 잘라 올림</td><td>12칸 중 6칸씩 2열, 카드 padding-top 65%(약 20:13), 모서리 15px, 셋째 카드부터 margin-top 5em, 카드 12장</td><td>분야 줄(web • design • 3d …)이 이름 위</td><td>—</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.14islands.com/" target="_blank" rel="noopener noreferrer">14islands</a> — 홈 작업 목록. 12칸 중 6칸씩 두 장, 3:2 썸네일 사이가 10px로 좁고 캡션은 '이름 — 분야' 한 줄인 것을 본다.</li>
+          <li><a class="ref__link" href="https://lusion.co/" target="_blank" rel="noopener noreferrer">Lusion</a> — 같은 두 칸 그리드에 모서리 15px 카드, 이름 위 작은 대문자 분야 줄, 43px 이름. 셋째 카드부터 위 간격이 벌어지는 것을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>캡션의 대시(—)는 글자가 아니라 짧은 선으로 그린다. 이름과 분야 사이가 일정해야 한 줄이 표처럼 정리돼 보인다.</li>
+          <li>카드 사이(10px)와 줄 사이(48px)를 일부러 다르게 둔다. 둘을 같게 하면 이미지가 한 덩어리 모자이크로 붙어 보인다.</li>
+          <li>원본 캡션 26.7px는 공통 스케일 --fs-24로 맞췄다. 이름이 길어 두 줄이 되면 글자를 줄이지 말고 이름을 짧게 고른다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="18-full-screen-slides.ko.html">← 18 한 화면 한 작업 슬라이드</a>
+          <a class="pager__list" href="../../../home.html#work">목록</a>
+          <a class="pager__next" href="02-filter-four-up.ko.html">02 필터 칩 + 네 칸 정사각 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

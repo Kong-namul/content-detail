@@ -1,0 +1,56 @@
+/* ==========================================================================
+   홈페이지 섹션 · 인트로 03 오른쪽 좁은 칼럼 — 참고: Dogstudio
+   기본 히어로 없음 (이 섹션이 첫 화면). 1~7칸: 거대 세리프 3줄(줄마다 시작 칸 다름)이 3~6칸 미디어 위로 지나감.
+   8~11칸: 좁은 칼럼(.intro__col)에 인트로 · 흐린 설명 · 링크 줄, 히어로와 같은 줄에서 아래 끝 맞춤
+   ========================================================================== */
+.intro--03 { padding-top: var(--space-72); }
+
+.intro--03 .intro__hero {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-serif);
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-heading);
+}
+.intro--03 .intro__hero-line { display: block; }
+
+.intro--03 .sec__media {
+  margin-top: var(--space-32);
+  align-items: flex-end;
+}
+
+.intro--03 .intro__col { margin-top: var(--space-48); }
+.intro--03 .sec__statement {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+  letter-spacing: normal;
+}
+.intro--03 .sec__sub {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.intro--03 .sec__links { margin-top: var(--space-32); }
+
+@media (min-width: 769px) {
+  .intro--03 {
+    align-content: center;
+    min-height: calc(100svh - var(--bar-h));
+  }
+  .intro--03 .intro__hero {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-column: 1 / 8;
+    grid-row: 1;
+    align-self: center;
+  }
+  /* 히어로 안쪽 칸 번호 (1~7칸 기준) */
+  .intro--03 .intro__hero-line:nth-child(1) { grid-column: 1 / -1; }
+  .intro--03 .intro__hero-line:nth-child(2) { grid-column: 3 / -1; }
+  .intro--03 .intro__hero-line:nth-child(3) { grid-column: 4 / -1; }
+  .intro--03 .sec__media { grid-column: 3 / 7; grid-row: 1; margin-top: 0; }
+  .intro--03 .intro__col { grid-column: 8 / 12; grid-row: 1; align-self: end; margin-top: 0; }
+}

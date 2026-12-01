@@ -1,0 +1,82 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 07 세 열 메이슨리 — 참고: Hello Monday, Studio Word
+   세 열(각 약 29% · 사이 6%) 메이슨리, 열마다 비율 순서가 다름, 왼쪽 여백에 세로 필터 탭 → 가운데 전체 작업 보기 · 뒤: 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --work-col-gap: 6%;
+  --work-filter-top: calc(var(--space-120) + var(--space-96));
+}
+
+.work--07 { position: relative; }
+
+.work--07 .work__filter {
+  position: absolute;
+  left: var(--space-12);
+  top: var(--work-filter-top);
+  transform: rotate(-90deg);
+  transform-origin: 0 0;
+  white-space: nowrap;
+  font-size: var(--fs-14);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.work--07 .work__masonry {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--work-col-gap);
+  align-items: start;
+}
+.work--07 .work__col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-96);
+}
+.work--07 .work__card { display: block; }
+.work--07 .work__name {
+  margin-top: var(--space-16);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.work--07 .work__card:hover .work__name { color: var(--fg-muted); }
+.work--07 .work__tags {
+  margin-top: var(--space-12);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.work--07 .work__all {
+  justify-self: center;
+  margin-top: var(--space-72);
+  font-size: var(--fs-18);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.work--07 .work__all:hover { color: var(--fg-muted); }
+
+.work--07 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .work--07 .work__masonry { column-gap: var(--grid-gap); }
+}
+
+@media (max-width: 768px) {
+  .work--07 .work__filter {
+    position: static;
+    display: block;
+    margin-bottom: var(--space-24);
+    transform: none;
+  }
+  .work--07 .work__masonry { display: block; }
+  .work--07 .work__col { gap: var(--space-48); }
+  .work--07 .work__col + .work__col { margin-top: var(--space-48); }
+}

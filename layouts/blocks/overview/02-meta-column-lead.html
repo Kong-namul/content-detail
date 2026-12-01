@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overview & meta 02 Meta column + lead — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="02-meta-column-lead.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="02-meta-column-lead.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#overview">← Project blocks · Overview & meta</a>
+    <h1 class="bar__title">Overview & meta 02 Meta column + lead</h1>
+    <p class="lang-switch"><a href="02-meta-column-lead.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec overview overview--02">
+        <hr class="overview__rule">
+        <dl class="overview__meta">
+          <div><dt>Program</dt><dd>Rebrand, Digital product</dd></div>
+          <div><dt>Industry</dt><dd>Audio, Media</dd></div>
+          <div><dt>Stage</dt><dd>Growth</dd></div>
+        </dl>
+        <p class="sec__statement">Wavelet began as a neighbourhood radio station and grew into an audio app. Past two million listeners, the voice of a small station could no longer explain the service. Ondo Studio tied the app, the broadcasts and the merchandise into one voice.</p>
+        <a class="sec__btn" href="#">Read the full story</a>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="First gallery image placeholder">GALLERY · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when three lines of meta are enough and the project can be told in one paragraph. A single large lead next to a small meta column does the whole job.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A thin rule across columns 1 to 12 on top. Below it, three pairs of small label and value stack in columns 2 to 4, and a four-line large lead fills columns 5 to 10, with one button under it starting at column 5. Columns 11 and 12 stay empty. An image placeholder runs across columns 1 to 12 at the bottom.">
+          <rect class="dg-sub" x="16" y="20" width="288" height="1"/>
+          <rect class="dg-label" x="40" y="36" width="36" height="4"/>
+          <rect class="dg-sub" x="40" y="43" width="60" height="4"/>
+          <rect class="dg-label" x="40" y="56" width="28" height="4"/>
+          <rect class="dg-sub" x="40" y="63" width="52" height="4"/>
+          <rect class="dg-label" x="40" y="76" width="28" height="4"/>
+          <rect class="dg-sub" x="40" y="83" width="40" height="4"/>
+          <rect class="dg-text" x="112" y="34" width="140" height="9"/>
+          <rect class="dg-text" x="112" y="47" width="132" height="9"/>
+          <rect class="dg-text" x="112" y="60" width="138" height="9"/>
+          <rect class="dg-text" x="112" y="73" width="96" height="9"/>
+          <rect class="dg-sub" x="112" y="94" width="52" height="10"/>
+          <rect class="dg-media" x="16" y="126" width="288" height="62"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Collins — Robinhood</th><td>Lead 36px / 400, label 16px / 500, value 16px grey, button 14px</td><td>Lead 1.05 (37.8px), meta 20.8px</td><td>Meta x 224 · width 362, lead x 602 · width 598, the h1 (72px) also at x 602. From 768px, on 10 columns: meta 2/span 3, story 5/span 5 (1024px and up)</td><td>dl: Program · Industry · Stage, values joined by commas</td><td>Read the full story pill button (189×45) → sheet</td><td>Browser · Source CSS</td></tr>
+              <tr><th scope="row">Mother Design — Keen</th><td>Text and labels all 16px, only labels 600</td><td>1.2 (19.2px)</td><td>12 columns, 20px gap; meta x 20 · width 335 (columns 1–3), text x 375 · width 572 (columns 4–8), columns 9–12 empty, 1px rule + 20px on top</td><td>What we did · Industries</td><td>Next chapter row (rule + 3-column subhead + 5-column text)</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.wearecollins.com/case-studies/robinhood" target="_blank" rel="noopener noreferrer">Collins — Robinhood</a> — A Program, Industry and Stage list sits in a narrow left column; a 36px lead paragraph and a Read the full story button sit in the centre column, where the title also starts.</li>
+          <li><a class="ref__link" href="https://www.motherdesign.com/work/keen" target="_blank" rel="noopener noreferrer">Mother Design — Keen</a> — Under a 1px rule, What we did and Industries take columns 1–3, the text takes 4–8, and 9–12 stay empty. Everything is 16px; only labels are bold.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep the meta column to 3 columns. Any wider and it weighs as much as the lead, so the reading order blurs.</li>
+          <li>One lead paragraph, four or five lines. Anything longer goes behind the button (Collins opens it in a sheet).</li>
+          <li>Leave columns 11–12 empty. The gap keeps the lead lines short.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="01-ledger-rows.html">← 01 Ledger rows</a>
+          <a class="pager__list" href="../../../blocks.html#overview">List</a>
+          <a class="pager__next" href="03-summary-rail.html">03 Summary rail →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

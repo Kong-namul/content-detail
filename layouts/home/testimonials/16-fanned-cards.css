@@ -1,0 +1,120 @@
+/* ==========================================================================
+   홈페이지 섹션 · 후기 16 부채꼴로 펼친 카드 — 참고: Cuberto
+   가운데 정렬 한 줄 제목 → 카드 5장 겹침 (가운데 곧게, 좌우 ±9°, 앞줄 아래 ±20°) → 가는 선 + 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --fan-h: 800px;
+  --fan-border: 4px;
+  --fan-card-w: 360px;
+  --fan-card-h: 380px;
+  --fan-spread: 260px;
+  --fan-spread2: 150px;
+  --fan-tilt: 9deg;
+  --fan-tilt2: 20deg;
+  --fan-drop: 80px;
+  --fan-drop2: 300px;
+  --fan-card-w-t: 300px;
+  --fan-spread-t: 170px;
+  --fan-spread2-t: 100px;
+}
+
+.testimonials--16 .sec__statement {
+  text-align: center;
+  font-size: var(--fs-72);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+}
+
+.testimonials--16 .testimonials__fan {
+  position: relative;
+  height: var(--fan-h);
+  margin-top: var(--space-72);
+}
+.testimonials--16 .testimonials__card {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: min(var(--fan-card-w), 100%);
+  min-height: var(--fan-card-h);
+  padding: var(--space-48) var(--space-32);
+  background: var(--surface);
+  border: var(--fan-border) solid var(--bg);
+  border-radius: var(--radius-card);
+  transform: translateX(-50%);
+}
+.testimonials--16 .testimonials__card:nth-child(1) { z-index: 1; }
+.testimonials--16 .testimonials__card:nth-child(2) {
+  top: var(--fan-drop);
+  transform: translateX(-50%) translateX(calc(var(--fan-spread) * -1)) rotate(calc(var(--fan-tilt) * -1));
+}
+.testimonials--16 .testimonials__card:nth-child(3) {
+  top: var(--fan-drop);
+  transform: translateX(-50%) translateX(var(--fan-spread)) rotate(var(--fan-tilt));
+}
+.testimonials--16 .testimonials__card:nth-child(4) {
+  z-index: 3;
+  top: var(--fan-drop2);
+  transform: translateX(-50%) translateX(calc(var(--fan-spread2) * -1)) rotate(calc(var(--fan-tilt2) * -1));
+}
+.testimonials--16 .testimonials__card:nth-child(5) {
+  z-index: 3;
+  top: var(--fan-drop2);
+  transform: translateX(-50%) translateX(var(--fan-spread2)) rotate(var(--fan-tilt2));
+}
+
+.testimonials--16 .testimonials__mark {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: var(--fs-48);
+  line-height: var(--lh-none);
+}
+.testimonials--16 .testimonials__quote {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  text-wrap: pretty;
+}
+.testimonials--16 .testimonials__rule {
+  display: block;
+  width: var(--space-48);
+  margin-top: var(--space-24);
+  border-top: 1px solid var(--fg-muted);
+}
+.testimonials--16 .testimonials__logo {
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.testimonials--16 .testimonials__next {
+  margin-top: var(--space-48);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .testimonials--16 .testimonials__card { width: min(var(--fan-card-w-t), 100%); }
+  .testimonials--16 .testimonials__card:nth-child(2) { transform: translateX(-50%) translateX(calc(var(--fan-spread-t) * -1)) rotate(calc(var(--fan-tilt) * -1)); }
+  .testimonials--16 .testimonials__card:nth-child(3) { transform: translateX(-50%) translateX(var(--fan-spread-t)) rotate(var(--fan-tilt)); }
+  .testimonials--16 .testimonials__card:nth-child(4) { transform: translateX(-50%) translateX(calc(var(--fan-spread2-t) * -1)) rotate(calc(var(--fan-tilt2) * -1)); }
+  .testimonials--16 .testimonials__card:nth-child(5) { transform: translateX(-50%) translateX(var(--fan-spread2-t)) rotate(var(--fan-tilt2)); }
+}
+
+@media (max-width: 768px) {
+  .testimonials--16 .sec__statement { font-size: var(--fs-48); }
+  .testimonials--16 .testimonials__fan {
+    display: grid;
+    gap: var(--space-12);
+    height: auto;
+  }
+  .testimonials--16 .testimonials__card,
+  .testimonials--16 .testimonials__card:nth-child(n) {
+    position: static;
+    width: 100%;
+    min-height: 0;
+    transform: none;
+  }
+}

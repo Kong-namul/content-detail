@@ -1,0 +1,50 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 개요·메타 12 대각 엇갈림 — 참고: Immersive Garden
+   세리프 문장 2~5칸 위쪽 · 작은 설명 + 서비스 목록 9~11칸 아래쪽 (같은 행, 세로로 벌어짐) → 16:9 이미지
+   ========================================================================== */
+.pat {
+  --diag-h: 520px;            /* 두 덩어리가 벌어지는 행 높이 */
+}
+
+.overview--12 .overview__lede {
+  font-family: var(--font-serif);
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  text-wrap: balance;
+}
+.overview--12 .overview__lede:lang(en) br { display: none; }
+
+.overview--12 .overview__aside {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.overview--12 .overview__aside p { text-wrap: pretty; }
+.overview--12 .overview__services {
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+.overview--12 .overview__services li + li { margin-top: var(--space-4); }
+
+.overview--12 .sec__media { margin-top: var(--space-120); }
+
+@media (min-width: 769px) {
+  .overview--12 { grid-template-rows: minmax(var(--diag-h), auto); }
+  .overview--12 .overview__lede { grid-column: 2 / 6; grid-row: 1; align-self: start; }
+  .overview--12 .overview__aside { grid-column: 9 / 12; grid-row: 1; align-self: end; }
+  .overview--12 .sec__media { grid-column: 1 / -1; grid-row: 2; }
+}
+
+@media (max-width: 1200px) {
+  .overview--12 .overview__lede br { display: none; }
+}
+@media (min-width: 769px) and (max-width: 1200px) {
+  .overview--12 .overview__aside { grid-column: 8 / -1; }
+}
+
+@media (max-width: 768px) {
+  .overview--12 .overview__lede { font-size: var(--fs-24); }
+  .overview--12 .overview__aside { margin-top: var(--space-48); }
+  .overview--12 .sec__media { margin-top: var(--space-72); }
+}

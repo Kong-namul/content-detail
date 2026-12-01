@@ -1,0 +1,110 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 13 문장 + 문의 양식 반 나눔 — 참고: NHN AD
+   왼쪽 1~6칸(라벨 · 문장 · 설명 · 버튼 · 사진) / 오른쪽 8~12칸 양식(2열 입력칸 · 문의 칸 · 제출). 끝에 푸터 첫 줄.
+   ========================================================================== */
+.pat {
+  --field-h: 50px;
+  --area-h: 170px;
+  --submit-h: 72px;
+}
+
+.cta--13 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+.cta--13 .sec__sub { margin-top: var(--space-24); }
+.cta--13 .sec__btn { margin-top: var(--space-32); font-size: var(--fs-18); }
+.cta--13 .cta__photo { margin-top: var(--space-72); border-radius: var(--radius-card); }
+
+.cta--13 .cta__form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-24) var(--grid-gap);
+  align-self: start;
+}
+.cta--13 .cta__field { display: block; min-width: 0; }
+.cta--13 .cta__field--wide { grid-column: 1 / -1; }
+.cta--13 .cta__field span {
+  display: block;
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-body);
+}
+.cta--13 .cta__field input,
+.cta--13 .cta__field textarea {
+  display: block;
+  width: 100%;
+  margin-top: var(--space-8);
+  padding-inline: var(--space-16);
+  border: 1px solid var(--line);
+  border-radius: var(--space-4);
+  background: var(--bg);
+  color: var(--fg);
+  font-family: inherit;
+  font-size: var(--fs-14);
+}
+.cta--13 .cta__field input { height: var(--field-h); }
+.cta--13 .cta__field textarea {
+  height: var(--area-h);
+  padding-block: var(--space-12);
+  resize: none;
+}
+.cta--13 .cta__consent {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.cta--13 .cta__submit {
+  grid-column: 1 / -1;
+  height: var(--submit-h);
+  border: 0;
+  border-radius: var(--space-4);
+  background: var(--fg);
+  color: var(--bg);
+  font-family: inherit;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+}
+.cta--13 .cta__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .cta--13 .sec__label { grid-column: 1 / 7; grid-row: 1; }
+  .cta--13 .sec__statement { grid-column: 1 / 7; grid-row: 2; }
+  .cta--13 .sec__sub { grid-column: 1 / 7; grid-row: 3; }
+  .cta--13 .sec__btn { grid-column: 1 / 7; grid-row: 4; }
+  .cta--13 .cta__photo { grid-column: 1 / 7; grid-row: 5; }
+  .cta--13 .cta__form { grid-column: 8 / 13; grid-row: 1 / 6; }
+  .cta--13 .cta__next { grid-column: 1 / 13; grid-row: 6; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cta--13 .sec__statement { font-size: var(--fs-32); }
+  .cta--13 .sec__label,
+  .cta--13 .sec__statement,
+  .cta--13 .sec__sub,
+  .cta--13 .sec__btn,
+  .cta--13 .cta__photo { grid-column: 1 / 6; }
+  .cta--13 .cta__form { grid-column: 6 / 13; }
+  .cta--13 .sec__sub { font-size: var(--fs-18); }
+}
+
+@media (max-width: 1200px) {
+  .cta--13 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .cta--13 .sec__statement { font-size: var(--fs-32); }
+  .cta--13 .cta__form { grid-template-columns: minmax(0, 1fr); margin-top: var(--space-48); }
+  .cta--13 .cta__photo { margin-top: var(--space-48); }
+  .cta--13 .cta__next { margin-top: var(--space-72); }
+}

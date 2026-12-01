@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services 05 Muted list with one lit item and media — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="05-muted-list-lit-item.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="05-muted-list-lit-item.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#services">← Homepage sections · Services</a>
+    <h1 class="bar__title">Services 05 Muted list with one lit item and media</h1>
+    <p class="lang-switch"><a href="05-muted-list-lit-item.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec services services--05">
+        <p class="sec__statement">Strategists and makers sit at the same desk. <br>We tie brand, experience and technology into one flow.</p>
+        <ul class="services__btns">
+          <li><a class="sec__btn" href="#">See our capabilities</a></li>
+          <li><a class="sec__btn" href="#">Explore our culture</a></li>
+        </ul>
+        <p class="sec__label">What we do</p>
+        <ul class="services__list"><li><a href="#">Brand strategy</a></li><li><a href="#">Identity design</a></li><li><a href="#">Websites</a></li><li><a href="#">Apps &amp; digital products</a></li><li><a href="#" aria-current="true">Design systems</a></li><li><a href="#">Motion &amp; film</a></li><li><a href="#">Spatial signage</a></li><li><a href="#">Operations &amp; care</a></li></ul>
+        <div class="ph r-1x1 services__media" role="img" aria-label="Design systems image placeholder">DESIGN SYSTEMS · 1:1</div>
+        <p class="services__next">Latest updates</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when each item has its own image and you want to show one at a time. In a static view, pick one item as selected and show its image.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="On top a two-line statement (columns 1 to 10) and two small buttons, then a label. Eight list lines sit in columns 1 to 7 and a square image placeholder is centred vertically in columns 9 to 12; only the fifth line is dark.">
+          <rect class="dg-text" x="16" y="14" width="250" height="10"/>
+          <rect class="dg-text" x="16" y="28" width="180" height="10"/>
+          <rect class="dg-label" x="16" y="44" width="40" height="7"/>
+          <rect class="dg-label" x="60" y="44" width="40" height="7"/>
+          <rect class="dg-label" x="16" y="70" width="48" height="4"/>
+          <rect class="dg-sub" x="16" y="82" width="80" height="8"/>
+          <rect class="dg-sub" x="16" y="94" width="112" height="8"/>
+          <rect class="dg-sub" x="16" y="106" width="92" height="8"/>
+          <rect class="dg-sub" x="16" y="118" width="100" height="8"/>
+          <rect class="dg-text" x="16" y="130" width="70" height="8"/>
+          <rect class="dg-sub" x="16" y="142" width="110" height="8"/>
+          <rect class="dg-sub" x="16" y="154" width="76" height="8"/>
+          <rect class="dg-sub" x="16" y="166" width="84" height="8"/>
+          <rect class="dg-media" x="210" y="92" width="94" height="94"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">AREA 17</th><td>Statement 55px / 500, label 20px, list 42px / 500 (grey #949494, chosen item #1a1a1a)</td><td>Statement 60.5px (1.1), list 46.2px (1.1), row pitch 58px</td><td>Statement from 1.1%, 1171 wide (lg:w-10-cols), buttons at 2.8% · 17.4%, list 1.1% (md:w-8-cols), media x 949 · 475×475 · radius 8</td><td>'Industries we serve' 20px</td><td>'Latest updates' 42px title + left label · 32px news list from 17.6%</td><td>Browser · Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://area17.com/" target="_blank" rel="noopener noreferrer">AREA 17</a> — Industries we serve on the homepage: a 42px grey list where one item turns black and a square media panel for that item appears in columns 9 to 12.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Dim the other items with the --fg-muted colour only. The grey must be light enough that the one dark item reads at once.</li>
+          <li>Write the selected item's name on the media placeholder so the pairing of list and image is visible in a still view.</li>
+          <li>The real list is industries. Swapping in services keeps the layout; past eight items the list grows taller than the media.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="04-ruled-name-list.html">← 04 Full-width ruled list</a>
+          <a class="pager__list" href="../../../home.html#services">List</a>
+          <a class="pager__next" href="06-centred-highlight-list.html">06 Centred highlight list →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

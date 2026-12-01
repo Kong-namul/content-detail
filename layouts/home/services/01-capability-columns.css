@@ -1,0 +1,91 @@
+/* ==========================================================================
+   홈페이지 섹션 · 서비스·역량 01 문장 + 4열 역량 칸 — 참고: Basement Studio
+   어두운 판. 라벨 2~12칸 · 큰 문장 12칸 전체 · 4열(제목 · 설명 · 태그) 2~12칸 · 다음 줄 12칸
+   ========================================================================== */
+.pat {
+  --tag-r: 2px;
+}
+
+.services--01 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.services--01 .sec__label {
+  margin-bottom: var(--space-16);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-semibold);
+  color: var(--fg-inverse-muted);
+}
+
+.services--01 .sec__statement {
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  color: var(--fg-inverse);
+}
+
+.services--01 .services__cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--space-48);
+  margin-top: var(--space-72);
+}
+
+.services--01 .services__name {
+  font-size: var(--fs-22);
+  font-weight: var(--fw-semibold);
+  color: var(--fg-inverse);
+}
+.services--01 .services__desc {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  color: var(--fg-inverse-muted);
+}
+.services--01 .services__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-24);
+}
+.services--01 .services__tag {
+  display: inline-block;
+  padding: 2px var(--space-8);
+  background: var(--fg-muted);
+  border-radius: var(--tag-r);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  color: var(--fg-inverse);
+}
+
+.services--01 .services__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--fg-muted);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .services--01 .sec__label { grid-column: 2 / -1; }
+  .services--01 .services__cols {
+    grid-column: 2 / -1;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+    row-gap: 0;
+    align-items: start;
+    margin-top: var(--space-96);
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .services--01 .services__cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: var(--space-48);
+  }
+}
+
+@media (max-width: 1200px) {
+  .services--01 .sec__statement br { display: none; }
+}

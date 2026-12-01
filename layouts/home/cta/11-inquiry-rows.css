@@ -1,0 +1,85 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 11 투톤 제목 + 문의 종류 행 — 참고: Koto
+   투톤 제목 1~5칸(위) · 사무실 사진 + 이메일 1~3칸(아래) | 문의 행 4줄 6~12칸(라벨 2 : 내용 5) → 푸터 첫 줄
+   DOM 순서: 제목 → 행 → 사진 → 푸터 줄 (모바일은 이 순서대로 흐른다)
+   ========================================================================== */
+.cta--11 .sec__statement {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-tight);
+}
+
+.cta--11 .cta__route {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 5fr);
+  column-gap: var(--grid-gap);
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-72);
+  border-top: 1px solid var(--line);
+}
+.cta--11 .cta__route:last-child { padding-bottom: 0; }
+.cta--11 .cta__route-label {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+}
+.cta--11 .cta__route-body p {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.cta--11 .cta__route-body a {
+  display: block;
+  width: fit-content;
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.cta--11 .cta__route-body a:hover { color: var(--fg); }
+
+.cta--11 .cta__say-cap {
+  margin-top: var(--space-12);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.cta--11 .cta__copy {
+  margin: 0 0 0 var(--space-8);
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: var(--fg-muted);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  cursor: pointer;
+}
+.cta--11 .cta__copy:hover { color: var(--fg); }
+
+.cta--11 .cta__next {
+  margin-top: var(--space-72);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .cta--11 .sec__statement { grid-column: 1 / 6; grid-row: 1; align-self: start; }
+  .cta--11 .cta__routes { grid-column: 6 / -1; grid-row: 1; }
+  .cta--11 .cta__say { grid-column: 1 / 4; grid-row: 1; align-self: end; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cta--11 .sec__statement { grid-column: 1 / 5; }
+  .cta--11 .cta__routes { grid-column: 5 / -1; }
+  .cta--11 .cta__say { grid-column: 1 / 5; }
+}
+
+@media (max-width: 768px) {
+  .cta--11 .cta__routes { margin-top: var(--space-48); }
+  .cta--11 .cta__say { margin-top: var(--space-48); }
+  .cta--11 .cta__next { margin-top: var(--space-48); }
+}

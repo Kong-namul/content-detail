@@ -1,0 +1,94 @@
+/* ==========================================================================
+   홈페이지 섹션 · 숫자·성과 16 성장 곡선 위 큰 숫자 셋 — 참고: 와이즈버즈
+   가운데 두 줄 문장 2~12칸 → 화면 폭 오르는 면 그래프 위에 숫자 3열(4칸씩) 가운데 · 뒤: 다음 연결 줄
+   ========================================================================== */
+.pat {
+  --growth-h: 420px;
+  --growth-peak-top: 53px;
+  --growth-peak-right: calc(6% - 41px);
+  --growth-peak-size: 12px;
+}
+
+.stats--16 .sec__statement {
+  margin-bottom: var(--space-48);
+  text-align: center;
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+.stats--16 .sec__statement:lang(en) br { display: none; }
+
+/* 그래프 + 숫자를 한 상자에 겹친다. 곡선은 장식이라 축 · 눈금 · 값이 없다 */
+.stats--16 .stats__chart {
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: var(--growth-h);
+}
+.stats--16 .stats__area {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--gutter) * -1);
+  right: calc(var(--gutter) * -1);
+  background: var(--surface);
+  clip-path: polygon(0 100%, 0 88%, 22% 80%, 38% 72%, 48% 70%, 62% 52%, 76% 40%, 88% 20%, 100% 8%, 100% 100%);
+}
+.stats--16 .stats__peak {
+  position: absolute;
+  top: var(--growth-peak-top);
+  right: var(--growth-peak-right);
+  width: var(--growth-peak-size);
+  height: var(--growth-peak-size);
+  border-radius: var(--radius-pill);
+  background: var(--fg);
+}
+
+.stats--16 .stats__list {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  text-align: center;
+}
+.stats--16 .stats__num {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.stats--16 .stats__unit {
+  margin-left: var(--space-4);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+}
+.stats--16 .stats__basis {
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.stats--16 .stats__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-22);
+}
+
+@media (min-width: 769px) {
+  .stats--16 .sec__statement { grid-column: 2 / 12; }
+}
+
+@media (max-width: 1200px) {
+  .stats--16 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .stats--16 .stats__chart {
+    min-height: 0;
+    padding-block: var(--space-48);
+  }
+  .stats--16 .stats__peak { display: none; }
+  .stats--16 .stats__list {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-32);
+  }
+}

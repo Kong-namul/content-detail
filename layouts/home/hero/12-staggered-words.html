@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hero 12 Staggered words — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="12-staggered-words.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="12-staggered-words.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← Homepage sections · Hero</a>
+    <h1 class="bar__title">Hero 12 Staggered words</h1>
+    <p class="lang-switch"><a href="12-staggered-words.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec hero hero--12">
+        <div class="hero__screen">
+          <div class="hero__nav"><p class="hero__logo"><a href="#">Ondo Studio</a></p><ul class="hero__menu"><li><a href="#">Work</a></li><li><a href="#">Services</a></li><li><a href="#">Culture</a></li><li><a href="#">News</a></li><li><a href="#">Contact</a></li></ul></div>
+          <p class="hero__label"><span class="sec__muted">Creative partner</span> <br>We craft brands and digital products</p>
+          <p class="hero__w1">Brand</p>
+          <p class="hero__amp">&amp;</p>
+          <p class="hero__w2">Interface</p>
+        </div>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="Showreel video placeholder">SHOWREEL · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when what the studio does fits in two words. One word sits top left and the other bottom right, so the layout itself shows a studio that bridges two fields.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Menu at the top and a small two-line label in columns 7–10. Lower down, the first word in columns 1–7; on the line below, a grey & in columns 1–2 and the second word right-aligned in columns 4–12. A rounded showreel hangs on the fold.">
+          <rect class="dg-label" x="16" y="6" width="32" height="4"/>
+          <rect class="dg-label" x="184" y="6" width="120" height="4"/>
+          <rect class="dg-sub" x="160" y="40" width="40" height="3"/>
+          <rect class="dg-label" x="160" y="46" width="64" height="3"/>
+          <rect class="dg-text" x="16" y="96" width="110" height="26"/>
+          <rect class="dg-sub" x="16" y="126" width="20" height="26"/>
+          <rect class="dg-text" x="136" y="126" width="168" height="26"/>
+          <rect class="dg-media" x="16" y="162" width="288" height="38"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Font size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">14islands</th><td>Words 180px / 400, label 12px</td><td>144px (0.8)</td><td>Label x 725 (50%) · y 266, 'Design' x 54 · y 455, '&amp;' x 54 · y 599 (grey), 'Technology' right edge x 1382 · y 599, video x 54 · y 809 · width 92% · radius 5px</td><td>First line of the label greyed</td><td>Rounded video → rotating phrase 'Intelligent Products …'</td><td>Browser</td></tr>
+              <tr><th scope="row">MetaLab</th><td>88px / 240 serif, intro 16px</td><td>88px (1.0)</td><td>'We make' x 488 (34%) · y 536, 'interfaces' x 688 (48%) · y 624, intro x 864 · y 225 · width 250</td><td>Client pill list on the left</td><td>Work list</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.14islands.com/" target="_blank" rel="noopener noreferrer">14islands</a> — A two-line 12px label sits top centre; lower down a 180px 'Design' (left), a grey '&amp;' (left, second line) and 'Technology' (right-aligned, second line) are staggered, and a video with rounded corners hangs on the bottom edge.</li>
+          <li><a class="ref__link" href="https://www.metalab.com/" target="_blank" rel="noopener noreferrer">MetaLab</a> — On a 3D video, an 88px light serif 'We make' and an 'interfaces' pushed 200px to the right sit in the centre, with a four-line 16px intro at top right.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The real 180px falls in the --fs-display-1 range (under 200px, about 122px), so the demo is one step smaller. If the stagger looks weak, choose a longer second word.</li>
+          <li>Put the short word top left and the long word bottom right. With equal lengths the stagger disappears.</li>
+          <li>Greying the connector (&amp;) lets the two words read first.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="11-rotating-names.html">← 11 Rotating list of client names</a>
+          <a class="pager__list" href="../../../home.html#hero">List</a>
+          <a class="pager__next" href="13-statement-thumbs.html">13 One-line statement with a thumbnail row →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

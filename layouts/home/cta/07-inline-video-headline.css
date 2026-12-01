@@ -1,0 +1,98 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 07 영상 낀 큰 문장 + 오른쪽 아래 연락처 — 참고: INNOCEAN
+   어두운 면 · 라벨 + 큰 문장 3줄(둘째 줄 단어 사이 작은 영상) 1~12칸 → 연락처 묶음 7~12칸(오른쪽 아래 반) → 푸터 첫 줄
+   ========================================================================== */
+.cta--07 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.cta--07 .sec__label {
+  font-size: var(--fs-22);
+  font-weight: var(--fw-bold);
+  color: var(--fg-inverse);
+}
+
+.cta--07 .sec__statement {
+  margin-top: var(--space-24);
+  color: var(--fg-inverse);
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+
+/* 문장 속 영상 자리. 높이 0.8em 이 이 요소의 글자 크기 기준이라 글자는 투명으로 두고 이름표만 ::after 로 작게 그린다. */
+.cta--07 .cta__inline {
+  position: relative;
+  display: inline-block;
+  width: auto;
+  height: var(--inline-media-h);
+  margin: 0 var(--inline-media-gap);
+  padding: 0;
+  overflow: hidden;
+  vertical-align: middle;
+  border-radius: var(--radius-card);
+  font-size: inherit;
+  color: transparent;
+}
+.cta--07 .cta__inline::after {
+  content: "VIDEO";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+  color: var(--ph-fg);
+}
+
+.cta--07 .cta__contact { margin-top: var(--space-96); }
+.cta--07 .cta__addr {
+  display: block;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+.cta--07 .cta__addr:hover { color: var(--fg-inverse-muted); }
+.cta--07 .cta__tel {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+.cta--07 .sec__btn {
+  margin-top: var(--space-48);
+  padding: var(--space-16) var(--space-32);
+  border-color: var(--fg-inverse);
+  font-size: var(--fs-24);
+}
+/* 공통 hover 는 어두운 면에서 글자와 배경이 같아져 안 보인다 → 흰 알약으로 뒤집는다 */
+.cta--07 .sec__btn:hover {
+  background: var(--fg-inverse);
+  border-color: var(--fg-inverse);
+  color: var(--bg-inverse);
+}
+
+.cta--07 .cta__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .cta--07 .cta__contact { grid-column: 7 / -1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cta--07 .cta__contact { grid-column: 6 / -1; }
+}
+
+@media (max-width: 768px) {
+  .cta--07 .cta__contact { margin-top: var(--space-48); }
+  .cta--07 .cta__addr,
+  .cta--07 .cta__tel { font-size: var(--fs-22); }
+  .cta--07 .sec__btn { font-size: var(--fs-18); }
+  .cta--07 .cta__next { margin-top: var(--space-72); }
+}

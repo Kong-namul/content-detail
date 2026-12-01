@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>클라이언트 로고 02 분류 토글 + 테두리 타일 그리드 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="02-toggle-tile-grid.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="02-toggle-tile-grid.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#clients">← 홈페이지 섹션 · 클라이언트 로고</a>
+    <h1 class="bar__title">클라이언트 로고 02 분류 토글 + 테두리 타일 그리드</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="02-toggle-tile-grid.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec clients clients--02">
+        <p class="sec__label">Clients</p>
+        <p class="sec__statement">함께하는 곳</p>
+        <p class="sec__sub">브랜드 클라이언트와 공공·문화 클라이언트를 나눠 보여 드립니다.</p>
+        <p class="clients__toggle"><a href="#" aria-current="true">브랜드</a><span class="clients__switch" aria-hidden="true"></span><a href="#">공공·문화</a></p>
+        <ul class="clients__tiles">
+          <li class="clients__logo clients__tile clients__logo--serif"><span>타모은행</span></li>
+          <li class="clients__logo clients__tile"><span>메리디안 레일</span></li>
+          <li class="clients__logo clients__tile clients__logo--caps"><span>필드노트</span></li>
+          <li class="clients__logo clients__tile"><span>오늘장</span></li>
+          <li class="clients__logo clients__tile clients__logo--serif"><span>하늘항공</span></li>
+          <li class="clients__logo clients__tile"><span>봄날식품</span></li>
+          <li class="clients__logo clients__tile clients__logo--caps"><span>결 코스메틱</span></li>
+          <li class="clients__logo clients__tile"><span>다온모빌리티</span></li>
+          <li class="clients__logo clients__tile clients__logo--serif"><span>영도페리</span></li>
+          <li class="clients__logo clients__tile"><span>루멘에너지</span></li>
+          <li class="clients__logo clients__tile clients__logo--caps"><span>킬른커피</span></li>
+          <li class="clients__logo clients__tile"><span>민트페이</span></li>
+          <li class="clients__logo clients__tile clients__logo--serif"><span>누리헬스</span></li>
+          <li class="clients__logo clients__tile"><span>가온텔레콤</span></li>
+          <li class="clients__logo clients__tile clients__logo--caps"><span>타이달북스</span></li>
+        </ul>
+        <p class="clients__next">프로젝트 문의</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">클라이언트가 성격이 다른 두 무리(예: 브랜드 / 공공 기관, 광고주 / 매체사)로 나뉘고 둘 다 많을 때 쓴다. 토글로 한 무리씩 보여 줘 타일 수를 15~20개로 묶는다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="가운데 정렬 라벨, 큰 제목, 설명 한 줄 아래 토글 스위치가 있고, 테두리 타일이 5열 3줄로 1~12칸에 깔린다. 맨 아래 왼쪽에 다음 섹션 제목이 이어진다.">
+          <rect class="dg-label" x="140" y="12" width="40" height="4"/>
+          <rect class="dg-text" x="112" y="22" width="96" height="12"/>
+          <rect class="dg-sub" x="96" y="40" width="128" height="4"/>
+          <rect class="dg-label" x="120" y="52" width="24" height="4"/>
+          <rect class="dg-sub" x="148" y="50" width="24" height="8"/>
+          <rect class="dg-label" x="176" y="52" width="24" height="4"/>
+          <rect class="dg-sub" x="16" y="72" width="52" height="18"/>
+          <rect class="dg-sub" x="74" y="72" width="52" height="18"/>
+          <rect class="dg-sub" x="132" y="72" width="52" height="18"/>
+          <rect class="dg-sub" x="190" y="72" width="52" height="18"/>
+          <rect class="dg-sub" x="248" y="72" width="56" height="18"/>
+          <rect class="dg-sub" x="16" y="96" width="52" height="18"/>
+          <rect class="dg-sub" x="74" y="96" width="52" height="18"/>
+          <rect class="dg-sub" x="132" y="96" width="52" height="18"/>
+          <rect class="dg-sub" x="190" y="96" width="52" height="18"/>
+          <rect class="dg-sub" x="248" y="96" width="56" height="18"/>
+          <rect class="dg-sub" x="16" y="120" width="52" height="18"/>
+          <rect class="dg-sub" x="74" y="120" width="52" height="18"/>
+          <rect class="dg-sub" x="132" y="120" width="52" height="18"/>
+          <rect class="dg-sub" x="190" y="120" width="52" height="18"/>
+          <rect class="dg-sub" x="248" y="120" width="56" height="18"/>
+          <rect class="dg-text" x="16" y="164" width="88" height="10"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">시작·폭</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">digitalCAMP</th><td>라벨 14px / 600 대문자 자간 2px, 제목 55px / 800, 타일 270×72</td><td>그리드 1~99%(14~1426px), 5열 × 4줄, 간격 16px</td><td>Contact 영역</td><td>브라우저</td></tr>
+              <tr><th scope="row">digitalCAMP</th><td>타일 1px solid #e5e7eb, 모서리 10px, 로고 약 97×24</td><td>로고는 타일 가운데</td><td>—</td><td>브라우저</td></tr>
+              <tr><th scope="row">digitalCAMP (390px)</th><td>타일 169×72</td><td>2열, 간격 16px, 토글은 그대로 가운데</td><td>—</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.digitalcamp.co.kr/" target="_blank" rel="noopener noreferrer">digitalCAMP</a> — 'PARTNERS · 파트너사' 섹션. 가운데 라벨 · 큰 제목 · 설명 아래 '광고주 ⟷ 매체사' 토글 스위치가 있고, 1px 테두리 둥근 타일 5열이 화면 거의 끝까지 깔린다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>토글은 정적 재현이라 한쪽(현재 무리)만 보여 준다. 스위치 동그라미 위치와 aria-current가 같은 쪽을 가리켜야 한다.</li>
+          <li>실제 사이트는 그리드가 화면 1~99%까지 넓다. 재현은 .sec 좌우 여백(--gutter) 안에 둔다.</li>
+          <li>타일 안 긴 영문 이름(Seongsu Culture Foundation 등)은 두 줄이 될 수 있다. 타일 높이를 고정하되 padding과 --lh-snug로 두 줄까지 들어가게 한다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="01-open-logo-grid.ko.html">← 01 가운데 제목 + 열린 로고 그리드</a>
+          <a class="pager__list" href="../../../home.html#clients">목록</a>
+          <a class="pager__next" href="03-filled-tile-grid.ko.html">03 면 타일 그리드 + 옆 링크 카드 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>히어로 01 화면 폭 워드마크 + 릴 카드 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="01-wordmark-band.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="01-wordmark-band.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← 홈페이지 섹션 · 히어로</a>
+    <h1 class="bar__title">히어로 01 화면 폭 워드마크 + 릴 카드</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="01-wordmark-band.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec hero hero--01">
+        <div class="hero__nav">
+          <ul class="hero__menu"><li><a href="#">작업</a></li><li><a href="#">스튜디오</a></li><li><a href="#">소식</a></li></ul>
+          <p class="hero__news">올해의 디지털 스튜디오에 선정되었습니다 →</p>
+          <p class="hero__contact"><a href="#">문의</a></p>
+        </div>
+        <p class="hero__mark">ONDO</p>
+        <p class="hero__desc">브랜드·인터페이스 스튜디오 <br>서울 성수 · 부산 영도</p>
+        <div class="hero__reel">
+          <div class="ph r-16x9 sec__media" role="img" aria-label="쇼릴 영상 자리">SHOWREEL · 16:9</div>
+          <span class="hero__play">재생</span>
+        </div>
+        <p class="sec__label hero__next-label">소개</p>
+        <p class="hero__next-text">만지고 싶은 화면과 오래 남는 이름을 <br>한 팀에서 설계합니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">회사 이름이 곧 브랜드일 때 쓴다. 첫 화면 위쪽을 워드마크 하나가 가로로 채우고, 바로 아래 릴 카드가 접힌 선에 걸려 스크롤을 부른다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="맨 위 알약 메뉴 줄. 그 아래 1~8칸에 거대 워드마크, 9~12칸에 워드마크 아래 끝에 맞춘 설명 두 줄. 그 밑 1~12칸 둥근 릴 카드가 첫 화면 아래 끝에 잘리고 가운데에 재생 원. 카드 아래 1~3칸 라벨과 4~10칸 문장.">
+          <rect class="dg-label" x="16" y="6" width="12" height="4"/>
+          <rect class="dg-label" x="30" y="6" width="12" height="4"/>
+          <rect class="dg-label" x="44" y="6" width="12" height="4"/>
+          <rect class="dg-sub" x="120" y="6" width="80" height="4"/>
+          <rect class="dg-label" x="288" y="6" width="16" height="4"/>
+          <rect class="dg-text" x="16" y="16" width="184" height="40"/>
+          <rect class="dg-sub" x="232" y="46" width="64" height="4"/>
+          <rect class="dg-sub" x="232" y="53" width="48" height="4"/>
+          <rect class="dg-media" x="16" y="64" width="288" height="116"/>
+          <rect class="dg-text" x="150" y="112" width="20" height="20"/>
+          <rect class="dg-label" x="16" y="190" width="24" height="4"/>
+          <rect class="dg-sub" x="88" y="188" width="150" height="4"/>
+          <rect class="dg-sub" x="88" y="195" width="110" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Instrument</th><td>워드마크 SVG 1344×140px, 메뉴 12px 대문자</td><td>—</td><td>메뉴 y 18, 워드마크 x 48 · y 50 (폭 93%), 릴 카드 y 213부터 화면 폭 · 모서리 24px · 가운데 재생 버튼</td><td>알약 메뉴 양쪽 + 가운데 수상 소식 한 줄</td><td>재생 버튼이 얹힌 릴 카드 → 가운데 정렬 세리프 문장</td><td>브라우저</td></tr>
+              <tr><th scope="row">Rejouice</th><td>워드마크 SVG 1360×217px, 아래 라벨 16px / 300</td><td>라벨 17.5px (약 1.1)</td><td>워드마크 x 40 · y 79 (폭 94%), 라벨 두 개 x 40 · x 224 · y 741, 화살표 오른쪽 아래</td><td>왼쪽 위 한 줄 태그라인 + 가운데 메뉴</td><td>'Showreel' 62px 라벨이 얹힌 풀폭 릴</td><td>브라우저</td></tr>
+              <tr><th scope="row">Landor</th><td>워드마크 이미지 1376×275px, 카드 문장 48px / 400</td><td>카드 문장 50.4px (1.05)</td><td>워드마크 x 32 · y 32, 영상 1440×900 전체, 흰 카드 y 724에서 시작</td><td>없음 (워드마크가 곧 로고)</td><td>파란 면 위 가운데 정렬 대문자 문장</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.instrument.com/" target="_blank" rel="noopener noreferrer">Instrument</a> — 알약 메뉴 줄 바로 아래 화면 폭 93% 워드마크(높이 140px)가 서고, 그 밑에서 모서리 24px 릴 카드가 시작해 가운데 재생 버튼을 둔다.</li>
+          <li><a class="ref__link" href="https://www.rejouice.com/" target="_blank" rel="noopener noreferrer">Rejouice</a> — 검은 첫 화면 위쪽을 워드마크(1360×217px)가 채우고, 아래 끝에는 16px 두 줄 라벨 두 개와 스크롤 화살표만 남긴다.</li>
+          <li><a class="ref__link" href="https://landor.com/" target="_blank" rel="noopener noreferrer">Landor</a> — 풀블리드 영상 맨 위에 화면 폭 세리프 워드마크(1376×275px), 아래 끝에서 48px 문장을 실은 흰 카드가 올라온다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제 워드마크는 SVG를 화면 폭에 맞춰 늘린다. 토큰 최대 --fs-display-0(1440px에서 약 288px)으로 'ONDO'를 쓰면 폭의 약 65%라, 남는 9~12칸에 설명 두 줄을 붙여 띠를 채운다.</li>
+          <li>릴 카드 위 끝은 첫 화면 안에, 아래쪽은 접힌 선 밑에 둔다. 카드가 첫 화면에 다 들어오면 워드마크와 카드가 따로 논다.</li>
+          <li>모바일에서 --fs-display-0은 48px까지 내려가 워드마크가 작아진다. 4~6자 짧은 이름에만 쓴다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="18-inset-panel.ko.html">← 18 둥근 인셋 패널 + 안쪽 글</a>
+          <a class="pager__list" href="../../../home.html#hero">목록</a>
+          <a class="pager__next" href="02-wordmark-foot-card.ko.html">02 아래 워드마크 + 작업 카드 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

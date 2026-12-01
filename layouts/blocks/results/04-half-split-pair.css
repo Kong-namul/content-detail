@@ -1,0 +1,72 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 성과 숫자 04 반 나눔 + 숫자 둘 — 참고: BASIC/DEPT
+   위 meta 줄 1~12칸 · 큰 제목 1~6칸 · 숫자 둘 7~12칸(3칸씩, 라벨이 위) · 뒤: 다음 챕터 meta 줄
+   ========================================================================== */
+.pat {
+  --label-w: 300px;
+  --num-w-m: 96px;
+}
+
+.results--04 .results__meta,
+.results--04 .results__next {
+  border-top: 1px solid var(--line);
+  padding-top: var(--space-12);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.results--04 .results__meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--grid-gap);
+  margin-bottom: var(--space-48);
+}
+
+.results--04 .sec__statement {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  text-transform: uppercase;
+}
+
+.results--04 .results__pair {
+  display: grid;
+  row-gap: var(--space-32);
+  margin-top: var(--space-48);
+}
+.results--04 .results__pair li {
+  display: grid;
+  grid-template-columns: var(--num-w-m) 1fr;
+  column-gap: var(--space-16);
+  align-items: start;
+}
+.results--04 .results__num {
+  order: -1;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+}
+.results--04 .results__label {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  text-transform: uppercase;
+}
+
+.results--04 .results__next { margin-top: var(--space-72); }
+
+@media (min-width: 769px) {
+  .results--04 .results__meta { grid-column: 1 / -1; margin-bottom: var(--space-96); }
+  .results--04 .sec__statement { grid-column: 1 / 7; }
+  .results--04 .results__pair {
+    grid-column: 7 / -1;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: var(--grid-gap);
+    margin-top: 0;
+    align-items: start;
+  }
+  .results--04 .results__pair li { display: block; }
+  .results--04 .results__label { max-width: var(--label-w); font-size: var(--fs-22); }
+  .results--04 .results__num { margin-top: var(--space-24); font-size: var(--fs-72); }
+  .results--04 .results__next { grid-column: 1 / -1; margin-top: var(--space-120); }
+}

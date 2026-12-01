@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이미지 갤러리 10 가로 스크롤 줄 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="10-scrolling-strip.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="10-scrolling-strip.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← 프로젝트 상세 블록 · 이미지 갤러리</a>
+    <h1 class="bar__title">이미지 갤러리 10 가로 스크롤 줄</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="10-scrolling-strip.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec gallery gallery--10">
+        <p class="sec__label">필드 사진</p>
+        <div class="gallery__strip">
+          <div class="ph r-3x2 sec__media" role="img" aria-label="능선을 걷는 사람 사진 자리">FIELD · 3:2</div>
+          <div class="ph r-3x4 sec__media" role="img" aria-label="배낭 세부 사진 자리">DETAIL · 3:4</div>
+          <div class="ph r-3x4 sec__media" role="img" aria-label="텐트 안 사진 자리">DETAIL · 3:4</div>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="호숫가 캠프 사진 자리">FIELD · 16:9</div>
+          <div class="ph r-1x1 sec__media" role="img" aria-label="지도와 장비 사진 자리">FLAT LAY · 1:1</div>
+        </div>
+        <p class="sec__sub">사진은 모두 실제 고객 네 팀과 <br>사흘 동안 같이 걸으며 찍었습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">캠페인 사진처럼 장수는 많고 순서는 중요하지 않을 때 쓴다. 높이를 고정하고 폭을 섞어 가로로 늘어놓고, 오른쪽은 화면 끝에서 자른다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="1~6칸에 라벨. 그 아래 높이가 같은 이미지 넷이 1칸 시작선부터 가로로 이어지고, 첫 장은 넓은 가로, 둘째·셋째는 좁은 세로, 넷째는 오른쪽 화면 끝에서 잘린다. 맨 아래 7~12칸에 문단.">
+          <rect class="dg-label" x="16" y="12" width="64" height="4"/>
+          <rect class="dg-media" x="16" y="28" width="120" height="80"/>
+          <rect class="dg-media" x="140" y="28" width="60" height="80"/>
+          <rect class="dg-media" x="204" y="28" width="60" height="80"/>
+          <rect class="dg-media" x="268" y="28" width="52" height="80"/>
+          <rect class="dg-sub" x="160" y="126" width="144" height="6"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">크기</th><th scope="col">간격</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Collins (Robinhood)</th><td>높이 547 / 폭 899 · 410 · 410 · 821, 모서리 16</td><td>16</td><td>x98부터 (6.8%), 스크롤 폭 3226</td><td>없음</td><td>흰 패널 안 겹친 카드</td><td>브라우저</td></tr>
+              <tr><th scope="row">Instrument (Uber)</th><td>폭 373 / 높이 467 · 374 번갈아</td><td>64</td><td>x48부터, 윗선 맞춤</td><td>없음</td><td>화면 폭 영상</td><td>브라우저</td></tr>
+              <tr><th scope="row">AREA 17</th><td>577×722 (4:5) 같은 크기 7장</td><td>16</td><td>x16부터 x3576까지</td><td>크레딧 캡션 16px, 8px 아래 / 영상마다 Pause 버튼</td><td>1단 영상 1408×912</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://wearecollins.com/case-studies/robinhood/" target="_blank" rel="noopener noreferrer">Collins — Robinhood</a> — 높이 547px를 고정하고 폭(899 · 410 · 410 · 821)을 섞어 16px 간격으로 늘어놓는다. 오른쪽은 화면 밖으로 넘친다.</li>
+          <li><a class="ref__link" href="https://www.instrument.com/work/uber-for-business" target="_blank" rel="noopener noreferrer">Instrument — Uber for Business</a> — 폭 373px 카드의 높이를 4:5(467)와 1:1(374)로 번갈아 윗선만 맞춘 줄.</li>
+          <li><a class="ref__link" href="https://area17.com/clients/fondation-cartier" target="_blank" rel="noopener noreferrer">AREA 17 — Fondation Cartier</a> — 같은 크기 4:5 타일(577×722)이 16px 간격으로 화면 밖까지 이어지고 아래에 크레딧 한 줄.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>마지막 장이 화면 끝에서 잘려 보여야 옆으로 더 있다는 걸 안다. 화면 안에 딱 맞게 끝나면 아무도 넘기지 않는다.</li>
+          <li>높이를 고정하면 세로 사진이 좁아진다. 3:4 두 장 이상 연달아 두지 않는다.</li>
+          <li>줄만 가로로 스크롤되고 페이지 전체가 가로로 넘치지 않는지 375px에서 확인한다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="09-staggered-phones.ko.html">← 09 글 + 엇갈린 폰 화면</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">목록</a>
+          <a class="pager__next" href="11-peek-slider.ko.html">11 다음 장이 보이는 슬라이더 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

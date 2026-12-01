@@ -1,0 +1,33 @@
+/* ==========================================================================
+   홈페이지 섹션 · 인트로 04 미디어 캡션 — 참고: Fantasy
+   2줄 문장 1~8칸, 48px 아래 바로 풀폭 21:9 미디어 (문장이 미디어 제목처럼 읽힌다)
+   ========================================================================== */
+.intro--04 .sec__statement {
+  font-size: var(--fs-intro-m);
+  line-height: var(--lh-tight);
+  text-wrap: balance;
+}
+/* 영문 첫 줄은 1~8칸보다 길다 (48px에서 약 940px). 줄바꿈 없이 두 줄로 고르게 흘린다. */
+.intro--04 .sec__statement:lang(en) br { display: none; }
+
+.intro--04 .sec__media { margin-top: var(--space-48); }
+
+.intro--04 .intro__caption {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-24);
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.intro--04 .intro__caption-name { font-weight: var(--fw-medium); color: var(--fg); }
+
+@media (min-width: 769px) {
+  .intro--04 .sec__statement { grid-column: 1 / 9; }
+  .intro--04 .sec__media,
+  .intro--04 .intro__caption { grid-column: 1 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .intro--04 .sec__statement br { display: none; }
+}

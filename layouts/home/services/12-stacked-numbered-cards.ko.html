@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>서비스·역량 12 겹쳐 쌓인 번호 카드 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="12-stacked-numbered-cards.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="12-stacked-numbered-cards.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#services">← 홈페이지 섹션 · 서비스·역량</a>
+    <h1 class="bar__title">서비스·역량 12 겹쳐 쌓인 번호 카드</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="12-stacked-numbered-cards.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec services services--12">
+        <p class="sec__statement">서비스.</p>
+        <p class="services__intro">리서치에서 출시까지, <br>한 팀이 끝까지 맡습니다.</p>
+        <ol class="services__stack">
+          <li class="services__card"><span class="services__num">01</span><p class="services__name">브랜드 전략과 디자인.</p><p class="services__line">오래 불릴 이름과 얼굴.</p></li>
+          <li class="services__card"><span class="services__num">02</span><p class="services__name">웹사이트.</p><p class="services__line">둘러보다 연락하게 되는 길.</p></li>
+          <li class="services__card"><span class="services__num">03</span><p class="services__name">앱과 디지털 제품.</p><p class="services__line">매일 여는 화면을 덜 헷갈리게.</p></li>
+        </ol>
+        <p class="services__next">쇼릴 보기 — 2026</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">서비스가 서너 개뿐이지만 하나하나를 화면 크기로 크게 세우고 싶을 때 쓴다. 정지 화면에서는 앞 카드 두 장을 윗부분만 남겨 &#x27;겹쳐 쌓인 순간&#x27;을 보여 준다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="검은 판 위에 큰 제목이 12칸 전체에 서고 두 줄 소개가 1~8칸에 놓인다. 그 아래 둥근 카드 세 장이 겹쳐 쌓인다. 앞 두 장은 번호와 이름 첫 줄만 남고, 마지막 장은 번호, 큰 이름, 한 줄 설명이 모두 보인다.">
+          <rect class="dg-text" x="16" y="12" width="110" height="20"/>
+          <rect class="dg-text" x="16" y="38" width="150" height="7"/>
+          <rect class="dg-text" x="16" y="48" width="120" height="7"/>
+          <rect class="dg-sub" x="16" y="64" width="288" height="34"/>
+          <rect class="dg-label" x="28" y="70" width="16" height="6"/>
+          <rect class="dg-text" x="28" y="80" width="170" height="12"/>
+          <rect class="dg-sub" x="16" y="94" width="288" height="34"/>
+          <rect class="dg-label" x="28" y="100" width="16" height="6"/>
+          <rect class="dg-text" x="28" y="110" width="120" height="12"/>
+          <rect class="dg-sub" x="16" y="124" width="288" height="70"/>
+          <rect class="dg-label" x="28" y="130" width="16" height="6"/>
+          <rect class="dg-text" x="28" y="140" width="200" height="14"/>
+          <rect class="dg-text" x="28" y="158" width="150" height="14"/>
+          <rect class="dg-sub" x="28" y="180" width="90" height="5"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Huge</th><td>제목 145.6px / 600, 소개 43.2px / 600, 카드 번호 77.9px / 600, 카드 이름 145.6px / 600, 한 줄 설명 43.2px / 600</td><td>제목 131px(0.9), 소개 38.9px(0.9), 이름 131px(0.9)</td><td>제목 · 소개 2.8%(소개 폭 752), 카드 x 40 · 폭 1360, 카드 안 글 6.9%, 번호 → 이름 114px, 카드 6장이 sticky로 겹침(다음 카드 윗선이 앞 카드 약 270px 아래), 카드 모서리 · 색은 화면 캡처로 봄(추정)</td><td>&#x27;Solutions.&#x27; 제목 자체</td><td>—</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.hugeinc.com/" target="_blank" rel="noopener noreferrer">Huge</a> — 홈 &#x27;Solutions.&#x27;. 146px 제목과 두 줄 소개 아래, 화면 폭 둥근 카드가 스크롤에 따라 앞 카드 위로 겹쳐 올라오고 카드마다 큰 번호 · 거대한 서비스 이름 · 한 줄 설명이 들어간 모양을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제 제목 · 카드 이름은 146px로 토큰 최대보다 크다. --fs-display-1(약 122px)로 재현하고, 더 큰 크기를 하드코딩하지 않는다.</li>
+          <li>앞 카드를 잘라 보이게 하는 것은 정지 화면용이다. 카드 높이를 자를 때 이름 첫 줄 아래에서 끊겨야 &#x27;겹친 카드&#x27;로 읽힌다(--stack-peek를 번호+이름 첫 줄 높이에 맞춘다).</li>
+          <li>실제 카드 색은 짙은 회색에서 밝은 회색으로 바뀐다. 재현은 --ph-bg → --surface → --bg 명도 차로만 낸다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="11-slide-numbered-rail.ko.html">← 11 슬라이드 + 번호 탭 레일</a>
+          <a class="pager__list" href="../../../home.html#services">목록</a>
+          <a class="pager__next" href="13-rounded-panel-tags-media.ko.html">13 둥근 패널: 큰 이름 + 태그 + 정사각 미디어 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

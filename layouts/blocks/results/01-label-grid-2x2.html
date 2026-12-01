@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Results 01 Label column + 2×2 figures — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="01-label-grid-2x2.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="01-label-grid-2x2.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#results">← Project blocks · Results</a>
+    <h1 class="bar__title">Results 01 Label column + 2×2 figures</h1>
+    <p class="lang-switch"><a href="01-label-grid-2x2.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec results results--01">
+        <p class="results__title">Outcomes</p>
+        <ul class="results__grid">
+          <li><p class="results__fig"><span class="results__num">3.2</span><span class="results__unit">×</span></p><p class="results__cap">More accounts opened end to end in the mobile app</p></li>
+          <li><p class="results__fig"><span class="results__num">1.4</span><span class="results__unit">s</span></p><p class="results__cap">From tapping the icon to the first screen</p></li>
+          <li><p class="results__fig"><span class="results__num">1</span><span class="results__unit">st</span></p><p class="results__cap">Featured finance app in both app stores</p></li>
+          <li><p class="results__fig"><span class="results__num">38</span><span class="results__unit">%</span></p><p class="results__cap">Fewer support requests from the app</p></li>
+        </ul>
+        <p class="results__next">Recognition · Seoul Interaction Awards Grand Prix and 4 more</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to show four figures as one group while a title in its own left column marks where the results start. Units sit small at the top of each figure so the number reads first.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="The title sits in the left column, columns 1 to 3. Four figures fill columns 5 to 12 in a 2 by 2 grid, each with a small unit at its top right and a two-line caption below. A rule runs across the top and another across the bottom.">
+          <rect class="dg-sub" x="16" y="8" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="28" width="56" height="6"/>
+          <rect class="dg-text" x="112" y="20" width="44" height="24"/>
+          <rect class="dg-text" x="158" y="20" width="12" height="10"/>
+          <rect class="dg-sub" x="112" y="52" width="64" height="4"/>
+          <rect class="dg-sub" x="112" y="60" width="48" height="4"/>
+          <rect class="dg-text" x="208" y="20" width="36" height="24"/>
+          <rect class="dg-text" x="246" y="20" width="12" height="10"/>
+          <rect class="dg-sub" x="208" y="52" width="70" height="4"/>
+          <rect class="dg-sub" x="208" y="60" width="40" height="4"/>
+          <rect class="dg-text" x="112" y="92" width="24" height="24"/>
+          <rect class="dg-text" x="138" y="92" width="12" height="10"/>
+          <rect class="dg-sub" x="112" y="124" width="66" height="4"/>
+          <rect class="dg-sub" x="112" y="132" width="40" height="4"/>
+          <rect class="dg-text" x="208" y="92" width="40" height="24"/>
+          <rect class="dg-text" x="250" y="92" width="12" height="10"/>
+          <rect class="dg-sub" x="208" y="124" width="64" height="4"/>
+          <rect class="dg-sub" x="208" y="132" width="44" height="4"/>
+          <rect class="dg-sub" x="16" y="164" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="176" width="120" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Work &amp; Co · Virgin America</th><td>Figures 112px / 500, units 56px (aligned to the figure's top), captions 16px, title 21px / 500</td><td>Figures 1.0, captions 28px</td><td>Title 13.2%, figure columns 38.2% · 63.2% (340px each), captions max 250px · 50px below the figure, row pitch 318px</td><td>Left column 'Outcomes'</td><td>Serif 24px awards list 'Recognition'</td><td>Browser · Source CSS</td></tr>
+              <tr><th scope="row">Work &amp; Co · Planned Parenthood</th><td>Same component, four figures (three with units)</td><td>—</td><td>Title 4 columns + items 4 columns each at lg, second row offset by 4 columns</td><td>Same</td><td>—</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://work.co/clients/virgin-america/" target="_blank" rel="noopener noreferrer">Work &amp; Co — Virgin America</a> — The Outcomes block: title in the left column, four large figures in a 2×2 grid on the right, units set small against the top of each figure.</li>
+          <li><a class="ref__link" href="https://work.co/clients/planned-parenthood/" target="_blank" rel="noopener noreferrer">Work &amp; Co — Planned Parenthood</a> — Same StatisticsBlock with four figures; the second row is indented by the width of the title column.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>With three figures the 2×2 grid shows a hole. Use four or two; for three, pattern 02 works better.</li>
+          <li>If the unit is as big as the number, the point of the pattern is lost. Keep units half size, aligned to the top of the figure.</li>
+          <li>Keep captions around 260px wide. Letting them run the full column (about 437px) turns them into one long line and breaks the vertical rhythm.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="17-badge-grid.html">← 17 Six-column badge grid</a>
+          <a class="pager__list" href="../../../blocks.html#results">List</a>
+          <a class="pager__next" href="02-tall-card-trio.html">02 Big heading + three tall cards →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

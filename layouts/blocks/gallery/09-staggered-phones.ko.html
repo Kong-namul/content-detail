@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이미지 갤러리 09 글 + 엇갈린 폰 화면 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="09-staggered-phones.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="09-staggered-phones.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← 프로젝트 상세 블록 · 이미지 갤러리</a>
+    <h1 class="bar__title">이미지 갤러리 09 글 + 엇갈린 폰 화면</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="09-staggered-phones.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec gallery gallery--09">
+        <div class="gallery__text">
+          <p class="sec__label">배송 흐름</p>
+          <p class="gallery__h">주문부터 도착까지 <br>한 화면에서 봅니다.</p>
+          <p class="gallery__p">배송 기사님의 위치와 도착 예정 시각을 지도 대신 타임라인으로 보여 줍니다. 장을 본 뒤에도 앱을 다시 열 이유가 생겼습니다.</p>
+        </div>
+        <div class="gallery__phones">
+          <div class="gallery__phone-col">
+            <div class="ph r-9x16 sec__media" role="img" aria-label="홈 화면 자리">HOME · 9:16</div>
+            <div class="ph r-9x16 sec__media" role="img" aria-label="단골 화면 자리">REPEAT · 9:16</div>
+          </div>
+          <div class="gallery__phone-col">
+            <div class="ph r-9x16 sec__media" role="img" aria-label="배송 타임라인 화면 자리">DELIVERY · 9:16</div>
+            <div class="ph r-9x16 sec__media" role="img" aria-label="품절 안내 화면 자리">SOLD OUT · 9:16</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">앱 화면 네 장 이상을 설명과 함께 보여줄 때 쓴다. 왼쪽 반에 글을 고정하고 오른쪽 반에 폰 화면 2열을 반 칸 어긋나게 둔다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="1~5칸 왼쪽에 라벨, 두 줄 제목, 두 줄 문단이 고정돼 있다. 7~12칸 오른쪽에는 폰 화면 두 열이 있고, 왼쪽 열은 위에서 시작해 두 대, 오른쪽 열은 폰 높이의 절반만큼 아래에서 시작해 두 대가 놓인다.">
+          <rect class="dg-label" x="16" y="24" width="48" height="4"/>
+          <rect class="dg-text" x="16" y="34" width="100" height="10"/>
+          <rect class="dg-text" x="16" y="48" width="72" height="10"/>
+          <rect class="dg-sub" x="16" y="66" width="110" height="5"/>
+          <rect class="dg-sub" x="16" y="74" width="96" height="5"/>
+          <rect class="dg-media" x="180" y="10" width="40" height="70"/>
+          <rect class="dg-media" x="180" y="86" width="40" height="70"/>
+          <rect class="dg-media" x="244" y="45" width="40" height="70"/>
+          <rect class="dg-media" x="244" y="121" width="40" height="70"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">크기</th><th scope="col">간격</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Basic/Dept (Patagonia)</th><td>폰 255×527 (약 9:19), 칸 305 안 좌우 25 여백</td><td>세로 50, 열 간격 20</td><td>글 x80 폭 630 · 폰 x730~1360, 둘째 열 margin-top 264.6</td><td>고정 글: 작은 라벨 + h4 + 문단 (data-sticky)</td><td>1280×720 1단</td><td>브라우저</td></tr>
+              <tr><th scope="row">Locomotive</th><td>555×347 + 670×1191 (9:16)</td><td>—</td><td>x40 · x730, 윗선 같음</td><td>없음</td><td>풀블리드 1440×810</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.basicagency.com/case-studies/patagonia-ecommerce-website" target="_blank" rel="noopener noreferrer">Basic/Dept — Patagonia</a> — 왼쪽 반(630px)에 라벨·제목·문단을 고정하고, 오른쪽 반에 폰 화면(255×527)을 2열로 두되 둘째 열을 264px 내린다.</li>
+          <li><a class="ref__link" href="https://locomotive.ca/en/work/scout-motors" target="_blank" rel="noopener noreferrer">Locomotive — Scout Motors</a> — 작은 가로 이미지(555×347) 옆에 9:16 폰 화면 비율의 긴 세로(670×1191)를 윗선 맞춰 둔다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>둘째 열을 내리는 값은 폰 높이의 절반으로 고정한다. 반보다 작으면 실수 같고, 크면 두 열이 따로 논다.</li>
+          <li>왼쪽 글은 오른쪽 폰 열보다 짧아야 sticky가 산다. 문단은 두 문장 안쪽으로.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="08-sticky-index-column.ko.html">← 08 고정 목차 + 미디어 칼럼</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">목록</a>
+          <a class="pager__next" href="10-scrolling-strip.ko.html">10 가로 스크롤 줄 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

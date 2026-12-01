@@ -1,0 +1,64 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 인용 04 왼쪽 세리프 + 직함만 — 참고: Wolff Olins (Blank Street)
+   앞 풀폭 16:9 → 1~8칸 왼쪽 정렬 세리프 48px (36ch, 120px 아래) → ‘— 직함’ 작은 줄 → 관련 프로젝트 정사각 카드 3열
+   ========================================================================== */
+.pat {
+  --measure: 36ch;
+}
+
+.quote--04 { padding-top: var(--space-72); }
+
+.quote--04 .sec__statement {
+  max-width: var(--measure);
+  margin-top: var(--space-120);
+  font-family: var(--font-serif);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  text-align: left;
+  text-wrap: balance;
+}
+.quote--04 .quote__role {
+  margin-top: var(--space-32);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+.quote--04 .quote__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.quote--04 .quote__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--grid-gap);
+  margin-top: var(--space-24);
+}
+.quote--04 .quote__card-name {
+  margin-top: var(--space-12);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .quote--04 .sec__media { grid-column: 1 / -1; }
+  .quote--04 .sec__statement { grid-column: 1 / 9; }
+  .quote--04 .quote__role { grid-column: 1 / 9; }
+  .quote--04 .quote__next { grid-column: 1 / -1; }
+  .quote--04 .quote__cards { grid-column: 1 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .quote--04 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .quote--04 { padding-top: var(--space-48); }
+  .quote--04 .sec__statement { margin-top: var(--space-72); font-size: var(--fs-32); }
+  .quote--04 .quote__next { margin-top: var(--space-72); }
+  .quote--04 .quote__cards { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>히어로 04 인물 사진 + 흐르는 이름 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="04-portrait-marquee.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="04-portrait-marquee.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← 홈페이지 섹션 · 히어로</a>
+    <h1 class="bar__title">히어로 04 인물 사진 + 흐르는 이름</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="04-portrait-marquee.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec hero hero--04">
+        <div class="hero__screen">
+          <div class="hero__nav">
+            <p class="hero__copy">© Ondo Studio</p>
+            <ul class="hero__menu"><li><a href="#">작업</a></li><li><a href="#">스튜디오</a></li><li><a href="#">문의</a></li></ul>
+          </div>
+          <p class="hero__place"><span class="hero__place-text">서울 성수와 <br>부산 영도에서</span><span class="hero__globe"></span></p>
+          <p class="hero__role"><span class="hero__arrow">↘</span>브랜드 &amp; <br>인터페이스 스튜디오</p>
+          <div class="ph r-1x1 sec__media" role="img" aria-label="팀 인물 사진 자리">TEAM PORTRAIT · 1:1</div>
+          <p class="hero__marquee">Ondo Studio — Ondo Studio — Ondo Studio</p>
+        </div>
+        <p class="sec__label hero__next-label">소개</p>
+        <p class="hero__next-text">열두 명이 같은 책상에서 <br>브랜드와 화면을 함께 만듭니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">사람이 곧 스튜디오인 작은 팀이나 개인 포트폴리오에서 쓴다. 인물 사진을 가운데 세우고, 이름 한 줄이 사진 앞을 화면 끝에서 끝까지 지나간다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="가운데 3~10칸에 정사각 인물 사진이 화면 아래 끝까지 선다. 왼쪽 끝에 붙은 검은 위치 알약, 오른쪽 9~12칸 두 줄 직함. 사진 아래쪽을 거대 이름 한 줄이 화면 양끝 밖까지 가로지른다. 첫 화면 아래 라벨과 두 줄 문장.">
+          <rect class="dg-media" x="80" y="0" width="160" height="176"/>
+          <rect class="dg-label" x="16" y="6" width="40" height="4"/>
+          <rect class="dg-label" x="248" y="6" width="56" height="4"/>
+          <rect class="dg-text" x="0" y="72" width="52" height="20"/>
+          <rect class="dg-sub" x="232" y="70" width="10" height="4"/>
+          <rect class="dg-sub" x="232" y="78" width="64" height="6"/>
+          <rect class="dg-sub" x="232" y="88" width="48" height="6"/>
+          <rect class="dg-text" x="0" y="124" width="320" height="40"/>
+          <rect class="dg-label" x="16" y="188" width="24" height="4"/>
+          <rect class="dg-sub" x="88" y="186" width="150" height="4"/>
+          <rect class="dg-sub" x="88" y="193" width="120" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Dennis Snellenberg</th><td>이름 216px / 450, 직함 33px / 450, 위치 17px</td><td>이름 216px (1.0), 직함 46px (1.4)</td><td>사진 x 176 · 폭 1087 (76%, 위가 화면 밖으로 잘림), 위치 알약 x 0 · y 398 · 257×104, 직함 x 1019 (71%) · y 404, 이름 줄 y 630에서 양쪽 화면 밖까지</td><td>왼쪽 끝에 붙은 검은 위치 알약 + 지구 아이콘</td><td>33px 소개 문장 (y 1272)</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://dennissnellenberg.com/" target="_blank" rel="noopener noreferrer">Dennis Snellenberg</a> — 회색 배경 가운데 폭 76% 인물 사진, 왼쪽 끝에 붙은 위치 알약, 오른쪽 33px 두 줄 직함, 아래쪽을 216px 이름이 '—'를 사이에 두고 화면 밖까지 가로지른다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제 이름 줄은 계속 흐르는 애니메이션이다. 재현은 멈춘 한 장면이라 왼쪽이 잘린 위치에서 시작해 흐르는 느낌만 낸다.</li>
+          <li>실제 216px보다 토큰 --fs-display-0(약 288px)이 커서 줄이 더 많이 잘린다. 이름은 두 단어 안팎으로 짧게.</li>
+          <li>실제는 회색 배경에 흰 글자다. 재현은 회색 자리표시 위 검정 글자라 사진을 넣을 때 글자색을 다시 정한다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="03-word-sandwich.ko.html">← 03 두 단어 사이 한 줄</a>
+          <a class="pager__list" href="../../../home.html#hero">목록</a>
+          <a class="pager__next" href="05-words-past-fold.ko.html">05 접힌 선을 넘는 거대 단어 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

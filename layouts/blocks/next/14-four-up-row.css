@@ -1,0 +1,51 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 14 네 장 한 줄 — 참고: Instrument
+   작은 라벨 1~12칸 → 96px 아래 정사각 카드 네 장을 8px 간격으로 한 줄 (이름 · 태그), 모바일 2×2
+   ========================================================================== */
+.next--14 { padding-top: var(--space-72); padding-bottom: var(--space-48); }
+.next--14 .next__credits {
+  padding-bottom: var(--space-16);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.next--14 .next__foot {
+  margin-top: var(--space-72);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+}
+.next--14 .next__credits { margin-bottom: var(--space-120); }
+
+.next--14 .sec__label:lang(en) {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.next--14 .next__cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-8);
+  margin-top: var(--space-96);
+}
+.next--14 .next__cards a { display: block; }
+.next--14 .next__name {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.next--14 .next__tag {
+  margin-top: var(--space-4);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.next--14 .next__tag:lang(en) { text-transform: uppercase; letter-spacing: var(--ls-label); }
+
+@media (max-width: 768px) {
+  .next--14 .next__credits { margin-bottom: var(--space-72); }
+  .next--14 .next__cards {
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: var(--space-32);
+    row-gap: var(--space-24);
+  }
+  .next--14 .next__name { font-size: var(--fs-14); }
+}

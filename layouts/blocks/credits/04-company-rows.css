@@ -1,0 +1,60 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 04 회사별 줄 — 참고: BUCK
+   이미지 1~12칸 → 제목 4~6칸 → 회사마다 [이름 4~6칸 | 역할·이름 두 단 7~12칸] (줄 사이 72px) → 다음 프로젝트 줄
+   ========================================================================== */
+.credits--04 .sec__media { margin-bottom: var(--space-120); }
+
+.credits--04 .credits__title {
+  font-size: var(--fs-22);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+  color: var(--fg);
+  margin-bottom: var(--space-24);
+}
+
+.credits--04 .credits__company {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  color: var(--fg);
+}
+.credits--04 .credits__roles ~ .credits__company { margin-top: var(--space-48); }
+
+.credits--04 .credits__roles {
+  margin-top: var(--space-12);
+  column-count: 1;
+  column-gap: var(--grid-gap);
+}
+.credits--04 .credits__roles li {
+  break-inside: avoid;
+  margin-bottom: var(--space-24);
+}
+.credits--04 .credits__role,
+.credits--04 .credits__name {
+  display: block;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.credits--04 .credits__role { color: var(--fg-muted); }
+.credits--04 .credits__name { color: var(--fg); }
+
+.credits--04 .credits__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.credits--04 .credits__next a { text-decoration: underline; text-decoration-thickness: 1px; }
+
+@media (min-width: 769px) {
+  .credits--04 .sec__media,
+  .credits--04 .credits__next { grid-column: 1 / -1; }
+  .credits--04 .credits__title { grid-column: 4 / 7; font-size: var(--fs-22); margin-bottom: var(--space-48); }
+  .credits--04 .credits__company { grid-column: 4 / 7; font-size: var(--fs-22); }
+  .credits--04 .credits__roles { grid-column: 7 / -1; column-count: 2; margin-top: 0; }
+  .credits--04 .credits__role,
+  .credits--04 .credits__name { font-size: var(--fs-22); }
+  .credits--04 .credits__roles ~ .credits__company { margin-top: var(--space-72); }
+  .credits--04 .credits__roles ~ .credits__company + .credits__roles { margin-top: var(--space-72); }
+  .credits--04 .credits__next { font-size: var(--fs-24); }
+}

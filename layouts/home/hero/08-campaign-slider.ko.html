@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>히어로 08 캠페인 슬라이드 + 왼쪽 아래 제목 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="08-campaign-slider.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="08-campaign-slider.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← 홈페이지 섹션 · 히어로</a>
+    <h1 class="bar__title">히어로 08 캠페인 슬라이드 + 왼쪽 아래 제목</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="08-campaign-slider.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec hero hero--08">
+        <div class="hero__screen">
+          <div class="hero__slides">
+            <div class="ph ph--fill sec__media" role="img" aria-label="캠페인 영상 자리">CAMPAIGN FILM</div>
+            <div class="ph ph--fill hero__peek" role="img" aria-label="다음 슬라이드 자리">NEXT</div>
+          </div>
+          <div class="hero__nav"><p class="hero__logo"><a href="#">Ondo <br>Studio</a></p><ul class="hero__menu"><li><a href="#">작업</a></li><li><a href="#">소개</a></li><li><a href="#">문의</a></li></ul></div>
+          <div class="hero__caption">
+            <p class="hero__office">+부산</p>
+            <p class="hero__client">Meridian Rail</p>
+            <p class="hero__title">기다리는 시간까지 여행이 되도록</p>
+          </div>
+          <p class="hero__count">02 — 12</p>
+        </div>
+        <p class="sec__label hero__next-label">최근 작업</p>
+        <p class="hero__next-text">Fieldnote — 기록하는 사람을 위한 노트 앱</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">광고 · 캠페인 작업이 많아 첫 화면을 대표작 슬라이드로 쓰는 곳에서 쓴다. 제목은 왼쪽 아래 한 줄, 번호와 오른쪽 끝 비침이 넘겨 볼 작업이 더 있다는 신호다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="캠페인 영상이 화면 폭 96%를 덮고 오른쪽 끝에 다음 슬라이드가 좁게 비친다. 왼쪽 위 두 줄 로고, 왼쪽 아래 1~8칸에 사무소 태그 · 클라이언트 · 한 줄 제목, 오른쪽 아래 번호. 첫 화면 아래 라벨과 한 줄.">
+          <rect class="dg-media" x="0" y="0" width="306" height="176"/>
+          <rect class="dg-media" x="310" y="0" width="10" height="176"/>
+          <rect class="dg-label" x="16" y="6" width="24" height="4"/>
+          <rect class="dg-label" x="16" y="12" width="24" height="4"/>
+          <rect class="dg-label" x="232" y="6" width="64" height="4"/>
+          <rect class="dg-label" x="160" y="132" width="16" height="3"/>
+          <rect class="dg-sub" x="16" y="138" width="40" height="4"/>
+          <rect class="dg-text" x="16" y="146" width="170" height="12"/>
+          <rect class="dg-label" x="262" y="150" width="30" height="6"/>
+          <rect class="dg-label" x="16" y="188" width="32" height="4"/>
+          <rect class="dg-sub" x="88" y="188" width="150" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Wieden+Kennedy</th><td>제목 58px / 300, 사무소 태그 16px</td><td>69px (1.19)</td><td>영상 x 0 · 폭 1384 (96%) · 높이 900, 다음 슬라이드 x 1384부터, 제목 x 50 · y 767 · 폭 926, 태그 y 736 · 오른쪽 끝 x 1016</td><td>왼쪽 위 두 줄 로고 + 오른쪽 위 검색 · 메뉴</td><td>캠페인 카드 두 장이 엇갈린 작업 목록</td><td>브라우저</td></tr>
+              <tr><th scope="row">Wolff Olins</th><td>클라이언트 20px / 400, 설명 35px / 400, 번호 30px</td><td>설명 38.5px (1.1)</td><td>슬라이드 y 88 · 1440×810 (16:9), 클라이언트 x 64 · y 798, 설명 y 828, 번호 x 1303 · y 821</td><td>슬라이드 가운데 클라이언트 로고</td><td>'Our Ambition' 런인 라벨 + 세리프 문장</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.wk.com/" target="_blank" rel="noopener noreferrer">Wieden+Kennedy</a> — 화면 폭 96% 캠페인 영상 오른쪽 끝에 다음 슬라이드가 비치고, 왼쪽 아래 58px 가는 캠페인 제목과 그 위 16px 사무소 태그.</li>
+          <li><a class="ref__link" href="https://www.wolffolins.com/" target="_blank" rel="noopener noreferrer">Wolff Olins</a> — 메뉴 아래 16:9 슬라이드(1440×810), 왼쪽 아래 20px 클라이언트명 + 35px 한 줄 설명, 오른쪽 아래 30px '02/12' 번호.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>번호는 자동 넘김이 있을 때만 의미가 있다. 슬라이드가 한 장이면 번호를 빼고 캡션만 둔다.</li>
+          <li>오른쪽 끝 4% 비침은 옆으로 넘길 수 있다는 가장 조용한 신호다 (W+K). 모바일에서는 화면이 좁아 비침을 없앤다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="07-play-disc-reel.ko.html">← 07 릴 + 가운데 재생 원</a>
+          <a class="pager__list" href="../../../home.html#hero">목록</a>
+          <a class="pager__next" href="09-centred-title-dots.ko.html">09 가운데 제목 + 세로 점 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

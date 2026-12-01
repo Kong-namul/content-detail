@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>히어로 12 엇갈린 두 단어 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="12-staggered-words.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="12-staggered-words.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← 홈페이지 섹션 · 히어로</a>
+    <h1 class="bar__title">히어로 12 엇갈린 두 단어</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="12-staggered-words.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec hero hero--12">
+        <div class="hero__screen">
+          <div class="hero__nav"><p class="hero__logo"><a href="#">Ondo Studio</a></p><ul class="hero__menu"><li><a href="#">작업</a></li><li><a href="#">서비스</a></li><li><a href="#">문화</a></li><li><a href="#">소식</a></li><li><a href="#">문의</a></li></ul></div>
+          <p class="hero__label"><span class="sec__muted">크리에이티브 파트너</span> <br>브랜드와 디지털 제품을 만듭니다</p>
+          <p class="hero__w1">브랜드</p>
+          <p class="hero__amp">&amp;</p>
+          <p class="hero__w2">인터페이스</p>
+        </div>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="쇼릴 영상 자리">SHOWREEL · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">회사가 하는 일을 두 단어로 말할 수 있을 때 쓴다. 한 단어는 왼쪽 위, 다른 단어는 오른쪽 아래에 엇갈려 두 영역을 잇는 회사라는 것을 배치로 보여 준다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="맨 위 메뉴, 7~10칸에 작은 두 줄 라벨. 아래쪽 1~7칸에 첫 단어, 그 아래 줄 1~2칸에 흐린 &, 4~12칸 오른쪽 끝에 맞춘 둘째 단어. 둥근 쇼릴이 첫 화면 아래 끝에 걸린다.">
+          <rect class="dg-label" x="16" y="6" width="32" height="4"/>
+          <rect class="dg-label" x="184" y="6" width="120" height="4"/>
+          <rect class="dg-sub" x="160" y="40" width="40" height="3"/>
+          <rect class="dg-label" x="160" y="46" width="64" height="3"/>
+          <rect class="dg-text" x="16" y="96" width="110" height="26"/>
+          <rect class="dg-sub" x="16" y="126" width="20" height="26"/>
+          <rect class="dg-text" x="136" y="126" width="168" height="26"/>
+          <rect class="dg-media" x="16" y="162" width="288" height="38"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">14islands</th><td>단어 180px / 400, 라벨 12px</td><td>144px (0.8)</td><td>라벨 x 725 (50%) · y 266, 'Design' x 54 · y 455, '&amp;' x 54 · y 599 (흐림), 'Technology' 오른쪽 끝 x 1382 · y 599, 영상 x 54 · y 809 · 폭 92% · 모서리 5px</td><td>라벨 첫 줄 흐리게</td><td>둥근 영상 → 바뀌는 문구 'Intelligent Products …'</td><td>브라우저</td></tr>
+              <tr><th scope="row">MetaLab</th><td>88px / 240 세리프, 소개 16px</td><td>88px (1.0)</td><td>'We make' x 488 (34%) · y 536, 'interfaces' x 688 (48%) · y 624, 소개 x 864 · y 225 · 폭 250</td><td>왼쪽 클라이언트 알약 목록</td><td>작업 목록</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.14islands.com/" target="_blank" rel="noopener noreferrer">14islands</a> — 12px 라벨 두 줄이 화면 가운데 위에, 아래쪽에 180px 'Design'(왼쪽) · 흐린 '&amp;'(왼쪽 둘째 줄) · 'Technology'(오른쪽 끝 맞춤 둘째 줄)가 엇갈리고, 모서리 둥근 영상이 화면 아래 끝에 걸린다.</li>
+          <li><a class="ref__link" href="https://www.metalab.com/" target="_blank" rel="noopener noreferrer">MetaLab</a> — 3D 영상 위 가운데에 88px 가는 세리프 'We make'와 200px 오른쪽으로 밀린 'interfaces', 오른쪽 위 16px 소개 네 줄.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제 180px은 토큰 범위(200px 이하는 --fs-display-1, 약 122px)라 한 단계 작게 재현한다. 엇갈림이 약해 보이면 둘째 단어를 더 긴 말로 고른다.</li>
+          <li>짧은 단어를 왼쪽 위, 긴 단어를 오른쪽 아래에 둔다. 길이가 비슷하면 엇갈림이 안 보인다.</li>
+          <li>&amp; 같은 연결어를 흐리게 하면 두 단어가 먼저 읽힌다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="11-rotating-names.ko.html">← 11 돌아가는 이름 목록</a>
+          <a class="pager__list" href="../../../home.html#hero">목록</a>
+          <a class="pager__next" href="13-statement-thumbs.ko.html">13 한 줄 문장 + 작은 썸네일 줄 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

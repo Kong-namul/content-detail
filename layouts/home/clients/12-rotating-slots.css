@@ -1,0 +1,82 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 12 로고가 바뀌는 자리 6칸 — 참고: Instrument
+   괘선 + 작은 대문자 라벨 1~12칸 → 자리 6칸(2번 · 5번은 바뀌는 중) → 같은 모양의 다음 라벨
+   ========================================================================== */
+.pat {
+  --slot-h: 160px;
+  --slot-h-m: 112px;
+}
+
+.clients--12 .sec__label,
+.clients--12 .clients__next {
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-regular);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.clients--12 .clients__next {
+  margin-top: var(--space-120);
+  color: var(--fg);
+}
+
+.clients--12 .clients__slots {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  column-gap: var(--space-8);
+  margin-top: var(--space-72);
+}
+.clients--12 .clients__slot {
+  display: grid;
+  place-items: center;
+  height: var(--slot-h);
+  overflow: hidden;
+  text-align: center;
+}
+.clients--12 .clients__now,
+.clients--12 .clients__incoming {
+  grid-area: 1 / 1;
+  max-width: 100%;
+  font-size: var(--fs-22);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+  overflow-wrap: anywhere;
+}
+.clients--12 .clients__now:not(:only-child) {
+  color: var(--fg-muted);
+  transform: translateY(calc(var(--space-16) * -1));
+}
+.clients--12 .clients__incoming {
+  color: var(--fg);
+  transform: translateY(var(--space-16));
+}
+.clients--12 .clients__logo--serif {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-regular);
+}
+.clients--12 .clients__logo--caps {
+  font-size: var(--fs-18);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .clients--12 .clients__slots {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: var(--space-8);
+  }
+}
+
+@media (max-width: 768px) {
+  .clients--12 .clients__slots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: var(--space-8);
+    margin-top: var(--space-48);
+  }
+  .clients--12 .clients__slot { height: var(--slot-h-m); }
+  .clients--12 .clients__now,
+  .clients--12 .clients__incoming { font-size: var(--fs-18); }
+  .clients--12 .clients__logo--caps { font-size: var(--fs-14); }
+  .clients--12 .clients__next { margin-top: var(--space-72); }
+}

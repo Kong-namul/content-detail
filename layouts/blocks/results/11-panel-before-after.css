@@ -1,0 +1,97 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 성과 숫자 11 둥근 패널 + 전후 비교 — 참고: Big Human (Chelsea Piers)
+   회색 둥근 패널 1~12칸: 알약 라벨 | 제목 · 문단 · 버튼 2단 → 흰 카드 둘(3열 중 앞 둘) · 뒤: 다른 작업 줄
+   ========================================================================== */
+.pat {
+  --card-h-l: 290px;
+}
+
+.results--11 .results__panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--grid-gap);
+  padding: var(--space-72) var(--space-96) var(--space-72) var(--space-72);
+  background: var(--surface);
+  border-radius: var(--radius-media);
+}
+
+.results--11 .results__tag {
+  justify-self: start;
+  align-self: start;
+  padding: var(--space-8) var(--space-24);
+  border: 1px solid var(--fg);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.results--11 .results__h {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+.results--11 .results__text {
+  margin-top: var(--space-24);
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.results--11 .results__col .sec__btn { margin-top: var(--space-32); }
+
+.results--11 .results__compare {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-48);
+  margin-top: var(--space-120);
+}
+.results--11 .results__card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-24);
+  min-height: var(--card-h-l);
+  padding: var(--space-72) var(--space-32) var(--space-32);
+  background: var(--bg);
+  border-radius: var(--radius-media);
+}
+.results--11 .results__num {
+  font-size: var(--fs-72);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.results--11 .results__cap {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+
+.results--11 .results__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-heading);
+}
+
+@media (min-width: 769px) {
+  .results--11 .results__panel { grid-column: 1 / -1; }
+  .results--11 .results__col { grid-column: 2; }
+  .results--11 .results__compare { grid-column: 1 / -1; }
+  .results--11 .results__next { grid-column: 1 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .results--11 .results__h br { display: none; }
+  .results--11 .results__panel { padding: var(--space-48); }
+  .results--11 .results__compare { gap: var(--space-24); }
+}
+
+@media (max-width: 768px) {
+  .results--11 .results__panel { grid-template-columns: 1fr; padding: var(--space-24); }
+  .results--11 .results__col { margin-top: var(--space-24); }
+  .results--11 .results__text { font-size: var(--fs-24); }
+  .results--11 .results__h { font-size: var(--fs-32); }
+  .results--11 .results__compare { grid-template-columns: 1fr; gap: var(--space-16); margin-top: var(--space-48); }
+  .results--11 .results__card { min-height: 0; padding: var(--space-48) var(--space-24) var(--space-24); }
+  .results--11 .results__num { font-size: var(--fs-48); }
+}

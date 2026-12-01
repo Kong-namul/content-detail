@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인트로 13 슬롯 문장 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="13-slot-sentence.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="13-slot-sentence.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#intro">← 홈페이지 섹션 · 인트로</a>
+    <h1 class="bar__title">인트로 13 슬롯 문장</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="13-slot-sentence.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec intro intro--13">
+        <div class="intro__row">
+          <p class="sec__statement intro__lead">브랜드를 함께 만든 곳</p>
+          <ul class="intro__slot">
+            <li>Fieldnote</li>
+            <li>Meridian Rail</li>
+            <li aria-current="true">Tamo Bank</li>
+            <li>Northmere Library</li>
+            <li>오늘장 앱 리뉴얼</li>
+          </ul>
+        </div>
+        <a class="sec__btn" href="#">전체 클라이언트 보기</a>
+        <p class="intro__next">선택한 작업 — Tamo Bank, Meridian Rail 외 10건</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">'누구와 일하는지'를 한 문장으로 말하되 답이 여러 개일 때 쓴다. 고정 문구 뒤에 후보를 같은 크기로 세로로 세워, 돌아가는 슬롯의 한순간을 멈춘 화면으로 보여 준다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="왼쪽 1~4칸에 고정 문구 한 줄이 서고, 5~12칸에서 후보 다섯 줄이 세로로 선다. 셋째 줄만 진하게 고정 문구와 같은 높이에 놓이고 위아래로 흐려진다. 그 아래 왼쪽에 버튼, 맨 아래에 1px 선과 작은 한 줄이 이어진다.">
+          <rect class="dg-text" x="16" y="84" width="92" height="16"/>
+          <rect class="dg-sub" x="116" y="44" width="70" height="10"/>
+          <rect class="dg-sub" x="116" y="64" width="96" height="12"/>
+          <rect class="dg-text" x="116" y="84" width="112" height="16"/>
+          <rect class="dg-sub" x="116" y="106" width="104" height="12"/>
+          <rect class="dg-sub" x="116" y="126" width="80" height="10"/>
+          <rect class="dg-label" x="16" y="150" width="64" height="12"/>
+          <rect class="dg-sub" x="16" y="182" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="188" width="150" height="5"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">AREA 17</th><td>55px / 500, 자간 -0.825px(-0.015em)</td><td>60.5px(1.1), 후보 줄 간격도 60.5px</td><td>고정 문구 x 16px(1.1%) · 후보 목록 x 413px(28.7%, 고정 문구 바로 뒤). 현재 후보가 고정 문구와 같은 줄. 투명도 위에서부터 0.2 · 0.5 · 1 · 0.5</td><td>없음</td><td>왼쪽 아래 16px 'View all clients' → 흰 바탕 둘째 문장(55px)</td><td>브라우저</td></tr>
+              <tr><th scope="row">Pentagram</th><td>16px / 400, 알약 491×44 · 모서리 4px · 배경 회색 80%</td><td>20px, 후보 한 줄 44px</td><td>히어로 이미지 위 가운데(x 474~965px). 스크롤하면 화면 아래 가운데에 고정(311×47, 모서리 8px)</td><td>없음</td><td>작업 카드 그리드(고른 분야로 걸러짐)</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://area17.com/" target="_blank" rel="noopener noreferrer">AREA 17</a> — 홈 둘째 화면. 'We partner with' 뒤에 클라이언트 이름 다섯 줄이 같은 크기로 세로로 서고, 현재 이름만 고정 문구와 같은 줄에 진하게, 위아래는 한 단계 · 두 단계 흐린 모양을 본다.</li>
+          <li><a class="ref__link" href="https://www.pentagram.com/" target="_blank" rel="noopener noreferrer">Pentagram</a> — 히어로 이미지 위 가운데 16px 알약 속 'We design [ ] for [ ]' 문장. 빈칸마다 후보가 44px 줄로 세로로 쌓여 잘려 있는 것(같은 생각의 축소판)을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>현재 후보가 고정 문구와 같은 줄에 서야 슬롯으로 읽힌다. 후보는 홀수(5개)로, 모두 한 줄(nowrap)로 둔다. 긴 이름 때문에 769~1200px에서 넘치면 그 구간만 --fs-32로 내린다.</li>
+          <li>흐림은 opacity가 아니라 색 토큰 세 단계(--fg · --fg-muted · --line)로 낸다. 실제 AREA 17은 투명도 1 · 0.5 · 0.2다.</li>
+          <li>AREA 17은 이 문장을 어두운 풀블리드 영상 위 흰 글자로 올린다. 재현은 흰 바탕이고, 14 미디어 위 세 자리와 섞으면 실제에 더 가깝다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="12-header-line.ko.html">← 12 헤더 줄 인트로</a>
+          <a class="pager__list" href="../../../home.html#intro">목록</a>
+          <a class="pager__next" href="14-media-three-zones.ko.html">14 미디어 위 세 자리 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

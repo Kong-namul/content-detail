@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services 12 Overlapping numbered cards — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="12-stacked-numbered-cards.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="12-stacked-numbered-cards.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#services">← Homepage sections · Services</a>
+    <h1 class="bar__title">Services 12 Overlapping numbered cards</h1>
+    <p class="lang-switch"><a href="12-stacked-numbered-cards.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec services services--12">
+        <p class="sec__statement">Services.</p>
+        <p class="services__intro">From research to launch, <br>one team sees it through.</p>
+        <ol class="services__stack">
+          <li class="services__card"><span class="services__num">01</span><p class="services__name">Brand strategy & design.</p><p class="services__line">Names and faces that last.</p></li>
+          <li class="services__card"><span class="services__num">02</span><p class="services__name">Websites.</p><p class="services__line">The path from browsing to getting in touch.</p></li>
+          <li class="services__card"><span class="services__num">03</span><p class="services__name">Apps & digital products.</p><p class="services__line">Everyday screens, made clearer.</p></li>
+        </ol>
+        <p class="services__next">Watch the showreel — 2026</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when there are only three or four services and each deserves screen-sized type. In a still view, keep only the top band of the first two cards to show the stacked moment.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="On a black panel a big title spans all twelve columns, with a two-line intro in columns 1–8. Three rounded cards overlap below. The first two keep only the number and first name line; the last shows the number, big name and one-line description in full.">
+          <rect class="dg-text" x="16" y="12" width="110" height="20"/>
+          <rect class="dg-text" x="16" y="38" width="150" height="7"/>
+          <rect class="dg-text" x="16" y="48" width="120" height="7"/>
+          <rect class="dg-sub" x="16" y="64" width="288" height="34"/>
+          <rect class="dg-label" x="28" y="70" width="16" height="6"/>
+          <rect class="dg-text" x="28" y="80" width="170" height="12"/>
+          <rect class="dg-sub" x="16" y="94" width="288" height="34"/>
+          <rect class="dg-label" x="28" y="100" width="16" height="6"/>
+          <rect class="dg-text" x="28" y="110" width="120" height="12"/>
+          <rect class="dg-sub" x="16" y="124" width="288" height="70"/>
+          <rect class="dg-label" x="28" y="130" width="16" height="6"/>
+          <rect class="dg-text" x="28" y="140" width="200" height="14"/>
+          <rect class="dg-text" x="28" y="158" width="150" height="14"/>
+          <rect class="dg-sub" x="28" y="180" width="90" height="5"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Font size</th><th scope="col">Line height</th><th scope="col">Start &amp; width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Huge</th><td>Title 145.6px / 600, intro 43.2px / 600, card number 77.9px / 600, card name 145.6px / 600, one-liner 43.2px / 600</td><td>Title 131px (0.9), intro 38.9px (0.9), name 131px (0.9)</td><td>Title and intro at 2.8% (intro 752 wide), cards at x 40 and 1360 wide, card text at 6.9%, number to name 114px, six cards overlap with sticky (the next card top edge sits about 270px below the previous), radius and colours read from a screenshot (estimate)</td><td>The &quot;Solutions.&quot; title itself</td><td>—</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.hugeinc.com/" target="_blank" rel="noopener noreferrer">Huge</a> — Solutions. on the homepage: under a 146px title and a two-line intro, full-width rounded cards slide up over the previous one as you scroll, each with a big number, a huge service name and a one-line description.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The real title and card names are 146px, above the largest token. Use --fs-display-1 (about 122px) and never hard-code a bigger size.</li>
+          <li>Cropping the earlier cards is for the still view. Cut them just below the first line of the name so they read as stacked cards (fit --stack-peek to the number plus one name line).</li>
+          <li>The real cards go from dark grey to light grey. Here only the --ph-bg → --surface → --bg lightness steps are used.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="11-slide-numbered-rail.html">← 11 Slide with a numbered tab rail</a>
+          <a class="pager__list" href="../../../home.html#services">List</a>
+          <a class="pager__next" href="13-rounded-panel-tags-media.html">13 Rounded panel: name, tags and square media →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

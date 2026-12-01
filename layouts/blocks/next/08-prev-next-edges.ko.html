@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>다음 프로젝트 08 양끝 이전·다음 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="08-prev-next-edges.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="08-prev-next-edges.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#next">← 프로젝트 상세 블록 · 다음 프로젝트</a>
+    <h1 class="bar__title">다음 프로젝트 08 양끝 이전·다음</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="08-prev-next-edges.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec next next--08">
+        <p class="next__credit">크레딧 — 디자인 리드 김하윤 · 개발 박서준</p>
+        <hr class="next__rule">
+        <a class="next__prev" href="#">
+          <span class="sec__label">이전 프로젝트</span>
+          <span class="next__name">Pebble Audio</span>
+          <span class="next__line">손에 쥐는 소리를 <br>만드는 오디오 브랜드</span>
+        </a>
+        <a class="next__next" href="#">
+          <span class="sec__label">다음 프로젝트</span>
+          <span class="next__name">Tamo Bank</span>
+          <span class="next__line">동네 은행에 <br>새 얼굴을</span>
+        </a>
+        <p class="next__foot">온도 스튜디오 · 서울 성수 · 부산 영도</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">작업을 순서대로 넘겨 보게 하고 싶을 때 쓴다. 이전과 다음을 양끝에 같은 무게로 두어 앞뒤 어느 쪽으로도 갈 수 있게 한다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A thin rule runs across the top. Below it, the previous block (label, name, two-line description) fills columns 1 to 4 and the next block with the same build fills columns 9 to 12. Columns 5 to 8 stay empty.">
+          <rect class="dg-sub" x="16" y="40" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="60" width="40" height="3"/>
+          <rect class="dg-text" x="16" y="68" width="60" height="7"/>
+          <rect class="dg-sub" x="16" y="78" width="88" height="6"/>
+          <rect class="dg-sub" x="16" y="86" width="70" height="6"/>
+          <rect class="dg-label" x="208" y="60" width="40" height="3"/>
+          <rect class="dg-text" x="208" y="68" width="56" height="7"/>
+          <rect class="dg-sub" x="208" y="78" width="80" height="6"/>
+          <rect class="dg-sub" x="208" y="86" width="64" height="6"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Manual</th><td>라벨 10px / 500 대문자 · 이름 25px · 한 줄 25px</td><td>1.07 (26.75px)</td><td>이전 2% / 31%, 다음 67% / 31%(둘 다 왼쪽 정렬). 라벨→이름 8px, 한 줄은 2줄</td><td>Previous Project · Next Project 10px</td><td>블록 278px 아래 푸터</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://manual.studio/work/airbnb" target="_blank" rel="noopener noreferrer">Manual</a> — 왼쪽 끝에 Previous Project, 오른쪽 끝에 Next Project를 같은 폭·같은 구성(10px 라벨 + 25px 이름 + 25px 한 줄)으로 두는 글자 배치</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>두 덩어리를 같은 폭(4칸)·같은 구성으로 맞춘다. 한쪽만 길면 양끝 균형이 깨져 다음이 덜 보인다.</li>
+          <li>오른쪽 덩어리도 왼쪽 정렬로 둔다(원본도 그렇다). 오른쪽 정렬로 바꾸면 이름 첫 글자 위치가 들쭉날쭉해진다.</li>
+          <li>한 줄 설명은 2줄까지. 이름만 있으면 처음 온 사람은 어떤 프로젝트인지 모른다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="07-offset-title.ko.html">← 07 칸을 비켜 선 제목</a>
+          <a class="pager__list" href="../../../blocks.html#next">목록</a>
+          <a class="pager__next" href="09-giant-word-stair.ko.html">09 거대 단어 계단 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

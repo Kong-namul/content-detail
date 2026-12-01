@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clients 13 Sentence + rolling client name — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="13-rolling-name-sentence.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="13-rolling-name-sentence.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#clients">← Homepage sections · Clients</a>
+    <h1 class="bar__title">Clients 13 Sentence + rolling client name</h1>
+    <p class="lang-switch"><a href="13-rolling-name-sentence.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec clients clients--13">
+        <div class="clients__stage">
+          <div class="ph ph--fill clients__media" role="img" aria-label="Client video placeholder">CLIENT VIDEO</div>
+          <p class="clients__lead">Right now we work with</p>
+          <ul class="clients__names">
+          <li>Northmere Library</li>
+          <li>Arc Museum</li>
+          <li>Seongsu Culture Foundation</li>
+          <li aria-current="true">Meridian Rail</li>
+          </ul>
+          <a class="sec__btn" href="#">View all clients</a>
+        </div>
+        <p class="clients__next">We are consultants and makers at once.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to show a few key clients one at a time, large, with footage. Names slot into a fixed half-sentence, so who you work with becomes one sentence.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Inside a full-width dark video area at the top, a half-sentence sits in columns 1 to 3, and in columns 4 to 12 three pale names and one bold name stack on the same baseline as the sentence&#x27;s last line. A button sits bottom left in columns 1 to 4, and one intro sentence follows below the video.">
+          <rect class="dg-media" x="0" y="10" width="320" height="150"/>
+          <rect class="dg-text" x="16" y="70" width="60" height="10"/>
+          <rect class="dg-sub" x="86" y="46" width="90" height="8"/>
+          <rect class="dg-sub" x="86" y="58" width="80" height="8"/>
+          <rect class="dg-sub" x="86" y="70" width="100" height="8"/>
+          <rect class="dg-text" x="86" y="82" width="140" height="10"/>
+          <rect class="dg-label" x="16" y="140" width="48" height="8"/>
+          <rect class="dg-text" x="16" y="176" width="180" height="8"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Font size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">AREA 17</th><td>'We partner with' 55px / 500 white, names also 55px / 500</td><td>60.5px</td><td>Sentence at 1.1%, name column at 28.7%, stage 1440×900 (screen height) fixed</td><td>'We partner with'</td><td>'We’re consultants and craftspeople…' sentence</td><td>Browser</td></tr>
+              <tr><th scope="row">AREA 17</th><td>Past names opacity 0.5 → 0.2 → 0.1 → 0</td><td>—</td><td>Current name shares the sentence’s baseline</td><td>'View all clients' button 16px</td><td>—</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://area17.com/" target="_blank" rel="noopener noreferrer">AREA 17</a> — Over a full-screen client video, &#x27;We partner with&#x27; stays fixed on the left while client names roll up one at a time in the next column (28.7%). Past names stack above, fading; a &#x27;View all clients&#x27; button sits bottom left.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The real 55px type is reproduced with --fs-48.</li>
+          <li>The stepped fade of past names (0.5 → 0.2 → 0.1) is opacity and is not allowed. Use the single --fg-inverse-muted step and keep at most three past names.</li>
+          <li>In Korean the particle after a name changes with its last sound, so the sentence is written as a label plus name rather than a sentence with the name in the middle.</li>
+          <li>The video placeholder is painted dark to show white-on-footage contrast. With real footage, lay a dark scrim behind the type and check that it stays readable.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="12-rotating-slots.html">← 12 Six slots with rotating logos</a>
+          <a class="pager__list" href="../../../home.html#clients">List</a>
+          <a class="pager__next" href="14-industry-list-preview.html">14 Industry list + logo preview tile →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

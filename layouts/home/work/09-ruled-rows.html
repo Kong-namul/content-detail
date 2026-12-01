@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work list 09 Ruled rows with wide media — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="09-ruled-rows.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="09-ruled-rows.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#work">← Homepage sections · Work list</a>
+    <h1 class="bar__title">Work list 09 Ruled rows with wide media</h1>
+    <p class="lang-switch"><a href="09-ruled-rows.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec work work--09">
+        <a class="work__row" href="#">
+          <div class="work__text">
+            <p class="work__name">Northmere Library</p>
+            <div class="work__body"><p class="work__desc">A library decided to become the neighbourhood&#x27;s living room. A new name and signage brought more weekend visitors.</p><p class="work__stat"><span class="work__badge">↑</span><span class="work__num">38%</span><span class="work__cap">More weekend visits</span></p></div>
+          </div>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="Work video placeholder">WORK · 16:9</div>
+        </a>
+        <a class="work__row" href="#">
+          <div class="work__text">
+            <p class="work__name">Tamo Bank</p>
+            <div class="work__body"><p class="work__desc">A bank decided to cut transfers to three taps. More people now finish in the new app.</p><p class="work__stat"><span class="work__badge">↑</span><span class="work__num">2.4×</span><span class="work__cap">Transfers completed</span></p></div>
+          </div>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="Work video placeholder">WORK · 16:9</div>
+        </a>
+        <a class="work__row" href="#">
+          <div class="work__text">
+            <p class="work__name">Meridian Rail</p>
+            <div class="work__body"><p class="work__desc">A railway decided to speak with one voice at every station. Signs and announcements now share one system.</p><p class="work__stat"><span class="work__badge">↑</span><span class="work__num">12</span><span class="work__cap">Stations with new signs</span></p></div>
+          </div>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="Work video placeholder">WORK · 16:9</div>
+        </a>
+        <a class="sec__btn work__all" href="#">View all work</a>
+        <p class="work__next">How we work — four steps</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for a handful of projects that each come with a one-line story and a result figure. A thin rule marks every row; text stays in a narrow left column and video in the wide right one.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A thin rule sits above each row. In columns 1 to 3 the name is at the top and the summary and figure pill at the bottom; column 4 is empty and a wide 16:9 video fills columns 5 to 12. The same row repeats twice more.">
+          <rect class="dg-sub" x="16" y="8" width="288" height="1"/>
+          <rect class="dg-text" x="16" y="14" width="46" height="8"/>
+          <rect class="dg-sub" x="16" y="62" width="70" height="4"/>
+          <rect class="dg-sub" x="16" y="69" width="60" height="4"/>
+          <rect class="dg-label" x="16" y="80" width="12" height="7"/>
+          <rect class="dg-text" x="32" y="79" width="22" height="8"/>
+          <rect class="dg-label" x="58" y="81" width="30" height="4"/>
+          <rect class="dg-media" x="112" y="14" width="192" height="108"/>
+          <rect class="dg-sub" x="16" y="134" width="288" height="1"/>
+          <rect class="dg-text" x="16" y="140" width="52" height="8"/>
+          <rect class="dg-media" x="112" y="140" width="192" height="60"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Ragged Edge</th><td>Name text-h4 40px (1200–1799px), summary text-h7 20px</td><td>1.2</td><td>Each row lg:pt-4 (16px) + top rule (ink 20%); 12-column g-grid: text col-span-3, video col-start-5 · span 8 (ratio 913:514); summary max 66ch; black pill 33×22 (xl) before the figure; 9 rows</td><td>None; the rule above each row divides them</td><td>Centred All partnerships button</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://raggededge.com/" target="_blank" rel="noopener noreferrer">Ragged Edge</a> — The homepage partnerships list: a thin rule above each row, the name (top) with a one-line summary and an arrow-pill figure (bottom) in the left 3 columns, and a wide video on the right 8 columns.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Push the name to the top of the column and the summary and figure to the bottom (space-between). Bunching all three at the top leaves a big hole beside the video.</li>
+          <li>Leave one empty column between text (1–3) and video (5–12). Without it the text reads like a video caption.</li>
+          <li>On mobile the video comes first and the text follows, as in the original. Between 769 and 1200px widen the text to columns 1–5 so the summary does not break into tiny lines.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="08-weighted-wall.html">← 08 Weighted gallery wall</a>
+          <a class="pager__list" href="../../../home.html#work">List</a>
+          <a class="pager__next" href="10-sticky-info-stack.html">10 Sticky info + media stack →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

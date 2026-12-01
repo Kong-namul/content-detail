@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intro 16 Indent + footnote row — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="16-indent-footnote.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="16-indent-footnote.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#intro">← Homepage sections · Intro</a>
+    <h1 class="bar__title">Intro 16 Indent + footnote row</h1>
+    <p class="lang-switch"><a href="16-indent-footnote.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec intro intro--16">
+        <p class="sec__statement">Ondo Studio designs brands, screens and spaces at one table. We take six projects a year and stay from start to finish. <a class="sec__u" href="#">See how we work</a>.</p>
+        <div class="intro__foot">
+          <p class="intro__note">Small team, lasting work.</p>
+          <div class="intro__body">
+            <p>We started in Seongsu, Seoul in 2014 and opened a second workshop in Yeongdo, Busan in 2021.</p>
+            <p>On every project, designers and developers sit together from the first sketch to launch.</p>
+            <a class="intro__more" href="#">Learn more ↗</a>
+          </div>
+        </div>
+        <div class="intro__next">
+          <span>Highlights</span>
+          <a href="#">See the work ↗</a>
+        </div>
+        <div class="ph r-21x9 sec__media" role="img" aria-label="Featured project image placeholder">TAMO BANK · 21:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when one big paragraph says it all and the facts (history, how you work) follow in small type. The first line is indented, then a rule and a footnote row with a short label and a narrow column of text.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A four-line big paragraph uses the full width, only its first line starting at the column 3 line. Under it a 1px rule, then a short label at columns 1 to 6 and two small paragraphs plus a link at columns 7 to 10, like a footnote. A label row and a full-width media strip follow.">
+          <rect class="dg-text" x="65" y="24" width="239" height="14"/>
+          <rect class="dg-text" x="16" y="42" width="288" height="14"/>
+          <rect class="dg-text" x="16" y="60" width="270" height="14"/>
+          <rect class="dg-text" x="16" y="78" width="96" height="14"/>
+          <rect class="dg-label" x="16" y="94" width="80" height="2"/>
+          <rect class="dg-sub" x="16" y="112" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="120" width="72" height="5"/>
+          <rect class="dg-sub" x="162" y="120" width="84" height="4"/>
+          <rect class="dg-sub" x="162" y="127" width="80" height="4"/>
+          <rect class="dg-sub" x="162" y="134" width="50" height="4"/>
+          <rect class="dg-sub" x="162" y="145" width="84" height="4"/>
+          <rect class="dg-sub" x="162" y="152" width="64" height="4"/>
+          <rect class="dg-label" x="162" y="163" width="40" height="4"/>
+          <rect class="dg-label" x="16" y="180" width="40" height="5"/>
+          <rect class="dg-label" x="264" y="180" width="40" height="5"/>
+          <rect class="dg-media" x="16" y="190" width="288" height="10"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Rejouice</th><td>Paragraph 62px / 300, footnote row 20px / 300</td><td>Paragraph 67px (1.08), footnote 24px (1.2)</td><td>Paragraph x 40px, 1360px wide, only the first line starts at x 260px (18.1%), last two words an underlined link; 1px rule 60px below the paragraph, 23px under it; label x 40px (cols 1–6); body x 730px (50.7%), 360px wide, 24px between the two paragraphs + 'Learn more ↗'</td><td>Footnote row, left: 'Tomorrow's brands, today.'</td><td>'Highlights' · 'See the work ↗' row, then a large work image</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.rejouice.com/" target="_blank" rel="noopener noreferrer">Rejouice</a> — The black section under the showreel: a 62px full-width paragraph whose first line alone starts at 18% (the indent stays empty) and ends in an underlined link, then a 1px rule with a short label on the left and two small paragraphs plus a learn-more link from the centre line, like a footnote.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Leave the indent empty. Put a label there and it becomes pattern 08 (run-in label). Two columns (about 230px) is right; one looks like a mistake, more than four leaves the first line too short.</li>
+          <li>The link at the end is part of the sentence: same size and weight, just underlined. Don't add a separate button.</li>
+          <li>The footnote text must be a narrow column (four columns) starting at the centre line (column 7) to read as a footnote. Rejouice is white on black; the demo is light.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="15-side-panel.html">← 15 Intro panel beside work</a>
+          <a class="pager__list" href="../../../home.html#intro">List</a>
+          <a class="pager__next" href="17-phrase-around-media.html">17 Phrase around media →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

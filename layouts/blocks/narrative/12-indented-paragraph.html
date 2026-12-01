@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narrative 12 Indented paragraph — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="12-indented-paragraph.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="12-indented-paragraph.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#narrative">← Project blocks · Narrative</a>
+    <h1 class="bar__title">Narrative 12 Indented paragraph</h1>
+    <p class="lang-switch"><a href="12-indented-paragraph.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec narrative narrative--12">
+        <div class="ph r-21x9 sec__media" role="img" aria-label="App overview image placeholder">APP OVERVIEW · 21:9</div>
+        <div class="narrative__text">
+          <p>The Onuljang App Renewal began with a simple phrase: going to the market. <br>People don’t just buy things at a market; they chat with the stallholder and get told what’s good today. <br>The new app focuses on bringing that conversation onto the screen.</p>
+          <p>Every stall can now post a ‘line of the day’, and the order screen shows notes from regular customers first. <br>To cut the time couriers wait outside the stall, the stallholder screen shows the time left until pickup in large type.</p>
+        </div>
+        <div class="ph r-21x9 sec__media" role="img" aria-label="Stall screen image placeholder">STALL SCREEN · 21:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it in long full-width image runs, common in Korean build case studies, to place explanatory paragraphs in between. The left indent keeps text off the image edges.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A full-width image at the top and bottom with two paragraphs indented into columns 3 to 10 between them. The first has three lines, the second two, with a line break after each sentence.">
+          <rect class="dg-media" x="16" y="12" width="288" height="64"/>
+          <rect class="dg-sub" x="64" y="92" width="190" height="5"/>
+          <rect class="dg-sub" x="64" y="101" width="176" height="5"/>
+          <rect class="dg-sub" x="64" y="110" width="140" height="5"/>
+          <rect class="dg-sub" x="64" y="124" width="192" height="5"/>
+          <rect class="dg-sub" x="64" y="133" width="168" height="5"/>
+          <rect class="dg-media" x="16" y="152" width="288" height="44"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Vinyl C</th><td>18px/500 (0.25rem, rem = 5vw)</td><td>31.5px (1.75)</td><td>Inside a 1350px box, 277px left and 120px right margin → starts 22% from the left at 66% width</td><td>None; a line break after every sentence</td><td>Full-width image (180px between modules)</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.vinylc.com/ko/works/gw00000122" target="_blank" rel="noopener noreferrer">Vinyl C</a> — The The Hyundai Hi work page: between full-width images, an 18px Korean paragraph starts 22% from the left at 66% width, with a manual line break after each sentence.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Don't give the paragraph a heading. If one is needed, use 01 Side label rows or 05 Label left, stack right.</li>
+          <li>Sentence-per-line breaks need short sentences. If a sentence runs past two lines in eight columns, drop the br and let it flow.</li>
+          <li>Keep the indent fixed across the page. Varying start points look like mistakes, not intent.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="11-statement-between-media.html">← 11 Statement between media</a>
+          <a class="pager__list" href="../../../blocks.html#narrative">List</a>
+          <a class="pager__next" href="13-two-equal-columns.html">13 Two equal columns →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intro 02 Diagonal split — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="02-diagonal-split.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="02-diagonal-split.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#intro">← Homepage sections · Intro</a>
+    <h1 class="bar__title">Intro 02 Diagonal split</h1>
+    <p class="lang-switch"><a href="02-diagonal-split.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec intro intro--02">
+        <p class="sec__label">WHAT WE DO</p>
+        <p class="sec__statement">We design and build brands <br>and digital products <br>tuned to human senses.</p>
+        <p class="sec__sub">Strategists, designers and engineers work as one team, and we stay after launch to keep refining.</p>
+        <div class="intro__cards">
+          <a class="intro__card" href="#">
+            <div class="ph r-3x2" role="img" aria-label="Meridian Rail project image placeholder">PROJECT · 3:2</div>
+            <p class="intro__card-title">Meridian Rail</p>
+            <p class="intro__card-meta">Brand identity · Website</p>
+          </a>
+          <a class="intro__card" href="#">
+            <div class="ph r-3x2" role="img" aria-label="Tamo Bank project image placeholder">PROJECT · 3:2</div>
+            <p class="intro__card-title">Tamo Bank</p>
+            <p class="intro__card-meta">Mobile app · Digital product</p>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when one big statement and a short body should sit apart on a diagonal. The eye travels from the label at top left to the body at bottom right, then straight into two-column cards.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="The label and the three-line statement sit in columns 1 to 6. The body sits in columns 7 to 11 and shares its last baseline with the statement. Two-column cards follow below.">
+          <rect class="dg-label" x="16" y="18" width="44" height="4"/>
+          <rect class="dg-text" x="16" y="32" width="140" height="16"/>
+          <rect class="dg-text" x="16" y="54" width="118" height="16"/>
+          <rect class="dg-text" x="16" y="76" width="132" height="16"/>
+          <rect class="dg-sub" x="160" y="67" width="116" height="5"/>
+          <rect class="dg-sub" x="160" y="77" width="120" height="5"/>
+          <rect class="dg-sub" x="160" y="87" width="84" height="5"/>
+          <rect class="dg-media" x="16" y="112" width="140" height="62"/>
+          <rect class="dg-media" x="164" y="112" width="140" height="62"/>
+          <rect class="dg-text" x="16" y="181" width="56" height="5"/>
+          <rect class="dg-text" x="164" y="181" width="48" height="5"/>
+          <rect class="dg-label" x="16" y="190" width="40" height="3"/>
+          <rect class="dg-label" x="164" y="190" width="44" height="3"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">ustwo</th><td>48px / 400, four lines. Body 21px</td><td>1.2</td><td>5% / 44%. Body at 51%, sharing the statement’s last baseline</td><td>Above the statement, 14px caps</td><td>Two-column cards</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://ustwo.com/" target="_blank" rel="noopener noreferrer">ustwo</a> — right below the home hero. Watch how the body on the right shares its last baseline with the statement, and the two-column cards that follow.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Align the body to the baseline of the statement’s last line. Top-align it and the diagonal is gone; it reads like a two-column table.</li>
+          <li>If the body runs longer than the statement it pokes out above and the diagonal collapses. Keep it to two or three lines, fewer than the statement.</li>
+          <li>On mobile the body drops below the statement. Give it its own top space (around 24px) instead of baseline alignment.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="01-offset-steps.html">← 01 Offset steps</a>
+          <a class="pager__list" href="../../../home.html#intro">List</a>
+          <a class="pager__next" href="03-narrow-column.html">03 Narrow right column →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

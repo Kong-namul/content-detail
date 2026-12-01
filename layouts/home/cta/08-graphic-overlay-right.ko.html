@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CTA·문의 08 배경 그래픽 위 오른쪽 글 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="08-graphic-overlay-right.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="08-graphic-overlay-right.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#cta">← 홈페이지 섹션 · CTA·문의</a>
+    <h1 class="bar__title">CTA·문의 08 배경 그래픽 위 오른쪽 글</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="08-graphic-overlay-right.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec cta cta--08">
+        <div class="ph ph--fill cta__bg" role="img" aria-label="배경 그래픽 자리">AURORA GRAPHIC</div>
+        <p class="sec__statement">다음 장면을 같이 그립니다</p>
+        <p class="sec__sub">온도 스튜디오와 새 프로젝트의 첫 장을 엽니다.</p>
+        <a class="sec__btn" href="#">프로젝트 문의하기</a>
+        <p class="cta__next">서울 인터랙션 어워드 2026 · 성수 브랜드 위크 2025 · 부산 디자인 마켓 선정</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">브랜드 그래픽(빛 · 질감 · 3D)이 강해서 크기는 그래픽이 내고, 글은 오른쪽 아래에 조용히 문의 한 줄만 얹고 싶을 때 쓴다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="배경 그래픽 자리가 섹션 전체(1~12칸 전부)를 덮는다. 그 위 오른쪽 반(7~12칸) 아래쪽에 제목 한 줄, 설명 한 줄, 작은 알약 버튼이 모여 있고, 맨 아래 왼쪽에 인증·수상 줄이 있다.">
+          <rect class="dg-media" x="0" y="0" width="320" height="170"/>
+          <rect class="dg-text" x="160" y="96" width="110" height="10"/>
+          <rect class="dg-sub" x="160" y="112" width="120" height="5"/>
+          <rect class="dg-label" x="160" y="124" width="48" height="12"/>
+          <rect class="dg-label" x="16" y="184" width="150" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">UXIS</th><td>제목 37.4px 세리프 / 400, 설명 20px, 선 알약 190×59 · 18px / 600</td><td>제목 normal(약 1.2)</td><td>47.9%부터(오른쪽 반), 화면 폭 오로라 그래픽 위 아래쪽, 그 위로 사이트맵 열</td><td>없음</td><td>인증 로고 줄 + 주소 한 줄</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://uxis.co.kr/" target="_blank" rel="noopener noreferrer">UXIS</a> — 국문 홈 맨 끝. 화면 폭 오로라 그래픽이 배경을 채우고, 오른쪽 반 아래쪽에 'Let’s Talk About Possibilities'와 국문 설명, 선 알약 '프로젝트 문의하기'가 작게 모이는 것을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>배경은 .ph 회색이라 실제(어두운 오로라)와 반대로 밝다. 글자는 --fg 그대로 두고 대비를 확인한다.</li>
+          <li>글 묶음을 아래로 모으려면 루트에 align-content end 와 min-height 를 같이 준다. min-height 만 주면 글이 위에 붙는다.</li>
+          <li>실제 제목이 37px로 작다. 키우고 싶어도 이 패턴은 '그래픽이 크기를 낸다'가 핵심이라 --fs-32 에 둔다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="07-inline-video-headline.ko.html">← 07 영상 낀 큰 문장 + 오른쪽 아래 연락처</a>
+          <a class="pager__list" href="../../../home.html#cta">목록</a>
+          <a class="pager__next" href="09-question-link-rows.ko.html">09 질문 + 큰 링크 행 + 오피스 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

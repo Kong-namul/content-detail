@@ -1,0 +1,60 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 커버 17 감성 카피 + 프로젝트명 — 참고: 이모션글로벌 (O'food), 바이널씨 (더현대Hi)
+   72px 굵은 두 줄 2~12칸 → 메타 3개 한 줄 2~12칸 → 16:9 미디어 화면 끝까지 → 개요 첫 줄 (라벨 1~3 · 문장 4~10)
+   ========================================================================== */
+.pat {
+  --goal-w: 24ch;
+}
+
+.cover--17 .sec__statement {
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  overflow-wrap: break-word;
+}
+
+.cover--17 .cover__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-24) var(--space-72);
+  margin-top: var(--space-72);
+}
+.cover--17 .cover__meta-label {
+  display: block;
+  font-size: var(--fs-label);
+  color: var(--fg-muted);
+}
+.cover--17 .cover__meta-value { font-size: var(--fs-18); }
+
+.cover--17 .sec__media {
+  margin: var(--space-96) calc(-1 * var(--gutter)) 0;
+  width: auto;  /* base.css .ph 의 width:100% 를 풀어야 음수 여백만큼 화면 끝까지 늘어난다 */
+  border-radius: 0;
+}
+
+.cover--17 .sec__label { margin-top: var(--space-96); }
+.cover--17 .cover__goal {
+  min-width: var(--goal-w);
+  margin-top: var(--space-16);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .cover--17 .sec__statement { grid-column: 2 / -1; }
+  .cover--17 .cover__meta { grid-column: 2 / -1; }
+  .cover--17 .sec__label { grid-column: 1 / 4; padding-top: var(--space-8); }
+  .cover--17 .cover__goal { grid-column: 4 / 11; margin-top: var(--space-96); }
+}
+
+@media (max-width: 1200px) {
+  .cover--17 .sec__statement br { display: none; }
+}
+@media (max-width: 1439px) {
+  .cover--17 .sec__statement:lang(en) br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .cover--17 .cover__meta { flex-direction: column; margin-top: var(--space-48); }
+}

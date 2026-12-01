@@ -1,0 +1,57 @@
+/* ==========================================================================
+   홈페이지 섹션 · 인트로 02 대각 2단 — 참고: ustwo
+   라벨(대문자)과 큰 문장 1~6칸 · 설명 7~11칸, 큰 문장 마지막 줄과 바닥선 맞춤 → 2단 카드
+   ========================================================================== */
+.intro--02 .sec__label {
+  margin-bottom: var(--space-24);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.intro--02 .sec__statement {
+  font-size: var(--fs-intro-m);
+  line-height: var(--lh-snug);
+}
+
+.intro--02 .sec__sub { margin-top: var(--space-24); }
+
+.intro--02 .intro__cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-48) var(--grid-gap);
+  margin-top: var(--space-120);
+}
+.intro--02 .intro__card { display: block; }
+.intro--02 .intro__card-title {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.intro--02 .intro__card-meta {
+  margin-top: var(--space-4);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.intro--02 .intro__card:hover .intro__card-title { text-decoration: underline; }
+
+@media (min-width: 769px) {
+  .intro--02 .sec__label,
+  .intro--02 .sec__statement { grid-column: 1 / 7; }
+  .intro--02 .sec__sub { grid-column: 7 / 12; margin-top: 0; }
+  /* 바닥선 맞춤: 지원 안 하는 브라우저는 아래 끝 맞춤 */
+  .intro--02 .sec__statement,
+  .intro--02 .sec__sub {
+    align-self: end;
+    align-self: last baseline;
+  }
+  .intro--02 .intro__cards { grid-column: 1 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .intro--02 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .intro--02 .intro__cards { grid-template-columns: 1fr; }
+}

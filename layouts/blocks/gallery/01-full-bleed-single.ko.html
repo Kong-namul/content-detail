@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이미지 갤러리 01 풀블리드 한 장 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="01-full-bleed-single.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="01-full-bleed-single.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← 프로젝트 상세 블록 · 이미지 갤러리</a>
+    <h1 class="bar__title">이미지 갤러리 01 풀블리드 한 장</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="01-full-bleed-single.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec gallery gallery--01">
+        <p class="sec__label">03 — 대합실 표지판</p>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="중앙 대합실 표지판 사진 자리">SIGNAGE · 16:9</div>
+        <p class="gallery__cap">Meridian Central 중앙 대합실, 2026</p>
+        <p class="gallery__cap">사진 한서진</p>
+        <p class="sec__sub">표지판은 열차 시각보다 <br>승강장 번호를 먼저 읽히게 했습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">공간 사진이나 장면 전환처럼 크기로 압도해야 하는 한 장에 쓴다. 여백 없이 화면 끝에서 끝까지 채운다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="라벨은 1~6칸. 그 아래 이미지가 1~12칸에 여백 없이 화면 끝에서 끝까지 찬다. 이미지 아래 왼쪽과 오른쪽에 캡션 두 줄, 마지막으로 뒤 문단이 7~12칸에 놓인다.">
+          <rect class="dg-label" x="16" y="12" width="64" height="4"/>
+          <rect class="dg-media" x="0" y="24" width="320" height="132"/>
+          <rect class="dg-label" x="16" y="164" width="96" height="4"/>
+          <rect class="dg-label" x="240" y="164" width="64" height="4"/>
+          <rect class="dg-sub" x="160" y="182" width="144" height="6"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">크기</th><th scope="col">간격</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Locomotive</th><td>1440×810 (16:9)</td><td>다음 미디어까지 약 150</td><td>x0 / 100%</td><td>없음</td><td>가운데 인셋 1130×636과 번갈아</td><td>브라우저</td></tr>
+              <tr><th scope="row">Manual</th><td>1440×1080 (4:3), 처음·끝 두 번</td><td>나머지 미디어 간격 32</td><td>x0 / 100% (나머지는 x32)</td><td>없음</td><td>1단·2단 리듬 갤러리</td><td>브라우저</td></tr>
+              <tr><th scope="row">바이널씨</th><td>1440×749 · 1440×1002 · 1440×1440 영상</td><td>—</td><td>x0 / 100%</td><td>없음</td><td>화면 폭 장문 이미지 (1440×2127~7589)</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://locomotive.ca/en/work/scout-motors" target="_blank" rel="noopener noreferrer">Locomotive — Scout Motors</a> — 1440×810 16:9 이미지가 여백 없이 화면 끝까지 차고, 가운데 인셋 한 장과 번갈아 나온다.</li>
+          <li><a class="ref__link" href="https://manual.studio/work/obamapresidentialcenter" target="_blank" rel="noopener noreferrer">Manual — Obama Presidential Center</a> — 나머지는 32px 여백 안에 두고 처음과 끝 사진만 1440×1080 풀블리드로 연다.</li>
+          <li><a class="ref__link" href="https://www.vinylc.com/ko/works/gw00000122" target="_blank" rel="noopener noreferrer">바이널씨 — 더현대Hi</a> — 화면 폭 영상(1440×749 · 1440×1440)이 여백 없이 위아래로 이어진다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>한 페이지에 두세 번까지만 쓴다. 계속 풀블리드면 크기 대비가 없어져 오히려 밋밋하다.</li>
+          <li>캡션과 다음 문단은 화면 끝이 아니라 여백 선에 맞춘다. 글까지 끝에 붙으면 읽기 시작점을 잃는다.</li>
+          <li>1440px에서 16:9면 높이가 810px라 화면 하나를 거의 다 쓴다. 위 라벨과 미디어 사이를 48px 안으로 두어 한 덩어리로 보이게 한다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="18-overlapping-deck.ko.html">← 18 겹친 카드 더미</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">목록</a>
+          <a class="pager__next" href="02-centered-inset.ko.html">02 가운데 인셋 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intro 17 Phrase around media — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="17-phrase-around-media.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="17-phrase-around-media.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#intro">← Homepage sections · Intro</a>
+    <h1 class="bar__title">Intro 17 Phrase around media</h1>
+    <p class="lang-switch"><a href="17-phrase-around-media.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec intro intro--17">
+        <p class="sec__label intro__year">©2014–2026</p>
+        <p class="sec__statement intro__frag intro__frag--top">A small studio,</p>
+        <p class="sec__statement intro__frag intro__frag--left">for long</p>
+        <div class="ph r-3x4 sec__media" role="img" aria-label="Studio portrait placeholder">STUDIO PORTRAIT · 3:4</div>
+        <p class="sec__statement intro__frag intro__frag--right">partnerships</p>
+        <a class="intro__link" href="#"><span>How we work</span><span class="intro__arrow">→</span></a>
+        <p class="intro__next">Featured work</p>
+        <p class="intro__work">Tamo Bank</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when one photo (people, space, a signature object) says more than a sentence. A short phrase is split into three pieces pinned to the top, left and right edges of a portrait image.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A portrait image stands at columns 5 to 8. One piece of the phrase sits above its left edge, one right-aligned beside its left side, and one at columns 9 to 11 dropped below the image top. A link with a rule sits at the image bottom edge. A small year label at upper right, and a label row with a rule at the bottom.">
+          <rect class="dg-label" x="266" y="10" width="38" height="6"/>
+          <rect class="dg-text" x="113" y="40" width="64" height="8"/>
+          <rect class="dg-text" x="60" y="52" width="48" height="8"/>
+          <rect class="dg-media" x="113" y="52" width="93" height="124"/>
+          <rect class="dg-text" x="211" y="86" width="52" height="8"/>
+          <rect class="dg-sub" x="211" y="166" width="70" height="1"/>
+          <rect class="dg-label" x="211" y="170" width="50" height="6"/>
+          <rect class="dg-label" x="16" y="184" width="44" height="5"/>
+          <rect class="dg-sub" x="16" y="192" width="288" height="1"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Locomotive</th><td>All text 26px / 400 (label, pieces, link)</td><td>31.2px (1.2), link 26px</td><td>Section 150px top and bottom; label '©2008-2026' x 1190px (82.6%); image x 500px (34.7%), 440×616; 'Seven Years' at the image's top-left edge; 'Running' 20px left of the image (right-aligned, at its top edge); '2018-2024' 20px right of it, 159px below its top edge; 'The dynasty →' 325×48, 2px top rule, at the image's bottom edge</td><td>'©2008-2026' at upper right</td><td>'Featured work' label + a list of project names, 110px, centred, split by rules</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://locomotive.ca/en" target="_blank" rel="noopener noreferrer">Locomotive</a> — The section right under the hero: three 26px pieces of one phrase attached to the top, left and right of a central portrait image (440×616), a link with a 2px top rule at the image's bottom edge and a year label at top right.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Three pieces, read top, then left, then right. One to three words each; longer pieces wrap in the side columns and lose the pinned-to-the-edge effect.</li>
+          <li>Pin them exactly: the top piece to the image's left edge, the left piece to its top edge, the link to its bottom edge. Off by a little and they look scattered.</li>
+          <li>Drop the right piece 160px below the image top (Locomotive 159px). Level with the left piece it becomes symmetrical and loses its movement. On mobile the pieces gather above and below the image and the relationship is lost.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="16-indent-footnote.html">← 16 Indent + footnote row</a>
+          <a class="pager__list" href="../../../home.html#intro">List</a>
+          <a class="pager__next" href="01-offset-steps.html">01 Offset steps →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

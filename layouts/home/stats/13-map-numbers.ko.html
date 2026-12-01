@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>숫자·성과 13 지도 위 숫자 세 줄 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="13-map-numbers.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="13-map-numbers.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#stats">← 홈페이지 섹션 · 숫자·성과</a>
+    <h1 class="bar__title">숫자·성과 13 지도 위 숫자 세 줄</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="13-map-numbers.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec stats stats--13">
+        <p class="sec__sub">서울 성수와 부산 영도, 두 도시에서 <br>한 팀으로 일합니다.</p>
+        <div class="stats__map">
+          <p class="stats__lines"><span>38명</span><span>2개 도시</span><span>한 팀</span></p>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="지도 자리">지도 자리 · 16:9</div>
+        </div>
+        <p class="stats__next">두 스튜디오 둘러보기</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">사람 수와 거점 수처럼 '흩어져 있지만 하나'라는 메시지를 숫자로 말하고 싶을 때 쓴다. 지도 위에 겹친 세 줄이 숫자를 목록이 아니라 한 문장처럼 읽히게 한다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="가운데 두 줄 문장이 3~11칸에 놓이고, 그 아래 지도 자리가 2~12칸을 차지한다. 지도 한가운데에 굵은 큰 글자 세 줄(숫자, 숫자, 말)이 겹쳐 가운데 정렬로 놓이고, 맨 아래에 가운데 정렬한 다음 연결 줄이 있다.">
+          <rect class="dg-sub" x="84" y="12" width="152" height="5"/>
+          <rect class="dg-sub" x="104" y="21" width="112" height="5"/>
+          <rect class="dg-media" x="40" y="36" width="240" height="135"/>
+          <rect class="dg-text" x="104" y="62" width="112" height="22"/>
+          <rect class="dg-text" x="84" y="90" width="152" height="22"/>
+          <rect class="dg-text" x="112" y="118" width="96" height="22"/>
+          <rect class="dg-label" x="120" y="186" width="80" height="5"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Landor — Home</th><td>위 문장 24px / 400, 숫자 줄 144px / 700 대문자(자간 -4.3px)</td><td>0.9(129.6px)</td><td>지도 9.5%부터 1167×660(81%), 세 줄 16.2%부터 974px 가운데 정렬, 지도 위에 겹침, 위 문장 25.4%부터 708px</td><td>'Our Landor Group also includes' 관계사 로고</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://landor.com/" target="_blank" rel="noopener noreferrer">Landor — Home</a> — 홈 아래쪽 회사 소개. 가운데 두 줄 문장 아래 점으로 찍은 세계 지도가 화면 80%를 차지하고, 그 위에 '1300 MINDS / 30 LOCATIONS / ONE TEAM' 세 줄이 144px 대문자로 겹쳐 가운데 정렬된 모양을 본다. 마지막 줄은 숫자 대신 'ONE'이다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제 144px은 공통 최대 --fs-display-1(약 122px)보다 크다. 토큰 최대로 재현한다.</li>
+          <li>세 번째 줄은 숫자가 아니라 '한 팀'처럼 말로 끝낸다. 세 줄 모두 숫자면 지도 위 통계표가 된다.</li>
+          <li>지도 자리표시 이름표는 왼쪽 아래로 옮긴다. 가운데에 두면 숫자 줄과 겹쳐 읽히지 않는다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="12-giant-number.ko.html">← 12 문장 + 화면을 채우는 숫자 하나</a>
+          <a class="pager__list" href="../../../home.html#stats">목록</a>
+          <a class="pager__next" href="14-number-sentence.ko.html">14 숫자가 든 큰 문장 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

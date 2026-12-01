@@ -1,0 +1,70 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 12 두 장 + 큰 헤드라인 — 참고: AREA 17
+   라벨 1~12칸 → 정사각 카드 두 장 1~6칸 · 7~12칸, 이름·기간은 작게(--fs-18), 헤드라인은 크게(--fs-32) 위계를 뒤집음
+   ========================================================================== */
+.next--12 {
+  padding-top: var(--space-48);
+  padding-bottom: var(--space-48);
+}
+
+.next--12 .next__credit {
+  padding-bottom: var(--space-16);
+  margin-bottom: var(--space-120);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.next--12 .sec__label { font-weight: var(--fw-medium); }
+.next--12 .sec__label:lang(en) {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.next--12 .next__card {
+  display: block;
+  margin-top: var(--space-32);
+}
+.next--12 .sec__media { border-radius: var(--radius-card); }
+.next--12 .next__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-16);
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+}
+.next--12 .next__period { color: var(--fg-muted); }
+.next--12 .next__headline {
+  display: block;
+  margin-top: var(--space-8);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+.next--12 .next__card:hover .next__headline { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--ul-offset); }
+
+.next--12 .next__foot {
+  margin-top: var(--space-72);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+}
+
+@media (min-width: 769px) {
+  .next--12 .next__credit { grid-column: 1 / -1; grid-row: 1; }
+  .next--12 .sec__label { grid-column: 1 / -1; grid-row: 2; }
+  .next--12 .next__card:nth-of-type(1) { grid-column: 1 / 7; grid-row: 3; }
+  .next--12 .next__card:nth-of-type(2) { grid-column: 7 / -1; grid-row: 3; }
+  .next--12 .next__foot { grid-column: 1 / -1; grid-row: 4; }
+}
+
+@media (max-width: 1200px) {
+  .next--12 .next__headline br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .next--12 .next__credit { margin-bottom: var(--space-72); }
+  .next--12 .next__card + .next__card { margin-top: var(--space-48); }
+  .next--12 .next__headline { font-size: var(--fs-24); }
+}

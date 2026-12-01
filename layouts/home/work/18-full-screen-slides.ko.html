@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>작업 목록 18 한 화면 한 작업 슬라이드 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="18-full-screen-slides.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="18-full-screen-slides.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#work">← 홈페이지 섹션 · 작업 목록</a>
+    <h1 class="bar__title">작업 목록 18 한 화면 한 작업 슬라이드</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="18-full-screen-slides.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec work work--18">
+        <p class="work__title">우리의 작업.</p>
+        <div class="work__slide">
+          <div class="ph ph--fill sec__media" role="img" aria-label="작업 영상 자리">WORK · 16:9</div>
+          <div class="work__overlay">
+            <div class="work__text"><p class="work__name">Tamo Bank.</p><p class="work__line">세 번 눌러 끝나는 송금.</p></div>
+            <p class="work__count"><span>01</span><span class="work__sep">/</span><span class="sec__muted">05</span></p>
+          </div>
+        </div>
+        <div class="work__progress"><span class="work__bar work__bar--on"></span><span class="work__bar"></span><span class="work__bar"></span><span class="work__bar"></span><span class="work__bar"></span></div>
+        <p class="work__next">일하는 방식 — 네 단계로 일합니다</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">대표작 다섯 개 안팎을 한 번에 하나씩, 화면을 꽉 채워 넘겨 보게 하고 싶을 때 쓴다. 큰 제목 하나로 섹션을 열고, 슬라이드 위 이름과 숫자가 지금 몇 번째인지 알려 준다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="1~8칸 큰 제목 아래 12칸 전체 폭 16:9 슬라이드 한 장, 왼쪽 아래에 이름과 한 줄, 오른쪽 아래에 숫자. 그 아래 다섯 칸 진행 막대.">
+          <rect class="dg-text" x="16" y="8" width="170" height="24"/>
+          <rect class="dg-media" x="16" y="40" width="288" height="140"/>
+          <rect class="dg-text" x="32" y="146" width="120" height="8"/>
+          <rect class="dg-sub" x="32" y="158" width="104" height="8"/>
+          <rect class="dg-label" x="272" y="160" width="20" height="6"/>
+          <rect class="dg-text" x="16" y="190" width="54" height="2"/>
+          <rect class="dg-sub" x="74" y="190" width="54" height="2"/>
+          <rect class="dg-sub" x="132" y="190" width="54" height="2"/>
+          <rect class="dg-sub" x="190" y="190" width="54" height="2"/>
+          <rect class="dg-sub" x="248" y="190" width="56" height="2"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Huge</th><td>제목 text-display-l = 4rem + 5.67vw ≈ 146px / 600(1440px); 슬라이드 이름 · 한 줄 text-h3 600</td><td>leading-display-tight</td><td>제목 col-span 8; 슬라이드 줄 flex-row(움직임 허용 시), 한 장 폭 100% · 높이 화면(헤더 제외), 안쪽 여백 20px, 카드 모서리 rounded-8; 글은 아래 정렬 layout-grid: 이름 1~8칸(흰색), 한 줄 1~6칸(흰색 50%); 5장</td><td>Our work.</td><td>—</td><td>원본 CSS</td></tr>
+              <tr><th scope="row">Wolff Olins</th><td>이름 20px, 한 줄 35px, 숫자 30px</td><td>1.1</td><td>캐러셀 h-full · snap-x; 글 덩이 아래 정렬, md 좌우 64px · 위아래 32px, 왼쪽 최대 600px, 오른쪽 '01/12'; 12장</td><td>—</td><td>Our Ambition 문장</td><td>원본 CSS</td></tr>
+              <tr><th scope="row">VinylC</th><td>—</td><td>—</td><td>main_wrap 안 img_wrap + title_wrap + paging_wrap(저작권 + '1 / 25')</td><td>—</td><td>—</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.hugeinc.com/" target="_blank" rel="noopener noreferrer">Huge</a> — 'Our work.' 거대 제목 아래, 한 장이 화면 하나를 채우는 둥근 카드가 옆으로 넘어가고 왼쪽 아래에 이름(흰색)과 한 줄(50% 흰색)이 같은 크기로 붙는 것을 본다.</li>
+          <li><a class="ref__link" href="https://www.wolffolins.com/" target="_blank" rel="noopener noreferrer">Wolff Olins</a> — 홈 맨 위 작업 캐러셀. 화면 높이 슬라이드, 왼쪽 아래 이름 20px + 한 줄 35px, 오른쪽 아래 '01/12' 숫자를 본다.</li>
+          <li><a class="ref__link" href="https://www.vinylc.com/ko" target="_blank" rel="noopener noreferrer">VinylC</a> — 메인 전체 화면 슬라이더. 제목 자리, '1 / 25' 페이지 숫자, 저작권 줄이 화면 아래에 붙는 구조를 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>제목은 --fs-display-1(약 122px)로 둔다. Huge 원본 146px는 공통 최대 토큰보다 커서 실제보다 작게 재현된다.</li>
+          <li>슬라이드 글은 이름과 한 줄을 같은 크기 · 같은 굵기로 쓰고 색만 나눈다. 크기를 다르게 하면 Wolff Olins식(작은 이름 + 큰 한 줄)이 되니 둘 중 하나로 정한다.</li>
+          <li>글이 들어간 16:9 상자라 모바일에서는 aspect-ratio를 풀고 최소 높이(440px)로 바꾼다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="17-filmstrip.ko.html">← 17 가운데 필름 띠</a>
+          <a class="pager__list" href="../../../home.html#work">목록</a>
+          <a class="pager__next" href="01-two-up-grid.ko.html">01 두 칸 3:2 그리드 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

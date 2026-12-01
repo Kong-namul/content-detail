@@ -1,0 +1,32 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 본문 12 들여쓴 단락 — 참고: 바이널씨
+   풀폭 이미지 1~12칸 → 들여쓴 단락 3~10칸 (문장마다 줄바꿈) → 풀폭 이미지
+   ========================================================================== */
+.pat {
+  --indent-gap: var(--space-120);
+  --indent-gap-m: var(--space-72);
+  --indent-para-gap: var(--space-32);
+}
+
+.narrative--12 .sec__media { border-radius: var(--radius-card); }
+
+.narrative--12 .narrative__text {
+  margin: var(--indent-gap-m) 0;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-body);
+  text-align: left;
+}
+.narrative--12 .narrative__text p + p { margin-top: var(--indent-para-gap); }
+
+@media (min-width: 769px) {
+  .narrative--12 .sec__media { grid-column: 1 / -1; }
+  .narrative--12 .narrative__text {
+    grid-column: 3 / 11;
+    margin: var(--indent-gap) 0;
+  }
+}
+
+@media (max-width: 1200px) {
+  .narrative--12 .narrative__text br { display: none; }
+}

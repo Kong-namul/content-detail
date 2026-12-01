@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Footer 01 Giant wordmark bleeding off the bottom — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="01-giant-wordmark-bleed.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="01-giant-wordmark-bleed.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#footer">← Homepage sections · Footer</a>
+    <h1 class="bar__title">Footer 01 Giant wordmark bleeding off the bottom</h1>
+    <p class="lang-switch"><a href="01-giant-wordmark-bleed.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec footer footer--01">
+        <p class="footer__year">© 2026 Ondo Studio</p>
+        <div class="footer__contact">
+          <p class="footer__lead">Questions are always welcome.</p>
+          <ul class="footer__list">
+            <li><a href="#"><span class="footer__arrow">→</span> Start a project</a></li>
+            <li><a href="#"><span class="footer__arrow">→</span> Cookie policy</a></li>
+            <li><a href="#"><span class="footer__arrow">→</span> Privacy notice</a></li>
+          </ul>
+        </div>
+        <ul class="footer__social">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Behance</a></li>
+          <li><a href="#">Vimeo</a></li>
+          <li><a href="#">Archive</a></li>
+        </ul>
+        <a class="footer__top" href="#"><span class="footer__top-arrow">↑</span>Back to top</a>
+        <p class="footer__wordmark">Ondo Studio</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when the footer takes the whole last screen and should end on the brand name alone. Information sits small along the top; a giant wordmark cropped by the bottom edge does the rest.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="One screen tall. A top info row splits into year (columns 1–4), contact links (6–9), socials (10–11) and back-to-top (12); a giant wordmark across columns 1–12 is cropped by the bottom edge.">
+          <rect class="dg-label" x="16" y="16" width="56" height="4"/>
+          <rect class="dg-label" x="136" y="16" width="60" height="4"/>
+          <rect class="dg-sub" x="136" y="24" width="44" height="3"/>
+          <rect class="dg-sub" x="136" y="30" width="52" height="3"/>
+          <rect class="dg-sub" x="136" y="36" width="48" height="3"/>
+          <rect class="dg-sub" x="232" y="16" width="28" height="3"/>
+          <rect class="dg-sub" x="232" y="22" width="32" height="3"/>
+          <rect class="dg-sub" x="232" y="28" width="30" height="3"/>
+          <rect class="dg-sub" x="232" y="34" width="26" height="3"/>
+          <rect class="dg-sub" x="232" y="40" width="28" height="3"/>
+          <rect class="dg-label" x="288" y="16" width="16" height="12"/>
+          <rect class="dg-text" x="16" y="132" width="264" height="68"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Wolff Olins</th><td>Wordmark 283px / 400 (custom face, variable height axis), info 16px</td><td>Wordmark 0.7 (198px line)</td><td>Footer 900 tall (min-h 100vh). Info at 4.3% · 43% · 80.2% · 89.4% (back to top); wordmark from 4.3%, 1316px wide, cropped by the bottom edge</td><td>End of document</td><td>Browser · Source CSS</td></tr>
+              <tr><th scope="row">Rejouice</th><td>Tagline 40px / 300, links 14px</td><td>Tagline 45.6px</td><td>Tagline 2.8%, menu 74.7%, socials 90.1%, wordmark SVG from 2.8% at 1360×217 closing the footer; footer 715 tall</td><td>End of document</td><td>Browser</td></tr>
+              <tr><th scope="row">Emotion</th><td>Slogan about 130px bold caps, contact title 24px / 600, links 20px / 500</td><td>—</td><td>Body from 10%, address aligned to the right at 90%, slogan across 10–90% on one line at the footer bottom</td><td>End of document (floating “See More Work” button)</td><td>Browser · Estimate</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.wolffolins.com/" target="_blank" rel="noopener noreferrer">Wolff Olins</a> — Scroll to the end: a full-height yellow footer with year, contact links, socials and 'Back to top' set small along the top, and a 283px wordmark filling the width and cropped by the bottom edge.</li>
+          <li><a class="ref__link" href="https://www.rejouice.com/" target="_blank" rel="noopener noreferrer">Rejouice</a> — Black footer: 40px tagline, email and newsletter on the left, menu and socials on the right, and a full-width wordmark (1360×217 SVG) closing the bottom.</li>
+          <li><a class="ref__link" href="https://www.emotion.co.kr/" target="_blank" rel="noopener noreferrer">Emotion</a> — Korean studio: grey footer with 'Scroll to Top' and policy links on top, a contact block in the middle and the all-caps slogan 'MAKE GREATNESS' filling the bottom.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The real wordmark is a 283px custom face filling 97% of the width. The rebuild uses --fs-display-0 (about 288px) in --font-serif, so 'Ondo Studio' is about 1130px (83%). Do not hard-code a bigger size to fill it (the sans version overflows at 1478px).</li>
+          <li>Crop the bottom only with a negative margin-bottom in em. Cutting more than 20% removes the lower half of the letters and the name stops reading.</li>
+          <li>Keep the information row at 18px. Larger info competes with the wordmark and weakens the single-giant-name effect.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="18-corner-pinned-frame.html">← 18 Corner-pinned frame footer</a>
+          <a class="pager__list" href="../../../home.html#footer">List</a>
+          <a class="pager__next" href="02-sign-off-word.html">02 One-word sign-off →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

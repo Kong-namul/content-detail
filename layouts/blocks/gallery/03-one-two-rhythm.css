@@ -1,0 +1,26 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 이미지 갤러리 03 1단·2단 리듬 — 참고: Pentagram (Alpha Bank)
+   1단(1~12칸 16:9) → 2단(1~6 · 7~12칸 1:1) → 1단(21:9). 가로·세로 간격 모두 24. 뒤 문단 7~12칸
+   ========================================================================== */
+.gallery--03 { row-gap: var(--grid-gap); }
+
+.gallery--03 .sec__label { margin-bottom: var(--space-24); }
+.gallery--03 .sec__sub { margin-top: var(--space-72); }
+
+@media (min-width: 769px) {
+  .gallery--03 .sec__label { grid-column: 1 / 7; }
+  .gallery--03 .r-16x9,
+  .gallery--03 .r-21x9 { grid-column: 1 / -1; }
+  .gallery--03 .r-1x1:nth-of-type(2) { grid-column: 1 / 7; }
+  .gallery--03 .r-1x1:nth-of-type(3) { grid-column: 7 / -1; }
+  .gallery--03 .sec__sub { grid-column: 7 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .gallery--03 .sec__sub br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .gallery--03 { row-gap: var(--space-16); }
+  .gallery--03 .sec__sub { margin-top: var(--space-48); }
+}

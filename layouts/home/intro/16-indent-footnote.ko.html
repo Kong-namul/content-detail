@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인트로 16 들여 쓴 문단 + 주석 줄 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="16-indent-footnote.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="16-indent-footnote.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#intro">← 홈페이지 섹션 · 인트로</a>
+    <h1 class="bar__title">인트로 16 들여 쓴 문단 + 주석 줄</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="16-indent-footnote.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec intro intro--16">
+        <p class="sec__statement">온도 스튜디오는 브랜드와 화면과 공간을 한 테이블에서 설계합니다. 한 해 여섯 프로젝트를 처음부터 끝까지 맡습니다. <a class="sec__u" href="#">일하는 방식 보기</a>.</p>
+        <div class="intro__foot">
+          <p class="intro__note">작게 일하고 오래 남습니다.</p>
+          <div class="intro__body">
+            <p>2014년 서울 성수동에서 시작해 2021년 부산 영도에 두 번째 작업실을 열었습니다.</p>
+            <p>한 프로젝트에 디자이너와 개발자가 첫 스케치부터 출시까지 같은 자리에 앉습니다.</p>
+            <a class="intro__more" href="#">더 알아보기 ↗</a>
+          </div>
+        </div>
+        <div class="intro__next">
+          <span>주요 작업</span>
+          <a href="#">작업 보기 ↗</a>
+        </div>
+        <div class="ph r-21x9 sec__media" role="img" aria-label="대표 작업 이미지 자리">TAMO BANK · 21:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">큰 문장 하나로 할 말을 다 하고, 연혁이나 일하는 방식 같은 사실은 작게 덧붙이고 싶을 때 쓴다. 첫 줄만 들여쓴 문단 아래 선을 긋고, 짧은 라벨과 좁은 칸 문단을 각주처럼 단다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="큰 문단 네 줄이 전체 폭을 쓰고, 첫 줄만 3칸 시작선에서 시작한다. 그 아래 1px 선을 긋고, 왼쪽 1~6칸에 짧은 라벨, 7~10칸에 작은 문단 두 개와 링크가 주석처럼 붙는다. 맨 아래에 라벨 줄과 풀폭 미디어가 이어진다.">
+          <rect class="dg-text" x="65" y="24" width="239" height="14"/>
+          <rect class="dg-text" x="16" y="42" width="288" height="14"/>
+          <rect class="dg-text" x="16" y="60" width="270" height="14"/>
+          <rect class="dg-text" x="16" y="78" width="96" height="14"/>
+          <rect class="dg-label" x="16" y="94" width="80" height="2"/>
+          <rect class="dg-sub" x="16" y="112" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="120" width="72" height="5"/>
+          <rect class="dg-sub" x="162" y="120" width="84" height="4"/>
+          <rect class="dg-sub" x="162" y="127" width="80" height="4"/>
+          <rect class="dg-sub" x="162" y="134" width="50" height="4"/>
+          <rect class="dg-sub" x="162" y="145" width="84" height="4"/>
+          <rect class="dg-sub" x="162" y="152" width="64" height="4"/>
+          <rect class="dg-label" x="162" y="163" width="40" height="4"/>
+          <rect class="dg-label" x="16" y="180" width="40" height="5"/>
+          <rect class="dg-label" x="264" y="180" width="40" height="5"/>
+          <rect class="dg-media" x="16" y="190" width="288" height="10"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Rejouice</th><td>문단 62px / 300 · 주석 줄 20px / 300</td><td>문단 67px(1.08) · 주석 24px(1.2)</td><td>문단 x 40px 폭 1360px, 첫 줄만 x 260px(18.1%)에서 시작, 끝 두 단어 밑줄 링크 · 문단 아래 60px에 1px 선, 선 아래 23px · 라벨 x 40px(1~6칸) · 본문 x 730px(50.7%) 폭 360px, 문단 2개 사이 24px + 'Learn more ↗'</td><td>주석 줄 왼쪽 'Tomorrow's brands, today.'</td><td>'Highlights' · 'See the work ↗' 줄 → 큰 작업 이미지</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.rejouice.com/" target="_blank" rel="noopener noreferrer">Rejouice</a> — 쇼릴 바로 아래 검은 섹션. 화면 폭 전체 62px 문단의 첫 줄만 18% 지점에서 시작하고(들여쓴 자리는 비움) 끝 단어가 밑줄 링크다. 그 아래 1px 선, 왼쪽 짧은 라벨과 가운데선부터 작은 문단 두 개 + 'Learn more ↗'가 각주처럼 붙는 모양을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>들여쓴 자리는 비워 둔다. 거기 라벨을 넣으면 08 런인 라벨이 된다. 폭은 2칸(약 230px) — 1칸이면 실수처럼 보이고 4칸을 넘으면 첫 줄이 너무 짧아진다.</li>
+          <li>문장 끝 링크는 문장의 일부다. 같은 크기 · 굵기에 밑줄만 두고, 따로 버튼을 달지 않는다.</li>
+          <li>주석 본문은 가운데선(7칸)에서 시작하는 좁은 칸(4칸)이어야 각주로 읽힌다. Rejouice는 검은 바탕 흰 글자다(재현은 밝은 바탕).</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="15-side-panel.ko.html">← 15 작업 옆 소개 패널</a>
+          <a class="pager__list" href="../../../home.html#intro">목록</a>
+          <a class="pager__next" href="17-phrase-around-media.ko.html">17 미디어 둘레 문구 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

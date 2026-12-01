@@ -1,0 +1,46 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 성과 숫자 16 괘선 수상 목록 — 참고: Ragged Edge
+   위 가는 선 · 라벨 1~3칸 · 괘선 목록 7~12칸(연도는 오른쪽 끝) → 다음 프로젝트 줄 1~12칸
+   ========================================================================== */
+.results--16 {
+  margin-top: var(--space-96);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+}
+
+.results--16 .results__label {
+  margin-bottom: var(--space-24);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.results--16 .results__awards li {
+  margin-bottom: var(--space-32);
+  padding-top: var(--space-12);
+  border-top: 1px solid var(--line);
+}
+.results--16 .results__row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-24);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.results--16 .results__year { flex: none; }
+.results--16 .results__cat {
+  margin-top: var(--space-8);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+.results--16 .results__next {
+  margin-top: var(--space-32);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .results--16 .results__label { grid-column: 1 / 4; margin-bottom: 0; }
+  .results--16 .results__awards { grid-column: 7 / -1; }
+  .results--16 .results__awards li { margin-bottom: var(--space-48); }
+  .results--16 .results__next { grid-column: 1 / -1; margin-top: var(--space-72); }
+}

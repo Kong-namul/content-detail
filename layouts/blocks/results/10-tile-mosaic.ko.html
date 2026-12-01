@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>성과 숫자 10 숫자 타일 모자이크 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="10-tile-mosaic.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="10-tile-mosaic.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#results">← 프로젝트 상세 블록 · 성과 숫자</a>
+    <h1 class="bar__title">성과 숫자 10 숫자 타일 모자이크</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="10-tile-mosaic.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec results results--10">
+        <p class="sec__label">결과</p>
+        <p class="results__text">열흘짜리 축제였지만, 캠페인은 끝난 뒤에도 항구 밖으로 퍼져 나갔습니다. 숫자 세 개로 남깁니다.</p>
+        <ul class="results__mosaic">
+          <li class="results__tile results__tile--dark"><p class="results__num">42개국</p><p class="results__cap">온라인 중계를 본 나라, 9개 언어 자막</p></li>
+          <li class="results__tile results__tile--light"><p class="results__num">1,200만</p><p class="results__cap">항구 지도 인터랙티브 페이지 조회</p></li>
+          <li class="results__tile results__tile--tall"><p class="results__num">3만</p><p class="results__cap">포스터와 배경화면 내려받기</p></li>
+        </ul>
+        <p class="results__next">다음 프로젝트 · Northmere Library</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">캠페인처럼 숫자 하나하나가 비주얼로 소비되는 프로젝트에서, 성과를 갤러리의 연장으로 보여 주고 싶을 때 쓴다. 크기가 다른 타일이 맞물려 숫자 셋에도 위계가 생긴다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="맨 위 가는 선 아래 왼쪽 반에 작은 라벨, 오른쪽 반에 문단이 놓인다. 그 아래 12칸 모자이크는 왼쪽 열에 가로형 타일 두 장, 오른쪽 열에 두 장 높이의 세로 타일 한 장이다. 맨 아래에 다음 프로젝트 줄이 있다.">
+          <rect class="dg-sub" x="16" y="16" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="24" width="40" height="4"/>
+          <rect class="dg-sub" x="160" y="24" width="140" height="4"/>
+          <rect class="dg-sub" x="160" y="32" width="120" height="4"/>
+          <rect class="dg-text" x="16" y="44" width="140" height="72"/>
+          <rect class="dg-sub" x="16" y="120" width="140" height="72"/>
+          <rect class="dg-media" x="160" y="44" width="144" height="148"/>
+          <rect class="dg-text" x="24" y="128" width="56" height="14"/>
+          <rect class="dg-sub" x="24" y="180" width="70" height="4"/>
+          <rect class="dg-text" x="168" y="52" width="40" height="14"/>
+          <rect class="dg-sub" x="168" y="180" width="90" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Koto · Microsoft 50th</th><td>라벨 11px 고정폭 대문자 회색, 문단 16px 회색, 숫자는 타일 이미지 안(alt 'Key stat: …')</td><td>문단 1.25</td><td>윗선 + 라벨 왼쪽 반 · 문단 61.9%부터 500px; 타일 왼쪽 532×329 두 장(간격 8) + 오른쪽 532×665 한 장, 모서리 6(왼쪽 사이드바 때문에 24.4%부터)</td><td>'Outcome' 작은 라벨</td><td>페이지 끝 → 다음 프로젝트</td><td>브라우저 · 원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://koto.com/projects/microsoft-50th" target="_blank" rel="noopener noreferrer">Koto — Microsoft 50th</a> — 'Outcome' 행(작은 라벨 · 오른쪽 반 문단) 아래, 숫자가 박힌 타일이 왼쪽 두 장(가로형) + 오른쪽 한 장(세로형)으로 맞물리는 모자이크를 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제 사이트는 숫자를 이미지에 넣었다(검색·번역 안 됨). 재현은 숫자를 HTML 글자로 둔다.</li>
+          <li>세로 타일 높이가 왼쪽 두 장 + 간격과 맞아야 모자이크가 닫힌다. 비율을 따로 주지 말고 grid-row로 늘린다.</li>
+          <li>타일 면 셋이 같은 색이면 그냥 3칸 그리드처럼 보인다. 명도를 한 단계씩 달리한다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="09-quiet-arrow-stat.ko.html">← 09 본문 크기 숫자 + 화살표 배지</a>
+          <a class="pager__list" href="../../../blocks.html#results">목록</a>
+          <a class="pager__next" href="11-panel-before-after.ko.html">11 둥근 패널 + 전후 비교 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

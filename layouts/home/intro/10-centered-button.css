@@ -1,0 +1,57 @@
+/* ==========================================================================
+   홈페이지 섹션 · 인트로 10 가운데 + 버튼 — 참고: Instrument · 이모션 · Droga5
+   세리프 2줄 3~10칸 가운데 정렬 → 알약 버튼 → 120px 뒤 필터 칩 4개 → 4열 작업 그리드(3:4)
+   ========================================================================== */
+.intro--10 .sec__statement {
+  font-family: var(--font-serif);
+  font-size: var(--fs-intro-l);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+  text-align: center;
+  text-wrap: balance;
+}
+/* <br> 은 첫 줄이 3~10칸에 다 들어갈 때만 살린다. 72px 첫 줄 폭: 영문 약 560px(940px 이상), 국문 약 830px(1340px 이상).
+   못 들어가는 폭에서는 끄고 balance 로 두 줄을 고르게 나눈다. */
+@media (max-width: 1339px) {
+  .intro--10 .sec__statement:lang(ko) br { display: none; }
+}
+@media (max-width: 939px) {
+  .intro--10 .sec__statement br { display: none; }
+}
+
+/* 큰 세리프 아래라 버튼 글자를 한 단계 키운다 (Instrument 18px) */
+.intro--10 .sec__btn {
+  justify-self: center;
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+}
+
+.intro--10 .sec__chips { margin-top: var(--space-120); }
+
+.intro--10 .intro__work {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-48) var(--grid-gap);
+  margin-top: var(--space-32);
+}
+.intro--10 .intro__work-item { display: block; }
+.intro--10 .intro__work-title {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.intro--10 .intro__work-meta {
+  margin-top: var(--space-4);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.intro--10 .intro__work-item:hover .intro__work-title { text-decoration: underline; }
+
+@media (min-width: 769px) {
+  .intro--10 .sec__statement { grid-column: 3 / 11; }
+  .intro--10 .sec__btn,
+  .intro--10 .sec__chips,
+  .intro--10 .intro__work { grid-column: 1 / -1; }
+  .intro--10 .intro__work { grid-template-columns: repeat(4, 1fr); }
+}

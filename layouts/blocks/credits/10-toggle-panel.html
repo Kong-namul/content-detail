@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Credits 10 Toggle panel — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="10-toggle-panel.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="10-toggle-panel.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#credits">← Project blocks · Credits</a>
+    <h1 class="bar__title">Credits 10 Toggle panel</h1>
+    <p class="lang-switch"><a href="10-toggle-panel.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec credits credits--10">
+        <div class="ph r-21x9 sec__media" role="img" aria-label="Cover image placeholder">COVER · 21:9</div>
+        <div class="credits__head">
+          <p class="credits__project">Northmere Library Annual Report</p>
+          <a class="sec__btn credits__toggle" href="#" aria-expanded="true" aria-controls="credits-panel">Credits −</a>
+        </div>
+        <div class="credits__panel" id="credits-panel">
+          <p class="credits__group"><span class="credits__group-title">Scope</span>Editorial design <br>Art direction <br>Photo direction</p>
+          <p class="credits__group"><span class="credits__group-title">Library collaborators</span>Ellie Harris <br>Noah Bell <br>Marcus Wade</p>
+        </div>
+        <div class="credits__desc">
+          <p class="credits__sub">Introduction</p>
+          <p>Every year Northmere Library sums up its loans, events and donations in a single report.</p>
+          <p class="credits__sub">Challenge</p>
+          <p>The task was to turn a document full of numbers into a book people want to pick up again.</p>
+          <a class="sec__btn" href="#">Read more</a>
+        </div>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="First image placeholder">FIRST IMAGE · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when credits should stay folded by default and open on demand. The panel opens in two narrow columns beside the title, so the description column never moves.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A wide cover on top; the large project name and a button in columns 1-3, the opened credits in two groups in columns 4-5, the introduction and challenge text with a button in columns 8-12, another wide image below.">
+          <rect class="dg-media" x="16" y="8" width="288" height="56"/>
+          <rect class="dg-text" x="16" y="76" width="64" height="14"/>
+          <rect class="dg-label" x="16" y="96" width="32" height="8"/>
+          <rect class="dg-label" x="88" y="76" width="36" height="4"/>
+          <rect class="dg-sub" x="88" y="84" width="40" height="4"/>
+          <rect class="dg-sub" x="88" y="91" width="40" height="4"/>
+          <rect class="dg-sub" x="88" y="98" width="40" height="4"/>
+          <rect class="dg-label" x="88" y="110" width="40" height="4"/>
+          <rect class="dg-sub" x="88" y="118" width="34" height="4"/>
+          <rect class="dg-sub" x="88" y="125" width="34" height="4"/>
+          <rect class="dg-sub" x="88" y="132" width="34" height="4"/>
+          <rect class="dg-label" x="184" y="76" width="30" height="4"/>
+          <rect class="dg-sub" x="184" y="84" width="116" height="5"/>
+          <rect class="dg-sub" x="184" y="92" width="116" height="5"/>
+          <rect class="dg-sub" x="184" y="100" width="76" height="5"/>
+          <rect class="dg-label" x="184" y="112" width="30" height="4"/>
+          <rect class="dg-sub" x="184" y="120" width="116" height="5"/>
+          <rect class="dg-sub" x="184" y="128" width="66" height="5"/>
+          <rect class="dg-label" x="184" y="140" width="32" height="8"/>
+          <rect class="dg-media" x="16" y="166" width="288" height="28"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Type size</th><th scope="col">Line height</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Manual</th><td>Title 45px · button 10px · credits 16px (group titles uppercase 500, names grey)</td><td>17-18px</td><td>Title x 32 (2.2%), 332 wide · open panel x 380 (26.4%), 216 wide (closed height 0, open 394px) · description x 844 (58.6%), 564 wide</td><td>Credits (pill button)</td><td>Read more in the description, then the image stream</td><td>Browser · Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://manual.studio/work/airbnb" target="_blank" rel="noopener noreferrer">Manual</a> — A small Credits button under the title: it opens a narrow two-column panel beside the title (height 0 to auto) with SCOPE and COLLABORATORS; the description column stays put.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The demo is frozen in the open state. A real toggle needs aria-expanded and aria-controls on the button.</li>
+          <li>The panel is two columns (about 210px) wide, so long role names wrap. Keep them to two or three words.</li>
+          <li>Closed, the credits are invisible. Do not use it where the people must be credited.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="09-run-in-line.html">← 09 Run-in line</a>
+          <a class="pager__list" href="../../../blocks.html#credits">List</a>
+          <a class="pager__next" href="11-intro-row.html">11 Intro row credits →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narrative 01 Side label rows — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="01-side-label-rows.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="01-side-label-rows.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#narrative">← Project blocks · Narrative</a>
+    <h1 class="bar__title">Narrative 01 Side label rows</h1>
+    <p class="lang-switch"><a href="01-side-label-rows.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec narrative narrative--01">
+        <div class="narrative__row">
+          <p class="sec__label">Overview</p>
+          <p class="narrative__body">Meridian Rail is a regional railway linking seven cities along the south coast. When the network doubled in 2025, buying tickets, changing trains and checking delays all had to move into one app.</p>
+        </div>
+        <div class="narrative__row">
+          <p class="sec__label">Challenge</p>
+          <p class="narrative__body">Every station had its own signs and tickets were split across three booking sites, so first-time riders rarely knew where to start. Half of all calls to customer service asked the same question.</p>
+        </div>
+        <div class="narrative__row">
+          <p class="sec__label">Approach</p>
+          <p class="narrative__body">We interviewed twenty drivers and station staff and found the six moments where passengers stall most often. Station guidance, booking and live running information got one name and one set of screen rules, and those six moments were fixed first.</p>
+        </div>
+        <div class="narrative__row">
+          <p class="sec__label">Outcome</p>
+          <p class="narrative__body">Three months after launch, the new app handled 72% of all bookings. Calls asking that same question fell by more than half.</p>
+        </div>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="Station signage image placeholder">STATION SIGNAGE · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to set out a fixed sequence such as overview, challenge, approach and outcome, one row each. Skimming the labels alone gives the shape of the story.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Four rows stack vertically: a short label in columns 1 to 3 and two or three lines of body in columns 5 to 12. A thin rule sits above every row from the second on. An image placeholder fills columns 1 to 12 below.">
+          <rect class="dg-label" x="16" y="22" width="44" height="5"/>
+          <rect class="dg-sub" x="112" y="21" width="192" height="5"/>
+          <rect class="dg-sub" x="112" y="30" width="186" height="5"/>
+          <rect class="dg-sub" x="112" y="39" width="120" height="5"/>
+          <rect class="dg-sub" x="16" y="58" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="68" width="40" height="5"/>
+          <rect class="dg-sub" x="112" y="67" width="192" height="5"/>
+          <rect class="dg-sub" x="112" y="76" width="176" height="5"/>
+          <rect class="dg-sub" x="112" y="85" width="96" height="5"/>
+          <rect class="dg-sub" x="16" y="104" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="114" width="40" height="5"/>
+          <rect class="dg-sub" x="112" y="113" width="192" height="5"/>
+          <rect class="dg-sub" x="112" y="122" width="160" height="5"/>
+          <rect class="dg-sub" x="16" y="141" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="151" width="40" height="5"/>
+          <rect class="dg-sub" x="112" y="150" width="188" height="5"/>
+          <rect class="dg-sub" x="112" y="159" width="140" height="5"/>
+          <rect class="dg-media" x="16" y="176" width="288" height="20"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Work &amp; Co</th><td>Label 21px/500, serif body 24px</td><td>Body 36px (1.5)</td><td>Label cols 1-3, body cols 5-12 (Col--lg-3 · Offset 1 · Col--lg-8)</td><td>1px #ddd rule above each block, 100px below it</td><td>Outcomes numbers → Overview → quote</td><td>Source CSS</td></tr>
+              <tr><th scope="row">Emotion</th><td>Label 14px uppercase + 12px dot, body 24px/700</td><td>40px (1.67)</td><td>Inside 1264px, label column min 300px, body takes the rest</td><td>Dot + uppercase English</td><td>Image 120px below</td><td>Source CSS</td></tr>
+              <tr><th scope="row">Studio Dumbar</th><td>Label 20px = body 20px</td><td>1.25</td><td>Label cols 4-6, body cols 7-12 (pushed in 25%)</td><td>h3 at body size</td><td>After a 30px intro paragraph</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://work.co/clients/virgin-america/" target="_blank" rel="noopener noreferrer">Work &amp; Co</a> — Virgin America's Overview and What We Did blocks: label in 3 columns, one column gap, serif body in 8, a 1px grey rule above each block.</li>
+          <li><a class="ref__link" href="https://www.emotion.co.kr/works/30064" target="_blank" rel="noopener noreferrer">Emotion</a> — The title-box on the work page: a dot and an uppercase label in a 300px column, 24px bold Korean body beside it.</li>
+          <li><a class="ref__link" href="https://studiodumbar.com/work/24-vincent-van-gogh-museum" target="_blank" rel="noopener noreferrer">Studio Dumbar</a> — The Strategy, Design and Results rows: label in columns 4-6, body in 7-12, both at the same 20px.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep labels to one or two words. If a label wraps in three columns, row heights drift and the rhythm breaks.</li>
+          <li>Don't enlarge both the rule and the gaps. --space-48 under the rule and --space-96 between rows is enough.</li>
+          <li>If a body runs past five lines, switch to a long-read layout with subheads such as 03 Claim, then center column.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="18-edge-notes.html">← 18 Edge notes</a>
+          <a class="pager__list" href="../../../blocks.html#narrative">List</a>
+          <a class="pager__next" href="02-sticky-claim.html">02 Sticky claim →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>본문 06 같은 크기 큰 글 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="06-uniform-large-type.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="06-uniform-large-type.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#narrative">← 프로젝트 상세 블록 · 본문</a>
+    <h1 class="bar__title">본문 06 같은 크기 큰 글</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="06-uniform-large-type.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec narrative narrative--06">
+        <div class="narrative__chapter">
+          <p class="narrative__h">정의</p>
+          <p class="narrative__p">하늘 천문대는 도시에서 별을 볼 수 있는 몇 안 되는 곳이지만, 사람들은 이곳을 아이들 견학 장소로만 기억했습니다. 우리는 천문대를 밤에만 문을 여는 작은 극장으로 다시 소개하기로 했습니다.</p>
+        </div>
+        <div class="narrative__chapter">
+          <p class="narrative__h">만들기</p>
+          <p class="narrative__p">입장권은 그날 밤 보이는 별자리에 따라 바뀌고, 안내문은 눈이 어둠에 익는 15분을 기준으로 쓰였습니다. 낮에 보던 웹사이트도 해가 지면 어두운 화면으로 바뀝니다.</p>
+        </div>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="밤하늘 이미지 자리">NIGHT SKY · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">문단 수가 적고 문장 하나하나를 천천히 읽히고 싶을 때 쓴다. 소제목까지 본문과 같은 크기라서 글 자체가 화면의 주인공이 된다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="위 1~12칸 선 아래 3~10칸에 소제목 한 줄과 같은 크기의 본문 네 줄이 놓이고, 같은 구성의 두 번째 챕터가 이어진다. 맨 아래 1~12칸에 이미지 자리가 있다.">
+          <rect class="dg-sub" x="16" y="18" width="288" height="1"/>
+          <rect class="dg-text" x="64" y="26" width="36" height="9"/>
+          <rect class="dg-text" x="64" y="42" width="192" height="9"/>
+          <rect class="dg-text" x="64" y="55" width="186" height="9"/>
+          <rect class="dg-text" x="64" y="68" width="192" height="9"/>
+          <rect class="dg-text" x="64" y="81" width="120" height="9"/>
+          <rect class="dg-sub" x="16" y="102" width="288" height="1"/>
+          <rect class="dg-text" x="64" y="110" width="44" height="9"/>
+          <rect class="dg-text" x="64" y="126" width="192" height="9"/>
+          <rect class="dg-text" x="64" y="139" width="180" height="9"/>
+          <rect class="dg-text" x="64" y="152" width="100" height="9"/>
+          <rect class="dg-media" x="16" y="174" width="288" height="22"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Ragged Edge</th><td>소제목 30px = 본문 30px</td><td>1.2</td><td>12칸 중 3~10칸, 위 1px 선(투명도 20%)</td><td>화면 왼쪽 아래 고정 'Chapters' 버튼</td><td>라벨 2칸 + 설명 4칸 + 이미지 줄</td><td>원본 CSS</td></tr>
+              <tr><th scope="row">Locomotive</th><td>제목 26px = 본문 26px</td><td>1.2</td><td>4칸 그리드 중 3~4칸(오른쪽 반), 제목은 왼쪽 위 절대 위치</td><td>섹션 위 선(overline) 아래 7px</td><td>Awards (3) 목록</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://raggededge.com/partnerships/granola" target="_blank" rel="noopener noreferrer">Ragged Edge</a> — Granola의 Define·Create·Commit 챕터. 1px 선 아래 3~10칸에 30px 소제목과 30px 본문이 같은 크기로 이어진다.</li>
+          <li><a class="ref__link" href="https://locomotive.ca/en/work/scout-motors" target="_blank" rel="noopener noreferrer">Locomotive</a> — Scout Motors의 About. 제목 'About'과 본문이 같은 26px, 본문은 오른쪽 반에, 제목은 선 위 왼쪽 끝에 붙는다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>본문이 세 문단을 넘으면 쓰지 않는다. 32px 본문이 길어지면 읽는 속도가 크게 떨어진다.</li>
+          <li>소제목을 더 키우지 않는다. 굵기 차이만 남겨야 이 패턴의 조용한 느낌이 산다.</li>
+          <li>한 줄 폭이 8칸을 넘지 않게 한다. 큰 글자에 넓은 폭이면 줄 끝에서 다음 줄 처음을 놓친다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="05-label-left-stack-right.ko.html">← 05 라벨 왼쪽 반</a>
+          <a class="pager__list" href="../../../blocks.html#narrative">목록</a>
+          <a class="pager__next" href="07-big-number-chapter.ko.html">07 큰 번호 챕터 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 성과 숫자 01 라벨 열 + 숫자 2×2 — 참고: Work & Co
+   제목 1~3칸 · 숫자 2×2 5~12칸(각 4칸 폭) · 단위는 숫자 윗선에 반 크기로 · 뒤: 다음 블록 첫 줄 1~12칸
+   ========================================================================== */
+.pat {
+  --cap-w: 260px;
+}
+
+.results--01 { border-top: 1px solid var(--line); }
+
+.results--01 .results__title {
+  padding-top: var(--space-24);
+  margin-bottom: var(--space-32);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+
+.results--01 .results__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: var(--space-24);
+  row-gap: var(--space-48);
+  padding-top: var(--space-24);
+}
+.results--01 .results__fig {
+  display: flex;
+  align-items: flex-start;
+}
+.results--01 .results__num {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.results--01 .results__unit {
+  margin-left: var(--space-4);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+}
+.results--01 .results__cap {
+  max-width: var(--cap-w);
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+
+.results--01 .results__next {
+  margin-top: var(--space-72);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .results--01 .results__title { grid-column: 1 / 4; margin-bottom: 0; }
+  .results--01 .results__grid { grid-column: 5 / -1; row-gap: var(--space-72); padding-top: 0; }
+  .results--01 .results__num { font-size: var(--fs-display-2); }
+  .results--01 .results__unit { font-size: var(--fs-48); }
+  .results--01 .results__cap { margin-top: var(--space-48); font-size: var(--fs-18); }
+  .results--01 .results__next { grid-column: 1 / -1; margin-top: var(--space-120); }
+}

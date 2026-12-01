@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overview & meta 14 Centred title + two columns — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="14-two-column-text.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="14-two-column-text.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#overview">← Project blocks · Overview & meta</a>
+    <h1 class="bar__title">Overview & meta 14 Centred title + two columns</h1>
+    <p class="lang-switch"><a href="14-two-column-text.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec overview overview--14">
+        <p class="sec__statement">Seorim Group 70th Anniversary Identity</p>
+        <p class="overview__col">Turning seventy this year, Seorim Group wanted a celebration that lasts all year rather than one big event. Ondo Studio kept the current symbol, drawn from the chimney of the first factory in 1956, and built an anniversary identity that adds time on top of it.</p>
+        <p class="overview__col">We split the symbol's chimney line into seventy fine lines, a pattern that grows by one line for every year. The pattern runs at the same spacing through the anniversary book, the headquarters facade and staff badges.</p>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="Anniversary film placeholder">ANNIVERSARY FILM · 16:9</div>
+        <ul class="overview__credits">
+          <li><span class="overview__role">Creative direction</span><span>Onyu Kim</span></li>
+          <li><span class="overview__role">Art direction</span><span>Seoha Park</span></li>
+          <li><span class="overview__role">Design</span><span>Dodam Lee, Yunseul Choi</span></li>
+          <li><span class="overview__role">Motion design</span><span>Haram Jang</span></li>
+        </ul>
+        <ul class="overview__credits">
+          <li><span class="overview__role">Client</span><span>Seorim Group</span></li>
+          <li><span class="overview__role">Year</span><span>March 2026</span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for identity projects whose introduction splits neatly into two paragraphs. The two paragraphs sit side by side like newspaper columns under a centred title, and the credits follow the same two columns.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A centred title spans columns 1-12, with left-aligned paragraphs in columns 1-6 and 7-12 below it. A full-width 16:9 film follows, then credit lists in the same two halves.">
+          <rect class="dg-text" x="72" y="14" width="176" height="12"/>
+          <rect class="dg-sub" x="16" y="38" width="136" height="4"/>
+          <rect class="dg-sub" x="16" y="46" width="130" height="4"/>
+          <rect class="dg-sub" x="16" y="54" width="136" height="4"/>
+          <rect class="dg-sub" x="16" y="62" width="136" height="4"/>
+          <rect class="dg-sub" x="16" y="70" width="90" height="4"/>
+          <rect class="dg-sub" x="160" y="38" width="140" height="4"/>
+          <rect class="dg-sub" x="160" y="46" width="136" height="4"/>
+          <rect class="dg-sub" x="160" y="54" width="140" height="4"/>
+          <rect class="dg-sub" x="160" y="62" width="130" height="4"/>
+          <rect class="dg-sub" x="160" y="70" width="100" height="4"/>
+          <rect class="dg-media" x="16" y="84" width="288" height="70"/>
+          <rect class="dg-label" x="16" y="164" width="60" height="3"/>
+          <rect class="dg-label" x="16" y="170" width="52" height="3"/>
+          <rect class="dg-label" x="16" y="176" width="64" height="3"/>
+          <rect class="dg-label" x="16" y="182" width="48" height="3"/>
+          <rect class="dg-label" x="160" y="164" width="52" height="3"/>
+          <rect class="dg-label" x="160" y="170" width="40" height="3"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Position · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">studio fnt — Samyang Group 100th</th><td>Title h1 (Cargo default), body and credits at default size</td><td>—</td><td>Two grid-col 'x11' in one grid-row (equal halves, grid-gutter 4), title text-align center, paragraphs text-align left. Below: 16:9 video (padding 56.25%), a photo credit line, '- Role: Name' credits in two groups</td><td>No labels — '- Client:' '- Year:' line prefixes</td><td>Video, then a run of photos</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://studiofnt.com/Samyang-Group-100th-Anniversary-Identity" target="_blank" rel="noopener noreferrer">studio fnt — Samyang Group 100th Anniversary Identity</a> — Two left-aligned paragraphs side by side in equal halves under a centred title. After the film, '- Role: Name' credits and '- Client / - Year' form two groups again.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep the two columns about the same length. If one is twice as long, it reads as text plus empty space, not two columns.</li>
+          <li>Centre the title, left-align the text. Centred body text gives ragged line starts that are hard to read.</li>
+          <li>Both columns are consecutive paragraphs in one language. Do not put Korean and English side by side; the language switch handles that.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="13-corner-thumbnail.html">← 13 Corner thumbnail</a>
+          <a class="pager__list" href="../../../blocks.html#overview">List</a>
+          <a class="pager__next" href="15-two-line-title.html">15 Two-line title + meta line →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

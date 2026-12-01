@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cover 02 Full-bleed side title — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="02-full-bleed-side-title.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="02-full-bleed-side-title.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#cover">← Project blocks · Cover</a>
+    <h1 class="bar__title">Cover 02 Full-bleed side title</h1>
+    <p class="lang-switch"><a href="02-full-bleed-side-title.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec cover cover--02">
+        <div class="ph ph--fill sec__media" role="img" aria-label="Cover image placeholder">COVER IMAGE</div>
+        <p class="sec__label">Work</p>
+        <div class="cover__head">
+          <p class="sec__statement">Haneul Air</p>
+          <p class="sec__sub">An app for booking <br>flights without the noise</p>
+        </div>
+        <p class="cover__next">We cut the twelve steps it took to buy one ticket down to five.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when the subject of the image sits on the right and the left side is quiet. The name and a short line are grouped mid-left so they stay off the subject.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Media fills the screen. A breadcrumb label sits top left in columns 1–3; halfway down, columns 1–5 hold the name and a narrow two-line description. Columns 6–12 stay empty so the media shows.">
+          <rect class="dg-media" x="0" y="0" width="320" height="200"/>
+          <rect class="dg-label" x="16" y="36" width="20" height="4"/>
+          <rect class="dg-text" x="16" y="84" width="100" height="20"/>
+          <rect class="dg-sub" x="16" y="112" width="72" height="4"/>
+          <rect class="dg-sub" x="16" y="120" width="60" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Position · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">ustwo — Peloton</th><td>Name 105px / 700, description 21px / 300</td><td>Name 94px (0.9), description 27px</td><td>Image 1440×900. Breadcrumb x 79 · y 168, name x 79 · y 398, description y 492 · 322 wide (22%)</td><td>Breadcrumb 'Work' 14px monospace</td><td>Next section: a 38px sentence block from the 28% mark</td><td>Browser</td></tr>
+              <tr><th scope="row">Lusion — Devin AI</th><td>Name 72px / 400, description 12px</td><td>Name 68px (0.95), description 18px</td><td>Canvas 1440×900. Name x 72 · y 290 · 38% wide, two paragraphs at y 406 · 490 · 326 wide (23%)</td><td>None</td><td>'scroll to explore' hint (top right)</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://ustwo.com/work/peloton/" target="_blank" rel="noopener noreferrer">ustwo — Peloton</a> — A 105px bold name and a two-line description 22% wide, grouped at the left, halfway down a full-bleed image. Breadcrumb top left.</li>
+          <li><a class="ref__link" href="https://lusion.co/projects/devin_ai/" target="_blank" rel="noopener noreferrer">Lusion — Devin AI</a> — Over a full-screen 3D canvas: a 72px name on the left with two tiny paragraphs 23% wide below it.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep the description to two or three lines. Longer, it becomes a text box on top of the media and the layout loses its point.</li>
+          <li>On phones there is no empty right side, so the text covers the subject. Align it to the bottom or prepare a separate portrait crop.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="01-full-bleed-title.html">← 01 Full-bleed title</a>
+          <a class="pager__list" href="../../../blocks.html#cover">List</a>
+          <a class="pager__next" href="03-centered-name.html">03 Centered name →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

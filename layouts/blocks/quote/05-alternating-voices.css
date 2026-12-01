@@ -1,0 +1,66 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 인용 05 미디어와 번갈아 여러 목소리 — 참고: Wolff Olins (Bergdorf Goodman), ustwo (The i Paper)
+   인용 A(1~8칸, 36ch) → 풀폭 16:9(120px 아래) → 같은 크기 · 같은 칸의 인용 B → 다음 챕터 라벨 1~3 + 문장 5~10칸
+   ========================================================================== */
+.pat {
+  --measure: 36ch;
+}
+
+.quote--05 { padding-top: var(--space-96); }
+
+.quote--05 .sec__statement {
+  max-width: var(--measure);
+  font-family: var(--font-serif);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  text-wrap: balance;
+}
+.quote--05 .quote__role {
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+.quote--05 .sec__media { margin-top: var(--space-120); }
+.quote--05 .quote__b { margin-top: var(--space-120); }
+
+.quote--05 .quote__label {
+  margin-top: var(--space-120);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.quote--05 .quote__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .quote--05 .sec__statement,
+  .quote--05 .quote__role { grid-column: 1 / 9; }
+  .quote--05 .sec__media { grid-column: 1 / -1; }
+  .quote--05 .quote__label { grid-column: 1 / 4; }
+  .quote--05 .quote__next { grid-column: 5 / 11; }
+  /* 라벨과 문장이 같은 줄에 앉도록 문장 쪽 위 여백을 라벨 쪽과 맞춘다 */
+  .quote--05 .quote__label,
+  .quote--05 .quote__next { align-self: start; }
+  .quote--05 .quote__label { padding-top: var(--space-12); }
+}
+
+@media (max-width: 1200px) {
+  .quote--05 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .quote--05 { padding-top: var(--space-72); }
+  .quote--05 .sec__statement { font-size: var(--fs-32); }
+  .quote--05 .sec__media,
+  .quote--05 .quote__b,
+  .quote--05 .quote__label { margin-top: var(--space-72); }
+  .quote--05 .quote__next { margin-top: var(--space-8); }
+}

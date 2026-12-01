@@ -1,0 +1,72 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 커버 10 제목 + 미디어 줄 — 참고: COLLINS (Robinhood)
+   라벨 1~4칸 + 세리프 이름 6~12칸(72px) + 설명 6~10칸 → 같은 높이 이미지 줄(가로 + 세로 + 잘리는 세로) → 6~11칸 세리프 문장
+   ========================================================================== */
+.pat {
+  --strip-h: 560px;
+  --strip-h-m: 320px;
+  --strip-wide: 56%;
+  --strip-wide-m: 85%;
+}
+
+.cover--10 { overflow: hidden; }
+
+.cover--10 .sec__label {
+  padding-top: var(--space-16);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-regular);
+}
+.cover--10 .sec__statement {
+  font-family: var(--font-serif);
+  font-size: var(--fs-intro-l);
+  line-height: var(--lh-none);
+}
+.cover--10 .cover__framing {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body-l);
+}
+
+.cover--10 .cover__strip {
+  display: flex;
+  gap: var(--space-16);
+  height: var(--strip-h);
+  margin-top: var(--space-72);
+  margin-right: calc(-1 * var(--gutter));
+}
+.cover--10 .cover__shot {
+  flex: none;
+  height: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+}
+.cover--10 .cover__shot--wide {
+  width: var(--strip-wide);
+  aspect-ratio: auto;
+}
+
+.cover--10 .cover__lead {
+  margin-top: var(--space-72);
+  font-family: var(--font-serif);
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+
+@media (min-width: 769px) {
+  .cover--10 .sec__label { grid-column: 1 / 5; grid-row: 1; align-self: start; }
+  .cover--10 .sec__statement { grid-column: 6 / -1; grid-row: 1; }
+  .cover--10 .cover__framing { grid-column: 6 / 11; }
+  .cover--10 .cover__strip { grid-column: 1 / -1; }
+  .cover--10 .cover__lead { grid-column: 6 / 12; }
+}
+
+@media (max-width: 768px) {
+  .cover--10 .sec__label { padding-top: 0; margin-bottom: var(--space-16); }
+  .cover--10 .cover__strip { height: var(--strip-h-m); margin-top: var(--space-48); }
+  .cover--10 .cover__shot--wide { width: var(--strip-wide-m); }
+  .cover--10 .cover__lead { margin-top: var(--space-48); }
+}
+
+.cover--10 .sec__statement { overflow-wrap: break-word; }

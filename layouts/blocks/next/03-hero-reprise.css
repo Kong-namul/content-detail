@@ -1,0 +1,80 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 03 히어로 다시 쓰기 — 참고: Locomotive
+   라벨 1~6칸 + 스크롤 안내·진행 막대 7~12칸 → 거대 이름 1~12칸 → 연도 1~3칸 · 분야 4~6칸 · 3:2 이미지 7~12칸
+   ========================================================================== */
+.pat {
+  --next-min-h: 100vh;
+  --prog-h: 0.8em;
+}
+
+.next--03 { padding: var(--space-48) var(--gutter); }
+
+.next--03 .next__credits {
+  margin-bottom: var(--space-120);
+  padding-bottom: var(--space-24);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.next--03 .next__footer {
+  margin-top: var(--space-72);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+}
+
+.next--03 .sec__label {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-regular);
+}
+.next--03 .next__cue {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  line-height: var(--lh-body);
+}
+.next--03 .next__cue-text { flex: none; }
+.next--03 .next__bar {
+  display: block;
+  flex: 1;
+  height: var(--prog-h);
+  border: 1px solid currentColor;
+}
+.next--03 .next__bar-fill {
+  display: block;
+  width: 35%;
+  height: 100%;
+  background: var(--fg);
+}
+.next--03 .sec__statement {
+  margin-top: var(--space-24);
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+}
+.next--03 .next__year,
+.next--03 .next__meta {
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.next--03 .next__media { display: block; margin-top: var(--space-24); }
+.next--03 .sec__media { border-radius: 0; }
+
+@media (min-width: 769px) {
+  .next--03 { min-height: var(--next-min-h); grid-template-rows: auto auto auto 1fr auto; }
+  .next--03 .next__credits { grid-row: 1; }
+  .next--03 .sec__label { grid-column: 1 / 7; grid-row: 2; margin-top: 0; }
+  .next--03 .next__cue { grid-column: 7 / -1; grid-row: 2; margin-top: 0; }
+  .next--03 .sec__statement { grid-column: 1 / -1; grid-row: 3; margin-top: var(--space-120); }
+  .next--03 .next__year { grid-column: 1 / 4; grid-row: 4; align-self: start; margin-top: var(--space-48); }
+  .next--03 .next__meta { grid-column: 4 / 7; grid-row: 4; align-self: start; margin-top: var(--space-48); }
+  .next--03 .next__media { grid-column: 7 / -1; grid-row: 4; align-self: start; margin-top: var(--space-48); }
+  .next--03 .next__footer { grid-row: 5; }
+}
+
+@media (max-width: 1200px) {
+  .next--03 .next__meta br { display: none; }
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인트로 04 미디어 캡션 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="04-media-caption.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="04-media-caption.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#intro">← 홈페이지 섹션 · 인트로</a>
+    <h1 class="bar__title">인트로 04 미디어 캡션</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="04-media-caption.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec intro intro--04">
+        <p class="sec__statement">온도 스튜디오는 브랜드, 디지털 제품, <br>공간 경험을 설계하고 만듭니다.</p>
+        <div class="ph r-21x9 sec__media" role="img" aria-label="대표 작업 영상 자리">FEATURED WORK · 21:9</div>
+        <p class="intro__caption"><span class="intro__caption-name">Meridian Rail</span> <span class="intro__caption-meta">브랜드 아이덴티티, 2026</span></p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">인트로 문장이 곧 대표 작업의 제목이 되어도 좋을 때 쓴다. 2줄 문장을 미디어 바로 위에 붙여, 문장이 미디어의 캡션처럼 읽히게 한다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="2줄 문장이 1~8칸에 있고, 48px 아래 바로 1~12칸 풀폭 21:9 미디어가 붙는다. 미디어 아래에는 작업 이름과 정보가 양쪽 끝에 놓인다.">
+          <rect class="dg-text" x="16" y="16" width="188" height="14"/>
+          <rect class="dg-text" x="16" y="36" width="124" height="14"/>
+          <rect class="dg-media" x="16" y="62" width="288" height="123"/>
+          <rect class="dg-label" x="16" y="191" width="56" height="4"/>
+          <rect class="dg-label" x="264" y="191" width="40" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Fantasy</th><td>44px / 400, 2줄</td><td>1.1</td><td>3% / 57%</td><td>없음</td><td>바로 아래 풀폭 미디어 카드</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://fantasy.co/" target="_blank" rel="noopener noreferrer">Fantasy</a> — 2줄 소개 문장이 바로 아래 풀폭 미디어 카드에 붙어 제목처럼 읽히는 방식을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>문장은 2줄까지. 3줄을 넘으면 미디어의 제목이 아니라 따로 떨어진 문단으로 읽힌다.</li>
+          <li>문장과 미디어 사이는 48px 안쪽으로 붙인다. 섹션 간격(120px)만큼 벌리면 둘이 다른 덩어리로 보인다.</li>
+          <li>문장 폭은 미디어의 3분의 2(1~8칸) 정도로 둔다. 미디어만큼 넓히면 한 줄이 너무 길어져 2줄로 끝나지 않는다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="03-narrow-column.ko.html">← 03 오른쪽 좁은 칼럼</a>
+          <a class="pager__list" href="../../../home.html#intro">목록</a>
+          <a class="pager__next" href="05-two-tone.ko.html">05 투톤 문단 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

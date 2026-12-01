@@ -1,0 +1,46 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 본문 15 접힌 본문 — 참고: Manual, Collins, Studio Dumbar
+   이름 + 크레딧 버튼 1~3칸 · 접힌 본문(352px) + 더 읽기 8~12칸 (4~7칸 비움) → 16:9 이미지 1~12칸
+   ========================================================================== */
+.pat {
+  --clip-h: 352px;            /* 접힌 본문 높이 */
+  --fade-h: 128px;            /* 아래 그라데이션 높이 */
+}
+
+.narrative--15 .sec__statement {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+}
+.narrative--15 .narrative__side .sec__btn { margin-top: var(--space-16); }
+
+.narrative--15 .narrative__main { margin-top: var(--space-48); }
+.narrative--15 .narrative__clip {
+  position: relative;
+  max-height: var(--clip-h);
+  overflow: hidden;
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.narrative--15 .narrative__clip::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--fade-h);
+  background: linear-gradient(to top, var(--bg), transparent);
+}
+.narrative--15 .narrative__pair + .narrative__pair { margin-top: var(--space-24); }
+.narrative--15 .narrative__label { color: var(--fg-muted); }
+.narrative--15 .narrative__main > .sec__btn { margin-top: var(--space-16); }
+
+.narrative--15 .sec__media {
+  margin-top: var(--space-96);
+  border-radius: var(--radius-media);
+}
+
+@media (min-width: 769px) {
+  .narrative--15 .narrative__side { grid-column: 1 / 4; }
+  .narrative--15 .narrative__main { grid-column: 8 / -1; margin-top: 0; }
+}

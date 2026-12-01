@@ -1,0 +1,84 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 05 히어로 끝 괘선 라벨 + 로고 띠 — 참고: Halo Lab
+   히어로 바로 아래 괘선 라벨 1~12칸 → 로고 8개 한 줄 띠(양끝 흐림) → 소개 문장 6~12칸
+   ========================================================================== */
+.clients--05 { padding-top: var(--space-48); }
+
+.clients--05 .clients__rule {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-24);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--fs-22);
+  color: var(--fg-muted);
+}
+.clients--05 .clients__rule::before,
+.clients--05 .clients__rule::after {
+  content: "";
+  border-top: 1px solid var(--line);
+}
+
+.clients--05 .clients__strip {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  align-items: center;
+  margin-top: var(--space-32);
+  -webkit-mask-image: linear-gradient(to right, transparent, var(--fg) 10%, var(--fg) 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, var(--fg) 10%, var(--fg) 90%, transparent);
+}
+.clients--05 .clients__logo { text-align: center; }
+.clients--05 .clients__logo span {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  color: var(--fg-muted);
+}
+.clients--05 .clients__logo--serif span {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-regular);
+  letter-spacing: 0;
+}
+.clients--05 .clients__logo--caps span {
+  font-size: var(--fs-14);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.clients--05 .clients__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+}
+.clients--05 .clients__next:lang(en) br { display: none; }
+
+@media (min-width: 769px) {
+  .clients--05 .clients__next { grid-column: 6 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .clients--05 .clients__next br { display: none; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .clients--05 .clients__strip {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    row-gap: var(--space-16);
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .clients--05 .clients__rule { font-size: var(--fs-18); gap: var(--space-12); }
+  .clients--05 .clients__strip {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    row-gap: var(--space-16);
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .clients--05 .clients__logo span { font-size: var(--fs-14); }
+  .clients--05 .clients__next { margin-top: var(--space-72); font-size: var(--fs-24); }
+}

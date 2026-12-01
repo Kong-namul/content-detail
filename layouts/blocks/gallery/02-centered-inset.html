@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery 02 Centred inset — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="02-centered-inset.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="02-centered-inset.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← Project blocks · Gallery</a>
+    <h1 class="bar__title">Gallery 02 Centred inset</h1>
+    <p class="lang-switch"><a href="02-centered-inset.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec gallery gallery--02">
+        <p class="sec__label">Logo animation</p>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="Logo loop video placeholder">LOGO LOOP · 16:9</div>
+        <p class="gallery__cap">A logo loop that restarts every six seconds</p>
+        <p class="sec__sub">The motion is timed to a coin <br>rolling one full turn.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for media that should be watched on its own, such as a film or a logo animation. One empty column on each side makes it quieter than full bleed.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Label, image, caption and following paragraph all start at column 2. The image spans columns 2 to 11, and columns 1 and 12 stay empty.">
+          <rect class="dg-label" x="40" y="12" width="64" height="4"/>
+          <rect class="dg-media" x="40" y="24" width="236" height="132"/>
+          <rect class="dg-label" x="40" y="164" width="96" height="4"/>
+          <rect class="dg-sub" x="40" y="182" width="140" height="6"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Gap</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Locomotive</th><td>1130×636 (16:9)</td><td>About 150 to full-bleed media before and after</td><td>x155 / 78.5% (columns 2–11)</td><td>None</td><td>Full bleed 1440×810</td><td>Browser</td></tr>
+              <tr><th scope="row">Mother Design</th><td>1163×655 (16:9)</td><td>About 100 to media before and after</td><td>x138 / 80.8%</td><td>None</td><td>One-up row 1400px wide inside a 20px gutter</td><td>Browser</td></tr>
+              <tr><th scope="row">Instrument (Uber)</th><td>895×596 (3:2), 24 radius</td><td>—</td><td>x273 / 62% (columns 3–10)</td><td>None</td><td>Screen-width video 1442×812</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://locomotive.ca/en/work/scout-motors" target="_blank" rel="noopener noreferrer">Locomotive — Scout Motors</a> — The 1130×636 inset starts at x155, exactly the width of columns 2–11 on a 12-column grid.</li>
+          <li><a class="ref__link" href="https://www.motherdesign.com/work/mlb" target="_blank" rel="noopener noreferrer">Mother Design — MLB</a> — A 1163×655 inset sits between 1400px images like a breath between full-width rows.</li>
+          <li><a class="ref__link" href="https://www.instrument.com/work/uber-for-business" target="_blank" rel="noopener noreferrer">Instrument — Uber for Business</a> — A single video at columns 3–10 (895×596) with 24px rounded corners.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>An inset only reads as an inset next to wider media. Repeat it on its own and it just becomes a narrow column.</li>
+          <li>Start the label, caption and paragraph on the same column 2 line as the media. Starting at column 1 blurs the inset edge.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="01-full-bleed-single.html">← 01 Full-bleed single</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">List</a>
+          <a class="pager__next" href="03-one-two-rhythm.html">03 One-up, two-up rhythm →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

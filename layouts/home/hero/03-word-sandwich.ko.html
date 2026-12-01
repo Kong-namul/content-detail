@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>히어로 03 두 단어 사이 한 줄 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="03-word-sandwich.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="03-word-sandwich.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← 홈페이지 섹션 · 히어로</a>
+    <h1 class="bar__title">히어로 03 두 단어 사이 한 줄</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="03-word-sandwich.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec hero hero--03">
+        <div class="hero__screen">
+          <div class="ph ph--fill sec__media" role="img" aria-label="쇼릴 영상 자리">REEL</div>
+          <p class="hero__top">ONDO</p>
+          <p class="hero__note">유행은 식는다. <br>온기는 남는다.</p>
+          <p class="hero__mid">를 설계하는</p>
+          <a class="sec__btn" href="#">작업 보기</a>
+          <p class="hero__bottom">스튜디오</p>
+        </div>
+        <p class="sec__label hero__next-label">소개</p>
+        <p class="hero__next-text">온도 스튜디오는 서울 성수와 부산 영도에서 <br>브랜드와 화면을 함께 만듭니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">이름 변경 · 새 슬로건 발표처럼 한 문장을 크게 외칠 때 쓴다. 위아래 두 단어가 화면을 가로지르고, 그 사이 가는 줄 하나가 두 단어를 문장으로 잇는다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="화면 전체를 영상이 덮는다. 위 1~12칸에 거대 단어, 아래에 거대 세리프 단어, 그 사이 한 줄에 1~4칸 작은 두 줄 · 5~8칸 가운데 짧은 말 · 10~12칸 테두리 버튼. 첫 화면 아래 라벨과 두 줄 문장.">
+          <rect class="dg-media" x="0" y="0" width="320" height="176"/>
+          <rect class="dg-text" x="16" y="8" width="196" height="50"/>
+          <rect class="dg-label" x="16" y="86" width="60" height="3"/>
+          <rect class="dg-label" x="16" y="92" width="52" height="3"/>
+          <rect class="dg-sub" x="140" y="86" width="40" height="6"/>
+          <rect class="dg-label" x="256" y="83" width="48" height="12"/>
+          <rect class="dg-text" x="16" y="116" width="220" height="52"/>
+          <rect class="dg-label" x="16" y="188" width="24" height="4"/>
+          <rect class="dg-sub" x="88" y="186" width="160" height="4"/>
+          <rect class="dg-sub" x="88" y="193" width="120" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">DesignStudio (Further)</th><td>위 SVG 1408×346px, 아래 SVG 1408×302px, 'is now' 24px, 왼쪽 11px / 600 대문자</td><td>왼쪽 두 줄 16.8px (1.5)</td><td>위 x 16 · y 16, 가운데 줄 y 447~497 (왼쪽 x 12 · 폭 454 / 'is now' x 646 / 버튼 x 1190 · 230×50), 아래 x 16 · y 577</td><td>왼쪽 대구 두 줄</td><td>없음 (한 화면짜리 안내 페이지)</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.design.studio/" target="_blank" rel="noopener noreferrer">DesignStudio (Further)</a> — 풀블리드 영상 위 맨 위에 'DesignStudio'(1408×346px), 맨 아래에 세리프 이탤릭 'FURTHER'(1408×302px), 그 사이 한 줄에 11px 대문자 두 줄 · 24px 'is now' · 테두리 버튼이 왼쪽 · 가운데 · 오른쪽으로 놓인다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제는 두 단어가 모두 화면 폭을 채운다. 토큰 --fs-display-0으로는 60~75%까지만 차니 글자 수가 비슷한 두 단어(4~7자)를 고른다.</li>
+          <li>가운데 줄에는 세 요소만 둔다. 메뉴나 설명을 더 넣으면 두 단어 사이 긴장이 풀린다.</li>
+          <li>국문 세리프 글꼴이 없어 아래 단어가 국문일 때는 산세리프로 나온다. 이탤릭은 영문에만 준다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="02-wordmark-foot-card.ko.html">← 02 아래 워드마크 + 작업 카드</a>
+          <a class="pager__list" href="../../../home.html#hero">목록</a>
+          <a class="pager__next" href="04-portrait-marquee.ko.html">04 인물 사진 + 흐르는 이름 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

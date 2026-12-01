@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이미지 갤러리 02 가운데 인셋 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="02-centered-inset.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="02-centered-inset.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← 프로젝트 상세 블록 · 이미지 갤러리</a>
+    <h1 class="bar__title">이미지 갤러리 02 가운데 인셋</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="02-centered-inset.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec gallery gallery--02">
+        <p class="sec__label">로고 애니메이션</p>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="로고 루프 영상 자리">LOGO LOOP · 16:9</div>
+        <p class="gallery__cap">6초마다 처음으로 돌아가는 로고 루프</p>
+        <p class="sec__sub">움직임은 동전이 한 바퀴 구르는 <br>시간에 맞췄습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">영상이나 로고 애니메이션처럼 혼자 봐야 하는 미디어에 쓴다. 양옆을 한 칸씩 비워 풀블리드보다 조용하다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="라벨, 이미지, 캡션, 뒤 문단이 모두 2칸에서 시작한다. 이미지는 2~11칸이고 양옆 1칸과 12칸은 비어 있다.">
+          <rect class="dg-label" x="40" y="12" width="64" height="4"/>
+          <rect class="dg-media" x="40" y="24" width="236" height="132"/>
+          <rect class="dg-label" x="40" y="164" width="96" height="4"/>
+          <rect class="dg-sub" x="40" y="182" width="140" height="6"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">크기</th><th scope="col">간격</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Locomotive</th><td>1130×636 (16:9)</td><td>앞뒤 풀블리드와 약 150</td><td>x155 / 78.5% (2~11칸)</td><td>없음</td><td>풀블리드 1440×810</td><td>브라우저</td></tr>
+              <tr><th scope="row">Mother Design</th><td>1163×655 (16:9)</td><td>앞뒤 미디어와 약 100</td><td>x138 / 80.8%</td><td>없음</td><td>여백 20 안 1400px 1단</td><td>브라우저</td></tr>
+              <tr><th scope="row">Instrument (Uber)</th><td>895×596 (3:2), 모서리 24</td><td>—</td><td>x273 / 62% (3~10칸)</td><td>없음</td><td>화면 폭 영상 1442×812</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://locomotive.ca/en/work/scout-motors" target="_blank" rel="noopener noreferrer">Locomotive — Scout Motors</a> — 1130×636 인셋이 x155에서 시작한다. 12칸 그리드의 2~11칸 폭과 정확히 같다.</li>
+          <li><a class="ref__link" href="https://www.motherdesign.com/work/mlb" target="_blank" rel="noopener noreferrer">Mother Design — MLB</a> — 20px 여백 안 1400px 이미지 사이에 1163×655 인셋을 끼워 쉼표처럼 쓴다.</li>
+          <li><a class="ref__link" href="https://www.instrument.com/work/uber-for-business" target="_blank" rel="noopener noreferrer">Instrument — Uber for Business</a> — 3~10칸(895×596)에 모서리 24px로 둥글린 영상 한 편을 둔다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>인셋은 앞뒤에 넓은 미디어가 있을 때 인셋으로 읽힌다. 이 패턴만 연달아 쓰면 그냥 좁은 칼럼이 된다.</li>
+          <li>캡션·라벨·뒤 문단도 미디어와 같은 2칸 시작선에 맞춘다. 1칸에서 시작하면 인셋 경계가 흐려진다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="01-full-bleed-single.ko.html">← 01 풀블리드 한 장</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">목록</a>
+          <a class="pager__next" href="03-one-two-rhythm.ko.html">03 1단·2단 리듬 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

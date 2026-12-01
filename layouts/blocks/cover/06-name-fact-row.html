@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cover 06 Name + fact row — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="06-name-fact-row.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="06-name-fact-row.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#cover">← Project blocks · Cover</a>
+    <h1 class="bar__title">Cover 06 Name + fact row</h1>
+    <p class="lang-switch"><a href="06-name-fact-row.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec cover cover--06">
+        <p class="sec__statement">Sora Clinic</p>
+        <ul class="cover__facts">
+          <li class="cover__fact"><span class="cover__fact-label">Project type</span><span class="cover__fact-value">Web · App</span></li>
+          <li class="cover__fact"><span class="cover__fact-label">Stage</span><span class="cover__fact-value">Growth</span></li>
+          <li class="cover__fact"><span class="cover__fact-label">Deliverables</span><span class="cover__fact-value">Web design, Motion system, UI design</span></li>
+        </ul>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="Cover image placeholder">COVER IMAGE · 16:9</div>
+        <p class="cover__next">Booking an appointment used to take ten taps. Now it takes three.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to show what was done right after the name, as a few labelled facts. A thin fact row sits between the name and the media.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Dark background. A large light name across columns 1–12, then three facts with labels and values in columns 1–6, 7–8 and 9–12. A full-width media panel fills the lower half of the first screen.">
+          <rect class="dg-sub" x="0" y="0" width="320" height="200"/>
+          <rect class="dg-text" x="16" y="28" width="170" height="28"/>
+          <rect class="dg-label" x="16" y="80" width="40" height="4"/>
+          <rect class="dg-label" x="16" y="88" width="20" height="4"/>
+          <rect class="dg-label" x="160" y="80" width="22" height="4"/>
+          <rect class="dg-label" x="160" y="88" width="28" height="4"/>
+          <rect class="dg-label" x="208" y="80" width="34" height="4"/>
+          <rect class="dg-label" x="208" y="88" width="90" height="4"/>
+          <rect class="dg-media" x="0" y="100" width="320" height="100"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Position · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">MetaLab — Headspace</th><td>Name 140px / 300, label 16px / 500, value 16px / 400</td><td>Name 168px (1.2), label and value 22px</td><td>Name x 24 · y 141 · 47% wide. Fact row y 381: labels at x 24 · 732 (51%) · 968 (67%). Media y 450 · 1440×838 (1.72)</td><td>Project Type · Stage · Deliverables</td><td>Full-width media (lower half of the first screen)</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.metalab.com/work/headspace" target="_blank" rel="noopener noreferrer">MetaLab — Headspace</a> — A 140px light name on a dark background, then three label/value columns (project type, stage, deliverables), and a full-width media panel filling the lower half of the first screen.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Three facts at most. Beyond four, the cover starts doing the overview block's job.</li>
+          <li>Never drop the labels. 'Growth' on its own doesn't say what kind of stage it is.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="05-title-stack-inset.html">← 05 Title stack + inset media</a>
+          <a class="pager__list" href="../../../blocks.html#cover">List</a>
+          <a class="pager__next" href="07-band-overlap.html">07 Band with overlapping media →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,111 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 개요·메타 18 미디어 레일 정보 카드 — 참고: Lusion (Oryzo AI)
+   어두운 섹션. 카드 1~5칸(세로 가운데) · 레일 7칸부터 오른쪽으로 이어져 화면 밖에서 잘림 · 다음 프로젝트 오른쪽 아래
+   ========================================================================== */
+.pat {
+  --rail-h: 760px;            /* 섹션 최소 높이 */
+  --rail-wide: 400px;         /* 레일 가로 이미지 폭 */
+  --rail-tall: 200px;         /* 레일 세로 이미지 폭 */
+}
+
+.overview--18 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  overflow: hidden;
+}
+
+.overview--18 .sec__statement {
+  color: var(--fg-inverse);
+  font-size: var(--fs-48);
+  line-height: var(--lh-none);
+}
+
+.overview--18 .overview__body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-32);
+  margin-top: var(--space-32);
+}
+.overview--18 .overview__body p {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.overview--18 .overview__body > div > p + p { margin-top: var(--space-12); }
+.overview--18 .overview__body .sec__btn { margin-top: var(--space-24); }
+.overview--18 .sec__btn--solid {
+  background: var(--fg-inverse);
+  border-color: var(--fg-inverse);
+  color: var(--bg-inverse);
+}
+.overview--18 .sec__btn--solid:hover {
+  background: transparent;
+  color: var(--fg-inverse);
+}
+
+.overview--18 .overview__body > div:last-child li {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.overview--18 .overview__body > div:last-child ul + .overview__list-label { margin-top: var(--space-24); }
+.overview--18 .overview__list-label {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+  color: var(--fg-inverse-muted);
+}
+
+.overview--18 .overview__rail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+  margin-top: var(--space-48);
+}
+.overview--18 .overview__rail .sec__media {
+  width: 100%;
+  border-radius: var(--radius-card);
+  background: var(--fg-inverse-muted);
+  color: var(--bg-inverse);
+}
+
+.overview--18 .overview__next {
+  margin-top: var(--space-48);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+.overview--18 .overview__next-name {
+  display: block;
+  font-size: var(--fs-24);
+  color: var(--fg-inverse);
+}
+
+@media (min-width: 769px) {
+  .overview--18 {
+    grid-template-rows: 1fr auto;
+    min-height: var(--rail-h);
+  }
+  .overview--18 .sec__statement { font-size: var(--fs-72); }
+  .overview--18 .overview__body { grid-template-columns: 3fr 2fr; margin-top: var(--space-48); }
+  .overview--18 .overview__card { grid-column: 1 / 6; grid-row: 1; align-self: center; }
+  .overview--18 .overview__rail {
+    grid-column: 7 / -1;
+    grid-row: 1;
+    align-self: center;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-48);
+    width: max-content;
+    margin-top: 0;
+  }
+  .overview--18 .overview__rail .sec__media:nth-child(odd) { width: var(--rail-wide); }
+  .overview--18 .overview__rail .sec__media:nth-child(even) { width: var(--rail-tall); }
+  .overview--18 .overview__next {
+    grid-column: 9 / -1;
+    grid-row: 2;
+    justify-self: end;
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .overview--18 .overview__body { grid-template-columns: 1fr 1fr; }
+  .overview--18 .overview__next { text-align: left; }
+}

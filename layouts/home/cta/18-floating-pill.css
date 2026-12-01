@@ -1,0 +1,101 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 18 떠 있는 문의 알약 — 참고: Big Human
+   라벨 + 번호 목록 1~7칸 · 작업 사진 9~12칸 · 알약은 7~12칸 아래 줄에 쉬며 스크롤 중 화면 바닥에 붙는다(sticky) · 둥근 판 문장
+   ========================================================================== */
+.pat {
+  --no-d: 32px;
+  --pill-w: 400px;
+  --pill-rest-h: 140px;
+}
+
+.cta--18 .cta__fields { margin-top: var(--space-24); }
+.cta--18 .cta__fields li {
+  padding-block: var(--space-12);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--ls-display);
+  line-height: var(--lh-tight);
+}
+.cta--18 .cta__no {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--no-d);
+  height: var(--no-d);
+  margin-right: var(--space-16);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  letter-spacing: 0;
+  vertical-align: middle;
+}
+.cta--18 .sec__media { border-radius: var(--radius-card); }
+
+.cta--18 .cta__pill {
+  position: sticky;
+  bottom: var(--space-32);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  width: min(var(--pill-w), 100%);
+  margin-top: var(--space-72);
+  padding: var(--space-12) var(--space-12) var(--space-12) var(--space-24);
+  border-radius: var(--radius-card);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  justify-self: end;
+}
+.cta--18 .cta__pill-text {
+  min-width: 0;
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.cta--18 .cta__pill-btn {
+  flex: none;
+  justify-content: center;
+  border-color: transparent;
+  background: var(--fg-inverse);
+  color: var(--bg-inverse);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+}
+.cta--18 .cta__pill-btn:hover {
+  background: var(--fg-inverse-muted);
+  border-color: transparent;
+  color: var(--bg-inverse);
+}
+.cta--18 .cta__next {
+  margin-top: var(--space-72);
+  padding: var(--space-48);
+  border-radius: var(--radius-media);
+  background: var(--surface);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  text-align: right;
+}
+
+@media (min-width: 769px) {
+  .cta--18 { grid-template-rows: auto auto var(--pill-rest-h); }
+  .cta--18 .sec__label { grid-column: 1 / 5; grid-row: 1; }
+  .cta--18 .cta__fields { grid-column: 1 / 8; grid-row: 2; }
+  .cta--18 .sec__media { grid-column: 9 / 13; grid-row: 1 / 3; align-self: start; }
+  .cta--18 .cta__pill { grid-column: 7 / 13; grid-row: 1 / 4; margin-top: auto; }
+  .cta--18 .cta__next { grid-column: 1 / 13; grid-row: 4; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cta--18 .cta__fields { grid-column: 1 / 9; }
+  .cta--18 .cta__pill { grid-column: 5 / 13; }
+}
+
+@media (max-width: 768px) {
+  .cta--18 { display: block; }
+  .cta--18 .cta__fields li { font-size: var(--fs-32); }
+  .cta--18 .sec__media { margin-top: var(--space-48); }
+  .cta--18 .cta__pill { bottom: var(--space-16); width: 100%; margin-top: var(--space-48); }
+  .cta--18 .cta__next { padding: var(--space-24); font-size: var(--fs-18); text-align: left; }
+}

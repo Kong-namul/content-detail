@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이미지 갤러리 04 크기 대비 2단 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="04-scale-contrast-pair.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="04-scale-contrast-pair.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← 프로젝트 상세 블록 · 이미지 갤러리</a>
+    <h1 class="bar__title">이미지 갤러리 04 크기 대비 2단</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="04-scale-contrast-pair.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec gallery gallery--04">
+        <p class="sec__label">캠페인</p>
+        <div class="ph r-4x3 sec__media" role="img" aria-label="텐트 제품 사진 자리">PRODUCT · 4:3</div>
+        <div class="ph r-3x4 sec__media" role="img" aria-label="능선 위 캠페인 인물 사진 자리">CAMPAIGN · 3:4</div>
+        <p class="sec__sub">장비보다 길 위의 하루가 <br>먼저 보이도록 찍었습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">제품 컷과 장면 컷처럼 무게가 다른 두 장을 한 줄에 둘 때 쓴다. 작은 가로 한 장과 큰 세로 한 장을 윗선에 맞추고 사이 한 칸을 비운다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="라벨은 1~5칸. 작은 가로 이미지가 1~5칸, 큰 세로 이미지가 7~12칸에서 윗선을 맞추고 6칸은 비어 있다. 큰 쪽이 훨씬 아래로 내려간다.">
+          <rect class="dg-label" x="16" y="10" width="64" height="4"/>
+          <rect class="dg-media" x="16" y="22" width="116" height="87"/>
+          <rect class="dg-media" x="160" y="22" width="144" height="170"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">크기</th><th scope="col">간격</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Mother Design</th><td>572×408 (약 4:3) + 690×811 (약 4:5)</td><td>사이 빈 폭 138</td><td>x20 · x730, 윗선 같음</td><td>없음</td><td>1단 1400×792</td><td>브라우저</td></tr>
+              <tr><th scope="row">Fantasy</th><td>381×495 + 579×753 (둘 다 0.77)</td><td>칸 안에서 각각 들여 놓음</td><td>4칸(x50, 폭 436) · 6칸(x728, 폭 662), 윗선 2950 · 2968</td><td>없음</td><td>화면 고정 미디어 + 번호 캡션</td><td>브라우저</td></tr>
+              <tr><th scope="row">AREA 17</th><td>577×722 (4:5) + 815×1175</td><td>가로 16</td><td>x16 · x609 (5:7)</td><td>없음</td><td>정사각 + 세로 2단</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.motherdesign.com/work/mlb" target="_blank" rel="noopener noreferrer">Mother Design — MLB</a> — 작은 가로 572×408과 큰 세로 690×811을 윗선에 맞추고 사이에 138px를 비운다.</li>
+          <li><a class="ref__link" href="https://fantasy.co/work/harrods" target="_blank" rel="noopener noreferrer">Fantasy — Harrods</a> — 같은 비율 세로 두 장을 4칸(381×495)과 6칸(579×753) 크기로 나눈다.</li>
+          <li><a class="ref__link" href="https://area17.com/clients/fondation-cartier" target="_blank" rel="noopener noreferrer">AREA 17 — Fondation Cartier</a> — 577×722와 815×1175로 5:7로 나눈 2단, 간격 16.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>크기 차이는 1.5배 이상으로 둔다. 비슷한 크기면 실수로 어긋난 2단처럼 보인다.</li>
+          <li>큰 쪽을 세로, 작은 쪽을 가로로 두면 높이 차이가 커져 대비가 산다. 둘 다 가로면 차이가 약하다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="03-one-two-rhythm.ko.html">← 03 1단·2단 리듬</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">목록</a>
+          <a class="pager__next" href="05-offset-pair.ko.html">05 엇갈린 2단 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>히어로 10 고르는 문장 + 대표 작업 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="10-sentence-picker.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="10-sentence-picker.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← 홈페이지 섹션 · 히어로</a>
+    <h1 class="bar__title">히어로 10 고르는 문장 + 대표 작업</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="10-sentence-picker.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec hero hero--10">
+        <div class="hero__nav"><p class="hero__logo"><a href="#">Ondo Studio</a></p><ul class="hero__menu"><li><a href="#">작업</a></li><li><a href="#">소개</a></li><li><a href="#">소식</a></li><li><a href="#">문의</a></li></ul></div>
+        <div class="hero__feature">
+          <div class="ph r-21x9 sec__media" role="img" aria-label="대표 작업 이미지 자리">FEATURED WORK · 21:9</div>
+          <p class="hero__sentence"><a class="hero__pick" href="#">문화·예술 ▾</a> 분야의 <a class="hero__pick" href="#">브랜드 아이덴티티 ▾</a>를 디자인합니다</p>
+          <p class="hero__cap"><span class="hero__cap-name">Northmere Library</span> <br>백 년 된 도서관에 새 얼굴과 길 찾기 체계를 입혔습니다.</p>
+        </div>
+        <div class="hero__band">
+          <p class="hero__band-title">작은 물건의 긴 이야기</p>
+          <p class="hero__band-text">손에 쥐는 물건을 디자인하는 일은 그 물건이 어떤 이야기를 들려줄지 정하는 일입니다.</p>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">분야가 넓은 대형 스튜디오가 첫 화면에서 '무엇을, 누구를 위해'를 바로 고르게 하고 싶을 때 쓴다. 대표 작업 이미지 한가운데 빈칸 두 개짜리 문장이 놓인다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="맨 위 로고와 메뉴. 그 아래 화면 폭 21:9 대표 작업 이미지 한가운데에 빈칸 두 개가 든 흰 문장 알약, 왼쪽 아래 두 줄 캡션. 이미지 바로 밑 어두운 띠에 다음 섹션 제목과 한 줄 설명이 첫 화면 아래 끝에 걸린다.">
+          <rect class="dg-label" x="16" y="6" width="32" height="4"/>
+          <rect class="dg-label" x="208" y="6" width="96" height="4"/>
+          <rect class="dg-media" x="0" y="16" width="320" height="137"/>
+          <rect class="dg-label" x="104" y="80" width="112" height="10"/>
+          <rect class="dg-text" x="16" y="134" width="56" height="3"/>
+          <rect class="dg-sub" x="16" y="140" width="96" height="3"/>
+          <rect class="dg-sub" x="0" y="153" width="320" height="47"/>
+          <rect class="dg-text" x="16" y="164" width="120" height="10"/>
+          <rect class="dg-label" x="16" y="180" width="100" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Pentagram</th><td>문장 알약 16px, 캡션 16px / 400, 띠 제목 52px / 400</td><td>캡션 20px (1.25), 띠 제목 54.6px (1.05)</td><td>이미지 y 60 · 1440×617 (2.33:1), 알약 가운데 x 543 · y 359, 캡션 x 24 · y 613, 띠 제목 x 24 · y 821</td><td>알약 안 두 단어가 드롭다운</td><td>어두운 띠 분야 소개 + 작업 네 장 줄</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.pentagram.com/" target="_blank" rel="noopener noreferrer">Pentagram</a> — 메뉴 아래 2.33:1 대표 작업 이미지(1440×617) 한가운데에 'We design [분야 ▾] for [산업 ▾]' 알약 한 줄, 왼쪽 아래 16px 작업명 두 줄, 이미지 바로 밑 어두운 띠에서 52px 다음 섹션 제목이 시작된다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>알약 안 두 단어는 실제로 골라져야 의미가 있다. 재현은 닫힌 상태 한 장면이고, 실제로 만들 때는 고른 값으로 아래 작업 목록이 바뀌어야 한다.</li>
+          <li>알약은 이미지 위에서 흰 바탕으로 띄운다. 투명하게 두면 사진에 묻힌다.</li>
+          <li>21:9 이미지는 모바일에서 너무 낮다. 모바일만 4:3으로 바꾸고 문장은 이미지 아래로 뺀다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="09-centred-title-dots.ko.html">← 09 가운데 제목 + 세로 점</a>
+          <a class="pager__list" href="../../../home.html#hero">목록</a>
+          <a class="pager__next" href="11-rotating-names.ko.html">11 돌아가는 이름 목록 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

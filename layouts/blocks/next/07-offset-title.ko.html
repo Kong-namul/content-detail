@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>다음 프로젝트 07 칸을 비켜 선 제목 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="07-offset-title.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="07-offset-title.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#next">← 프로젝트 상세 블록 · 다음 프로젝트</a>
+    <h1 class="bar__title">다음 프로젝트 07 칸을 비켜 선 제목</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="07-offset-title.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec next next--07">
+        <p class="next__credit">크레딧 — 디자인 리드 김하윤 · 개발 박서준</p>
+        <p class="sec__label">다음 프로젝트</p>
+        <a class="next__title" href="#"><span>영도 페리</span> <br><span class="sec__muted">바다를 건너는 아침</span></a>
+        <div class="next__row">
+          <a class="next__all" href="#">[ 전체 작업 보기 ]</a>
+          <span class="next__count">( 37 )</span>
+        </div>
+        <p class="next__foot">온도 스튜디오 · 서울 성수 · 부산 영도</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">이미지 없이 글자만으로 끝내되 단순한 왼쪽 정렬보다 짜임새를 보이고 싶을 때 쓴다. 라벨·이름·링크가 서로 다른 칸에서 시작해 그리드가 드러난다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Row 1: the Next project label sits in columns 4 to 5, the two-line name in columns 6 to 9. Row 2, far lower: the view-all link in columns 9 to 11 and the count at the far right. No image.">
+          <rect class="dg-label" x="88" y="44" width="28" height="4"/>
+          <rect class="dg-text" x="136" y="40" width="80" height="8"/>
+          <rect class="dg-sub" x="136" y="52" width="96" height="8"/>
+          <rect class="dg-label" x="208" y="124" width="56" height="4"/>
+          <rect class="dg-label" x="290" y="124" width="14" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Koto</th><td>라벨 11px 고정폭 대문자 · 이름 32px / 300 콘덴스드 · 링크·개수 11px</td><td>이름 1.15 (36.8px)</td><td>라벨 28%(4칸), 이름 46% / 17%(2줄: 이름 흰색, 한 줄 회색), 전체 보기 70%, 개수 97%, 이름 아래 약 190px</td><td>Next up 11px, 이름 첫 줄과 같은 높이</td><td>아래 왼쪽 문의 카드, 오른쪽 큰 이미지 칸(18 참고)</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://koto.com/projects/nubank" target="_blank" rel="noopener noreferrer">Koto</a> — 11px Next up 라벨은 4칸, 32px 이름·한 줄은 6칸, [ View all projects ] ( 37 )는 오른쪽 끝으로 시작 칸을 모두 비켜 둔 글자 배치</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>라벨·이름·링크의 시작 칸을 모두 다르게(4·6·9칸) 둔다. 시작 칸이 겹치면 그냥 왼쪽 정렬 목록처럼 보인다.</li>
+          <li>이름 둘째 줄(한 줄 설명)은 회색으로 낮춘다. 두 줄이 같은 색이면 이름이 어디서 끝나는지 모른다.</li>
+          <li>개수 ( 37 )는 실제 작업 수와 맞춘다. 목록 페이지 숫자와 다르면 신뢰가 깨진다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="06-text-arrow-link.ko.html">← 06 글자와 화살표 링크</a>
+          <a class="pager__list" href="../../../blocks.html#next">목록</a>
+          <a class="pager__next" href="08-prev-next-edges.ko.html">08 양끝 이전·다음 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

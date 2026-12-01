@@ -1,0 +1,110 @@
+/* ==========================================================================
+   홈페이지 섹션 · 히어로 15 고정 정보 칸 + 작업 — 참고: Porto Rocha · Everyday Practice · Brittany Chiang
+   왼쪽 1~3칸 회색 정보 칸(회사명 · 날짜 · 소개 · 프로젝트 목록, 화면 높이) · 오른쪽 4~12칸 3:2 대표 작업 + 아래 뉴스 카드 세 장
+   ========================================================================== */
+.pat {
+  --hero-h: 100vh;
+  --thumb-s: 48px;
+}
+
+.hero--15 {
+  padding: var(--space-8);
+  row-gap: var(--space-24);
+}
+
+.hero--15 .hero__panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding: var(--space-16);
+  background: var(--surface);
+  border-radius: var(--radius-card);
+}
+.hero--15 .hero__toggle { font-size: var(--fs-14); }
+.hero--15 .hero__toggle a { text-decoration: underline; text-decoration-thickness: 1px; }
+.hero--15 .hero__name {
+  margin-top: var(--space-24);
+  text-align: center;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-label);
+}
+.hero--15 .hero__clock {
+  margin-bottom: var(--space-48);
+  text-align: center;
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+.hero--15 .hero__about {
+  margin-top: auto;
+  padding: var(--space-12);
+  background: var(--bg);
+  border-radius: var(--radius-card);
+}
+.hero--15 .hero__about-label { font-size: var(--fs-14); font-weight: var(--fw-semibold); }
+.hero--15 .hero__about-text { font-size: var(--fs-14); color: var(--fg-muted); }
+
+.hero--15 .hero__projects { display: flex; flex-direction: column; gap: var(--space-8); }
+.hero--15 .hero__project {
+  display: grid;
+  grid-template-columns: var(--thumb-s) minmax(0, 1fr);
+  column-gap: var(--space-12);
+  align-items: center;
+  padding: var(--space-12);
+  background: var(--bg);
+  border-radius: var(--radius-card);
+}
+.hero--15 .hero__project:hover { background: var(--bg-inverse); color: var(--fg-inverse); }
+.hero--15 .hero__project .ph { padding: 0; border-radius: var(--space-8); }
+.hero--15 .hero__project-name,
+.hero--15 .hero__project-line { font-size: var(--fs-14); line-height: var(--lh-snug); }
+.hero--15 .hero__project-name { font-weight: var(--fw-semibold); }
+.hero--15 .hero__project-line { color: var(--fg-muted); }
+.hero--15 .hero__project:hover .hero__project-line { color: var(--fg-inverse-muted); }
+
+.hero--15 .sec__media { border-radius: var(--radius-card); }
+
+.hero--15 .hero__news {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-32) var(--grid-gap);
+  padding-inline: var(--space-8);
+}
+.hero--15 .hero__news-date { font-size: var(--fs-14); color: var(--fg-muted); }
+.hero--15 .hero__news-title {
+  margin-top: var(--space-8);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.hero--15 .hero__news-text {
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .hero--15 .hero__panel {
+    grid-column: 1 / 4;
+    grid-row: 1 / 3;
+    min-height: calc(var(--hero-h) - var(--space-16));
+  }
+  .hero--15 .hero__name { margin-top: var(--space-72); }
+  .hero--15 .sec__media { grid-column: 4 / -1; grid-row: 1; }
+  .hero--15 .hero__news {
+    grid-column: 4 / -1;
+    grid-row: 2;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .hero--15 .hero__panel { grid-column: 1 / 6; }
+  .hero--15 .sec__media { grid-column: 6 / -1; }
+  .hero--15 .hero__news {
+    grid-column: 6 / -1;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-24);
+  }
+}

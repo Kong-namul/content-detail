@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인용 03 괘선 밴드 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="03-ruled-band.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="03-ruled-band.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← 프로젝트 상세 블록 · 인용</a>
+    <h1 class="bar__title">인용 03 괘선 밴드</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="03-ruled-band.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec quote quote--03">
+        <p class="quote__label">개요</p>
+        <p class="quote__text">Meridian Rail은 노선 안내와 예매를 한 웹사이트로 합쳤습니다. 온도 스튜디오는 1년 동안 브랜드와 예매 흐름을 함께 설계했습니다.</p>
+        <div class="quote__band">
+          <p class="sec__statement">“역 안내판과 앱이 같은 말을 하자 <br>처음 타는 승객도 길을 덜 묻습니다.”</p>
+          <p class="quote__name">이수아</p>
+          <p class="quote__role">Meridian Rail 고객경험 이사</p>
+        </div>
+        <p class="quote__label quote__label--after">수상</p>
+        <p class="quote__text quote__text--after">2026 디지털 디자인 어워드 — 금상 — 웹사이트</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">라벨과 문단이 줄지어 나오는 정보형 상세에서 인용을 독립된 구획으로 세울 때 쓴다. 위아래 괘선과 넉넉한 여백이 '여기는 다른 목소리'라는 표시가 된다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="위쪽 줄은 라벨이 1~3칸, 문단이 5~10칸이다. 그 아래 위아래 가는 괘선으로 막은 밴드 안에 3~10칸 가운데 세리프 인용 2줄과 이름 · 직함 두 줄이 놓이고, 밴드 밖 맨 아래에 라벨 1~3칸과 한 줄 5~10칸이 다시 이어진다.">
+          <rect class="dg-label" x="16" y="12" width="40" height="4"/>
+          <rect class="dg-sub" x="112" y="12" width="144" height="4"/>
+          <rect class="dg-sub" x="112" y="20" width="120" height="4"/>
+          <rect class="dg-sub" x="16" y="40" width="288" height="1"/>
+          <rect class="dg-text" x="72" y="62" width="176" height="10"/>
+          <rect class="dg-text" x="88" y="76" width="144" height="10"/>
+          <rect class="dg-label" x="136" y="96" width="48" height="4"/>
+          <rect class="dg-sub" x="124" y="104" width="72" height="3"/>
+          <rect class="dg-sub" x="16" y="126" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="150" width="40" height="4"/>
+          <rect class="dg-sub" x="112" y="150" width="140" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">출처 모양</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Work & Co · Virgin America</th><td>인용 36px Garamond / 400, 3줄. 이름 · 직함 16px / 500</td><td>44px (1.22)</td><td>22.6% 시작 · 폭 54.9%, 가운데. 밴드 위 1px 괘선 + 위아래 100px, 높이 439px</td><td>이름 · 직함 두 줄 가운데, 사진 없음</td><td>앞 Overview, 뒤 Awards 목록</td><td>브라우저</td></tr>
+              <tr><th scope="row">Work & Co · Virgin America</th><td>QuoteBlock--big 1100px 이상 3.6rem(36px)</td><td>4.4rem</td><td>Col lg-9 가운데, text-indent -0.8rem(행잉)</td><td>QuoteSection border-top · border-bottom 1px</td><td>—</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://work.co/clients/virgin-america/" target="_blank" rel="noopener noreferrer">Work & Co — Virgin America</a> — Overview와 Awards 사이. 위아래 가는 괘선 사이 100px 여백 안에 가운데 세리프 인용과 이름 · 직함 두 줄이 놓이는 것을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>괘선은 1px --line 한 가지로. 위아래 굵기가 다르면 밴드가 아니라 표의 머리줄처럼 보인다.</li>
+          <li>밴드 안 여백(--space-96)이 앞뒤 줄 간격보다 커야 인용이 따로 선다. 같으면 괘선이 그냥 구분선으로 읽힌다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="02-centered-mark.ko.html">← 02 큰 따옴표 + 가운데</a>
+          <a class="pager__list" href="../../../blocks.html#quote">목록</a>
+          <a class="pager__next" href="04-left-serif-role.ko.html">04 왼쪽 세리프 + 직함만 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,98 @@
+/* ==========================================================================
+   홈페이지 섹션 · 후기 11 엇갈린 두 열 — 참고: Netguru
+   회색 바탕 · 문장 2~11칸 → 흰 타일 6장 두 열 2~11칸 (왼쪽 열이 144px 아래로 엇갈림) · 뒤: 선 알약 버튼
+   ========================================================================== */
+.pat {
+  --stagger: 144px;
+  --tile-h: 300px;
+  --tile-photo: 64px;
+}
+
+.testimonials--11 { background: var(--surface); }
+
+.testimonials--11 .sec__statement {
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+}
+.testimonials--11 .sec__statement strong { font-weight: var(--fw-bold); }
+
+.testimonials--11 .testimonials__tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-48);
+  margin-top: var(--space-72);
+  padding-bottom: var(--stagger);
+}
+.testimonials--11 .testimonials__tiles > li:nth-child(odd) { transform: translateY(var(--stagger)); }
+.testimonials--11 .testimonials__tile {
+  display: flex;
+  flex-direction: column;
+  min-height: var(--tile-h);
+  padding: var(--space-24);
+  background: var(--bg);
+}
+.testimonials--11 .testimonials__logo {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.testimonials--11 .testimonials__quote {
+  margin-top: var(--space-32);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  text-wrap: pretty;
+}
+.testimonials--11 .testimonials__by {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  margin-top: auto;
+  padding-top: var(--space-32);
+}
+.testimonials--11 .testimonials__photo {
+  flex: none;
+  width: var(--tile-photo);
+  border-radius: 0;
+}
+.testimonials--11 .testimonials__credit {
+  min-width: 0;
+  font-size: var(--fs-14);
+}
+.testimonials--11 .testimonials__name { font-weight: var(--fw-bold); }
+.testimonials--11 .testimonials__role::before {
+  content: "/";
+  margin-inline: var(--space-8);
+  color: var(--fg-muted);
+}
+.testimonials--11 .sec__btn { margin-top: var(--space-48); }
+
+@media (min-width: 769px) {
+  .testimonials--11 .sec__statement { grid-column: 2 / 12; }
+  .testimonials--11 .testimonials__tiles { grid-column: 2 / 12; }
+  .testimonials--11 .sec__btn { grid-column: 2 / 12; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .testimonials--11 .sec__statement,
+  .testimonials--11 .testimonials__tiles,
+  .testimonials--11 .sec__btn { grid-column: 1 / -1; }
+  .testimonials--11 .testimonials__tiles { gap: var(--space-24); }
+  .testimonials--11 .testimonials__credit span { display: block; }
+  .testimonials--11 .testimonials__role::before { content: none; }
+}
+
+@media (max-width: 1200px) {
+  .testimonials--11 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .testimonials--11 .testimonials__tiles {
+    grid-template-columns: 1fr;
+    gap: var(--space-16);
+    margin-top: var(--space-48);
+    padding-bottom: 0;
+  }
+  .testimonials--11 .testimonials__tiles > li:nth-child(odd) { transform: none; }
+  .testimonials--11 .testimonials__tile { min-height: 0; }
+}

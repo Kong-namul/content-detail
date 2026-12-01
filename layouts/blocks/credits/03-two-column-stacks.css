@@ -1,0 +1,56 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 03 좁은 칼럼 두 단 묶음 — 참고: Collins, Pentagram
+   본문 마지막 문단 · 선 · 정의목록 두 단이 모두 가운데 5~8칸 → 다음 프로젝트 줄 1~12칸
+   ========================================================================== */
+.credits--03 .credits__body {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+  text-wrap: pretty;
+}
+
+.credits--03 .credits__hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: var(--space-48) 0;
+}
+
+.credits--03 .credits__cols {
+  column-count: 2;
+  column-gap: var(--grid-gap);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.credits--03 .credits__cols > div {
+  break-inside: avoid;
+  margin-bottom: var(--space-24);
+}
+.credits--03 .credits__cols dt {
+  margin-bottom: var(--space-8);
+  font-weight: var(--fw-medium);
+  color: var(--fg);
+}
+.credits--03 .credits__cols dd { color: var(--fg-muted); }
+.credits--03 .credits__cols dd span { display: block; }
+
+.credits--03 .credits__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.credits--03 .credits__next a { text-decoration: underline; text-decoration-thickness: 1px; }
+
+@media (min-width: 769px) {
+  .credits--03 .credits__body,
+  .credits--03 .credits__hr,
+  .credits--03 .credits__cols { grid-column: 5 / 9; }
+  .credits--03 .credits__next { grid-column: 1 / -1; }
+}
+
+@media (max-width: 768px) {
+  .credits--03 .credits__next { font-size: var(--fs-18); }
+}
+
+@media (max-width: 400px) {
+  .credits--03 .credits__cols { column-count: 1; }
+}

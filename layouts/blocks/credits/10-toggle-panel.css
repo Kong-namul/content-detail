@@ -1,0 +1,65 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 10 펼치는 크레딧 패널 — 참고: Manual
+   표지 이미지 → 프로젝트 이름 + 토글 1~3칸 · 펼친 크레딧 두 묶음 4~5칸 · 소개/과제 문단 8~12칸 → 첫 이미지
+   ========================================================================== */
+.credits--10 .sec__media:first-child { margin-bottom: var(--space-96); }
+
+.credits--10 .credits__project {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.credits--10 .credits__toggle { margin-top: var(--space-16); }
+
+.credits--10 .credits__group {
+  margin-bottom: var(--space-24);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+.credits--10 .credits__group-title {
+  display: block;
+  margin-bottom: var(--space-8);
+  font-weight: var(--fw-medium);
+  color: var(--fg);
+}
+.credits--10 .credits__group-title:lang(en) {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.credits--10 .credits__desc { display: grid; justify-items: start; }
+.credits--10 .credits__sub {
+  margin-bottom: var(--space-8);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-body);
+}
+.credits--10 .credits__desc > p:not(.credits__sub) {
+  margin-bottom: var(--space-24);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  text-wrap: pretty;
+}
+
+.credits--10 .credits__desc + .sec__media { margin-top: var(--space-120); }
+
+@media (min-width: 769px) {
+  .credits--10 .sec__media:first-child { grid-column: 1 / -1; }
+  .credits--10 .credits__head { grid-column: 1 / 4; }
+  .credits--10 .credits__panel { grid-column: 4 / 6; padding-top: var(--space-8); }
+  .credits--10 .credits__desc { grid-column: 8 / -1; padding-top: var(--space-8); }
+  .credits--10 .credits__desc + .sec__media { grid-column: 1 / -1; }
+}
+/* 769~1200px: 3칸·2칸 폭에 이름·그룹 제목이 안 들어간다 → 칸을 넓힌다 */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .credits--10 .credits__head { grid-column: 1 / 5; }
+  .credits--10 .credits__panel { grid-column: 5 / 8; }
+  .credits--10 .credits__desc { grid-column: 9 / -1; }
+}
+
+@media (max-width: 768px) {
+  .credits--10 .credits__panel { margin-top: var(--space-32); }
+  .credits--10 .credits__desc { margin-top: var(--space-8); }
+}

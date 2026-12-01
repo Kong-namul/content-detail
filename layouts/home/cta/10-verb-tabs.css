@@ -1,0 +1,64 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 10 동사 탭 + 오른쪽 패널 — 참고: JKR
+   어두운 면 · 거대한 동사 탭 3개 2~7칸(현재 탭만 밝음) | 패널 9~12칸(현재 탭 내용) → 푸터 첫 줄
+   ========================================================================== */
+.cta--10 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.cta--10 .cta__tab {
+  display: block;
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  color: var(--fg-inverse-muted);
+}
+.cta--10 .cta__tab:hover,
+.cta--10 .cta__tab[aria-current] { color: var(--fg-inverse); }
+
+.cta--10 .cta__panel { padding-top: var(--space-24); }
+.cta--10 .cta__office + .cta__office { margin-top: var(--space-48); }
+.cta--10 .cta__city {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.cta--10 .cta__addr {
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-inverse-muted);
+}
+.cta--10 .cta__tel { font-size: var(--fs-14); }
+
+.cta--10 .cta__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .cta--10 .cta__tabs { grid-column: 2 / 8; }
+  .cta--10 .cta__panel { grid-column: 9 / -1; grid-row: 1; align-self: start; }
+  .cta--10 .cta__next { grid-column: 2 / -1; }
+}
+
+/* 1200px 이하: 탭 글자를 한 단계 줄이고 한 칸 넓힌다 */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cta--10 .cta__tabs { grid-column: 2 / 9; }
+  .cta--10 .cta__panel { grid-column: 9 / -1; }
+  .cta--10 .cta__tab { font-size: var(--fs-display-2); }
+}
+
+@media (max-width: 768px) {
+  .cta--10 .cta__panel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--grid-gap);
+    margin-top: var(--space-48);
+    padding-top: 0;
+  }
+  .cta--10 .cta__office + .cta__office { margin-top: 0; }
+  .cta--10 .cta__next { margin-top: var(--space-72); }
+}

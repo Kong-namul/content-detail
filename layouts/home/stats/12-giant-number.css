@@ -1,0 +1,53 @@
+/* ==========================================================================
+   홈페이지 섹션 · 숫자·성과 12 문장 + 화면을 채우는 숫자 하나 — 참고: VinylC — About
+   문장 2~12칸 · 문단 2~11칸 → 거대 숫자 1~11칸 오른쪽 정렬 → 뒤: 가는 선 + 다음 섹션 줄
+   ========================================================================== */
+.stats--12 .sec__statement {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.stats--12 .sec__sub {
+  margin-top: var(--space-32);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg);
+}
+
+.stats--12 .stats__giant {
+  margin-top: var(--space-72);
+  text-align: right;
+  font-size: var(--fs-display-0);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+
+.stats--12 .stats__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-22);
+}
+
+@media (min-width: 769px) {
+  .stats--12 .sec__statement { grid-column: 2 / -1; }
+  .stats--12 .sec__sub { grid-column: 2 / 11; }
+  .stats--12 .stats__giant { grid-column: 1 / 12; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .stats--12 .sec__statement,
+  .stats--12 .sec__sub,
+  .stats--12 .stats__giant { grid-column: 1 / -1; }
+  .stats--12 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .stats--12 .sec__statement { font-size: var(--fs-32); }
+  .stats--12 .sec__statement br { display: none; }
+  /* display-0 는 375px 에서 48px 까지 줄어 '화면을 채우는' 느낌이 없어진다 → 72px 로 직접 지정 */
+  .stats--12 .stats__giant { margin-top: var(--space-48); font-size: var(--fs-72); }
+  .stats--12 .stats__next { margin-top: var(--space-72); }
+}

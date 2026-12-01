@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery 09 Text with staggered phones — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="09-staggered-phones.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="09-staggered-phones.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← Project blocks · Gallery</a>
+    <h1 class="bar__title">Gallery 09 Text with staggered phones</h1>
+    <p class="lang-switch"><a href="09-staggered-phones.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec gallery gallery--09">
+        <div class="gallery__text">
+          <p class="sec__label">Delivery flow</p>
+          <p class="gallery__h">From order to doorstep, <br>on one screen.</p>
+          <p class="gallery__p">The courier's position and arrival time show as a timeline instead of a map. Shoppers now have a reason to reopen the app after checkout.</p>
+        </div>
+        <div class="gallery__phones">
+          <div class="gallery__phone-col">
+            <div class="ph r-9x16 sec__media" role="img" aria-label="Home screen placeholder">HOME · 9:16</div>
+            <div class="ph r-9x16 sec__media" role="img" aria-label="Repeat order screen placeholder">REPEAT · 9:16</div>
+          </div>
+          <div class="gallery__phone-col">
+            <div class="ph r-9x16 sec__media" role="img" aria-label="Delivery timeline screen placeholder">DELIVERY · 9:16</div>
+            <div class="ph r-9x16 sec__media" role="img" aria-label="Sold-out notice screen placeholder">SOLD OUT · 9:16</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to show four or more app screens alongside an explanation. Text stays pinned in the left half; two columns of phones sit half a phone apart on the right.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="In columns 1 to 5 on the left, a label, a two-line heading and a two-line paragraph stay pinned. In columns 7 to 12 on the right sit two columns of phones: the left column starts at the top with two phones, the right one starts half a phone lower with two more.">
+          <rect class="dg-label" x="16" y="24" width="48" height="4"/>
+          <rect class="dg-text" x="16" y="34" width="100" height="10"/>
+          <rect class="dg-text" x="16" y="48" width="72" height="10"/>
+          <rect class="dg-sub" x="16" y="66" width="110" height="5"/>
+          <rect class="dg-sub" x="16" y="74" width="96" height="5"/>
+          <rect class="dg-media" x="180" y="10" width="40" height="70"/>
+          <rect class="dg-media" x="180" y="86" width="40" height="70"/>
+          <rect class="dg-media" x="244" y="45" width="40" height="70"/>
+          <rect class="dg-media" x="244" y="121" width="40" height="70"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Gap</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Basic/Dept (Patagonia)</th><td>Phones 255×527 (about 9:19) inside a 305 cell with 25 side margins</td><td>Down 50, column gap 20</td><td>Text x80, 630 wide · phones x730–1360, second column margin-top 264.6</td><td>Pinned text: small label + h4 + paragraph (data-sticky)</td><td>1280×720 single</td><td>Browser</td></tr>
+              <tr><th scope="row">Locomotive</th><td>555×347 + 670×1191 (9:16)</td><td>—</td><td>x40 · x730, same top line</td><td>None</td><td>Full bleed 1440×810</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.basicagency.com/case-studies/patagonia-ecommerce-website" target="_blank" rel="noopener noreferrer">Basic/Dept — Patagonia</a> — Label, heading and paragraph stay pinned in the left half (630px); phone screens (255×527) fill the right half in two columns, the second dropped 264px.</li>
+          <li><a class="ref__link" href="https://locomotive.ca/en/work/scout-motors" target="_blank" rel="noopener noreferrer">Locomotive — Scout Motors</a> — A tall 9:16 phone-ratio image (670×1191) sits top-aligned beside a small landscape (555×347).</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Drop the second column by exactly half a phone height. Less looks accidental; more and the two columns drift apart.</li>
+          <li>Keep the left text shorter than the phone column so it can stay pinned. Two sentences at most.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="08-sticky-index-column.html">← 08 Sticky index column</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">List</a>
+          <a class="pager__next" href="10-scrolling-strip.html">10 Scrolling strip →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

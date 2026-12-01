@@ -1,0 +1,83 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 15 큰 제목 + 알약 입력칸 — 참고: Ragged Edge
+   큰 제목 한 줄(1~12칸) → 선 → 높은 알약 입력칸 + 같은 높이 채운 버튼(1~7칸) → 안내문 → 다음 블록 제목
+   ========================================================================== */
+.pat {
+  --nl-h: 78px;
+  --nl-h-m: 64px;
+}
+
+.cta--15 .sec__statement {
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+}
+.cta--15 .cta__line {
+  height: 0;
+  margin-top: var(--space-48);
+  border-top: 1px solid var(--fg);
+}
+.cta--15 .cta__nl {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-4);
+  margin-top: var(--space-24);
+}
+.cta--15 .cta__nl-field { display: block; flex: 1; min-width: 0; }
+.cta--15 .cta__nl-label {
+  display: block;
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+.cta--15 .cta__nl-field input {
+  display: block;
+  width: 100%;
+  height: var(--nl-h);
+  margin-top: var(--space-8);
+  padding-inline: var(--space-32);
+  border: 1px solid var(--fg);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--fg);
+  font-family: inherit;
+  font-size: var(--fs-24);
+}
+.cta--15 .cta__nl .sec__btn {
+  flex: none;
+  justify-content: center;
+  height: var(--nl-h);
+  padding-inline: var(--space-48);
+  font-size: var(--fs-24);
+}
+.cta--15 .cta__fine {
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+.cta--15 .cta__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+}
+
+@media (min-width: 769px) {
+  .cta--15 .cta__nl { grid-column: 1 / 8; }
+  .cta--15 .cta__fine { grid-column: 1 / 7; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cta--15 .cta__nl { grid-column: 1 / 11; }
+  .cta--15 .cta__fine { grid-column: 1 / 10; }
+}
+
+@media (max-width: 768px) {
+  .cta--15 .cta__nl { flex-direction: column; align-items: stretch; gap: var(--space-8); }
+  .cta--15 .cta__nl-field input,
+  .cta--15 .cta__nl .sec__btn { height: var(--nl-h-m); }
+  .cta--15 .cta__nl .sec__btn { width: 100%; }
+  .cta--15 .cta__next { margin-top: var(--space-72); font-size: var(--fs-32); }
+}

@@ -1,0 +1,83 @@
+/* ==========================================================================
+   홈페이지 섹션 · 인트로 01 오프셋 계단 — 참고: 이스트소프트
+   라벨 1~3칸 · 큰 문장 5~12칸 · 설명 7~12칸 → 세로 사진 1~4칸 + 숫자 카드 2×2 6~12칸 (아래 맞춤으로 엇갈림)
+   ========================================================================== */
+.intro--01 .sec__label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  margin-bottom: var(--space-24);
+}
+.intro--01 .sec__label::before {
+  content: "";
+  flex: none;
+  width: var(--dot-size);
+  height: var(--dot-size);
+  border-radius: 50%;
+  background: var(--fg);
+}
+
+.intro--01 .sec__statement {
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+}
+/* 영문은 5~12칸에 문장 한 줄씩 안 들어간다 (72px에서 약 1,030px). 줄바꿈 없이 흘린다. */
+.intro--01 .sec__statement:lang(en) br { display: none; }
+
+.intro--01 .sec__sub { margin-top: var(--space-24); }
+
+.intro--01 .sec__media {
+  margin-top: var(--space-72);
+  border-radius: var(--radius-card);
+}
+
+.intro--01 .intro__stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--grid-gap);
+  margin-top: var(--grid-gap);
+}
+.intro--01 .intro__stat {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-24);
+  min-height: var(--stat-h);
+  padding: var(--space-32);
+  background: var(--surface);
+  border-radius: var(--radius-card);
+}
+.intro--01 .intro__stat-num {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.intro--01 .intro__stat-text {
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .intro--01 .sec__label {
+    grid-column: 1 / 4;
+    align-self: start;
+    margin-bottom: 0;
+    padding-top: var(--space-24);
+  }
+  .intro--01 .sec__statement { grid-column: 5 / -1; }
+  .intro--01 .sec__sub { grid-column: 7 / -1; margin-top: var(--space-48); }
+  .intro--01 .sec__media { grid-column: 1 / 5; margin-top: var(--space-120); }
+  .intro--01 .intro__stats { grid-column: 6 / -1; align-self: end; margin-top: 0; }
+}
+
+@media (max-width: 1200px) {
+  .intro--01 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .intro--01 .intro__stat { min-height: 0; padding: var(--space-24); }
+  .intro--01 .intro__stat-num { font-size: var(--fs-32); }
+}

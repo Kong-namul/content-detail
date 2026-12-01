@@ -1,0 +1,104 @@
+/* ==========================================================================
+   홈페이지 섹션 · 히어로 06 릴 + 모서리 캡션 — 참고: Fantasy, Koto, Locomotive
+   영상이 첫 화면 전체 · 위 로고 + 메뉴 알약 · 왼쪽 아래 캡션 1~7칸(둘째 줄 흐리게) · 오른쪽 아래 화살표 → 뒤: 정의 문장 1~8칸
+   ========================================================================== */
+.pat {
+  --hero-h: 100vh;
+  --hero-h-m: 80svh;
+}
+
+.hero--06 { padding-top: 0; }
+
+.hero--06 .hero__screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+  min-height: var(--hero-h-m);
+  padding-block: var(--space-24) var(--space-32);
+}
+.hero--06 .hero__screen > .sec__media {
+  width: auto;  /* base.css .ph 의 width:100% 를 풀어야 left/right 로 화면 끝까지 늘어난다 */
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--gutter) * -1);
+  right: calc(var(--gutter) * -1);
+  z-index: 0;
+}
+.hero--06 .hero__screen > :not(.sec__media) {
+  position: relative;
+  z-index: 1;
+  color: var(--fg);
+}
+
+.hero--06 .hero__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+}
+.hero--06 .hero__logo {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+}
+.hero--06 .hero__menu-btn a {
+  display: inline-block;
+  padding: var(--space-8) var(--space-16);
+  border-radius: var(--radius-pill);
+  background: var(--bg);
+  font-size: var(--fs-14);
+}
+.hero--06 .hero__menu-btn a:hover { background: var(--bg-inverse); color: var(--fg-inverse); }
+
+.hero--06 .hero__caption {
+  margin-top: auto;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-heading);
+}
+.hero--06 .hero__cue {
+  align-self: flex-end;
+  font-size: var(--fs-24);
+}
+
+.hero--06 .hero__next-text {
+  margin-top: var(--space-96);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .hero--06 .hero__screen {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-template-rows: auto 1fr auto;
+    gap: 0;
+    min-height: var(--hero-h);
+  }
+  .hero--06 .hero__nav { grid-column: 1 / -1; grid-row: 1; }
+  .hero--06 .hero__caption {
+    grid-column: 1 / 8;
+    grid-row: 3;
+    align-self: end;
+    margin-top: 0;
+    font-size: var(--fs-48);
+  }
+  .hero--06 .hero__cue { grid-column: 11 / -1; grid-row: 3; justify-self: end; align-self: end; }
+  .hero--06 .hero__next-text { grid-column: 1 / 9; font-size: var(--fs-32); }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .hero--06 .hero__caption { grid-column: 1 / 11; }
+  .hero--06 .hero__next-text br { display: none; }
+}
+
+@media (min-width: 769px) and (max-width: 1000px) {
+  .hero--06 .hero__caption { font-size: var(--fs-32); }
+}
+
+@media (max-width: 768px) {
+  .hero--06 .hero__next-text br { display: none; }
+}

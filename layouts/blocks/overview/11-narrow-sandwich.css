@@ -1,0 +1,43 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 개요·메타 11 좁은 칼럼 샌드위치 — 참고: ustwo
+   문장 4~9칸 → 화면 폭 16:9 영상 1~12칸 → 본문 4~9칸 → 클라이언트 인용 4~9칸 (메타 없음)
+   ========================================================================== */
+.overview--11 .sec__statement {
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+}
+
+.overview--11 .sec__media { margin-top: var(--space-72); }
+
+.overview--11 .overview__text {
+  margin-top: var(--space-72);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.overview--11 .overview__text p + p { margin-top: var(--space-16); }
+.overview--11 .overview__text p { text-wrap: pretty; }
+
+.overview--11 .overview__quote { margin-top: var(--space-72); }
+.overview--11 .overview__quote-text {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  text-wrap: pretty;
+}
+.overview--11 .overview__quote-name {
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .overview--11 .sec__statement { grid-column: 4 / 10; }
+  .overview--11 .sec__media { grid-column: 1 / -1; }
+  .overview--11 .overview__text { grid-column: 4 / 10; }
+  .overview--11 .overview__quote { grid-column: 4 / 10; }
+}
+
+@media (max-width: 768px) {
+  .overview--11 .sec__statement { font-size: var(--fs-24); }
+  .overview--11 .overview__quote-text { font-size: var(--fs-22); }
+}

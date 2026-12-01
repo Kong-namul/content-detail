@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote 07 Outdented quote, bold phrase — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="07-outdent-bold.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="07-outdent-bold.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← Project blocks · Quote</a>
+    <h1 class="bar__title">Quote 07 Outdented quote, bold phrase</h1>
+    <p class="lang-switch"><a href="07-outdent-bold.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec quote quote--07">
+        <p class="quote__label">What we did</p>
+        <p class="quote__body">We joined booking, check-in and payment into one flow. We spent three weeks watching the front desk, then fixed the slowest step first.</p>
+        <p class="sec__statement">“What stood out was <b>how fast the screens changed after every meeting</b>. <br>Our front-desk staff asked for the new system first.”</p>
+        <div class="quote__by">
+          <div class="ph r-1x1 quote__photo" role="img" aria-label="Portrait placeholder">PHOTO</div>
+          <div class="quote__who">
+            <p class="quote__name">Sejin Oh</p>
+            <p class="quote__role">Director of Digital Strategy, Daon Clinic</p>
+          </div>
+        </div>
+        <p class="quote__label quote__label--after">Booking flow</p>
+        <p class="quote__body">Pick a department on the first screen and the earliest open slot appears right away.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when a longer quote has one phrase that must be read. Pushing it out of the text column makes it stand out in the flow, and the bold phrase carries the point.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="The subheading and body sit in columns 4 to 9. The quote starts in column 1 and runs to column 8, three columns out of the text column. A round photo and name row sit under it on the same left edge, and the next subheading and body continue in columns 4 to 9.">
+          <rect class="dg-label" x="88" y="10" width="40" height="5"/>
+          <rect class="dg-sub" x="88" y="22" width="144" height="4"/>
+          <rect class="dg-sub" x="88" y="30" width="144" height="4"/>
+          <rect class="dg-sub" x="88" y="38" width="90" height="4"/>
+          <rect class="dg-text" x="16" y="58" width="192" height="9"/>
+          <rect class="dg-text" x="16" y="70" width="150" height="9"/>
+          <rect class="dg-text" x="16" y="82" width="176" height="9"/>
+          <rect class="dg-media" x="16" y="100" width="14" height="14"/>
+          <rect class="dg-label" x="34" y="102" width="50" height="4"/>
+          <rect class="dg-sub" x="34" y="109" width="70" height="3"/>
+          <rect class="dg-label" x="88" y="136" width="50" height="5"/>
+          <rect class="dg-sub" x="88" y="148" width="144" height="4"/>
+          <rect class="dg-sub" x="88" y="156" width="120" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Credit</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">thoughtbot · HBR</th><td>Quote 27px / 400, bold phrase 700. Body 22.5px</td><td>40.5px (1.5)</td><td>Quote 2.5% · 62.4%, body 26.9% · 46.3% (cols 4–9), so the quote sits three columns out</td><td>63px photo + name 18px / 700, title 15.8px</td><td>Next subheading + body</td><td>Browser</td></tr>
+              <tr><th scope="row">thoughtbot · Underdog</th><td>Same quote--bg-none block, four instances</td><td>—</td><td>figure.container.basic-grid &gt; .quote.text-grid</td><td>Same</td><td>—</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://thoughtbot.com/case-studies/HBR-new-mobile-app" target="_blank" rel="noopener noreferrer">thoughtbot — HBR mobile app</a> — Body text sits in columns 4–9 while the quote starts at the left edge, three columns out, with only the key phrase in bold. Photo, name and title below.</li>
+          <li><a class="ref__link" href="https://thoughtbot.com/case-studies/underdog-fantasy" target="_blank" rel="noopener noreferrer">thoughtbot — Underdog</a> — The same quote--bg-none block reused in the same position on another case.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Bold one phrase only, under about ten words. Two or more and the emphasis scatters.</li>
+          <li>Outdent by a whole number of columns (three here). A one-column nudge looks like a misalignment.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="06-in-column.html">← 06 Quote in the text column</a>
+          <a class="pager__list" href="../../../blocks.html#quote">List</a>
+          <a class="pager__next" href="08-margin-mark.html">08 Mark in the margin →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

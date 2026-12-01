@@ -1,0 +1,79 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 03 엇갈린 두 열 — 참고: Cuberto
+   어두운 섹션. 제목 1~6칸 → 왼쪽 열 1~4칸 + 오른쪽 열 9~12칸(135px 아래서 시작), 가운데 4칸 비움 → 가운데 버튼 → 뒤: 다음 섹션 첫 줄
+   ========================================================================== */
+.pat {
+  --work-col-gap: 90px;
+  --work-stagger: 135px;
+}
+
+.work--03 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.work--03 .work__title {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+
+.work--03 .work__col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--work-col-gap);
+  margin-top: var(--space-72);
+}
+.work--03 .work__card { display: block; }
+.work--03 .sec__media { border-radius: var(--radius-card); }
+.work--03 .work__cap {
+  margin-top: var(--space-24);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.work--03 .work__name { color: var(--fg-inverse); font-weight: var(--fw-medium); }
+.work--03 .work__desc { color: var(--fg-inverse-muted); }
+
+.work--03 .sec__btn {
+  justify-self: center;
+  margin-top: var(--space-96);
+  color: var(--fg-inverse);
+  border-color: var(--fg-inverse);
+}
+.work--03 .sec__btn:hover {
+  background: var(--fg-inverse);
+  border-color: var(--fg-inverse);
+  color: var(--bg-inverse);
+}
+
+.work--03 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .work--03 .work__title { grid-column: 1 / 7; grid-row: 1; }
+  .work--03 .work__col--left { grid-column: 1 / 5; grid-row: 2; }
+  .work--03 .work__col--right {
+    grid-column: 9 / -1;
+    grid-row: 2;
+    margin-top: calc(var(--space-72) + var(--work-stagger));
+  }
+  .work--03 .sec__btn { grid-row: 3; }
+  .work--03 .work__next { grid-row: 4; }
+}
+
+/* 가운데 빈칸을 없애 두 열을 6칸씩으로 넓힌다 (캡션이 좁아지지 않게) */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .work--03 .work__col--left { grid-column: 1 / 7; }
+  .work--03 .work__col--right { grid-column: 7 / -1; }
+}
+
+@media (max-width: 768px) {
+  .work--03 .work__title { font-size: var(--fs-32); }
+  .work--03 .work__col { gap: var(--space-48); margin-top: var(--space-48); }
+}

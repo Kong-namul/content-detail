@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intro 12 Header-line intro — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="12-header-line.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="12-header-line.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#intro">← Homepage sections · Intro</a>
+    <h1 class="bar__title">Intro 12 Header-line intro</h1>
+    <p class="lang-switch"><a href="12-header-line.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec intro intro--12">
+        <a class="intro__logo" href="#">ONDO</a>
+        <p class="sec__statement">Ondo designs interfaces and identities <br>together, so brands can be felt <br>at the fingertips.</p>
+        <div class="intro__actions">
+          <a class="sec__btn sec__btn--solid" href="#">Let’s talk</a>
+          <a class="sec__btn" href="#">Menu</a>
+        </div>
+        <div class="intro__stage">
+          <div class="ph r-16x9 sec__media" role="img" aria-label="3D scene placeholder">3D SCENE · 16:9</div>
+          <p class="intro__scroll">Scroll to explore</p>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when the first screen belongs to one piece of media. The intro moves up into the header row, so there is no separate intro section at all.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="One header row: the logo on the left, a three-line intro starting at column 4, and two pill buttons on the right. Below it, a rounded full-width media card fills most of the screen, with a small Scroll to explore label centered near its bottom edge.">
+          <rect class="dg-text" x="16" y="15" width="28" height="8"/>
+          <rect class="dg-text" x="88" y="14" width="112" height="6"/>
+          <rect class="dg-text" x="88" y="24" width="100" height="6"/>
+          <rect class="dg-text" x="88" y="34" width="64" height="6"/>
+          <rect class="dg-text" x="232" y="13" width="38" height="12" rx="6"/>
+          <rect class="dg-sub" x="274" y="13" width="30" height="12" rx="6"/>
+          <rect class="dg-media" x="16" y="54" width="288" height="136" rx="8"/>
+          <rect class="dg-label" x="140" y="176" width="40" height="3"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Lusion</th><td>About 28px, three lines, in the middle of the header row</td><td>—</td><td>28% / about 35%</td><td>None</td><td>Rounded 3D card right below. The 151px slogan comes further down</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://lusion.co/" target="_blank" rel="noopener noreferrer">Lusion</a> — the three-line intro sits in the header row between the logo and the Let’s talk / Menu buttons, and the rounded 3D card takes the rest of the first screen down to Scroll to explore.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep it to three lines at 24–28px. Any bigger and the header row stops reading as a header and starts competing with the media.</li>
+          <li>If the header turns sticky on scroll, leave the sentence behind. A sticky bar carries only the logo and the buttons.</li>
+          <li>There is no room for it in a mobile header row. Drop the sentence below the logo and buttons, as this demo does under 768px.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="11-lead-word.html">← 11 Small lead, giant word</a>
+          <a class="pager__list" href="../../../home.html#intro">List</a>
+          <a class="pager__next" href="13-slot-sentence.html">13 Slot sentence →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

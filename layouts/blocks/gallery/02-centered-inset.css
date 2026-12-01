@@ -1,0 +1,29 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 이미지 갤러리 02 가운데 인셋 — 참고: Locomotive (Scout Motors)
+   라벨·이미지·캡션·뒤 문단 모두 2칸에서 시작. 이미지 2~11칸 (1129×635), 양옆 1칸·12칸은 비움
+   ========================================================================== */
+.gallery--02 .sec__label { margin-bottom: var(--space-48); }
+
+.gallery--02 .gallery__cap {
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+
+.gallery--02 .sec__sub { margin-top: var(--space-96); }
+
+@media (min-width: 769px) {
+  .gallery--02 .sec__label { grid-column: 2 / 8; }
+  .gallery--02 .sec__media { grid-column: 2 / 12; }
+  .gallery--02 .gallery__cap { grid-column: 2 / 8; }
+  .gallery--02 .sec__sub { grid-column: 2 / 8; }
+}
+
+@media (max-width: 1200px) {
+  .gallery--02 .sec__sub br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .gallery--02 .sec__label { margin-bottom: var(--space-24); }
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>개요·메타 11 좁은 칼럼 샌드위치 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="11-narrow-sandwich.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="11-narrow-sandwich.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#overview">← 프로젝트 상세 블록 · 개요·메타</a>
+    <h1 class="bar__title">개요·메타 11 좁은 칼럼 샌드위치</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="11-narrow-sandwich.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec overview overview--11">
+        <p class="sec__statement">노 젓는 기구에 이야기를 더해, 운동하는 30분을 다음 장면이 궁금한 시간으로 바꿨습니다.</p>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="이야기 모드 화면 영상 자리">STORY MODE VIDEO · 16:9</div>
+        <div class="overview__text">
+          <p>루프 로잉은 집에서 쓰는 실내 로잉 머신과 그 위의 수업을 함께 만드는 회사입니다. 회원 의견 가운데 가장 많은 것은 매일 같은 화면이 지루하다는 말이었습니다.</p>
+          <p>온도 스튜디오는 노를 당길 때마다 강의 풍경이 한 장면씩 넘어가는 이야기 모드를 설계했습니다. 강사 없이도 30분을 채우게 하는 것이 목표였습니다.</p>
+        </div>
+        <div class="overview__quote">
+          <p class="overview__quote-text">“첫 달에만 회원 절반이 이야기 모드로 운동했습니다.”</p>
+          <p class="overview__quote-name">윤하린, 루프 로잉 제품 총괄</p>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">메타보다 이야기가 중요하고, 영상 하나가 프로젝트를 설명할 때 쓴다. 같은 좁은 칼럼에 문장과 본문을 두고 그 사이에 화면 폭 영상을 끼운다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="4~9칸 좁은 칼럼에 문장 세 줄이 오고, 그 아래 1~12칸 화면 폭 영상이 끼어든다. 영상 아래 같은 4~9칸에 본문 네 줄과 인용이 이어진다.">
+          <rect class="dg-text" x="88" y="16" width="140" height="8"/>
+          <rect class="dg-text" x="88" y="27" width="132" height="8"/>
+          <rect class="dg-text" x="88" y="38" width="96" height="8"/>
+          <rect class="dg-media" x="16" y="56" width="288" height="80"/>
+          <rect class="dg-sub" x="88" y="146" width="140" height="4"/>
+          <rect class="dg-sub" x="88" y="154" width="136" height="4"/>
+          <rect class="dg-sub" x="88" y="162" width="140" height="4"/>
+          <rect class="dg-sub" x="88" y="170" width="100" height="4"/>
+          <rect class="dg-text" x="88" y="182" width="120" height="6"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">ustwo — Peloton</th><td>문장 h2 calc(1.3rem + 1.5625vw − 5px)(1440px에서 약 38px), 본문 기본 크기, 인용 h3</td><td>1.2</td><td>문장·본문·인용 모두 grid-column 4 / span 6(12칸), 사이에 화면 폭 영상</td><td>없음 — 메타를 두지 않음</td><td>같은 칼럼의 클라이언트 인용 + 이름</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://ustwo.com/work/peloton/" target="_blank" rel="noopener noreferrer">ustwo — Peloton</a> — 약 38px 문장이 4~9칸 좁은 칼럼에, 바로 아래 화면 폭 영상, 그 아래 같은 칼럼에 본문 두 문단과 클라이언트 인용. 메타는 없다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>문장과 본문의 시작선(4칸)을 반드시 같게 둔다. 어긋나면 영상이 끼어든 뒤 이어 읽기가 끊긴다.</li>
+          <li>메타가 꼭 필요하면 본문 끝에 한 줄로 둔다. 문장 위에 올리면 좁은 칼럼이 무거워진다.</li>
+          <li>가운데 영상은 칼럼보다 넓게(화면 폭). 칼럼 폭과 같으면 샌드위치가 아니라 그냥 세로 나열이 된다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="10-full-width-paragraph.ko.html">← 10 화면 폭 큰 문단</a>
+          <a class="pager__list" href="../../../blocks.html#overview">목록</a>
+          <a class="pager__next" href="12-diagonal-offset.ko.html">12 대각 엇갈림 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

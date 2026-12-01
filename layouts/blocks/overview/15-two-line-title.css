@@ -1,0 +1,101 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 개요·메타 15 2줄 제목 + 한 줄 메타 — 참고: 이모션 (O'food), 바이널씨 (더현대Hi)
+   2줄 굵은 제목 1~12칸 → 메타 한 줄 + 공유 → 16:9 영상 → 굵은 리드 → 작업 범위 3~8칸 → 다음 섹션 라벨
+   ========================================================================== */
+.overview--15 .sec__statement {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+.overview--15 .sec__statement:lang(en) { font-size: var(--fs-32); }
+
+.overview--15 .overview__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-8) var(--space-48);
+  margin-top: var(--space-32);
+}
+.overview--15 .overview__facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-8) var(--space-48);
+}
+.overview--15 .overview__facts div {
+  display: flex;
+  gap: var(--space-12);
+  align-items: baseline;
+}
+.overview--15 .overview__facts dt {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  color: var(--fg-muted);
+}
+.overview--15 .overview__facts dd { font-size: var(--fs-18); }
+.overview--15 .overview__share { font-size: var(--fs-14); }
+
+.overview--15 .sec__media {
+  margin-top: var(--space-48);
+  border-radius: var(--radius-card);
+}
+
+.overview--15 .overview__lead {
+  margin-top: var(--space-48);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  text-wrap: pretty;
+}
+
+.overview--15 .overview__spec {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-24);
+  margin-top: var(--space-48);
+}
+.overview--15 .overview__spec dt {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  color: var(--fg-muted);
+}
+.overview--15 .overview__spec dd {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+.overview--15 .overview__next { margin-top: var(--space-96); }
+
+@media (min-width: 769px) {
+  .overview--15 .sec__statement { grid-column: 1 / -1; font-size: var(--fs-72); }
+  .overview--15 .sec__statement:lang(en) { font-size: var(--fs-48); }
+  .overview--15 .overview__meta {
+    grid-column: 1 / -1;
+    margin-top: var(--space-48);
+    flex-wrap: nowrap;
+  }
+  .overview--15 .overview__share { margin-left: auto; }
+  .overview--15 .sec__media { grid-column: 1 / -1; margin-top: var(--space-72); }
+  .overview--15 .overview__lead {
+    grid-column: 1 / -1;
+    margin-top: var(--space-72);
+    font-size: var(--fs-32);
+  }
+  .overview--15 .overview__spec {
+    grid-column: 3 / 9;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--grid-gap);
+  }
+  .overview--15 .overview__next { grid-column: 1 / -1; margin-top: var(--space-120); }
+}
+
+@media (max-width: 768px) {
+  .overview--15 .overview__meta { flex-direction: column; align-items: flex-start; }
+  .overview--15 .overview__share { margin-left: 0; }
+}
+
+@media (max-width: 1200px) {
+  .overview--15 .sec__statement br { display: none; }
+}

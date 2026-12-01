@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hero 04 Portrait with a running name — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="04-portrait-marquee.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="04-portrait-marquee.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← Homepage sections · Hero</a>
+    <h1 class="bar__title">Hero 04 Portrait with a running name</h1>
+    <p class="lang-switch"><a href="04-portrait-marquee.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec hero hero--04">
+        <div class="hero__screen">
+          <div class="hero__nav">
+            <p class="hero__copy">© Ondo Studio</p>
+            <ul class="hero__menu"><li><a href="#">Work</a></li><li><a href="#">Studio</a></li><li><a href="#">Contact</a></li></ul>
+          </div>
+          <p class="hero__place"><span class="hero__place-text">Based in Seoul <br>and Busan</span><span class="hero__globe"></span></p>
+          <p class="hero__role"><span class="hero__arrow">↘</span>Brand &amp; <br>interface studio</p>
+          <div class="ph r-1x1 sec__media" role="img" aria-label="Team portrait placeholder">TEAM PORTRAIT · 1:1</div>
+          <p class="hero__marquee">Ondo Studio — Ondo Studio — Ondo Studio</p>
+        </div>
+        <p class="sec__label hero__next-label">About</p>
+        <p class="hero__next-text">Twelve people at one table, <br>making brands and screens together.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for a small team or a personal portfolio where the people are the studio. A portrait stands in the middle and one line of the name passes in front of it from edge to edge.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A square portrait stands in columns 3–10 down to the bottom edge. A black location pill hugs the left edge and a two-line role sits in columns 9–12. One line of a huge name crosses the lower part of the photo and runs off both edges. Below the first screen, a label and a two-line sentence.">
+          <rect class="dg-media" x="80" y="0" width="160" height="176"/>
+          <rect class="dg-label" x="16" y="6" width="40" height="4"/>
+          <rect class="dg-label" x="248" y="6" width="56" height="4"/>
+          <rect class="dg-text" x="0" y="72" width="52" height="20"/>
+          <rect class="dg-sub" x="232" y="70" width="10" height="4"/>
+          <rect class="dg-sub" x="232" y="78" width="64" height="6"/>
+          <rect class="dg-sub" x="232" y="88" width="48" height="6"/>
+          <rect class="dg-text" x="0" y="124" width="320" height="40"/>
+          <rect class="dg-label" x="16" y="188" width="24" height="4"/>
+          <rect class="dg-sub" x="88" y="186" width="150" height="4"/>
+          <rect class="dg-sub" x="88" y="193" width="120" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Position / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Dennis Snellenberg</th><td>Name 216px / 450, role 33px / 450, location 17px</td><td>Name 216px (1.0), role 46px (1.4)</td><td>Photo x 176 · 1087 wide (76%, top cut off by the screen), location pill x 0 · y 398 · 257×104, role x 1019 (71%) · y 404, name line y 630 running off both edges</td><td>Black location pill at the left edge + globe icon</td><td>33px intro sentence (y 1272)</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://dennissnellenberg.com/" target="_blank" rel="noopener noreferrer">Dennis Snellenberg</a> — A portrait 76% wide sits on a grey field; a location pill hugs the left edge, a two-line 33px role sits on the right, and a 216px name with '—' separators runs across the lower part and off both edges.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>On the real site the name line scrolls without end. The demo is one still frame: the line starts cut off on the left so it still feels in motion.</li>
+          <li>--fs-display-0 (about 288px) is bigger than the real 216px, so more of the line is cut off. Keep the name to about two words.</li>
+          <li>The real site uses white type on grey. The demo uses black type on the grey placeholder, so set the type colour again once a real photo goes in.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="03-word-sandwich.html">← 03 Two big words with a thin row between</a>
+          <a class="pager__list" href="../../../home.html#hero">List</a>
+          <a class="pager__next" href="05-words-past-fold.html">05 Giant words running past the fold →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

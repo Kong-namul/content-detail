@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인트로 02 대각 2단 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="02-diagonal-split.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="02-diagonal-split.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#intro">← 홈페이지 섹션 · 인트로</a>
+    <h1 class="bar__title">인트로 02 대각 2단</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="02-diagonal-split.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec intro intro--02">
+        <p class="sec__label">WHAT WE DO</p>
+        <p class="sec__statement">브랜드와 디지털 제품을 <br>사람의 감각에 맞춰 <br>설계하고 만듭니다.</p>
+        <p class="sec__sub">전략가, 디자이너, 개발자가 한 팀으로 일하고, 출시한 뒤에도 남아서 계속 다듬습니다.</p>
+        <div class="intro__cards">
+          <a class="intro__card" href="#">
+            <div class="ph r-3x2" role="img" aria-label="메리디안 레일 프로젝트 이미지 자리">PROJECT · 3:2</div>
+            <p class="intro__card-title">Meridian Rail</p>
+            <p class="intro__card-meta">브랜드 아이덴티티 · 웹사이트</p>
+          </a>
+          <a class="intro__card" href="#">
+            <div class="ph r-3x2" role="img" aria-label="타모 뱅크 프로젝트 이미지 자리">PROJECT · 3:2</div>
+            <p class="intro__card-title">Tamo Bank</p>
+            <p class="intro__card-meta">모바일 앱 · 디지털 제품</p>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">큰 문장 하나와 짧은 설명을 대각선으로 갈라 놓을 때 쓴다. 시선이 왼쪽 위 라벨에서 오른쪽 아래 설명으로 흐르고, 바로 2단 카드로 넘어간다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="라벨과 큰 문장 3줄은 1~6칸, 설명은 7~11칸에 두고 큰 문장 마지막 줄과 바닥선을 맞춘다. 그 아래 2단 카드가 이어진다.">
+          <rect class="dg-label" x="16" y="18" width="44" height="4"/>
+          <rect class="dg-text" x="16" y="32" width="140" height="16"/>
+          <rect class="dg-text" x="16" y="54" width="118" height="16"/>
+          <rect class="dg-text" x="16" y="76" width="132" height="16"/>
+          <rect class="dg-sub" x="160" y="67" width="116" height="5"/>
+          <rect class="dg-sub" x="160" y="77" width="120" height="5"/>
+          <rect class="dg-sub" x="160" y="87" width="84" height="5"/>
+          <rect class="dg-media" x="16" y="112" width="140" height="62"/>
+          <rect class="dg-media" x="164" y="112" width="140" height="62"/>
+          <rect class="dg-text" x="16" y="181" width="56" height="5"/>
+          <rect class="dg-text" x="164" y="181" width="48" height="5"/>
+          <rect class="dg-label" x="16" y="190" width="40" height="3"/>
+          <rect class="dg-label" x="164" y="190" width="44" height="3"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">ustwo</th><td>48px / 400, 4줄. 설명 21px</td><td>1.2</td><td>5% / 44%. 설명은 51% 지점, 큰 문장 마지막 줄과 바닥선 맞춤</td><td>문장 위, 14px 대문자</td><td>2단 카드</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://ustwo.com/" target="_blank" rel="noopener noreferrer">ustwo</a> — 홈 히어로 바로 아래. 왼쪽 큰 문장과 오른쪽 설명이 마지막 줄 바닥선을 맞추는 방식과, 이어지는 2단 카드를 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>설명은 큰 문장 마지막 줄의 바닥선에 맞춘다. 위쪽에 맞추면 대각선이 사라지고 두 칸짜리 표처럼 보인다.</li>
+          <li>설명이 큰 문장보다 길면 위로 넘쳐 대각선이 무너진다. 큰 문장 줄 수보다 짧게, 2~3줄로 쓴다.</li>
+          <li>모바일에서는 설명이 문장 아래로 내려온다. 바닥선 맞춤 대신 24px 안팎의 위 여백을 따로 준다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="01-offset-steps.ko.html">← 01 오프셋 계단</a>
+          <a class="pager__list" href="../../../home.html#intro">목록</a>
+          <a class="pager__next" href="03-narrow-column.ko.html">03 오른쪽 좁은 칼럼 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

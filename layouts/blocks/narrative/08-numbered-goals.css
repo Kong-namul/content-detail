@@ -1,0 +1,61 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 본문 08 번호 목표 줄 — 참고: Fantasy
+   라벨 1~12칸 → 위 1px 선으로 나눈 네 줄 (번호 1칸 · 문장 7~11칸, 2~6칸 비움) → 풀폭 이미지
+   ========================================================================== */
+.pat {
+  --goal-pad: var(--space-32);          /* 줄 위아래 */
+  --goal-label-gap: var(--space-48);
+  --goal-media-gap: var(--space-120);
+}
+
+.narrative--08 .sec__label {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+  margin-bottom: var(--goal-label-gap);
+}
+
+.narrative--08 .narrative__item {
+  padding: var(--goal-pad) 0;
+  border-top: 1px solid var(--line);
+}
+.narrative--08 .narrative__item:last-child { border-bottom: 1px solid var(--line); }
+
+.narrative--08 .narrative__num {
+  display: block;
+  margin-bottom: var(--space-8);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+  font-variant-numeric: tabular-nums;
+}
+.narrative--08 .narrative__goal {
+  display: block;
+  font-size: var(--fs-24);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+  text-wrap: pretty;
+}
+
+.narrative--08 .sec__media { margin-top: var(--space-72); }
+
+@media (min-width: 769px) {
+  .narrative--08 .sec__label { grid-column: 1 / -1; }
+  .narrative--08 .narrative__list { grid-column: 1 / -1; }
+  .narrative--08 .narrative__item {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: var(--grid-gap);
+    align-items: start;
+  }
+  .narrative--08 .narrative__num {
+    grid-column: 1 / 2;
+    margin-bottom: 0;
+    padding-top: var(--space-8);
+  }
+  .narrative--08 .narrative__goal { grid-column: 7 / 12; font-size: var(--fs-32); }
+  .narrative--08 .sec__media { grid-column: 1 / -1; margin-top: var(--goal-media-gap); }
+}

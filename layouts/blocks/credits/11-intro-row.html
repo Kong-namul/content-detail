@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Credits 11 Intro row credits — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="11-intro-row.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="11-intro-row.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#credits">← Project blocks · Credits</a>
+    <h1 class="bar__title">Credits 11 Intro row credits</h1>
+    <p class="lang-switch"><a href="11-intro-row.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec credits credits--11">
+        <div class="ph r-3x2 sec__media" role="img" aria-label="Hero image placeholder">HERO IMAGE · 3:2</div>
+        <div class="credits__name">
+          <p class="credits__project">Meridian Rail</p>
+          <p class="credits__tags">Identity · Website · Station signage</p>
+        </div>
+        <p class="credits__desc">Meridian Rail is a new line linking four coastal cities. Each station's sea colour became part of the line signage. <a href="#">Visit site →</a></p>
+        <p class="credits__collab"><span class="credits__collab-title">Collaborators</span>Bareum Type, typeface <br>Studio Supyeong, sound <br>Moon Taeo, photography</p>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="First image placeholder">FIRST IMAGE · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to put the credits in the intro row right under the hero instead of at the end. Name, description and collaborators share one 14px row, which suits image-led pages.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A large hero on top, then one row: project name and tags in columns 1-3, description in columns 7-9, collaborators title and three lines in columns 10-12; a wide image below.">
+          <rect class="dg-media" x="16" y="8" width="288" height="120"/>
+          <rect class="dg-label" x="16" y="138" width="44" height="5"/>
+          <rect class="dg-sub" x="16" y="146" width="56" height="4"/>
+          <rect class="dg-sub" x="160" y="138" width="68" height="4"/>
+          <rect class="dg-sub" x="160" y="145" width="68" height="4"/>
+          <rect class="dg-sub" x="160" y="152" width="68" height="4"/>
+          <rect class="dg-sub" x="160" y="159" width="38" height="4"/>
+          <rect class="dg-label" x="160" y="168" width="40" height="4"/>
+          <rect class="dg-label" x="232" y="138" width="30" height="4"/>
+          <rect class="dg-sub" x="232" y="146" width="56" height="4"/>
+          <rect class="dg-sub" x="232" y="153" width="56" height="4"/>
+          <rect class="dg-sub" x="232" y="160" width="56" height="4"/>
+          <rect class="dg-media" x="16" y="180" width="288" height="16"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Type size</th><th scope="col">Line height</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Order</th><td>All 12px (only the Collaborators title is italic)</td><td>17.4px</td><td>One row under the hero (1242×810, 3:2): title x 112 (7.8%) · description x 734 (51%) · collaborators x 1044 (72.5%), 180px each</td><td>Collaborators (italic h2)</td><td>Image stream</td><td>Browser · Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://order.design/project/chapter" target="_blank" rel="noopener noreferrer">Order</a> — One row right under the hero image: title and tags (left), description (centre), italic Collaborators with 'Name, Role' lines (right), all at 12px.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>All three columns are 14px; only the italic serif title marks the collaborators. Changing weight as well makes the row heavy.</li>
+          <li>The description column is three grid columns (about 320px); past four lines it outgrows the collaborators. Two sentences max.</li>
+          <li>An awards list can take the same slot (14islands puts Awards next to Industry). Keep it at the same 14px.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="10-toggle-panel.html">← 10 Toggle panel</a>
+          <a class="pager__list" href="../../../blocks.html#credits">List</a>
+          <a class="pager__next" href="12-tile-header.html">12 Tile header →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 02 필터 칩 + 네 칸 정사각 — 참고: Instrument, Studio fnt
+   위 선 위에 라벨 + 필터 칩 한 줄 → 1:1 카드 4열 × 2줄 (769~1200px 2열, 모바일 2열 유지) → 뒤: 다음 섹션 첫 줄
+   ========================================================================== */
+.pat {
+  --work-radius: 8px;
+  --work-row-gap: 64px;
+}
+
+.work--02 .work__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-12);
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--line);
+}
+.work--02 .work__label {
+  margin-right: var(--space-24);
+  font-size: var(--fs-label);
+  font-weight: var(--fw-semibold);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.work--02 .work__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  row-gap: var(--work-row-gap);
+  margin-top: var(--space-32);
+}
+.work--02 .work__card { display: block; }
+.work--02 .sec__media { border-radius: var(--work-radius); }
+.work--02 .work__name {
+  margin-top: var(--space-16);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.work--02 .work__tags {
+  margin-top: var(--space-4);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.work--02 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .work--02 .work__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-48); }
+}
+
+@media (max-width: 768px) {
+  /* 원본은 1열이지만 정사각이 화면 가득해져 2열을 유지한다 */
+  .work--02 .work__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-16); row-gap: var(--space-32); }
+  .work--02 .work__name { font-size: var(--fs-18); }
+}

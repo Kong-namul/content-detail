@@ -1,0 +1,80 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 커버 03 가운데 이름 — 참고: Instrument, BASIC/DEPT
+   색 면(--surface) 가운데에 이름 · 라벨 · 분야 줄, 2~11칸 16:9 미디어가 면 끝에 걸쳐 시작 → 아래 왼쪽 1~8칸 리드 문장
+   ========================================================================== */
+.pat {
+  --field-h: 100vh;
+  --field-h-m: 60svh;
+}
+
+.cover--03 {
+  position: relative;
+  isolation: isolate;
+  padding-bottom: 0;
+  text-align: center;
+}
+
+/* 색 면: 첫 화면 높이까지만 깔고, 미디어가 그 끝선에 걸치게 한다 */
+.cover--03::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--field-h);
+  background: var(--surface);
+  z-index: -1;
+}
+
+.cover--03 .sec__statement {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+}
+
+.cover--03 .sec__label {
+  margin-top: var(--space-72);
+  color: var(--fg-muted);
+}
+
+.cover--03 .cover__scope {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-4) var(--space-8);
+  margin-top: var(--space-8);
+  font-size: var(--fs-label);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-body);
+}
+.cover--03 .cover__scope li + li::before {
+  content: "+";
+  margin-right: var(--space-8);
+}
+
+.cover--03 .sec__media {
+  margin-top: var(--space-48);
+  border-radius: 0;
+}
+
+.cover--03 .cover__next {
+  margin-top: var(--space-120);
+  padding-bottom: var(--space-120);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  text-align: left;
+  text-wrap: pretty;
+}
+
+@media (min-width: 769px) {
+  .cover--03 .sec__media { grid-column: 2 / 12; }
+  .cover--03 .cover__next { grid-column: 1 / 9; }
+}
+
+@media (max-width: 768px) {
+  .cover--03::before { height: var(--field-h-m); }
+  .cover--03 .sec__label { margin-top: var(--space-48); }
+  .cover--03 .cover__next { margin-top: var(--space-72); padding-bottom: var(--space-72); }
+}
+
+.cover--03 .sec__statement { overflow-wrap: break-word; }

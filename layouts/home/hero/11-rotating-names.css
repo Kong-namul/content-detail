@@ -1,0 +1,86 @@
+/* ==========================================================================
+   홈페이지 섹션 · 히어로 11 돌아가는 이름 목록 — 참고: AREA 17, MetaLab
+   어두운 첫 화면 · 문장 앞부분 1~4칸 + 이름 다섯 개 세로 목록 5~12칸(가운데 이름만 진함) → 화면 폭 21:9 영상이 첫 화면 아래 끝에 걸림
+   ========================================================================== */
+.pat {
+  --hero-h: 100vh;
+  --hero-h-m: 80svh;
+  --peek-h: 220px;
+}
+
+.hero--11 {
+  padding-top: 0;
+  padding-bottom: 0;
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.hero--11 .hero__screen {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+  min-height: var(--hero-h-m);
+  padding-top: var(--space-24);
+}
+
+.hero--11 .hero__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8) var(--space-24);
+}
+.hero--11 .hero__logo { font-size: var(--fs-24); font-weight: var(--fw-semibold); }
+.hero--11 .hero__menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8) var(--space-24);
+  font-size: var(--fs-14);
+}
+
+.hero--11 .hero__lead,
+.hero--11 .hero__names {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.hero--11 .hero__lead { color: var(--fg-inverse); }
+.hero--11 .hero__names li { color: var(--fg-inverse-muted); }
+.hero--11 .hero__names li[aria-current="true"] { color: var(--fg-inverse); }
+
+.hero--11 > .sec__media { margin-top: var(--space-48); }
+
+@media (min-width: 769px) {
+  .hero--11 .hero__screen {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-template-rows: auto auto 1fr auto;
+    gap: 0;
+    min-height: calc(var(--hero-h) - var(--peek-h));
+  }
+  .hero--11 .hero__nav { grid-column: 1 / -1; grid-row: 1; }
+  .hero--11 .hero__lead { grid-column: 1 / -1; grid-row: 2; align-self: end; margin-top: var(--space-72); }
+  .hero--11 .hero__names { grid-column: 1 / -1; grid-row: 3; align-self: start; margin-top: var(--space-16); }
+  .hero--11 > .sec__media {
+    margin-inline: calc(var(--gutter) * -1);
+    width: auto;  /* base.css .ph 의 width:100% 를 풀어야 음수 여백만큼 화면 끝까지 늘어난다 */
+  }
+}
+
+@media (min-width: 1201px) {
+  .hero--11 .hero__screen { grid-template-rows: auto 1fr; }
+  .hero--11 .hero__lead,
+  .hero--11 .hero__names {
+    grid-row: 2;
+    align-self: center;
+    margin-top: 0;
+    font-size: var(--fs-48);
+  }
+  .hero--11 .hero__lead { grid-column: 1 / 5; }
+  .hero--11 .hero__names { grid-column: 5 / -1; }
+}
+
+@media (max-width: 768px) {
+  .hero--11 > .sec__media { margin-inline: 0; }
+}

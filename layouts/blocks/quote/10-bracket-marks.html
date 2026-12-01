@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote 10 Bracketing marks — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="10-bracket-marks.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="10-bracket-marks.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← Project blocks · Quote</a>
+    <h1 class="bar__title">Quote 10 Bracketing marks</h1>
+    <p class="lang-switch"><a href="10-bracket-marks.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec quote quote--10">
+        <p class="quote__label">Rollout</p>
+        <p class="quote__body">We showed the new logo and packaging to the staff before the shops. If the bakers liked it first, we believed customers would feel it too.</p>
+        <div class="quote__rule"></div>
+        <p class="quote__mark quote__mark--open" aria-hidden="true">“</p>
+        <p class="sec__statement">In the first month, the gift boxes <br>sold out first. Our staff keep asking <br>to take the new aprons home.</p>
+        <p class="quote__mark quote__mark--close" aria-hidden="true">”</p>
+        <p class="quote__name">Eunchae Noh</p>
+        <p class="quote__role">Founder, Moa Bakery</p>
+        <div class="ph r-21x9 sec__media" role="img" aria-label="Packaging image placeholder">PACKAGING · 21:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it on outspoken rebrand pages where the quote should work as a graphic. The two marks bracket the text and the large name gives the credit real weight.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A label in columns 1 to 2 and body in columns 3 to 8, then one full-width rule. Under the rule a large opening mark in columns 1 to 2, a three-line quote in columns 3 to 10, and a closing mark at the right edge of columns 11 to 12, all level at the top. A large name and title in columns 3 to 10, and a full-width 21:9 image at the bottom.">
+          <rect class="dg-label" x="16" y="10" width="30" height="4"/>
+          <rect class="dg-sub" x="64" y="10" width="144" height="4"/>
+          <rect class="dg-sub" x="64" y="18" width="144" height="4"/>
+          <rect class="dg-sub" x="16" y="36" width="288" height="1"/>
+          <rect class="dg-text" x="16" y="42" width="36" height="28"/>
+          <rect class="dg-text" x="268" y="42" width="36" height="28"/>
+          <rect class="dg-text" x="64" y="44" width="192" height="11"/>
+          <rect class="dg-text" x="64" y="60" width="192" height="11"/>
+          <rect class="dg-text" x="64" y="76" width="150" height="11"/>
+          <rect class="dg-text" x="64" y="104" width="70" height="8"/>
+          <rect class="dg-sub" x="64" y="116" width="100" height="4"/>
+          <rect class="dg-media" x="16" y="140" width="288" height="54"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Credit</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Ragged Edge · Omlet</th><td>Quote 40px / 400, 7 lines. Marks 100px. Name 30px</td><td>48px (1.2)</td><td>Quote 18.3% · 63.4% (cols 3–10). Opening mark 2.2% (cols 1–2), closing mark 82.5% (cols 11–12). 1px rule above (ink at 20%) + 16px</td><td>Name 30px + two-line title</td><td>Body (bodyText) before, full-width media after</td><td>Browser</td></tr>
+              <tr><th scope="row">Ragged Edge · Granola</th><td>Same block, lg:text-[100px] marks</td><td>—</td><td>lg:col-span-2 · lg:col-span-8 · lg:col-span-2</td><td>cite + span title</td><td>—</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://raggededge.com/partnerships/omlet" target="_blank" rel="noopener noreferrer">Ragged Edge — Omlet</a> — Under a single rule: a 100px opening mark in columns 1–2, a closing mark in 11–12, the quote in 3–10, and a large name.</li>
+          <li><a class="ref__link" href="https://raggededge.com/partnerships/granola" target="_blank" rel="noopener noreferrer">Ragged Edge — Granola</a> — The same block holding a longer, two-paragraph quote.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Set the closing mark level with the first line, not at the end of the last line. The real site aligns both marks to the top.</li>
+          <li>The large name (32px) is part of the pattern. Shrinking it leaves two huge marks and a buried credit.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="09-top-mark-wide.html">← 09 Mark above, open leading</a>
+          <a class="pager__list" href="../../../blocks.html#quote">List</a>
+          <a class="pager__next" href="11-tinted-band.html">11 Tinted band with label bar →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

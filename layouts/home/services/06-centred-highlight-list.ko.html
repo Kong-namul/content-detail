@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>서비스·역량 06 가운데 정렬 하이라이트 목록 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="06-centred-highlight-list.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="06-centred-highlight-list.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#services">← 홈페이지 섹션 · 서비스·역량</a>
+    <h1 class="bar__title">서비스·역량 06 가운데 정렬 하이라이트 목록</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="06-centred-highlight-list.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec services services--06">
+        <ul class="services__list"><li>UX·CX 컨설팅</li><li>브랜드 전략</li><li>데이터 시각화</li><li>디지털 캠페인</li><li aria-current="true">경험 디자인</li><li>UI 디자인</li><li>인터랙션 디자인</li><li>모션 그래픽</li><li>운영 관리</li></ul>
+        <a class="sec__btn" href="#">작업 더 보기</a>
+        <p class="services__next">매거진 — 새 글 3편</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">서비스가 많아 목록이 길지만 한 번에 한 줄씩 읽히게 하고 싶을 때 쓴다. 가운데 정렬로 줄 길이가 들쭉날쭉해 그 자체가 그래픽이 된다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="12칸 전체 폭의 어두운 판 위에 가운데 정렬 큰 글자 아홉 줄이 쌓이고, 다섯째 줄만 밝다. 목록 아래 가운데에 알약 버튼이 있다.">
+          <rect class="dg-sub" x="100" y="16" width="120" height="10"/>
+          <rect class="dg-sub" x="90" y="34" width="140" height="10"/>
+          <rect class="dg-sub" x="80" y="52" width="160" height="10"/>
+          <rect class="dg-sub" x="75" y="70" width="170" height="10"/>
+          <rect class="dg-text" x="85" y="88" width="150" height="10"/>
+          <rect class="dg-sub" x="105" y="106" width="110" height="10"/>
+          <rect class="dg-sub" x="95" y="124" width="130" height="10"/>
+          <rect class="dg-sub" x="85" y="142" width="150" height="10"/>
+          <rect class="dg-sub" x="100" y="160" width="120" height="10"/>
+          <rect class="dg-label" x="136" y="182" width="48" height="8"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Emotion</th><td>항목 66.24px / 500 × 12</td><td>66.24px(1.0), 줄 간격 116px</td><td>가운데 정렬(가장 긴 줄 9.6%~90.4%), 화면 폭 어두운 둥근 판(x 68~1357) 위</td><td>없음 — 목록이 바로 시작</td><td>가운데 아래 'See More Work' 알약 버튼 → 매거진 목록</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.emotion.co.kr/" target="_blank" rel="noopener noreferrer">Emotion</a> — 작업 목록 아래 서비스 12개. 66px 글자가 가운데 정렬로 쌓이고, 스크롤 위치의 한 줄만 밝고 나머지는 거의 안 보이게 흐린 모양을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제 흐린 줄은 opacity 0.1로 거의 안 보인다. 재현은 --fg-inverse-muted로 훨씬 밝게 남으니, 현재 줄과의 차이를 굵기로 더 벌리지 않는다(둘 다 --fw-medium).</li>
+          <li>가운데 정렬 목록은 9개를 넘기면 한 화면을 넘는다. 실제처럼 12개를 다 넣을 때는 줄 간격을 --space-16으로 줄인다.</li>
+          <li>실제 판 뒤에는 영상이 흐른다. 재현은 단색 판만 두고 영상 자리는 만들지 않는다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="05-muted-list-lit-item.ko.html">← 05 흐린 목록 + 하나만 진하게 + 미디어</a>
+          <a class="pager__list" href="../../../home.html#services">목록</a>
+          <a class="pager__next" href="07-giant-pill-chain.ko.html">07 거대 알약 사슬 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

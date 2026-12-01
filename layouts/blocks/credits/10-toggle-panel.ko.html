@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>크레딧·팀 10 펼치는 크레딧 패널 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="10-toggle-panel.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="10-toggle-panel.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#credits">← 프로젝트 상세 블록 · 크레딧·팀</a>
+    <h1 class="bar__title">크레딧·팀 10 펼치는 크레딧 패널</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="10-toggle-panel.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec credits credits--10">
+        <div class="ph r-21x9 sec__media" role="img" aria-label="표지 이미지 자리">COVER · 21:9</div>
+        <div class="credits__head">
+          <p class="credits__project">Northmere Library 연차 보고서</p>
+          <a class="sec__btn credits__toggle" href="#" aria-expanded="true" aria-controls="credits-panel">크레딧 −</a>
+        </div>
+        <div class="credits__panel" id="credits-panel">
+          <p class="credits__group"><span class="credits__group-title">범위</span>편집 디자인 <br>아트 디렉션 <br>사진 디렉션</p>
+          <p class="credits__group"><span class="credits__group-title">도서관 측 협업</span>엘리 해리스 <br>노아 벨 <br>마커스 웨이드</p>
+        </div>
+        <div class="credits__desc">
+          <p class="credits__sub">소개</p>
+          <p>Northmere Library는 해마다 한 권의 보고서로 한 해의 대출, 행사, 기부를 정리합니다.</p>
+          <p class="credits__sub">과제</p>
+          <p>숫자로 가득한 문서를 다시 꺼내 읽고 싶은 책으로 바꾸는 일이었습니다.</p>
+          <a class="sec__btn" href="#">더 읽기</a>
+        </div>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="첫 이미지 자리">FIRST IMAGE · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">설명이 긴 프로젝트에서 크레딧을 기본으로 접어 두고, 원하는 사람만 펼쳐 보게 할 때 쓴다. 펼치면 제목 바로 옆 좁은 두 칸에 나타나 설명 칼럼은 움직이지 않는다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="위에 와이드 표지 이미지, 1~3칸에 큰 프로젝트 이름과 버튼, 4~5칸에 펼쳐진 크레딧 두 묶음, 8~12칸에 소개·과제 문단과 버튼, 맨 아래 와이드 이미지.">
+          <rect class="dg-media" x="16" y="8" width="288" height="56"/>
+          <rect class="dg-text" x="16" y="76" width="64" height="14"/>
+          <rect class="dg-label" x="16" y="96" width="32" height="8"/>
+          <rect class="dg-label" x="88" y="76" width="36" height="4"/>
+          <rect class="dg-sub" x="88" y="84" width="40" height="4"/>
+          <rect class="dg-sub" x="88" y="91" width="40" height="4"/>
+          <rect class="dg-sub" x="88" y="98" width="40" height="4"/>
+          <rect class="dg-label" x="88" y="110" width="40" height="4"/>
+          <rect class="dg-sub" x="88" y="118" width="34" height="4"/>
+          <rect class="dg-sub" x="88" y="125" width="34" height="4"/>
+          <rect class="dg-sub" x="88" y="132" width="34" height="4"/>
+          <rect class="dg-label" x="184" y="76" width="30" height="4"/>
+          <rect class="dg-sub" x="184" y="84" width="116" height="5"/>
+          <rect class="dg-sub" x="184" y="92" width="116" height="5"/>
+          <rect class="dg-sub" x="184" y="100" width="76" height="5"/>
+          <rect class="dg-label" x="184" y="112" width="30" height="4"/>
+          <rect class="dg-sub" x="184" y="120" width="116" height="5"/>
+          <rect class="dg-sub" x="184" y="128" width="66" height="5"/>
+          <rect class="dg-label" x="184" y="140" width="32" height="8"/>
+          <rect class="dg-media" x="16" y="166" width="288" height="28"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Manual</th><td>제목 45px · 버튼 10px · 크레딧 16px (그룹 제목 대문자 500 · 이름 회색)</td><td>17~18px</td><td>제목 x 32(2.2%) 폭 332 · 펼친 패널 x 380(26.4%) 폭 216 (닫힘 높이 0, 열림 394px) · 설명 x 844(58.6%) 폭 564</td><td>Credits (알약 버튼)</td><td>설명의 Read more, 이미지 흐름</td><td>브라우저 · 원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://manual.studio/work/airbnb" target="_blank" rel="noopener noreferrer">Manual</a> — 제목 아래 작은 Credits 버튼 — 누르면 제목 옆 좁은 두 칸이 높이 0에서 열리며 SCOPE · COLLABORATORS 목록이 나온다. 설명 칼럼은 그대로.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>데모는 펼친 상태로 고정한다. 실제로 접히게 만들 때는 버튼에 aria-expanded와 aria-controls를 단다.</li>
+          <li>패널이 두 칸(약 210px)이라 긴 역할명은 두 줄이 된다. 역할은 2~3단어로.</li>
+          <li>닫힌 상태에서는 크레딧이 안 보인다. 참여자를 반드시 밝혀야 하는 프로젝트에는 쓰지 않는다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="09-run-in-line.ko.html">← 09 문단 끝 한 줄</a>
+          <a class="pager__list" href="../../../blocks.html#credits">목록</a>
+          <a class="pager__next" href="11-intro-row.ko.html">11 소개 줄 옆 크레딧 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote 09 Mark above, open leading — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="09-top-mark-wide.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="09-top-mark-wide.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← Project blocks · Quote</a>
+    <h1 class="bar__title">Quote 09 Mark above, open leading</h1>
+    <p class="lang-switch"><a href="09-top-mark-wide.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec quote quote--09">
+        <p class="quote__body">Gaon University had built a design system before, but each department ended up making its own. This time, instead of building it for them, we worked out how the university could build and keep it themselves.</p>
+        <p class="quote__mark" aria-hidden="true">“</p>
+        <p class="sec__statement">We didn't just receive a system, we learned <br>how to make one. Now we launch a new department <br>site on our own in a week.</p>
+        <p class="quote__name">Yuna Jang</p>
+        <p class="quote__role">Head of UX Research and Design, Gaon University</p>
+        <p class="quote__label">Results</p>
+        <p class="quote__next">Twelve departments now share one system</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for longer quotes of three or four sentences. Type stays only a little larger than body text and open leading lets a long passage read comfortably as one block.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A muted intro paragraph in columns 1 to 8. A small mark in column 1, then a three-line quote with open leading in columns 1 to 9, and the name and title on two lines. At the bottom, a short label and one large title line across columns 1 to 12.">
+          <rect class="dg-sub" x="16" y="12" width="216" height="4"/>
+          <rect class="dg-sub" x="16" y="20" width="200" height="4"/>
+          <rect class="dg-text" x="16" y="38" width="20" height="16"/>
+          <rect class="dg-text" x="16" y="62" width="216" height="9"/>
+          <rect class="dg-text" x="16" y="80" width="216" height="9"/>
+          <rect class="dg-text" x="16" y="98" width="120" height="9"/>
+          <rect class="dg-label" x="16" y="118" width="40" height="4"/>
+          <rect class="dg-sub" x="16" y="126" width="110" height="4"/>
+          <rect class="dg-label" x="16" y="156" width="30" height="4"/>
+          <rect class="dg-text" x="16" y="166" width="200" height="12"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Credit</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Clearleft · UAL</th><td>Quote 29.3px / 400 (green), 6 lines. Credit 16.5px</td><td>49.9px (1.7)</td><td>8.2% · 74.3% (max-width 65ch). Icon 52×44 top left, quote 44px below</td><td>Name and affiliation on two lines, no photo</td><td>Project intro before, THE RESULTS after</td><td>Browser</td></tr>
+              <tr><th scope="row">Clearleft · Imperial</th><td>Same .Quote module</td><td>—</td><td>.Quote padding-top 44px (room for the icon)</td><td>Quote__image round (border-radius 99px) + name and affiliation</td><td>—</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://clearleft.com/work/ual-design-system" target="_blank" rel="noopener noreferrer">Clearleft — UAL design system</a> — Between the intro and ‘The Results’: a small mark top-left, then a long 65ch quote with 1.7 leading, and a two-line credit.</li>
+          <li><a class="ref__link" href="https://clearleft.com/work/imperial-business-school" target="_blank" rel="noopener noreferrer">Clearleft — Imperial Business School</a> — The same Quote module with a round photo added to the credit.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Open leading (--lh-body) works only at 32px or smaller. At 48px and up, 1.6 opens gaps that break the sentence apart.</li>
+          <li>Keep the mark small and on the same left edge as the first letter; a large one blurs the line with 02 and 08.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="08-margin-mark.html">← 08 Mark in the margin</a>
+          <a class="pager__list" href="../../../blocks.html#quote">List</a>
+          <a class="pager__next" href="10-bracket-marks.html">10 Bracketing marks →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

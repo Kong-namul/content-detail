@@ -1,0 +1,80 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 08 양끝 이전·다음 — 참고: Manual
+   위에 1px 선 · 이전 덩어리 1~4칸 · 다음 덩어리 9~12칸 (같은 구성, 글은 왼쪽 정렬) · 5~8칸 비움
+   ========================================================================== */
+.next--08 {
+  padding-top: var(--space-48);
+  padding-bottom: var(--space-48);
+}
+
+.next--08 .next__credit {
+  padding-bottom: var(--space-16);
+  margin-bottom: var(--space-120);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.next--08 .next__rule {
+  margin: 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+.next--08 .next__prev,
+.next--08 .next__next {
+  display: flex;
+  flex-direction: column;
+  padding-top: var(--space-72);
+}
+.next--08 .sec__label {
+  display: block;
+  font-weight: var(--fw-medium);
+}
+.next--08 .sec__label:lang(en) {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.next--08 .next__name {
+  display: block;
+  margin-top: var(--space-8);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.next--08 .next__line {
+  display: block;
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  color: var(--fg-muted);
+}
+.next--08 .next__prev:hover .next__name,
+.next--08 .next__next:hover .next__name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--ul-offset); }
+
+.next--08 .next__foot {
+  margin-top: var(--space-120);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+}
+
+@media (min-width: 769px) {
+  .next--08 .next__credit { grid-column: 1 / -1; grid-row: 1; }
+  .next--08 .next__rule { grid-column: 1 / -1; grid-row: 2; }
+  .next--08 .next__prev { grid-column: 1 / 5; grid-row: 3; }
+  .next--08 .next__next { grid-column: 9 / -1; grid-row: 3; }
+  .next--08 .next__foot { grid-column: 1 / -1; grid-row: 4; }
+}
+
+@media (max-width: 768px) {
+  .next--08 .next__credit { margin-bottom: var(--space-72); }
+  .next--08 .next__prev { padding-top: var(--space-48); }
+  .next--08 .next__next {
+    margin-top: var(--space-48);
+    padding-top: var(--space-48);
+    border-top: 1px solid var(--line);
+  }
+  .next--08 .next__line br { display: none; }
+  .next--08 .next__foot { margin-top: var(--space-72); }
+}

@@ -1,0 +1,61 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 11 두 장 카드 — 참고: 14islands
+   라벨 1~12칸 → 3:2 카드 두 장 1~6칸 · 7~12칸, 캡션은 이름 + 회색 분야 한 줄 (--fs-24)
+   ========================================================================== */
+.next--11 {
+  padding-top: var(--space-48);
+  padding-bottom: var(--space-48);
+}
+
+.next--11 .next__credit {
+  padding-bottom: var(--space-16);
+  margin-bottom: var(--space-120);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.next--11 .sec__label { font-weight: var(--fw-medium); }
+.next--11 .sec__label:lang(en) {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.next--11 .next__card {
+  display: block;
+  margin-top: var(--space-32);
+}
+.next--11 .sec__media { border-radius: var(--radius-card); }
+.next--11 .next__cap {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-16);
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.next--11 .next__name { color: var(--fg); }
+.next--11 .next__field { color: var(--fg-muted); }
+.next--11 .next__card:hover .next__name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--ul-offset); }
+
+.next--11 .next__foot {
+  margin-top: var(--space-72);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+}
+
+@media (min-width: 769px) {
+  .next--11 .next__credit { grid-column: 1 / -1; grid-row: 1; }
+  .next--11 .sec__label { grid-column: 1 / -1; grid-row: 2; }
+  .next--11 .next__card:nth-of-type(1) { grid-column: 1 / 7; grid-row: 3; }
+  .next--11 .next__card:nth-of-type(2) { grid-column: 7 / -1; grid-row: 3; }
+  .next--11 .next__foot { grid-column: 1 / -1; grid-row: 4; }
+}
+
+@media (max-width: 768px) {
+  .next--11 .next__credit { margin-bottom: var(--space-72); }
+  .next--11 .next__card + .next__card { margin-top: var(--space-48); }
+  .next--11 .next__cap { flex-wrap: wrap; gap: var(--space-4) var(--space-16); font-size: var(--fs-22); }
+}

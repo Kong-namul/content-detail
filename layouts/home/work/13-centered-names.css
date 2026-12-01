@@ -1,0 +1,70 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 13 가운데 큰 이름 + 단어 사이 이미지 — 참고: Locomotive
+   라벨 → 선 사이 줄마다 가운데 정렬 거대 이름(--fs-display-1), 지금 줄만 이름 사이에 이미지 · 뒤: 숫자 섹션 첫 줄
+   ========================================================================== */
+.pat {
+  --inline-w: 1.5em;
+  --inline-h: 1em;
+  --inline-gap: 0.1em;
+  --inline-drop: -0.1em;
+}
+
+.work--13 .work__list {
+  margin-top: var(--space-8);
+  border-bottom: 1px solid var(--fg);
+}
+.work--13 .work__row {
+  position: relative;
+  padding: var(--space-24) 0;
+  border-top: 1px solid var(--fg);
+  text-align: center;
+}
+.work--13 .work__no {
+  position: absolute;
+  top: var(--space-8);
+  left: 0;
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.work--13 .work__name {
+  display: inline-block;
+  max-width: 100%;
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  color: var(--fg-muted);
+}
+.work--13 .work__row--active .work__name { color: var(--fg); }
+.work--13 .work__inline {
+  display: inline-flex;
+  width: var(--inline-w);
+  height: var(--inline-h);
+  margin: 0 var(--inline-gap);
+  padding: 0;
+  vertical-align: var(--inline-drop);
+  border-radius: var(--radius-card);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+  overflow: hidden;
+}
+.work--13 .work__count {
+  margin-left: var(--space-8);
+  font-size: var(--fs-24);
+  letter-spacing: 0;
+  vertical-align: top;
+}
+
+.work--13 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (max-width: 768px) {
+  .work--13 .work__row { padding-top: var(--space-32); }
+  .work--13 .work__no { font-size: var(--fs-14); }
+  .work--13 .work__inline { border-radius: var(--space-8); }
+}

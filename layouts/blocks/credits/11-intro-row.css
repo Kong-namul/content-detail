@@ -1,0 +1,41 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 11 소개 줄 옆 크레딧 — 참고: Order
+   대표 이미지 → 한 줄에 이름·태그 1~3칸 · 설명 7~9칸 · 협업 10~12칸 (모두 14px) → 첫 이미지
+   ========================================================================== */
+.credits--11 .sec__media:first-child { margin-bottom: var(--space-48); }
+
+.credits--11 .credits__name,
+.credits--11 .credits__desc,
+.credits--11 .credits__collab {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.credits--11 .credits__project { font-weight: var(--fw-medium); }
+.credits--11 .credits__tags { color: var(--fg-muted); }
+.credits--11 .credits__desc { text-wrap: pretty; }
+.credits--11 .credits__desc a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  white-space: nowrap;
+}
+.credits--11 .credits__collab-title {
+  display: block;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: var(--fw-regular);
+}
+
+.credits--11 .credits__collab + .sec__media { margin-top: var(--space-120); }
+
+@media (min-width: 769px) {
+  .credits--11 .sec__media:first-child { grid-column: 1 / -1; }
+  .credits--11 .credits__name { grid-column: 1 / 4; }
+  .credits--11 .credits__desc { grid-column: 7 / 10; }
+  .credits--11 .credits__collab { grid-column: 10 / -1; }
+  .credits--11 .credits__collab + .sec__media { grid-column: 1 / -1; }
+}
+
+@media (max-width: 768px) {
+  .credits--11 .credits__desc,
+  .credits--11 .credits__collab { margin-top: var(--space-24); }
+}

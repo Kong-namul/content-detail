@@ -1,0 +1,79 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 11 큰 이름 목록 + 떠 있는 썸네일 — 참고: Dennis Snellenberg, Obys
+   작은 라벨 → 선으로 나뉜 큰 이름 줄(이름 1~8칸 · 범위 9~12칸), 지금 줄(둘째) 위에 썸네일 한 장이 떠 있음 → 가운데 버튼 · 뒤: 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --float-w: 360px;
+  --float-w-t: 240px;
+}
+
+.work--11 .work__list {
+  margin-top: var(--space-24);
+  border-bottom: 1px solid var(--line);
+}
+.work--11 .work__row {
+  position: relative;
+  border-top: 1px solid var(--line);
+}
+.work--11 .work__link {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  padding: var(--space-32) 0;
+}
+.work--11 .work__name {
+  font-size: var(--fs-72);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.work--11 .work__scope {
+  padding-top: var(--space-16);
+  font-size: var(--fs-18);
+}
+/* 마우스를 올린 줄: 이름이 흐려지고 썸네일이 걸친다 */
+.work--11 .work__row--active .work__name { color: var(--fg-muted); }
+.work--11 .work__float {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  width: min(var(--float-w), 40%);
+  transform: translate(-50%, -50%);
+}
+
+.work--11 .work__all {
+  justify-self: center;
+  margin-top: var(--space-72);
+}
+
+.work--11 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .work--11 .work__name { grid-column: 1 / 9; }
+  .work--11 .work__scope { grid-column: 9 / -1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .work--11 .work__name { font-size: var(--fs-48); }
+  .work--11 .work__float { width: min(var(--float-w-t), 40%); }
+}
+
+@media (max-width: 768px) {
+  .work--11 .work__link { grid-template-columns: minmax(0, 1fr); }
+  .work--11 .work__name { font-size: var(--fs-48); }
+  .work--11 .work__scope { padding-top: var(--space-8); }
+  .work--11 .work__float {
+    position: static;
+    width: 100%;
+    margin-top: var(--space-16);
+    margin-bottom: var(--space-32);
+    transform: none;
+  }
+}

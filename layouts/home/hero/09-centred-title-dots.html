@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hero 09 Centred title with dot pagination — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="09-centred-title-dots.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="09-centred-title-dots.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← Homepage sections · Hero</a>
+    <h1 class="bar__title">Hero 09 Centred title with dot pagination</h1>
+    <p class="lang-switch"><a href="09-centred-title-dots.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec hero hero--09">
+        <div class="hero__screen">
+          <div class="ph ph--fill sec__media" role="img" aria-label="Project film placeholder">PROJECT FILM</div>
+          <div class="hero__nav"><p class="hero__logo"><a href="#">Ondo Studio</a></p><ul class="hero__menu"><li><a href="#">Work</a></li><li><a href="#">About</a></li><li><a href="#">Contact</a></li></ul></div>
+          <div class="hero__center">
+            <p class="hero__brand">Work by Ondo Studio</p>
+            <p class="hero__title">NORTHMERE LIBRARY</p>
+            <p class="hero__sub">Wayfinding · 2026</p>
+            <a class="sec__btn" href="#">View project</a>
+          </div>
+          <ul class="hero__dots" aria-label="Slide 1 of 6"><li aria-current="true"></li><li></li><li></li><li></li><li></li><li></li></ul>
+          <p class="hero__count">1 — 6</p>
+        </div>
+        <p class="sec__label hero__next-label">About</p>
+        <p class="hero__next-text">We design spaces and screens <br>in the same language.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for a homepage that pages through flagship projects (or exhibitions) one at a time. The title group stands dead centre, and the dots on the right and the counter below say which slide you are on.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Video covers the whole first screen. A small brand line, a big title, a small subtitle and an outlined button stack centred in columns 2–11; six vertical dots at the right edge (the first is current) and a counter at bottom centre. Below the first screen, a label and a two-line sentence.">
+          <rect class="dg-media" x="0" y="0" width="320" height="176"/>
+          <rect class="dg-label" x="16" y="4" width="36" height="10"/>
+          <rect class="dg-label" x="232" y="6" width="72" height="4"/>
+          <rect class="dg-sub" x="136" y="58" width="48" height="4"/>
+          <rect class="dg-text" x="86" y="68" width="148" height="14"/>
+          <rect class="dg-sub" x="128" y="88" width="64" height="4"/>
+          <rect class="dg-label" x="136" y="100" width="48" height="10"/>
+          <rect class="dg-text" x="306" y="64" width="4" height="4"/>
+          <rect class="dg-label" x="306" y="72" width="4" height="4"/>
+          <rect class="dg-label" x="306" y="80" width="4" height="4"/>
+          <rect class="dg-label" x="306" y="88" width="4" height="4"/>
+          <rect class="dg-label" x="306" y="96" width="4" height="4"/>
+          <rect class="dg-label" x="306" y="104" width="4" height="4"/>
+          <rect class="dg-label" x="152" y="164" width="16" height="4"/>
+          <rect class="dg-label" x="16" y="188" width="24" height="4"/>
+          <rect class="dg-sub" x="88" y="186" width="150" height="4"/>
+          <rect class="dg-sub" x="88" y="193" width="110" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Font size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">d'strict</th><td>Exhibition title 72px / 700, button 13px</td><td>79px (1.1)</td><td>Video fills 1440×900, title centred x 492 · y 430 · width 457, button y 566, dots at the right edge x about 1410 · 12 vertical (estimate)</td><td>Small brand name above the title, tracked-out city name below</td><td>Next exhibition slide (one screen per step)</td><td>Browser · Estimate</td></tr>
+              <tr><th scope="row">VinylC</th><td>Project name 48px / 700, counter 21px / 500</td><td>57px (1.19)</td><td>Project name centred y 408, counter centred y 841, vertical 'Go Video' tab at the right edge (estimate)</td><td>One © line at bottom left</td><td>Scroll down for the next project (1/7 → 2/7)</td><td>Browser · Estimate</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.dstrict.com/" target="_blank" rel="noopener noreferrer">d'strict</a> — On a full-screen exhibition video, a small brand name, a bold 72px exhibition title and an outlined 'WHO WE ARE' button stack in the centre, with vertical pagination dots at the right edge.</li>
+          <li><a class="ref__link" href="https://www.vinylc.com/" target="_blank" rel="noopener noreferrer">VinylC</a> — A single bold 48px project name in the centre of a white screen, a 21px '1/7' counter at bottom centre and a vertical 'Go Video' tab at the right edge.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Tracked-out capitals work best in English. For a Korean title drop the tracking token and let the weight carry it.</li>
+          <li>Dots or a counter alone is enough. If you use both, let the dots show position and the counter the total.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="08-campaign-slider.html">← 08 Campaign slide with a bottom-left title</a>
+          <a class="pager__list" href="../../../home.html#hero">List</a>
+          <a class="pager__next" href="10-sentence-picker.html">10 Fill-in sentence over featured work →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

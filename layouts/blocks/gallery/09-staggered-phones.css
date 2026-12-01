@@ -1,0 +1,55 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 이미지 갤러리 09 글 + 엇갈린 폰 화면 — 참고: Basic/Dept (Patagonia)
+   왼쪽 1~5칸 라벨·제목·문단 고정(sticky) · 오른쪽 7~12칸 폰 2열, 둘째 열을 폰 높이 절반만큼 내림
+   ========================================================================== */
+.pat {
+  --phone-offset: 230px;
+  --phone-offset-m: 96px;
+}
+
+.gallery--09 .gallery__h {
+  margin-top: var(--space-16);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.gallery--09 .gallery__p {
+  margin-top: var(--space-24);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+.gallery--09 .gallery__phones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--grid-gap);
+}
+.gallery--09 .gallery__phone-col {
+  display: grid;
+  align-content: start;
+  gap: var(--space-48);
+  padding: 0 var(--space-32);
+}
+.gallery--09 .gallery__phone-col + .gallery__phone-col { margin-top: var(--phone-offset); }
+.gallery--09 .gallery__phone-col .ph { border-radius: var(--radius-card); }
+
+@media (min-width: 769px) {
+  .gallery--09 .gallery__text {
+    grid-column: 1 / 6;
+    grid-row: 1;
+    align-self: start;
+    position: sticky;
+    top: var(--space-48);
+  }
+  .gallery--09 .gallery__phones { grid-column: 7 / -1; grid-row: 1; }
+}
+
+@media (max-width: 768px) {
+  .gallery--09 .gallery__text { margin-bottom: var(--space-48); }
+  .gallery--09 .gallery__h br { display: none; }
+  .gallery--09 .gallery__phones { column-gap: var(--space-8); }
+  .gallery--09 .gallery__phone-col { gap: var(--space-24); padding: 0 var(--space-8); }
+  .gallery--09 .gallery__phone-col + .gallery__phone-col { margin-top: var(--phone-offset-m); }
+}

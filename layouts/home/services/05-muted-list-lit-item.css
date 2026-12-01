@@ -1,0 +1,74 @@
+/* ==========================================================================
+   홈페이지 섹션 · 서비스·역량 05 흐린 목록 + 하나만 진하게 + 미디어 — 참고: AREA 17
+   큰 문장 1~10칸 · 버튼 2개 · 라벨 → 흐린 목록 8줄 1~7칸(다섯째만 진함) + 정사각 미디어 9~12칸
+   ========================================================================== */
+.pat {
+  --media-r: 8px;
+}
+
+.services--05 .sec__statement {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+}
+
+.services--05 .services__btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+  margin-top: var(--space-32);
+}
+
+.services--05 .sec__label {
+  margin-top: var(--space-120);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-regular);
+}
+
+.services--05 .services__list { margin-top: var(--space-24); }
+.services--05 .services__list a {
+  display: block;
+  padding-block: var(--space-4);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  color: var(--fg-muted);
+}
+.services--05 .services__list a:hover,
+.services--05 .services__list a[aria-current] { color: var(--fg); }
+
+.services--05 .services__media {
+  width: 100%;
+  margin-top: var(--space-32);
+  border-radius: var(--media-r);
+}
+
+.services--05 .services__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+}
+
+@media (min-width: 769px) {
+  .services--05 .sec__statement { grid-column: 1 / 11; }
+  .services--05 .services__list { grid-column: 1 / 8; grid-row: 4; }
+  .services--05 .services__media { grid-column: 9 / -1; grid-row: 4; align-self: center; margin-top: 0; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .services--05 .services__media { grid-column: 8 / -1; }
+}
+
+@media (min-width: 1201px) {
+  .services--05 .sec__statement { font-size: var(--fs-48); }
+  .services--05 .services__list a { font-size: var(--fs-48); }
+  .services--05 .services__next { font-size: var(--fs-48); }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .services--05 .sec__statement { font-size: var(--fs-32); }
+}
+
+@media (max-width: 1200px) {
+  .services--05 .sec__statement br { display: none; }
+}

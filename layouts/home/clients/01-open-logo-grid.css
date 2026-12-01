@@ -1,0 +1,82 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 01 가운데 제목 + 열린 로고 그리드 — 참고: Cuberto
+   제목 1~12칸 가운데 → 로고 4열 × 3줄 3~10칸 (선 없음, 칸 왼쪽 정렬) → 가운데 링크 → 다음 섹션 제목
+   ========================================================================== */
+.pat {
+  --logo-cell-h: 104px;
+  --logo-cell-h-m: 72px;
+}
+
+.clients--01 .sec__statement {
+  text-align: center;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+}
+
+.clients--01 .clients__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  row-gap: var(--space-48);
+  column-gap: 0;
+  margin-top: var(--space-72);
+}
+.clients--01 .clients__logo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: var(--logo-cell-h);
+}
+.clients--01 .clients__logo span {
+  font-size: var(--fs-22);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.clients--01 .clients__logo--serif span {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-regular);
+  letter-spacing: 0;
+}
+.clients--01 .clients__logo--caps span {
+  font-size: var(--fs-18);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.clients--01 .clients__more {
+  margin-top: var(--space-72);
+  text-align: center;
+  font-size: var(--fs-22);
+  font-weight: var(--fw-medium);
+}
+.clients--01 .clients__more a { border-bottom: 1px solid var(--fg); }
+
+.clients--01 .clients__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-intro-m);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+
+@media (min-width: 769px) {
+  .clients--01 .clients__grid { grid-column: 3 / 11; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .clients--01 .clients__grid { grid-column: 2 / 12; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .clients--01 .sec__statement { font-size: var(--fs-24); }
+  .clients--01 .clients__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: var(--space-32);
+    margin-top: var(--space-48);
+  }
+  .clients--01 .clients__logo { height: var(--logo-cell-h-m); }
+  .clients--01 .clients__logo span { font-size: var(--fs-18); }
+  .clients--01 .clients__logo--caps span { font-size: var(--fs-14); }
+  .clients--01 .clients__more { margin-top: var(--space-48); }
+}

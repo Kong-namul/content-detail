@@ -1,0 +1,127 @@
+/* ==========================================================================
+   홈페이지 섹션 · 서비스·역량 08 아코디언 + 펼친 칸 2열 세부 — 참고: R/GA
+   제목 + 반 폭 소개 → 화면 끝까지 닿는 괘선 행(첫 행만 펼침: 큰 설명 · 세부 2열 · 사례 줄) → 뒤: 다음 섹션 제목
+   ========================================================================== */
+.pat {
+  --sub-w: 500px;           /* 세부 설명 최대 폭 */
+}
+
+.services--08 .services__title,
+.services--08 .services__next {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-heading);
+  text-transform: uppercase;
+}
+
+.services--08 .services__intro {
+  margin-top: var(--space-32);
+  font-size: var(--fs-24);
+  line-height: var(--lh-body);
+  text-wrap: pretty;
+}
+.services--08 .services__intro p + p { margin-top: var(--space-24); }
+
+.services--08 .services__acc {
+  margin-top: var(--space-96);
+  margin-inline: calc(-1 * var(--gutter));
+}
+.services--08 .services__acc > li {
+  padding-inline: var(--gutter);
+  border-top: 1px solid var(--line);
+}
+.services--08 .services__acc > li:last-child { border-bottom: 1px solid var(--line); }
+
+.services--08 .services__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-24);
+  padding: var(--space-48) 0;
+}
+.services--08 .is-open > .services__row { padding-bottom: var(--space-32); }
+.services--08 .services__name {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-heading);
+}
+.services--08 .services__arrow {
+  flex: none;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+}
+
+.services--08 .services__panel { padding-bottom: var(--space-72); }
+.services--08 .services__panel-lead {
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  text-wrap: pretty;
+}
+.services--08 .services__sub {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  row-gap: var(--space-48);
+  margin-top: var(--space-48);
+}
+.services--08 .services__sub-name {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.services--08 .services__sub-text {
+  max-width: min(var(--sub-w), 100%);
+  margin-top: var(--space-8);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.services--08 .services__case {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: var(--space-72);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.services--08 .services__case-name { font-weight: var(--fw-bold); }
+.services--08 .services__case a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+.services--08 .services__case a:hover { color: var(--fg-muted); }
+
+.services--08 .services__next { margin-top: var(--space-120); }
+
+@media (min-width: 769px) {
+  .services--08 .services__intro { grid-column: 1 / 7; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .services--08 .services__intro { grid-column: 1 / 10; }
+}
+
+@media (max-width: 768px) {
+  .services--08 .services__title,
+  .services--08 .services__next { font-size: var(--fs-32); }
+  .services--08 .services__intro { font-size: var(--fs-18); }
+  .services--08 .services__row { padding: var(--space-24) 0; }
+  .services--08 .is-open > .services__row { padding-bottom: var(--space-16); }
+  .services--08 .services__name { font-size: var(--fs-32); }
+  .services--08 .services__arrow { font-size: var(--fs-24); }
+  .services--08 .services__panel { padding-bottom: var(--space-48); }
+  .services--08 .services__panel-lead { font-size: var(--fs-24); }
+  .services--08 .services__sub { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-32); }
+  .services--08 .services__case {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-16);
+    margin-top: var(--space-48);
+  }
+}

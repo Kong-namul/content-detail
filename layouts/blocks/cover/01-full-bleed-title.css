@@ -1,0 +1,68 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 커버 01 풀블리드 제목 — 참고: Fantasy, Huge
+   미디어가 첫 화면 전체(100vh)를 덮고, 왼쪽 아래에 경로 · 이름(1~12칸) · 두 줄 프레이밍(1~7칸)을 쌓는다. 그 아래 개요 첫 줄 (라벨 1~3칸 + 문장 4~10칸)
+   ========================================================================== */
+.pat {
+  --cover-h: 100vh;
+  --cover-h-m: 80svh;
+}
+
+.cover--01 {
+  position: relative;
+  padding: 0 var(--gutter) var(--space-120);
+}
+
+.cover--01 .sec__media {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--cover-h);
+  border-radius: 0;
+}
+
+.cover--01 .cover__head {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: var(--cover-h);
+  padding-bottom: var(--space-48);
+}
+
+.cover--01 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-display-1);
+  line-height: var(--lh-none);
+}
+
+.cover--01 .cover__framing {
+  max-width: 60%;
+  margin-top: var(--space-24);
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+
+.cover--01 .cover__next-label { margin-top: var(--space-120); }
+.cover--01 .cover__next {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  text-wrap: pretty;
+}
+
+@media (min-width: 769px) {
+  .cover--01 .cover__head { grid-column: 1 / -1; }
+  .cover--01 .cover__next-label { grid-column: 1 / 4; }
+  .cover--01 .cover__next { grid-column: 4 / 11; margin-top: var(--space-120); }
+}
+
+@media (max-width: 768px) {
+  .cover--01 .sec__media { height: var(--cover-h-m); }
+  .cover--01 .cover__head { min-height: var(--cover-h-m); }
+  .cover--01 .cover__framing { max-width: none; font-size: var(--fs-24); }
+  .cover--01 .cover__framing br { display: none; }
+  .cover--01 .cover__next { margin-top: var(--space-8); }
+}
+
+.cover--01 .sec__statement { overflow-wrap: break-word; }

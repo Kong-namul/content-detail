@@ -1,0 +1,39 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 본문 06 같은 크기 큰 글 — 참고: Ragged Edge, Locomotive
+   챕터 2개: 위 1px 선 아래 소제목 · 본문이 3~10칸에서 같은 32px (굵기만 다름) → 이미지 1~12칸
+   ========================================================================== */
+.narrative--06 .narrative__chapter {
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+}
+.narrative--06 .narrative__chapter + .narrative__chapter { margin-top: var(--space-72); }
+.narrative--06 .narrative__h,
+.narrative--06 .narrative__p {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  text-wrap: pretty;
+}
+.narrative--06 .narrative__h { font-weight: var(--fw-medium); }
+.narrative--06 .narrative__p {
+  margin-top: var(--space-24);
+  font-weight: var(--fw-regular);
+}
+.narrative--06 .sec__media { margin-top: var(--space-72); }
+
+@media (min-width: 769px) {
+  .narrative--06 .narrative__chapter {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: var(--grid-gap);
+  }
+  .narrative--06 .narrative__chapter + .narrative__chapter { margin-top: var(--space-120); }
+  .narrative--06 .narrative__h,
+  .narrative--06 .narrative__p {
+    grid-column: 3 / 11;
+    font-size: var(--fs-32);
+  }
+  .narrative--06 .narrative__p { margin-top: var(--space-32); }
+  .narrative--06 .sec__media { grid-column: 1 / -1; margin-top: var(--space-120); }
+}

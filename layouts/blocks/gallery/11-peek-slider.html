@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery 11 Peek slider — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="11-peek-slider.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="11-peek-slider.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← Project blocks · Gallery</a>
+    <h1 class="bar__title">Gallery 11 Peek slider</h1>
+    <p class="lang-switch"><a href="11-peek-slider.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec gallery gallery--11">
+        <p class="sec__label">Construction diary</p>
+        <div class="gallery__slider">
+          <div class="ph r-16x9 sec__media" role="img" aria-label="Concourse under construction photo placeholder">PHOTO · 16:9</div>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="Temporary platform photo placeholder">PHOTO · 16:9</div>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="New ticket hall photo placeholder">PHOTO · 16:9</div>
+        </div>
+        <div class="gallery__controls">
+          <span class="gallery__ctl-label">Photos</span>
+          <span class="gallery__count">01/07</span>
+          <div class="gallery__arrows">
+            <button type="button">Previous</button>
+            <button type="button">Next</button>
+          </div>
+        </div>
+        <p class="sec__sub">Through fourteen months of works, <br>the station never closed for a day.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for photos with an order, such as a construction diary or a before-and-after. One slide shows large, the next peeks in from the right, and a single row below carries the count and previous/next.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A label in columns 1 to 6. One large slide fills columns 1 to 9 and the second starts at the column 10 line and is cut off by the right screen edge. A single row right below holds a label in columns 1 to 3, the count in columns 4 to 6 and previous/next in columns 10 to 12. A paragraph sits in columns 7 to 12 at the bottom.">
+          <rect class="dg-label" x="16" y="10" width="64" height="4"/>
+          <rect class="dg-media" x="16" y="22" width="212" height="120"/>
+          <rect class="dg-media" x="236" y="22" width="84" height="120"/>
+          <rect class="dg-label" x="16" y="150" width="30" height="4"/>
+          <rect class="dg-label" x="88" y="150" width="30" height="4"/>
+          <rect class="dg-label" x="256" y="150" width="48" height="4"/>
+          <rect class="dg-sub" x="160" y="176" width="144" height="6"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Gap</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Locomotive</th><td>Slides 900×507 (16:9)</td><td>Slide gap 250, controls 6px below</td><td>From x40, next slide at x1190 (250px visible)</td><td>Image · 01 / 07 · → 26px (x40 · x500 · x1190)</td><td>Full bleed 1440×810</td><td>Browser</td></tr>
+              <tr><th scope="row">Mother Design</th><td>Slides 1163×655 (16:9)</td><td>Gap 20, controls 12px below</td><td>From x20, 237px of the next slide visible</td><td>16px counter left · Previous Next right</td><td>Scale-contrast pair</td><td>Browser</td></tr>
+              <tr><th scope="row">Manual</th><td>Slides 912×726</td><td>Gap 0, counter 8px below</td><td>x264 (columns 3–10), 264px of the next slide visible</td><td>1/4 18px</td><td>Single 1376×917</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://locomotive.ca/en/work/scout-motors" target="_blank" rel="noopener noreferrer">Locomotive — Scout Motors</a> — Next 900×507 slide shows 250px; a single row underneath holds label, 01 / 07 and an arrow.</li>
+          <li><a class="ref__link" href="https://www.motherdesign.com/work/mlb" target="_blank" rel="noopener noreferrer">Mother Design — MLB</a> — 1163×655 slides, 20px gap, 237px of the next one; number bottom left, Previous Next bottom right.</li>
+          <li><a class="ref__link" href="https://manual.studio/work/obamapresidentialcenter" target="_blank" rel="noopener noreferrer">Manual — Obama Presidential Center</a> — Slides starting at columns 3–10 (912×726) with a 1/4 counter below.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Let roughly 200–360px of the next slide show. Less looks like a border; more than half reads as a two-up.</li>
+          <li>Keep the control row 6–12px under the slides. Any further and it is unclear which slider it belongs to.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="10-scrolling-strip.html">← 10 Scrolling strip</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">List</a>
+          <a class="pager__next" href="12-thin-bands.html">12 Thin bands →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

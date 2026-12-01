@@ -1,0 +1,69 @@
+/* ==========================================================================
+   홈페이지 섹션 · 숫자·성과 13 지도 위 숫자 세 줄 — 참고: Landor
+   문장 3~11칸 · 지도 2~12칸(점 격자 자리표시) 위에 숫자 세 줄을 가운데 겹침 · 뒤: 다음 연결 줄
+   ========================================================================== */
+.pat {
+  --map-dot-step: 24px;
+}
+
+.stats--13 .sec__sub {
+  text-align: center;
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  color: var(--fg);
+}
+
+.stats--13 .stats__map {
+  position: relative;
+  margin-top: var(--space-48);
+}
+/* 이름표는 왼쪽 아래로: 가운데에 두면 숫자 줄과 겹쳐 읽히지 않는다 */
+.stats--13 .sec__media {
+  justify-content: flex-start;
+  align-items: flex-end;
+  border-radius: var(--radius-media);
+  background-image: radial-gradient(circle, var(--ph-fg) 0 1px, transparent 1px);
+  background-size: var(--map-dot-step) var(--map-dot-step);
+}
+
+.stats--13 .stats__lines {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.stats--13 .stats__lines:lang(en) { text-transform: uppercase; }
+.stats--13 .stats__lines span { display: block; }
+
+.stats--13 .stats__next {
+  margin-top: var(--space-96);
+  text-align: center;
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .stats--13 .sec__sub { grid-column: 3 / 11; }
+  .stats--13 .stats__map { grid-column: 2 / 12; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .stats--13 .stats__map { grid-column: 1 / -1; }
+}
+
+@media (max-width: 768px) {
+  .stats--13 .sec__sub br { display: none; }
+  .stats--13 .stats__map { margin-top: var(--space-32); }
+  /* 16:9 상자 안에 세 줄이 들어가지 않는다: 지도 위에 겹치지 않고 위쪽에 쌓는다 */
+  .stats--13 .stats__lines {
+    position: static;
+    margin-bottom: var(--space-24);
+  }
+}

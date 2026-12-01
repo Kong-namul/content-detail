@@ -1,0 +1,170 @@
+/* ==========================================================================
+   홈페이지 섹션 · 숫자·성과 17 연도 축 위 숫자 핀 — 참고: 에코마케팅
+   가운데 제목 2~12칸 → 격자선 차트 2~12칸(핀 높이는 값에 비례, 마지막만 큰 반전 원) + 연도 5열 → 화면 폭 단계 띠 3칸 · 뒤: 큰 다음 연결 줄
+   ========================================================================== */
+.pat {
+  --pin-chart-h: 340px;
+  --pin-chart-step: 68px;
+  --pin-chart-h-m: 240px;
+  --pin-chart-step-m: 48px;
+  --pin-size: 44px;
+  --pin-last: 96px;
+  --pin-last-t: 72px;
+  --pin-size-m: 32px;
+  --pin-last-m: 64px;
+  --pin-stem-1: 2%;
+  --pin-stem-2: 9%;
+  --pin-stem-3: 27%;
+  --pin-stem-4: 47%;
+  --pin-stem-5: 70%;
+}
+
+.stats--17 .sec__statement {
+  text-align: center;
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+}
+.stats--17 .sec__sub {
+  margin-top: var(--space-16);
+  text-align: center;
+  font-size: var(--fs-18);
+}
+
+.stats--17 .stats__chart {
+  position: relative;
+  height: var(--pin-chart-h);
+  margin-top: var(--space-72);
+  border-bottom: 1px solid var(--fg);
+  background-image: repeating-linear-gradient(to bottom, var(--line) 0 1px, transparent 1px var(--pin-chart-step));
+}
+.stats--17 .stats__legend {
+  position: absolute;
+  top: var(--space-16);
+  left: 0;
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.stats--17 .stats__pins {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: end;
+}
+.stats--17 .stats__pins li {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100%;
+}
+.stats--17 .stats__pin {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: var(--pin-size);
+  height: var(--pin-size);
+  border: 2px solid var(--fg);
+  border-radius: var(--radius-pill);
+  background: var(--bg);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+}
+.stats--17 .stats__pin--last {
+  width: var(--pin-last);
+  height: var(--pin-last);
+  border: 0;
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  font-size: var(--fs-22);
+}
+.stats--17 .stats__stem {
+  flex: none;
+  width: 2px;
+  background: var(--fg);
+}
+.stats--17 .stats__pins li:nth-child(1) .stats__stem { height: var(--pin-stem-1); }
+.stats--17 .stats__pins li:nth-child(2) .stats__stem { height: var(--pin-stem-2); }
+.stats--17 .stats__pins li:nth-child(3) .stats__stem { height: var(--pin-stem-3); }
+.stats--17 .stats__pins li:nth-child(4) .stats__stem { height: var(--pin-stem-4); }
+.stats--17 .stats__pins li:nth-child(5) .stats__stem { height: var(--pin-stem-5); }
+
+/* 연도와 핀은 같은 5열 격자 */
+.stats--17 .stats__years {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin-top: var(--space-12);
+  text-align: center;
+  font-size: var(--fs-18);
+}
+
+.stats--17 .stats__phases {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: var(--space-48) calc(var(--gutter) * -1) 0;
+  padding: var(--space-24) var(--gutter);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  text-align: center;
+}
+.stats--17 .stats__phases b {
+  display: block;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+}
+.stats--17 .stats__phases:lang(en) b { text-transform: uppercase; }
+.stats--17 .stats__phases span {
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+.stats--17 .stats__next {
+  margin-top: var(--space-96);
+  text-align: center;
+  font-size: var(--fs-intro-m);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+}
+
+@media (min-width: 769px) {
+  .stats--17 .sec__statement { grid-column: 2 / 12; }
+  .stats--17 .sec__sub { grid-column: 3 / 11; }
+  .stats--17 .stats__chart { grid-column: 2 / 12; }
+  .stats--17 .stats__years { grid-column: 2 / 12; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .stats--17 .stats__chart,
+  .stats--17 .stats__years { grid-column: 1 / -1; }
+  .stats--17 .stats__pin--last {
+    width: var(--pin-last-t);
+    height: var(--pin-last-t);
+    font-size: var(--fs-18);
+  }
+}
+
+@media (max-width: 768px) {
+  .stats--17 .sec__statement br { display: none; }
+  .stats--17 .stats__chart {
+    height: var(--pin-chart-h-m);
+    margin-top: var(--space-48);
+    background-image: repeating-linear-gradient(to bottom, var(--line) 0 1px, transparent 1px var(--pin-chart-step-m));
+  }
+  .stats--17 .stats__pin {
+    width: var(--pin-size-m);
+    height: var(--pin-size-m);
+  }
+  .stats--17 .stats__pin--last {
+    width: var(--pin-last-m);
+    height: var(--pin-last-m);
+    font-size: var(--fs-14);
+  }
+  .stats--17 .stats__years { font-size: var(--fs-14); }
+  .stats--17 .stats__phases {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-24);
+  }
+}

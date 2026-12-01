@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>성과 숫자 04 반 나눔 + 숫자 둘 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="04-half-split-pair.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="04-half-split-pair.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#results">← 프로젝트 상세 블록 · 성과 숫자</a>
+    <h1 class="bar__title">성과 숫자 04 반 나눔 + 숫자 둘</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="04-half-split-pair.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec results results--04">
+        <div class="results__meta"><span>온도 스튜디오</span><span>결과</span></div>
+        <p class="sec__statement">결과</p>
+        <ul class="results__pair">
+          <li><p class="results__label">온라인 정기구독 매출 증가</p><p class="results__num">64%</p></li>
+          <li><p class="results__label">국내 문구 브랜드 <br>검색 순위</p><p class="results__num">3위</p></li>
+        </ul>
+        <p class="results__next">온도 스튜디오 · 협업 방식</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">숫자가 두 개뿐이고, 블록을 챕터처럼 '제목 반 · 내용 반'으로 나누는 페이지 리듬을 지키고 싶을 때 쓴다. 라벨을 숫자 위에 두어 무엇을 잰 숫자인지 먼저 읽힌다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="맨 위에 가로선과 작은 meta 두 줄. 그 아래 1~6칸에 큰 제목, 7~12칸에 숫자 두 개가 3칸씩 나란히 놓이고 각 숫자 위에 라벨. 맨 아래에 다음 챕터의 meta 줄.">
+          <rect class="dg-sub" x="16" y="16" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="22" width="40" height="4"/>
+          <rect class="dg-label" x="160" y="22" width="32" height="4"/>
+          <rect class="dg-text" x="16" y="48" width="72" height="14"/>
+          <rect class="dg-label" x="160" y="48" width="60" height="5"/>
+          <rect class="dg-label" x="160" y="56" width="40" height="5"/>
+          <rect class="dg-text" x="160" y="70" width="52" height="20"/>
+          <rect class="dg-label" x="232" y="48" width="64" height="5"/>
+          <rect class="dg-label" x="232" y="56" width="64" height="5"/>
+          <rect class="dg-label" x="232" y="64" width="30" height="5"/>
+          <rect class="dg-text" x="232" y="78" width="36" height="20"/>
+          <rect class="dg-sub" x="16" y="170" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="176" width="80" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">BASIC/DEPT® · Patagonia</th><td>제목 42px / 700 대문자, 라벨 22px / 700 대문자, 숫자 80px / 700, meta 줄 14px 대문자</td><td>숫자 1.0, 라벨 1.1</td><td>제목 5.6%(6칸), 숫자 50.7% · 73.3%(각 3칸, 최대 300px), 라벨 줄 수 따라 둘째 숫자가 25px 아래</td><td>위 meta 줄 + 왼쪽 큰 제목</td><td>다음 챕터 'Relationship'의 같은 meta 줄</td><td>브라우저 · 원본 CSS</td></tr>
+              <tr><th scope="row">BASIC/DEPT® · 공통 CSS</th><td>data-variation 2column · 3column · big 세 가지</td><td>—</td><td>2column: 제목 6칸 + 항목 3칸씩, 3column: 항목 4칸씩, 1280px 이하에서 숫자가 왼쪽 2칸으로 빠짐(position absolute)</td><td>—</td><td>—</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.basicagency.com/case-studies/patagonia-ecommerce-website" target="_blank" rel="noopener noreferrer">BASIC/DEPT® — Patagonia</a> — 'Results' 섹션. 왼쪽 반에 대문자 제목, 오른쪽 반에 숫자 두 개가 나란히 놓이고, 굵은 대문자 라벨이 숫자 위에 온다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>라벨은 숫자 위에 둔다. 숫자 아래 캡션으로 바꾸면 01·02와 같은 모양이 된다.</li>
+          <li>오른쪽 반에는 숫자 둘까지. 셋이면 실제 사이트의 3column 변형처럼 제목을 위로 올리고 4칸씩 나눠야 한다.</li>
+          <li>제목은 영문 대문자일 때 힘이 난다. 국문은 대문자 효과가 없으니 굵기로만 버틴다 — 글자 수를 짧게 둔다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="03-overflow-cards.ko.html">← 03 옆으로 넘치는 카드 줄</a>
+          <a class="pager__list" href="../../../blocks.html#results">목록</a>
+          <a class="pager__next" href="05-giant-single.ko.html">05 오른쪽 반 거대 숫자 하나 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,30 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 이미지 갤러리 12 얇은 가로 띠 — 참고: Studio Dumbar (Zellerfeld)
+   라벨 1~6칸 → 128px 높이 띠 셋 1~12칸 + 반 띠 둘 1~6 · 7~12칸 (사이 32px) → 문단 7~12칸
+   ========================================================================== */
+.pat {
+  --band-h: 128px;
+  --band-h-m: 72px;
+}
+
+.gallery--12 { row-gap: var(--space-32); }
+.gallery--12 .sec__label { margin-bottom: var(--space-16); }
+.gallery--12 .gallery__band { height: var(--band-h); }
+.gallery--12 .sec__sub { margin-top: var(--space-48); }
+
+@media (min-width: 769px) {
+  .gallery--12 .sec__label { grid-column: 1 / 7; }
+  .gallery--12 .gallery__band { grid-column: 1 / -1; }
+  .gallery--12 .gallery__band--half:nth-of-type(4) { grid-column: 1 / 7; }
+  .gallery--12 .gallery__band--half:nth-of-type(5) { grid-column: 7 / -1; }
+  .gallery--12 .sec__sub { grid-column: 7 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .gallery--12 .sec__sub br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .gallery--12 { row-gap: var(--space-16); }
+  .gallery--12 .gallery__band { height: var(--band-h-m); }
+}

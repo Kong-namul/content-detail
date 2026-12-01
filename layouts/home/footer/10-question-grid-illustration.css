@@ -1,0 +1,95 @@
+/* ==========================================================================
+   홈페이지 섹션 · 푸터 10 질문 격자 + 일러스트 — 참고: Hello Monday
+   면 배경. 일러스트 2~4칸 · 질문 카드 2×2 5~12칸 → 사무실 5~8칸 · 개인정보 9~12칸 → 바닥 가운데 위만 둥근 탭
+   ========================================================================== */
+.footer--10 {
+  padding-bottom: 0;
+  background: var(--surface);
+}
+
+.footer--10 .footer__illust {
+  width: min(var(--illust-w), 100%);
+  border-radius: var(--radius-card);
+}
+
+.footer--10 .footer__qa {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--space-48);
+  margin-top: var(--space-72);
+}
+.footer--10 .footer__qa li {
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+}
+.footer--10 .footer__q {
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+.footer--10 .footer__lbl {
+  margin-top: var(--space-48);
+  font-size: var(--fs-14);
+}
+.footer--10 .footer__mail {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+  overflow-wrap: anywhere;
+}
+
+.footer--10 .footer__offices { margin-top: var(--space-72); }
+.footer--10 .footer__office-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-48) var(--grid-gap);
+  margin-top: var(--space-48);
+}
+.footer--10 .footer__city {
+  font-family: var(--font-serif);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.footer--10 .footer__addr {
+  margin-top: var(--space-12);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+
+.footer--10 .footer__privacy {
+  margin-top: var(--space-48);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.footer--10 .footer__top {
+  margin-top: var(--space-72);
+  padding: var(--space-16) var(--space-72);
+  border-radius: var(--radius-pill) var(--radius-pill) 0 0;
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  font-size: var(--fs-14);
+  text-align: center;
+}
+
+@media (min-width: 769px) {
+  .footer--10 .footer__illust { grid-column: 2 / 5; grid-row: 1 / span 2; align-self: start; }
+  .footer--10 .footer__qa { grid-column: 5 / -1; grid-row: 1; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--grid-gap); row-gap: var(--space-96); margin-top: 0; }
+  .footer--10 .footer__offices { grid-column: 5 / 9; grid-row: 2; margin-top: var(--space-120); }
+  .footer--10 .footer__privacy { grid-column: 9 / -1; grid-row: 2; align-self: end; margin-top: 0; }
+  .footer--10 .footer__top { grid-column: 1 / -1; grid-row: 3; justify-self: center; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .footer--10 .footer__illust { grid-column: 1 / 4; }
+  .footer--10 .footer__qa { grid-column: 4 / -1; }
+  .footer--10 .footer__offices { grid-column: 4 / 10; }
+  .footer--10 .footer__privacy { grid-column: 10 / -1; }
+}
+
+@media (max-width: 768px) {
+  .footer--10 .footer__top { justify-self: stretch; }
+}

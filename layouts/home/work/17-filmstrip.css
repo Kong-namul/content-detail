@@ -1,0 +1,72 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 17 가운데 필름 띠 — 참고: Mother Design
+   5칸 가로 썸네일 띠가 섹션 가운데, 지금 장만 1.2배 · 이름과 한 줄은 1~4칸 왼쪽 아래 · 뒤: 연락 줄
+   ========================================================================== */
+.pat {
+  --strip-min-h: 72vh;
+  --thumb-scale: 1.2;
+  --cap-w: 24em;
+}
+
+.work--17 {
+  grid-template-rows: 1fr auto auto;
+  min-height: var(--strip-min-h);
+}
+.work--17 .work__strip {
+  align-self: center;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: var(--space-12);
+  align-items: center;
+  margin-block: var(--space-96);
+}
+.work--17 .work__thumb a { display: block; }
+.work--17 .work__thumb .ph {
+  padding: var(--space-4);
+  border-radius: var(--space-4);
+}
+.work--17 .work__thumb--active {
+  position: relative;
+  z-index: 1;
+  transform: scale(var(--thumb-scale));
+}
+
+.work--17 .work__cap { align-self: end; }
+.work--17 .work__name {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+.work--17 .work__line {
+  max-width: var(--cap-w);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+
+.work--17 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .work--17 .work__cap { grid-column: 1 / 5; }
+}
+
+@media (max-width: 768px) {
+  .work--17 { grid-template-rows: none; min-height: 0; }
+  .work--17 .work__strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: var(--space-12);
+    margin-block: 0;
+  }
+  .work--17 .work__thumb--active {
+    transform: none;
+    outline: 2px solid var(--fg);
+    outline-offset: 2px;
+  }
+  .work--17 .work__cap { margin-top: var(--space-32); }
+}

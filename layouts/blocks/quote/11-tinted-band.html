@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote 11 Tinted band with label bar — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="11-tinted-band.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="11-tinted-band.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← Project blocks · Quote</a>
+    <h1 class="bar__title">Quote 11 Tinted band with label bar</h1>
+    <p class="lang-switch"><a href="11-tinted-band.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec quote quote--11">
+        <p class="quote__label">What we did</p>
+        <p class="quote__text">We shipped identity checks first and added business verification in a second phase.</p>
+        <div class="quote__band">
+          <p class="sec__label">Client testimonial</p>
+          <span class="quote__bar"></span>
+          <p class="sec__statement">“They came in when the schedule was <br>tightest and kept the launch date. <br>We still build on what they set up.”</p>
+          <div class="quote__by">
+            <div class="ph r-1x1 quote__photo" role="img" aria-label="Portrait placeholder">PHOTO</div>
+            <div class="quote__who">
+              <p class="quote__name">Hajun Choi</p>
+              <p class="quote__role">VP of Engineering, Lumen Pay</p>
+            </div>
+          </div>
+        </div>
+        <p class="quote__label quote__label--after">Similar projects</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to make a clear break in the middle of a case page. A full-width tinted band lifts the quote out like a single slide, and the label and bar announce it before it is read.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A label in columns 1 to 3 and a one-line summary in columns 4 to 10 at the top. Below, a full-width tinted band holds, in columns 2 to 11, a label, a short bar, a large three-line quote, and a round photo with name. One label line sits under the band.">
+          <rect class="dg-label" x="16" y="6" width="40" height="4"/>
+          <rect class="dg-sub" x="88" y="6" width="160" height="4"/>
+          <rect class="dg-sub" x="0" y="24" width="320" height="150"/>
+          <rect class="dg-label" x="40" y="40" width="64" height="4"/>
+          <rect class="dg-text" x="40" y="52" width="14" height="3"/>
+          <rect class="dg-text" x="40" y="66" width="240" height="14"/>
+          <rect class="dg-text" x="40" y="84" width="230" height="14"/>
+          <rect class="dg-text" x="40" y="102" width="180" height="14"/>
+          <rect class="dg-media" x="40" y="132" width="16" height="16"/>
+          <rect class="dg-label" x="62" y="134" width="50" height="4"/>
+          <rect class="dg-sub" x="62" y="141" width="70" height="3"/>
+          <rect class="dg-label" x="16" y="186" width="60" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Credit</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Netguru · KYC</th><td>Quote 64px / 500, 6 lines. Label 12px mono caps. Name 16px / 700, title 14px</td><td>73.6px (1.15)</td><td>10.4% · 79.2% (cols 2–11). Band full width, 125px top and bottom, 949px tall. Bar 54×7</td><td>Label → bar → quote → 80px photo + name · title</td><td>WHAT WE DID cards before, MORE LIKE THIS after</td><td>Browser</td></tr>
+              <tr><th scope="row">Netguru · Żabka + 5 more pages</th><td>layout--2 .tile .rich-text 6.4rem (64px), 4.8rem at 1349px and below</td><td>1.15</td><td>--module-padding 12.5rem</td><td>testimonials__rule 5.4×0.7rem, margin-top 5.6rem</td><td>—</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.netguru.com/clients/accelerating-kyc-payment-and-compliance-infrastructure-provider" target="_blank" rel="noopener noreferrer">Netguru — KYC infrastructure</a> — A full-width tinted band stacking a ‘Client testimonial’ label, a short thick bar, a 64px quote, then photo, name and title.</li>
+          <li><a class="ref__link" href="https://www.netguru.com/clients/autonomous-stores-zabka" target="_blank" rel="noopener noreferrer">Netguru — Żabka autonomous stores</a> — The same layout--2 testimonial band used in the same order on another case.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep the band to --surface within the black-and-white system. The real site uses its brand color; the library has no accent.</li>
+          <li>Keep the 72px quote within three lines. Past that, the band grows taller than the screen at ten columns.</li>
+          <li>Align the bar under the label on the quote's left edge. Centering it reads like pattern 01.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="10-bracket-marks.html">← 10 Bracketing marks</a>
+          <a class="pager__list" href="../../../blocks.html#quote">List</a>
+          <a class="pager__next" href="12-label-column.html">12 Label column, half-width quote →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

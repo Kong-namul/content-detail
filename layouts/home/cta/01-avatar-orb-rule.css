@@ -1,0 +1,122 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 01 아바타 문장 + 선 위 원형 버튼 — 참고: Dennis Snellenberg
+   어두운 면 · 문장 2~12칸(첫 줄 앞 원형 사진) · ↙ 11~12칸 · 가로선 2~12칸 위에 원형 버튼 반쯤 걸침 · 알약 둘 · 푸터 한 줄
+   ========================================================================== */
+.pat {
+  --avatar-d: calc(var(--fs-display-2) * 0.8);
+  --orb-d: 172px;
+  --orb-d-m: 112px;
+}
+
+.cta--01 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.cta--01 .sec__statement {
+  color: var(--fg-inverse);
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.cta--01 .cta__avatar {
+  display: inline-flex;
+  width: var(--avatar-d);
+  padding: 0;
+  overflow: hidden;
+  border-radius: 50%;
+  margin-right: var(--space-24);
+  vertical-align: middle;
+  text-align: center;
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+
+.cta--01 .cta__arrow {
+  font-size: var(--fs-32);
+  line-height: var(--lh-none);
+  color: var(--fg-inverse-muted);
+}
+
+.cta--01 .cta__rule {
+  position: relative;
+  height: 0;
+  margin-top: var(--space-96);
+  border-top: 1px solid var(--fg-inverse-muted);
+}
+.cta--01 .cta__orb {
+  position: absolute;
+  top: 0;
+  left: 78%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--orb-d);
+  height: var(--orb-d);
+  border-radius: 50%;
+  background: var(--fg-inverse);
+  color: var(--bg-inverse);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  text-align: center;
+}
+.cta--01 .cta__orb:hover {
+  background: var(--fg-inverse-muted);
+}
+
+.cta--01 .cta__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+  margin-top: calc(var(--orb-d) / 2 + var(--space-48));
+}
+.cta--01 .cta__pills .sec__btn {
+  padding: var(--space-24) var(--space-48);
+  border-color: var(--fg-inverse-muted);
+  font-size: var(--fs-18);
+}
+.cta--01 .cta__pills .sec__btn:hover {
+  background: var(--fg-inverse);
+  border-color: var(--fg-inverse);
+  color: var(--bg-inverse);
+}
+
+.cta--01 .cta__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .cta--01 .sec__statement { grid-column: 2 / 12; grid-row: 1; }
+  .cta--01 .cta__arrow { grid-column: 11 / -1; grid-row: 1; justify-self: end; align-self: end; }
+  .cta--01 .cta__rule { grid-column: 2 / 12; }
+  .cta--01 .cta__pills { grid-column: 2 / 12; }
+}
+
+@media (max-width: 1200px) {
+  .cta--01 .sec__statement:lang(en) br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .cta--01 .cta__arrow { display: none; }
+  .cta--01 .cta__avatar { margin-right: var(--space-12); }
+  .cta--01 .cta__rule { margin-top: var(--space-72); }
+  .cta--01 .cta__orb {
+    left: 72%;
+    width: var(--orb-d-m);
+    height: var(--orb-d-m);
+  }
+  .cta--01 .cta__pills {
+    flex-direction: column;
+    margin-top: calc(var(--orb-d-m) / 2 + var(--space-32));
+  }
+  .cta--01 .cta__pills .sec__btn {
+    justify-content: center;
+    width: 100%;
+    padding: var(--space-16) var(--space-24);
+  }
+  .cta--01 .cta__next { margin-top: var(--space-72); }
+}

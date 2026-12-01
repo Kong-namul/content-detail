@@ -1,0 +1,107 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 10 가운데 문장 + 엇갈린 두 줄 띠 — 참고: Wisebirds
+   회색 띠 · 가운데 두 줄 문장 1~12칸 → 로고 두 줄 상자 2~11칸(첫 줄 반 칸+6+반 칸, 둘째 줄 6칸 = 반 칸 엇갈림) → 가운데 문장 한 줄
+   ========================================================================== */
+.pat {
+  --rolling-row-h: 68px;
+}
+
+.clients--10 { background: var(--surface); }
+
+.clients--10 .sec__statement {
+  text-align: center;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+
+.clients--10 .clients__rows {
+  display: grid;
+  row-gap: var(--space-12);
+  margin-top: var(--space-72);
+  overflow: hidden;
+}
+.clients--10 .clients__row {
+  display: grid;
+  column-gap: var(--space-32);
+  align-items: center;
+  min-height: var(--rolling-row-h);
+}
+.clients--10 .clients__row:first-child {
+  grid-template-columns: minmax(0, .5fr) repeat(6, minmax(0, 1fr)) minmax(0, .5fr);
+}
+.clients--10 .clients__row:last-child {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.clients--10 .clients__logo {
+  text-align: center;
+  font-size: var(--fs-22);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+  overflow-wrap: anywhere;
+}
+.clients--10 .clients__logo--serif {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-regular);
+}
+.clients--10 .clients__logo--caps {
+  font-size: var(--fs-18);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.clients--10 .clients__cut--start {
+  display: flex;
+  justify-content: flex-end;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.clients--10 .clients__cut--start span { flex: none; }
+.clients--10 .clients__cut--end { overflow: hidden; }
+.clients--10 .clients__cut--end span { display: block; white-space: nowrap; }
+
+.clients--10 .clients__next {
+  margin-top: var(--space-120);
+  text-align: center;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .clients--10 .clients__rows { grid-column: 2 / 12; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .clients--10 .clients__rows { grid-column: 1 / -1; }
+  .clients--10 .clients__row:first-child {
+    grid-template-columns: minmax(0, .5fr) repeat(4, minmax(0, 1fr)) minmax(0, .5fr);
+  }
+  .clients--10 .clients__row:first-child > li:nth-child(6),
+  .clients--10 .clients__row:first-child > li:nth-child(7) { display: none; }
+  .clients--10 .clients__row:last-child {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .clients--10 .clients__row:last-child > li:nth-child(5),
+  .clients--10 .clients__row:last-child > li:nth-child(6) { display: none; }
+}
+
+@media (max-width: 1200px) {
+  .clients--10 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .clients--10 .sec__statement { font-size: var(--fs-24); }
+  .clients--10 .clients__rows { row-gap: var(--space-24); }
+  .clients--10 .clients__row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-16);
+    min-height: 0;
+  }
+  .clients--10 .clients__row:first-child,
+  .clients--10 .clients__row:last-child { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .clients--10 .clients__cut--start,
+  .clients--10 .clients__cut--end { display: none; }
+  .clients--10 .clients__logo,
+  .clients--10 .clients__logo--caps { font-size: var(--fs-14); }
+  .clients--10 .clients__next { margin-top: var(--space-72); font-size: var(--fs-24); }
+}

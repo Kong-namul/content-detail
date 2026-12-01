@@ -1,0 +1,97 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 03 면 타일 그리드 + 옆 링크 카드 — 참고: Spring/Summer
+   라벨 1~12칸 → 면 타일 6열 × 3줄 1~10칸 + 링크 카드 11~12칸(타일 윗선에 맞춤) → 설명 4~9칸 → 다음 섹션 제목
+   ========================================================================== */
+.pat {
+  --tile-h-m: 88px;
+}
+
+.clients--03 .sec__label {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-regular);
+}
+
+.clients--03 .clients__tiles {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--space-16);
+  margin-top: var(--space-16);
+}
+.clients--03 .clients__tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 10;
+  padding: var(--space-8);
+  background: var(--surface);
+  text-align: center;
+}
+.clients--03 .clients__logo span {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.clients--03 .clients__logo--serif span {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-regular);
+  letter-spacing: 0;
+}
+.clients--03 .clients__logo--caps span {
+  font-size: var(--fs-14);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.clients--03 .clients__logo span { overflow-wrap: anywhere; }
+
+.clients--03 .clients__card {
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  gap: var(--space-4);
+  margin-top: var(--space-16);
+  padding: var(--space-12);
+  border: 1px solid var(--line);
+  font-size: var(--fs-14);
+}
+.clients--03 .clients__card span:first-child { font-weight: var(--fw-semibold); }
+.clients--03 .clients__card span:last-child { color: var(--fg-muted); }
+
+.clients--03 .sec__sub {
+  margin-top: var(--space-72);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg);
+}
+
+.clients--03 .clients__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-intro-m);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+
+@media (min-width: 1201px) {
+  .clients--03 .clients__tiles { grid-column: 1 / 11; grid-row: 2; }
+  .clients--03 .clients__card { grid-column: 11 / -1; grid-row: 2; }
+}
+
+@media (min-width: 769px) {
+  .clients--03 .sec__sub { grid-column: 4 / 10; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .clients--03 .clients__tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .clients--03 .clients__card { grid-column: 1 / 5; margin-top: var(--space-24); }
+  .clients--03 .sec__sub { grid-column: 1 / 11; }
+}
+
+@media (max-width: 768px) {
+  .clients--03 .clients__tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-12); }
+  .clients--03 .clients__tile { aspect-ratio: auto; min-height: var(--tile-h-m); }
+  .clients--03 .clients__logo span { font-size: var(--fs-14); }
+  .clients--03 .clients__card { margin-top: var(--space-24); }
+  .clients--03 .sec__sub { margin-top: var(--space-48); }
+}

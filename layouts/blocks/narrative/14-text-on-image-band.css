@@ -1,0 +1,49 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 본문 14 이미지 띠 위 문장 — 참고: 이모션, Manual
+   풀블리드 이미지 띠(높이 600px) 위 큰 문장 2~10칸 세로 가운데 → 띠 아래 설명 1~7칸
+   ========================================================================== */
+.pat {
+  --band-h: 600px;            /* 이미지 띠 높이 */
+  --band-h-m: 420px;          /* 모바일 */
+}
+
+.narrative--14 .narrative__band {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: var(--band-h-m);
+  margin-inline: calc(var(--gutter) * -1);
+  padding-inline: var(--gutter);
+}
+.narrative--14 .narrative__band .sec__media {
+  position: absolute;
+  inset: 0;
+}
+.narrative--14 .narrative__band .sec__statement {
+  position: relative;
+  min-width: 0;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+
+.narrative--14 .sec__sub { margin-top: var(--space-32); }
+
+@media (min-width: 769px) {
+  .narrative--14 .narrative__band {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: var(--grid-gap);
+    height: var(--band-h);
+  }
+  .narrative--14 .narrative__band .sec__statement {
+    grid-column: 2 / 11;
+    font-size: var(--fs-48);
+  }
+  .narrative--14 .sec__sub { grid-column: 1 / 8; margin-top: var(--space-48); }
+}
+
+@media (max-width: 1200px) {
+  .narrative--14 .narrative__band .sec__statement br { display: none; }
+}

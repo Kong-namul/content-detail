@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narrative 09 Challenge–solution rows — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="09-challenge-solution-rows.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="09-challenge-solution-rows.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#narrative">← Project blocks · Narrative</a>
+    <h1 class="bar__title">Narrative 09 Challenge–solution rows</h1>
+    <p class="lang-switch"><a href="09-challenge-solution-rows.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec narrative narrative--09">
+        <div class="narrative__head">
+          <p class="sec__label">Challenge</p>
+          <p class="sec__label">Solution</p>
+        </div>
+        <ol class="narrative__list">
+          <li class="narrative__item"><span class="narrative__num">01</span><p class="narrative__challenge">Stallholders had no time to list products in the app.</p><p class="narrative__solution">We built a thirty-second listing: one photo and a price on the tablet at the stall. The app fills in the name and category from the photo.</p></li>
+          <li class="narrative__item"><span class="narrative__num">02</span><p class="narrative__challenge">Delivery was same-day, but every shop had a different order cut-off.</p><p class="narrative__solution">We set one cut-off for the whole market, 4 pm, and showed the time left at the top of every screen.</p></li>
+          <li class="narrative__item"><span class="narrative__num">03</span><p class="narrative__challenge">Newcomers couldn’t tell which stalls were good.</p><p class="narrative__solution">Instead of star ratings, a one-line note from a regular customer now opens each shop page, so newcomers first read what the shop does best.</p></li>
+        </ol>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="Seller tablet screen placeholder">SELLER TABLET · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when each problem pairs with exactly one fix. Read only the left for the problems, only the right for the solutions.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Two labels on top, Challenge in columns 1 to 6 and Solution in 7 to 12. Below, three rows each topped by a dark rule: a number in columns 1 to 2, a bold challenge in 3 to 6 and a solution paragraph in 7 to 11. A full-width image closes the block.">
+          <rect class="dg-label" x="16" y="16" width="30" height="4"/>
+          <rect class="dg-label" x="160" y="16" width="30" height="4"/>
+          <rect class="dg-text" x="16" y="28" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="38" width="14" height="6"/>
+          <rect class="dg-text" x="52" y="37" width="96" height="6"/>
+          <rect class="dg-text" x="52" y="46" width="72" height="6"/>
+          <rect class="dg-sub" x="160" y="38" width="124" height="5"/>
+          <rect class="dg-sub" x="160" y="47" width="120" height="5"/>
+          <rect class="dg-sub" x="160" y="56" width="84" height="5"/>
+          <rect class="dg-text" x="16" y="82" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="92" width="14" height="6"/>
+          <rect class="dg-text" x="52" y="91" width="92" height="6"/>
+          <rect class="dg-text" x="52" y="100" width="64" height="6"/>
+          <rect class="dg-sub" x="160" y="92" width="124" height="5"/>
+          <rect class="dg-sub" x="160" y="101" width="104" height="5"/>
+          <rect class="dg-text" x="16" y="130" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="140" width="14" height="6"/>
+          <rect class="dg-text" x="52" y="139" width="96" height="6"/>
+          <rect class="dg-text" x="52" y="148" width="56" height="6"/>
+          <rect class="dg-sub" x="160" y="140" width="124" height="5"/>
+          <rect class="dg-sub" x="160" y="149" width="118" height="5"/>
+          <rect class="dg-sub" x="160" y="158" width="76" height="5"/>
+          <rect class="dg-media" x="16" y="180" width="288" height="16"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Basic/Dept</th><td>Header labels 14px bold caps, challenge 22px bold, solution 22px regular</td><td>—</td><td>Number 150px · challenge (rest, one column of space on the right) · solution 6 columns</td><td>Challenge | Solution header row, 1px dark rule above each row, 35px / 70px padding</td><td>Two images</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://basicagency.com/case-studies/patagonia-ecommerce-website" target="_blank" rel="noopener noreferrer">Basic/Dept</a> — The Challenge | Solution list in Patagonia's design-system chapter: two labels on top, then rows of a '01/' number, a bold one-line challenge and a solution paragraph.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>One sentence per challenge, under two per solution. A solution more than three times longer weighs down the right side.</li>
+          <li>Keep the two header labels; without them nobody knows the bold text is the challenge.</li>
+          <li>Use a dark rule (--fg). A light rule lets the three cells blur together.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="08-numbered-goals.html">← 08 Numbered goals</a>
+          <a class="pager__list" href="../../../blocks.html#narrative">List</a>
+          <a class="pager__next" href="10-text-media-alternate.html">10 Text and media alternate →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

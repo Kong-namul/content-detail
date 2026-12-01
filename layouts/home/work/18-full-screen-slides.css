@@ -1,0 +1,104 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 18 한 화면 한 작업 슬라이드 — 참고: Huge, Wolff Olins, 바이널씨
+   거대 제목 1~8칸 → 12칸 전체 폭 16:9 슬라이드 한 장(이름 + 한 줄 왼쪽 아래, 숫자 오른쪽 아래) → 다섯 칸 진행 막대 · 뒤: 일하는 방식 첫 줄
+   ========================================================================== */
+.pat {
+  --slide-radius: 8px;
+  --slide-min-h-m: 440px;
+}
+
+.work--18 .work__title {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+
+.work--18 .work__slide {
+  position: relative;
+  margin-top: var(--space-48);
+  aspect-ratio: 16 / 9;
+  border-radius: var(--slide-radius);
+  overflow: hidden;
+}
+.work--18 .work__slide .ph {
+  position: absolute;
+  inset: 0;
+  border-radius: 0;
+}
+.work--18 .work__overlay {
+  position: absolute;
+  left: var(--space-48);
+  right: var(--space-48);
+  bottom: var(--space-48);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--space-24);
+}
+.work--18 .work__text { max-width: 60%; }
+.work--18 .work__name,
+.work--18 .work__line {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.work--18 .work__name { color: var(--fg); }
+.work--18 .work__line { color: var(--fg-muted); }
+.work--18 .work__count {
+  flex: none;
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+}
+.work--18 .work__sep { margin: 0 var(--space-4); }
+
+.work--18 .work__progress {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-8);
+  margin-top: var(--space-16);
+}
+.work--18 .work__bar {
+  display: block;
+  height: 2px;
+  background: var(--line);
+}
+.work--18 .work__bar--on { background: var(--fg); }
+
+.work--18 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .work--18 .work__title { grid-column: 1 / 9; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .work--18 .work__name,
+  .work--18 .work__line { font-size: var(--fs-32); }
+  .work--18 .work__overlay { left: var(--space-32); right: var(--space-32); bottom: var(--space-32); }
+}
+
+@media (max-width: 768px) {
+  .work--18 .work__slide {
+    aspect-ratio: auto;
+    min-height: var(--slide-min-h-m);
+  }
+  .work--18 .work__overlay {
+    left: var(--space-24);
+    right: var(--space-24);
+    bottom: var(--space-24);
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .work--18 .work__text { max-width: 100%; }
+  .work--18 .work__name,
+  .work--18 .work__line { font-size: var(--fs-24); }
+  .work--18 .work__count { font-size: var(--fs-18); }
+}

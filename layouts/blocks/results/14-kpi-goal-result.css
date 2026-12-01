@@ -1,0 +1,67 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 성과 숫자 14 목표 KPI → 집행 성과 — 참고: AMPM 마케팅 인사이드
+   원형 로고 1~2칸 · 머리 3~10칸(제목 · 메타 · 분류 → 선 → 목표 2열 → 선 → 집행 성과) → '집행 내용' 소제목 3~10칸
+   ========================================================================== */
+.pat {
+  --logo: 160px;
+  --logo-m: 96px;
+}
+
+.results--14 .sec__media { width: var(--logo-m); border-radius: 50%; }
+
+.results--14 .results__head { margin-top: var(--space-24); }
+.results--14 .results__title {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.results--14 .results__meta {
+  margin-top: var(--space-12);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.results--14 .results__cate {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--space-24);
+  row-gap: var(--space-4);
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.results--14 .results__rule {
+  margin: var(--space-24) 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.results--14 .results__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-24) var(--grid-gap);
+}
+.results--14 .results__k {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+.results--14 .results__v {
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.results--14 .results__result .results__v { font-weight: var(--fw-semibold); }
+
+.results--14 .results__next {
+  margin-top: var(--space-72);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+}
+
+@media (min-width: 769px) {
+  .results--14 .sec__media { grid-column: 1 / 3; width: var(--logo); }
+  .results--14 .results__head { grid-column: 3 / 11; margin-top: 0; }
+  .results--14 .results__title { font-size: var(--fs-32); }
+  .results--14 .results__grid { grid-template-columns: repeat(2, 1fr); }
+  .results--14 .results__next { grid-column: 3 / 11; }
+}

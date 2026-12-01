@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work list 03 Staggered two columns — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="03-staggered-columns.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="03-staggered-columns.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#work">← Homepage sections · Work list</a>
+    <h1 class="bar__title">Work list 03 Staggered two columns</h1>
+    <p class="lang-switch"><a href="03-staggered-columns.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec work work--03">
+        <p class="work__title">Selected work</p>
+        <div class="work__col work__col--left">
+            <a class="work__card" href="#">
+              <div class="ph r-3x4 sec__media" role="img" aria-label="Work image placeholder">WORK · 3:4</div>
+              <p class="work__cap"><span class="work__name">Odd Weather</span> <span class="work__desc">An outdoor brand and online store that wear the weather</span></p>
+            </a>
+            <a class="work__card" href="#">
+              <div class="ph r-1x1 sec__media" role="img" aria-label="Work image placeholder">WORK · 1:1</div>
+              <p class="work__cap"><span class="work__name">Tamo Bank</span> <span class="work__desc">A transfer app done in three taps</span></p>
+            </a>
+            <a class="work__card" href="#">
+              <div class="ph r-3x4 sec__media" role="img" aria-label="Work image placeholder">WORK · 3:4</div>
+              <p class="work__cap"><span class="work__name">Gaon Books</span> <span class="work__desc">One name and sign for twelve bookshops</span></p>
+            </a>
+        </div>
+        <div class="work__col work__col--right">
+            <a class="work__card" href="#">
+              <div class="ph r-1x1 sec__media" role="img" aria-label="Work image placeholder">WORK · 1:1</div>
+              <p class="work__cap"><span class="work__name">Fieldnote</span> <span class="work__desc">A work tool that puts field notes on one screen</span></p>
+            </a>
+            <a class="work__card" href="#">
+              <div class="ph r-3x4 sec__media" role="img" aria-label="Work image placeholder">WORK · 3:4</div>
+              <p class="work__cap"><span class="work__name">Hanbit Museum</span> <span class="work__desc">The website of a museum open after dark</span></p>
+            </a>
+            <a class="work__card" href="#">
+              <div class="ph r-3x4 sec__media" role="img" aria-label="Work image placeholder">WORK · 3:4</div>
+              <p class="work__cap"><span class="work__name">Pebble Audio</span> <span class="work__desc">Packaging for sound you can hold</span></p>
+            </a>
+        </div>
+        <a class="sec__btn" href="#">View all work</a>
+        <p class="work__next">What clients say — notes from the teams we worked with</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when most work images are portrait and you want a looser rhythm than a grid. The right column starts half a beat later, so the eye zigzags down.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A title in columns 1 to 6. Two columns are pushed to the edges: the left in columns 1 to 4 with a tall image, a caption and a square image; the right in columns 9 to 12 starting lower with a square image, a caption and a tall image. Columns 5 to 8 stay empty.">
+          <rect class="dg-text" x="16" y="8" width="80" height="10"/>
+          <rect class="dg-media" x="16" y="30" width="96" height="128"/>
+          <rect class="dg-text" x="16" y="163" width="40" height="4"/>
+          <rect class="dg-sub" x="60" y="163" width="44" height="4"/>
+          <rect class="dg-media" x="16" y="176" width="96" height="24"/>
+          <rect class="dg-media" x="208" y="56" width="96" height="96"/>
+          <rect class="dg-text" x="208" y="157" width="40" height="4"/>
+          <rect class="dg-sub" x="252" y="157" width="44" height="4"/>
+          <rect class="dg-media" x="208" y="170" width="96" height="30"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Cuberto</th><td>Title h2 (size unknown), caption is one sentence without a name</td><td>1.15 (html default)</td><td>html 0.625vw → 1rem = 9px at 1440px. Columns 50rem = 450px ×2, justify space-between; right column margin-top 15rem = 135px; gap between cards 10rem = 90px; preview ratio 500:675 (about 3:4), -sm 1:1, corners 2rem = 18px; 5 cards per column</td><td>Selected work, inverted (dark) filled section</td><td>Centred View all projects button → client testimonials section</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://cuberto.com/" target="_blank" rel="noopener noreferrer">Cuberto</a> — The dark Selected work section: two 450px columns pushed to the edges, the right one starting 135px lower; a square (-sm) card breaks the run of portrait cards.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Drop the right column by about a quarter of a card's height (135px). More than half and the columns read as two separate lists.</li>
+          <li>Mix in only one square card per column. More than that and it reads as a masonry (pattern 07), not a stagger.</li>
+          <li>Leave the middle four columns empty so the columns sit at the edges. Between 769 and 1200px widen them to six columns each so captions do not get cramped.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="02-filter-four-up.html">← 02 Filter chips + four-up squares</a>
+          <a class="pager__list" href="../../../home.html#work">List</a>
+          <a class="pager__next" href="04-uneven-pairs.html">04 Uneven pairs + a full-width break →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

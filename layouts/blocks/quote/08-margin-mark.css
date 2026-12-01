@@ -1,0 +1,90 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 인용 08 여백에 건 따옴표 — 참고: Bluecadet (MIT Museum)
+   크레딧 줄 1~3칸 + 4~9칸 → 따옴표 2~3칸 오른쪽 끝 + 인용 4~9칸(32px) → 이름 | 직함 → 다음 프로젝트 링크
+   ========================================================================== */
+.pat {
+  --mark-lift: 0.12em;
+  --mark-lift-m: 0.3em;
+}
+
+.quote--08 .quote__label {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-body);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.quote--08 .quote__text {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+.quote--08 .quote__mark {
+  margin-top: var(--space-96);
+  font-family: var(--font-serif);
+  font-size: var(--fs-72);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+}
+.quote--08 .sec__statement {
+  margin-top: var(--space-96);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-body-l);
+}
+
+.quote--08 .quote__by {
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.quote--08 .quote__name { font-weight: var(--fw-semibold); }
+.quote--08 .quote__role { font-weight: var(--fw-regular); }
+.quote--08 .quote__role::before {
+  content: "|";
+  margin-inline: var(--space-8);
+  color: var(--fg-muted);
+}
+
+.quote--08 .quote__next {
+  display: inline-block;
+  justify-self: start;
+  margin-top: var(--space-96);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+.quote--08 .quote__next:hover { color: var(--fg-muted); }
+
+@media (min-width: 769px) {
+  .quote--08 .quote__mark {
+    grid-column: 2 / 4;
+    grid-row: 2;
+    justify-self: end;
+    align-self: start;
+    font-size: var(--fs-display-2);
+    margin-top: calc(var(--space-96) - var(--mark-lift));
+  }
+  .quote--08 .quote__label { grid-column: 1 / 4; grid-row: 1; }
+  .quote--08 .quote__text { grid-column: 4 / 10; grid-row: 1; }
+  .quote--08 .sec__statement { grid-column: 4 / 10; grid-row: 2; }
+  .quote--08 .quote__by { grid-column: 4 / 10; grid-row: 3; }
+  .quote--08 .quote__next { grid-column: 4 / 10; grid-row: 4; }
+}
+
+@media (max-width: 1200px) {
+  .quote--08 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .quote--08 .quote__text { margin-top: var(--space-4); }
+  .quote--08 .quote__mark {
+    margin-top: var(--space-72);
+    margin-bottom: calc(var(--mark-lift-m) * -1);
+  }
+  .quote--08 .sec__statement { margin-top: 0; font-size: var(--fs-24); }
+  .quote--08 .quote__next { margin-top: var(--space-72); }
+}

@@ -1,0 +1,45 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 성과 숫자 07 가운데 숫자 헤드라인 쌍 — 참고: Huge (McDonald's)
+   숫자 헤드라인 + 설명 쌍 5개를 4~9칸(672px)에 쌓음 · 뒤: 다음 챕터 제목 1~6칸
+   ========================================================================== */
+.pat {
+  --stack-gap-m: 32px;
+}
+
+.results--07 .results__head {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+.results--07 .results__cap {
+  margin-top: var(--space-4);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+.results--07 .results__cap + .results__head { margin-top: var(--space-48); }
+.results--07 .results__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+
+@media (min-width: 769px) {
+  .results--07 .results__stack { grid-column: 4 / 10; }
+  .results--07 .results__next { grid-column: 1 / 7; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .results--07 .results__stack { grid-column: 2 / 12; }
+  .results--07 .results__next { grid-column: 1 / 10; }
+}
+
+@media (max-width: 768px) {
+  .results--07 .results__head,
+  .results--07 .results__next { font-size: var(--fs-32); }
+  .results--07 .results__cap { font-size: var(--fs-18); }
+  .results--07 .results__cap + .results__head { margin-top: var(--stack-gap-m); }
+}

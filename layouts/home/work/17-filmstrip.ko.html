@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>작업 목록 17 가운데 필름 띠 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="17-filmstrip.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="17-filmstrip.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#work">← 홈페이지 섹션 · 작업 목록</a>
+    <h1 class="bar__title">작업 목록 17 가운데 필름 띠</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="17-filmstrip.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec work work--17">
+        <ul class="work__strip">
+          <li class="work__thumb"><a href="#"><div class="ph r-16x9 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 16:9</div></a></li>
+          <li class="work__thumb"><a href="#"><div class="ph r-16x9 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 16:9</div></a></li>
+          <li class="work__thumb work__thumb--active"><a href="#"><div class="ph r-16x9 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 16:9</div></a></li>
+          <li class="work__thumb"><a href="#"><div class="ph r-16x9 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 16:9</div></a></li>
+          <li class="work__thumb"><a href="#"><div class="ph r-16x9 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 16:9</div></a></li>
+        </ul>
+        <div class="work__cap"><p class="work__name">Pebble Audio</p><p class="work__line">손에 쥐는 소리를 만든 패키지와 매장</p></div>
+        <p class="work__next">연락 — 서울 성수 · 부산 영도</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">작업 썸네일을 작게 한 줄로 늘어놓고, 지금 고른 하나만 키워 이름을 화면 구석에 띄우고 싶을 때 쓴다. 이미지보다 '고르는 동작'이 먼저 보이는 홈이다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="가로 썸네일 다섯 장이 화면 가운데 한 줄로 서고 가운데 한 장만 더 크다. 이름과 한 줄 설명은 왼쪽 1~4칸 아래에 붙는다.">
+          <rect class="dg-media" x="23" y="78" width="50" height="28"/>
+          <rect class="dg-media" x="79" y="78" width="50" height="28"/>
+          <rect class="dg-media" x="130" y="75" width="60" height="34"/>
+          <rect class="dg-media" x="191" y="78" width="50" height="28"/>
+          <rect class="dg-media" x="247" y="78" width="50" height="28"/>
+          <rect class="dg-text" x="16" y="168" width="50" height="5"/>
+          <rect class="dg-sub" x="16" y="176" width="110" height="5"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Mother Design</th><td>이름 600(본문 크기), 한 줄 흐린 색, 최대 24em</td><td>—</td><td>섹션 min-h screen, flex row 가운데 정렬; 썸네일 폭 18vw(1440px에서 약 259px) + 좌우 half-gutter, 첫 장 왼쪽 60px · 끝 장 오른쪽 60px 더; 이미지 3000×1675 등(약 16:9); 올린 장 scale 변수; 모바일 30vw로 세로 쌓기; 7장</td><td>없음 — 홈 첫 화면이 곧 작업</td><td>사무소 주소 3곳</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.motherdesign.com/" target="_blank" rel="noopener noreferrer">Mother Design</a> — 홈 첫 화면 작업 띠. 18vw 폭 가로 썸네일 일곱 장이 화면 가운데 한 줄로 서고, 지금 작업의 이름(굵게)과 한 줄이 왼쪽 아래에 붙는 것을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>썸네일을 작게(다섯 장이 한 줄에 다 들어가게) 둔다. 크게 키우면 15 · 16 레일과 같아진다.</li>
+          <li>지금 작업 한 장만 1.2배로 키운다. 모두 같은 크기면 캡션이 어느 장을 말하는지 알 수 없다.</li>
+          <li>캡션은 띠와 떨어진 왼쪽 아래에 둔다. 원본도 캡션을 화면 왼쪽 아래에 고정해 띠 전체가 하나의 메뉴처럼 보인다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="16-fixed-height-rail.ko.html">← 16 같은 높이, 다른 폭 레일</a>
+          <a class="pager__list" href="../../../home.html#work">목록</a>
+          <a class="pager__next" href="18-full-screen-slides.ko.html">18 한 화면 한 작업 슬라이드 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

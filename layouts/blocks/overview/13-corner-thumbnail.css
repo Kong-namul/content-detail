@@ -1,0 +1,73 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 개요·메타 13 모서리 썸네일 — 참고: Fantasy (Nike x LeBron)
+   썸네일 11~12칸(맨 위 오른쪽) → 큰 문장 1~8칸(220px 아래) → 서비스 1~6칸 + 소제목·본문 7~11칸
+   ========================================================================== */
+.pat {
+  --corner-drop: 220px;       /* 썸네일 아래에서 문장이 시작하기까지 */
+  --thumb-w-m: 40%;           /* 모바일 썸네일 폭 */
+}
+
+.overview--13 .sec__media:not(.overview__after) {
+  border-radius: var(--radius-card);
+}
+.overview--13 .overview__after { border-radius: var(--radius-card); }
+
+.overview--13 .sec__statement {
+  padding-top: var(--space-48);
+  font-size: var(--fs-32);
+  line-height: var(--lh-tight);
+}
+
+.overview--13 .overview__services,
+.overview--13 .overview__story { margin-top: var(--space-72); }
+
+.overview--13 .sec__label {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.overview--13 .overview__services ul {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.overview--13 .overview__services li + li { margin-top: var(--space-4); }
+
+.overview--13 .overview__subhead {
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.overview--13 .overview__story p:not(.overview__subhead) {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body-l);
+  text-wrap: pretty;
+}
+.overview--13 .overview__subhead + p { margin-top: var(--space-32); }
+
+.overview--13 .overview__after { margin-top: var(--space-72); }
+
+/* 모바일: 썸네일은 오른쪽에 붙은 채 작게 */
+.overview--13 > .sec__media:first-child {
+  width: var(--thumb-w-m);
+  margin-left: auto;
+}
+
+@media (min-width: 769px) {
+  .overview--13 > .sec__media:first-child { width: auto; margin-left: 0; grid-column: 11 / -1; }
+  .overview--13 .sec__statement {
+    grid-column: 1 / 9;
+    padding-top: var(--corner-drop);
+    font-size: var(--fs-48);
+  }
+  .overview--13 .overview__services,
+  .overview--13 .overview__story { margin-top: var(--space-120); }
+  .overview--13 .overview__services { grid-column: 1 / 7; }
+  .overview--13 .overview__story { grid-column: 7 / 12; }
+  .overview--13 .overview__story p:not(.overview__subhead) { font-size: var(--fs-22); }
+  .overview--13 .overview__after { grid-column: 1 / 6; margin-top: var(--space-120); }
+}
+
+@media (max-width: 1200px) {
+  .overview--13 .sec__statement br { display: none; }
+}

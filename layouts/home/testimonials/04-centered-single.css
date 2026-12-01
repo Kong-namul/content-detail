@@ -1,0 +1,134 @@
+/* ==========================================================================
+   홈페이지 섹션 · 후기 04 가운데 한 명씩 — 참고: Halo Lab · Matt Farley
+   어두운 바탕 + 흰 카드 2~11칸(뒤로 종이 두 장): 제목 → 평점 → 인용 → 사진 · 이름 → 선 → 플랫폼 배지, 오른쪽 다음 버튼
+   ========================================================================== */
+.pat {
+  --stack-1: 24px;          /* 카드 뒤 첫째 종이가 오른쪽으로 밀린 거리 */
+  --stack-2: 48px;          /* 둘째 종이 */
+  --quote-w: min(900px, 100%);
+  --avatar-size: 56px;
+  --arrow-size: 56px;
+}
+
+.testimonials--04 {
+  isolation: isolate;
+  padding: var(--space-96) var(--gutter);
+  background: var(--bg-inverse);
+}
+
+.testimonials--04 .testimonials__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--space-72) var(--space-96) var(--space-48);
+  background: var(--bg);
+  text-align: center;
+}
+.testimonials--04 .testimonials__card::before,
+.testimonials--04 .testimonials__card::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+}
+.testimonials--04 .testimonials__card::before {
+  inset: var(--space-12) 0;
+  background: var(--surface);
+  transform: translateX(var(--stack-1));
+}
+.testimonials--04 .testimonials__card::after {
+  inset: var(--space-24) 0;
+  background: var(--ph-bg);
+  transform: translateX(var(--stack-2));
+}
+
+.testimonials--04 .sec__statement {
+  font-family: var(--font-serif);
+  font-size: var(--fs-display-2);
+  line-height: var(--lh-none);
+}
+
+.testimonials--04 .testimonials__rating {
+  margin-top: var(--space-48);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+}
+
+.testimonials--04 .testimonials__quote {
+  max-width: var(--quote-w);
+  margin-top: var(--space-16);
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  text-wrap: pretty;
+}
+
+.testimonials--04 .testimonials__by {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  margin-top: var(--space-32);
+  text-align: left;
+}
+.testimonials--04 .testimonials__avatar {
+  flex: none;
+  width: var(--avatar-size);
+  padding: 0;
+  border-radius: 50%;
+}
+.testimonials--04 .testimonials__name { font-size: var(--fs-18); font-weight: var(--fw-medium); }
+.testimonials--04 .testimonials__role { font-size: var(--fs-14); color: var(--fg-muted); }
+
+.testimonials--04 .testimonials__arrow {
+  position: absolute;
+  top: 50%;
+  right: var(--space-48);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--arrow-size);
+  height: var(--arrow-size);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font-size: var(--fs-24);
+  transform: translateY(-50%);
+}
+.testimonials--04 .testimonials__arrow:hover { border-color: var(--fg); }
+
+.testimonials--04 .testimonials__rule {
+  align-self: stretch;
+  margin: var(--space-48) 0 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+.testimonials--04 .testimonials__badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-16) var(--space-48);
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .testimonials--04 .testimonials__card { grid-column: 2 / 12; }
+}
+
+@media (max-width: 1200px) {
+  .testimonials--04 .sec__statement br,
+  .testimonials--04 .testimonials__quote br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .testimonials--04 { padding: var(--space-72) var(--gutter); }
+  .testimonials--04 .testimonials__card { padding: var(--space-48) var(--space-24); }
+  .testimonials--04 .testimonials__card::before,
+  .testimonials--04 .testimonials__card::after { display: none; }
+  .testimonials--04 .testimonials__quote { font-size: var(--fs-22); }
+  .testimonials--04 .testimonials__arrow { position: static; margin-top: var(--space-24); transform: none; }
+  .testimonials--04 .testimonials__badges { gap: var(--space-16) var(--space-24); }
+}

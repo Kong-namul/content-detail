@@ -1,0 +1,42 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 성과 숫자 15 임팩트 문단 + 인용 마무리 — 참고: ustwo
+   제목 · 문단 둘 · 인용 · 이름 · 서비스 링크가 모두 4~9칸 한 줄기 (숫자는 문장 속에 녹임)
+   ========================================================================== */
+.results--15 .results__h {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.results--15 .results__body {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-body-l);
+  text-wrap: pretty;
+}
+.results--15 .results__h + .results__body { margin-top: var(--space-24); }
+.results--15 .results__body + .results__body { margin-top: var(--space-16); }
+
+.results--15 .results__quote {
+  margin-top: var(--space-72);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  text-wrap: pretty;
+}
+.results--15 .results__who { margin-top: var(--space-16); font-size: var(--fs-18); line-height: var(--lh-snug); }
+.results--15 .results__name { display: block; font-weight: var(--fw-semibold); }
+.results--15 .results__role { display: block; font-weight: var(--fw-light); color: var(--fg-muted); }
+
+.results--15 .sec__links { margin-top: var(--space-96); }
+
+@media (min-width: 769px) {
+  .results--15 .results__h,
+  .results--15 .results__body,
+  .results--15 .results__quote,
+  .results--15 .results__who,
+  .results--15 .sec__links { grid-column: 4 / 10; }
+  .results--15 .results__h,
+  .results--15 .results__quote { font-size: var(--fs-32); }
+  .results--15 .results__body { font-size: var(--fs-22); }
+}

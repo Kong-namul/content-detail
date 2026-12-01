@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Next project 04 Full-screen dark panel — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="04-dark-screen-panel.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="04-dark-screen-panel.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#next">← Project blocks · Next project</a>
+    <h1 class="bar__title">Next project 04 Full-screen dark panel</h1>
+    <p class="lang-switch"><a href="04-dark-screen-panel.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec next next--04">
+        <p class="next__credits">Credits — Design lead Hayun Kim · Development Seojun Park</p>
+        <div class="next__panel">
+          <p class="sec__statement"><a href="#">Gaon Books</a></p>
+          <div class="next__foot">
+            <p class="sec__label">Next project</p>
+            <span class="next__bar"><span class="next__bar-fill"></span></span>
+            <span class="next__arrow">→</span>
+            <p class="next__cue">Keep scrolling</p>
+          </div>
+        </div>
+        <p class="next__footer">Ondo Studio · Seongsu, Seoul · Yeongdo, Busan</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when the threshold to the next project should take a whole screen. A dark panel holds just the name, and the progress bar at the bottom signals the hand-over.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="The whole screen is a dark panel. The name sits at the middle left (columns 1-8); a label, progress bar and arrow share one row at the bottom left, and a cue at the bottom right.">
+          <rect class="dg-sub" x="0" y="0" width="320" height="200"/>
+          <rect class="dg-text" x="16" y="88" width="120" height="18"/>
+          <rect class="dg-label" x="16" y="182" width="40" height="4"/>
+          <rect class="dg-label" x="60" y="183" width="24" height="2"/>
+          <rect class="dg-label" x="88" y="181" width="6" height="6"/>
+          <rect class="dg-label" x="256" y="182" width="48" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Lusion</th><td>Name 72px / 400 · label 14px uppercase</td><td>Name about 0.95 (68px high)</td><td>Panel 1440×900 (100vh). Name vertically centred at 416px. Label and bar 50px above the bottom, bar 81×3px plus a 16px arrow</td><td>NEXT PROJECT 14px, one row with the progress bar</td><td>Source HTML: a Let's work together contact block and a CONTINUE TO SCROLL cue follow</td><td>Browser · Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://lusion.co/projects/devin_ai/" target="_blank" rel="noopener noreferrer">Lusion</a> — A 100vh panel with a 72px name in the middle and a NEXT PROJECT label, progress bar and arrow in one row at the bottom left.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep only the name and the bottom row inside the panel. Add a description or tags and it stops being a threshold and becomes another section.</li>
+          <li>On the dark background, the bar track is --fg-inverse-muted and the fill is --fg-inverse. If both are white the bar disappears.</li>
+          <li>If scrolling does not actually advance, drop the cue text and make the name itself the link.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="03-hero-reprise.html">← 03 Hero reprise</a>
+          <a class="pager__list" href="../../../blocks.html#next">List</a>
+          <a class="pager__next" href="05-thin-banner.html">05 Thin banner strip →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

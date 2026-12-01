@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work list 17 Centred filmstrip — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="17-filmstrip.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="17-filmstrip.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#work">← Homepage sections · Work list</a>
+    <h1 class="bar__title">Work list 17 Centred filmstrip</h1>
+    <p class="lang-switch"><a href="17-filmstrip.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec work work--17">
+        <ul class="work__strip">
+          <li class="work__thumb"><a href="#"><div class="ph r-16x9 sec__media" role="img" aria-label="Work image placeholder">WORK · 16:9</div></a></li>
+          <li class="work__thumb"><a href="#"><div class="ph r-16x9 sec__media" role="img" aria-label="Work image placeholder">WORK · 16:9</div></a></li>
+          <li class="work__thumb work__thumb--active"><a href="#"><div class="ph r-16x9 sec__media" role="img" aria-label="Work image placeholder">WORK · 16:9</div></a></li>
+          <li class="work__thumb"><a href="#"><div class="ph r-16x9 sec__media" role="img" aria-label="Work image placeholder">WORK · 16:9</div></a></li>
+          <li class="work__thumb"><a href="#"><div class="ph r-16x9 sec__media" role="img" aria-label="Work image placeholder">WORK · 16:9</div></a></li>
+        </ul>
+        <div class="work__cap"><p class="work__name">Pebble Audio</p><p class="work__line">Packaging and a shop for sound you can hold</p></div>
+        <p class="work__next">Contact — Seongsu, Seoul · Yeongdo, Busan</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to line work thumbnails up small in one row, enlarge only the chosen one and show its name in a corner. The act of choosing comes before the images.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Five landscape thumbnails stand in one centred row and only the middle one is larger. The name and one-line description sit bottom left in columns 1 to 4.">
+          <rect class="dg-media" x="23" y="78" width="50" height="28"/>
+          <rect class="dg-media" x="79" y="78" width="50" height="28"/>
+          <rect class="dg-media" x="130" y="75" width="60" height="34"/>
+          <rect class="dg-media" x="191" y="78" width="50" height="28"/>
+          <rect class="dg-media" x="247" y="78" width="50" height="28"/>
+          <rect class="dg-text" x="16" y="168" width="50" height="5"/>
+          <rect class="dg-sub" x="16" y="176" width="110" height="5"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Mother Design</th><td>Name 600 (body size), line in muted colour, max 24em</td><td>—</td><td>Section min-h screen, flex row centred; thumbnail width 18vw (about 259px at 1440px) + half-gutter each side, first card 60px extra on the left and last 60px on the right; images 3000×1675 and similar (about 16:9); raised card uses a scale variable; 30vw stacked on mobile; 7 cards</td><td>None — the homepage's first screen is the work</td><td>Three office addresses</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.motherdesign.com/" target="_blank" rel="noopener noreferrer">Mother Design</a> — The homepage work strip: seven 18vw-wide landscape thumbnails in one centred row, with the current work's name (bold) and line pinned bottom left.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep thumbnails small, five to a row. Larger ones turn this into the rails of patterns 15 and 16.</li>
+          <li>Enlarge only the current one, by 1.2. If all are the same size the caption cannot say which one it belongs to.</li>
+          <li>Put the caption bottom left, away from the strip. The original pins it there so the whole strip reads as one menu.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="16-fixed-height-rail.html">← 16 Equal-height rail</a>
+          <a class="pager__list" href="../../../home.html#work">List</a>
+          <a class="pager__next" href="18-full-screen-slides.html">18 One project per screen →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

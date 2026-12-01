@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인용 10 양옆 큰 따옴표 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="10-bracket-marks.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="10-bracket-marks.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← 프로젝트 상세 블록 · 인용</a>
+    <h1 class="bar__title">인용 10 양옆 큰 따옴표</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="10-bracket-marks.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec quote quote--10">
+        <p class="quote__label">실행</p>
+        <p class="quote__body">새 로고와 포장은 매장보다 직원들에게 먼저 보여 줬습니다. 굽는 사람이 먼저 좋아해야 손님에게도 전해진다고 믿었기 때문입니다.</p>
+        <div class="quote__rule"></div>
+        <p class="quote__mark quote__mark--open" aria-hidden="true">“</p>
+        <p class="sec__statement">포장을 바꾼 첫 달에 선물용 상자가 <br>먼저 동났습니다. 직원들은 새 앞치마를 <br>집에 가져가고 싶어 합니다.</p>
+        <p class="quote__mark quote__mark--close" aria-hidden="true">”</p>
+        <p class="quote__name">노은채</p>
+        <p class="quote__role">Moa Bakery 창업자</p>
+        <div class="ph r-21x9 sec__media" role="img" aria-label="포장 이미지 자리">PACKAGING · 21:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">브랜드 리뉴얼처럼 말투가 강한 페이지에서 인용을 하나의 그래픽처럼 세울 때 쓴다. 양옆 따옴표가 인용을 괄호처럼 감싸고, 큰 이름이 출처에 무게를 준다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="위쪽 1~2칸 라벨과 3~8칸 본문, 그 아래 전체 폭 괘선 한 줄. 괘선 아래 1~2칸에 여는 큰 따옴표, 3~10칸에 인용 세 줄, 11~12칸 오른쪽 끝에 닫는 큰 따옴표가 윗선을 맞춰 놓이고, 3~10칸에 큰 이름과 직함, 맨 아래 전체 폭 21:9 이미지.">
+          <rect class="dg-label" x="16" y="10" width="30" height="4"/>
+          <rect class="dg-sub" x="64" y="10" width="144" height="4"/>
+          <rect class="dg-sub" x="64" y="18" width="144" height="4"/>
+          <rect class="dg-sub" x="16" y="36" width="288" height="1"/>
+          <rect class="dg-text" x="16" y="42" width="36" height="28"/>
+          <rect class="dg-text" x="268" y="42" width="36" height="28"/>
+          <rect class="dg-text" x="64" y="44" width="192" height="11"/>
+          <rect class="dg-text" x="64" y="60" width="192" height="11"/>
+          <rect class="dg-text" x="64" y="76" width="150" height="11"/>
+          <rect class="dg-text" x="64" y="104" width="70" height="8"/>
+          <rect class="dg-sub" x="64" y="116" width="100" height="4"/>
+          <rect class="dg-media" x="16" y="140" width="288" height="54"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">출처 표기</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Ragged Edge · Omlet</th><td>인용 40px / 400, 7줄. 따옴표 100px. 이름 30px</td><td>48px (1.2)</td><td>인용 18.3% · 63.4%(3~10칸). “ 2.2%(1~2칸), ” 82.5%(11~12칸). 위 1px 괘선(잉크 20%) + 16px</td><td>이름 30px + 직함 두 줄</td><td>앞 본문(bodyText), 뒤 풀폭 미디어</td><td>브라우저</td></tr>
+              <tr><th scope="row">Ragged Edge · Granola</th><td>같은 블록, lg:text-[100px] 따옴표</td><td>—</td><td>lg:col-span-2 · lg:col-span-8 · lg:col-span-2</td><td>cite + span 직함</td><td>—</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://raggededge.com/partnerships/omlet" target="_blank" rel="noopener noreferrer">Ragged Edge — Omlet</a> — 위 괘선 한 줄 아래, 여는 따옴표는 1~2칸 · 닫는 따옴표는 11~12칸에 100px로 세우고 인용은 3~10칸, 이름을 크게 쓴 것을 본다.</li>
+          <li><a class="ref__link" href="https://raggededge.com/partnerships/granola" target="_blank" rel="noopener noreferrer">Ragged Edge — Granola</a> — 같은 인용 블록이 두 문단짜리 긴 인용에도 쓰이는 것을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>닫는 따옴표는 인용 첫 줄 높이에 둔다(마지막 줄 끝이 아니라). 실제 사이트도 두 따옴표의 윗선을 맞춘다.</li>
+          <li>이름을 인용 크기에 가깝게(32px) 키우는 게 이 패턴의 일부다. 작게 줄이면 따옴표만 크고 출처가 묻힌다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="09-top-mark-wide.ko.html">← 09 위 따옴표 + 넓은 행간</a>
+          <a class="pager__list" href="../../../blocks.html#quote">목록</a>
+          <a class="pager__next" href="11-tinted-band.ko.html">11 면 밴드 + 라벨 막대 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

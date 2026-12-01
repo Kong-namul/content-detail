@@ -1,0 +1,109 @@
+/* ==========================================================================
+   홈페이지 섹션 · 후기 09 큰 제목 + 카드 더미 — 참고: KOTA
+   어두운 바탕 · 제목 1~6칸(가는 글씨 2줄) + 카드 더미 7~11칸 (앞 카드는 오른쪽 위만 크게 깎고, 뒤 카드 세 장이 왼쪽으로 12px씩 비죽) · 뒤: 오른쪽 아래 링크
+   ========================================================================== */
+.pat {
+  --deck-h: 600px;
+  --deck-corner: 150px;
+  --deck-corner-m: 72px;
+  --deck-step: 12px;      /* 뒤 카드가 왼쪽으로 비죽 나온 폭 */
+  --deck-inset: 20px;     /* 뒤 카드가 뒤로 갈수록 위아래로 짧아지는 양 */
+  --deck-btn: 48px;
+}
+
+.testimonials--09 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.testimonials--09 .sec__statement {
+  align-self: center;
+  color: var(--fg-inverse);
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-none);
+}
+
+.testimonials--09 .testimonials__deck { padding-left: calc(var(--deck-step) * 3); }
+.testimonials--09 .testimonials__card {
+  display: flex;
+  flex-direction: column;
+  min-height: var(--deck-h);
+  padding: var(--space-48) var(--space-48) var(--space-32);
+  background: var(--surface);
+  color: var(--fg);
+  border-radius: 0 var(--deck-corner) 0 0;
+  box-shadow:
+    calc((var(--deck-step) + var(--deck-inset)) * -1) 0 0 calc(var(--deck-inset) * -1) var(--ph-bg),
+    calc((var(--deck-step) + var(--deck-inset)) * -2) 0 0 calc(var(--deck-inset) * -2) var(--fg-inverse-muted),
+    calc((var(--deck-step) + var(--deck-inset)) * -3) 0 0 calc(var(--deck-inset) * -3) var(--line);
+}
+.testimonials--09 .testimonials__logo {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-label);
+}
+.testimonials--09 .testimonials__quote {
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  text-wrap: pretty;
+}
+.testimonials--09 .testimonials__name {
+  margin-top: auto;
+  padding-top: var(--space-32);
+  font-size: var(--fs-18);
+}
+.testimonials--09 .testimonials__role {
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+}
+.testimonials--09 .testimonials__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: var(--space-24);
+}
+.testimonials--09 .testimonials__next {
+  width: var(--deck-btn);
+  height: var(--deck-btn);
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: var(--fs-18);
+  line-height: var(--lh-none);
+}
+.testimonials--09 .testimonials__cta {
+  justify-self: end;
+  margin-top: var(--space-72);
+  font-size: var(--fs-18);
+  color: var(--fg-inverse-muted);
+}
+.testimonials--09 .testimonials__cta:hover { color: var(--fg-inverse); }
+
+/* 영문 인용은 카드 폭에 한 줄씩 안 들어가므로 줄바꿈 없이 흘린다 */
+.testimonials--09 .testimonials__quote:lang(en) br { display: none; }
+
+@media (min-width: 769px) {
+  .testimonials--09 .sec__statement { grid-column: 1 / 7; }
+  .testimonials--09 .testimonials__deck { grid-column: 7 / 12; }
+  .testimonials--09 .testimonials__cta { grid-column: 9 / -1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .testimonials--09 .testimonials__deck { grid-column: 7 / 13; }
+}
+
+@media (max-width: 1200px) {
+  .testimonials--09 .sec__statement br,
+  .testimonials--09 .testimonials__quote br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .testimonials--09 .sec__statement { margin-bottom: var(--space-48); }
+  .testimonials--09 .testimonials__card {
+    min-height: 0;
+    padding: var(--space-32) var(--space-24);
+    border-radius: 0 var(--deck-corner-m) 0 0;
+  }
+  .testimonials--09 .testimonials__name { margin-top: var(--space-32); padding-top: 0; }
+}

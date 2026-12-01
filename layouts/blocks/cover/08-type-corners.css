@@ -1,0 +1,60 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 커버 08 글자 첫 화면 + 모서리 정보 — 참고: Locomotive (Scout Motors)
+   라벨 7~9칸 · 분야 10~12칸(위) / 큰 이름 1~12칸(아래) / 연도 1~3칸 · 산업·도시 4~6칸 · 미디어 7~12칸이 첫 화면 아래 끝에 걸림
+   ========================================================================== */
+.pat {
+  --cover-h: 100vh;
+  --cover-tail: 460px;
+}
+
+.cover--08 {
+  row-gap: var(--space-24);
+}
+.cover--08 .sec__label {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-regular);
+}
+.cover--08 .cover__scope {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+}
+.cover--08 .sec__statement {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+}
+.cover--08 .cover__year,
+.cover--08 .cover__place,
+.cover--08 .cover__next {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+}
+.cover--08 .cover__next { color: var(--fg); }
+
+@media (min-width: 769px) {
+  .cover--08 {
+    min-height: calc(var(--cover-h) + var(--cover-tail));
+    grid-template-rows: auto 1fr auto auto auto;
+  }
+  .cover--08 .sec__label { grid-column: 7 / 10; grid-row: 1; }
+  .cover--08 .cover__scope { grid-column: 10 / -1; grid-row: 1; }
+  .cover--08 .sec__statement { grid-column: 1 / -1; grid-row: 3; align-self: end; }
+  .cover--08 .cover__year { grid-column: 1 / 4; grid-row: 4; }
+  .cover--08 .cover__place { grid-column: 4 / 7; grid-row: 4; }
+  .cover--08 .sec__media { grid-column: 7 / -1; grid-row: 4; align-self: start; }
+  .cover--08 .cover__next { grid-column: 7 / -1; grid-row: 5; margin-top: var(--space-24); }
+}
+
+@media (max-width: 1200px) {
+  .cover--08 .cover__place br,
+  .cover--08 .cover__next br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .cover--08 { padding-top: var(--space-72); }
+  .cover--08 .cover__year { margin-top: var(--space-24); }
+}
+
+.cover--08 .sec__statement { overflow-wrap: break-word; }

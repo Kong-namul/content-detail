@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work list 10 Sticky info + media stack — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="10-sticky-info-stack.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="10-sticky-info-stack.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#work">← Homepage sections · Work list</a>
+    <h1 class="bar__title">Work list 10 Sticky info + media stack</h1>
+    <p class="lang-switch"><a href="10-sticky-info-stack.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec work work--10">
+        <div class="work__info">
+          <div class="work__now">
+            <p class="work__name">Meridian Rail</p>
+            <p class="work__line">One voice at every station</p>
+            <p class="work__meta">2026 · Transport</p>
+          </div>
+          <ul class="work__index"><li>Northmere Library</li><li aria-current="true">Meridian Rail</li><li>Tamo Bank</li><li>Pebble Audio</li><li>Fieldnote</li></ul>
+        </div>
+        <div class="work__stack">
+          <div class="ph r-16x9 sec__media work__media--dim" role="img" aria-label="Work video placeholder">WORK · 16:9 · 16:9</div>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="Work video placeholder">WORK · 16:9 · 16:9</div>
+          <div class="ph r-16x9 sec__media work__media--dim" role="img" aria-label="Work video placeholder">WORK · 16:9 · 16:9</div>
+          <div class="ph r-16x9 sec__media work__media--dim" role="img" aria-label="Work video placeholder">WORK · 16:9 · 16:9</div>
+          <div class="ph r-16x9 sec__media work__media--dim" role="img" aria-label="Work video placeholder">WORK · 16:9 · 16:9</div>
+          <a class="work__more" href="#">[ View all work ]</a>
+        </div>
+        <p class="work__next">Clients — 32 so far</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to show about five key projects as large video while the current project&#x27;s name and line stay pinned beside them. Only the current video is lit, so it is always clear which one you are on.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A pinned info panel in columns 1 to 4: the project name and one line at the top, a small name list at the bottom. In columns 5 to 12 five 16:9 videos stack vertically; only the second is filled and the others are outlined empty boxes. A wide View all work tile closes the stack.">
+          <rect class="dg-text" x="16" y="40" width="80" height="8"/>
+          <rect class="dg-text" x="16" y="52" width="64" height="8"/>
+          <rect class="dg-label" x="16" y="66" width="40" height="3"/>
+          <rect class="dg-label" x="16" y="150" width="52" height="3"/>
+          <rect class="dg-text" x="16" y="157" width="56" height="3"/>
+          <rect class="dg-label" x="16" y="164" width="48" height="3"/>
+          <rect class="dg-label" x="16" y="171" width="52" height="3"/>
+          <rect class="dg-label" x="16" y="178" width="44" height="3"/>
+          <rect class="dg-sub" x="112" y="8" width="192" height="1"/>
+          <rect class="dg-sub" x="112" y="8" width="1" height="36"/>
+          <rect class="dg-sub" x="303" y="8" width="1" height="36"/>
+          <rect class="dg-media" x="112" y="50" width="192" height="108"/>
+          <rect class="dg-sub" x="112" y="164" width="192" height="1"/>
+          <rect class="dg-sub" x="112" y="164" width="1" height="36"/>
+          <rect class="dg-sub" x="303" y="164" width="1" height="36"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Koto</th><td>Title 38px condensed 300, meta 9–11px monospace uppercase</td><td>1.1</td><td>md 16 columns · 8px gap; left col-span-6 sticky (height 100svh, top 30svh); right col-span-10 16:9 videos stacked · 12px gap · md radius; videos other than the current one opacity 0.2; ends with a 922:168 “[ View all projects ]” tile (11px monospace)</td><td>No section title; the project name in the left column is the title</td><td>—</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://koto.com/" target="_blank" rel="noopener noreferrer">Koto</a> — Featured projects: the left 6 of 16 columns are a sticky info panel (light 38px title, small list below); the right 10 columns stack 16:9 videos 12px apart, all but the current one dimmed to 20%.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Draw the dimmed videos as empty outlined boxes instead of using opacity (shared rule). Only the current project keeps a filled placeholder.</li>
+          <li>Show only the current project large in the left column. Making the whole list large turns this into the index of pattern 11.</li>
+          <li>On the real site the left text changes as you scroll. The static demo freezes the moment when the second video is current and lights the same name in the list.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="09-ruled-rows.html">← 09 Ruled rows with wide media</a>
+          <a class="pager__list" href="../../../home.html#work">List</a>
+          <a class="pager__next" href="11-index-hover-thumb.html">11 Name index with floating thumbnail →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

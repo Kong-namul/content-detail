@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clients 18 Client logos over footage — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="18-logo-over-footage.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="18-logo-over-footage.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#clients">← Homepage sections · Clients</a>
+    <h1 class="bar__title">Clients 18 Client logos over footage</h1>
+    <p class="lang-switch"><a href="18-logo-over-footage.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec clients clients--18">
+        <p class="sec__statement">The studio clients call <br>on the day they launch something new.</p>
+        <div class="clients__panel clients__panel--inset">
+          <div class="ph r-16x9" role="img" aria-label="Client film placeholder">CLIENT FILM · 16:9</div>
+          <p class="clients__panel-logo">Haneul Air</p>
+        </div>
+        <div class="clients__panel clients__panel--full">
+          <div class="ph r-21x9" role="img" aria-label="Client film placeholder">CLIENT FILM · 21:9</div>
+          <p class="clients__panel-logo">Meridian Rail</p>
+        </div>
+        <p class="clients__next">Let us talk. <br><span>We would love to hear about your project.</span></p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when there are few clients but each has strong footage. A large logo sits in the middle of each film, one brand and one scene at a time.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="On a black background, a centred two-line sentence sits at the top across columns 1 to 12. Below it the first video panel is inset in columns 2 to 11 with a large logo in the middle. The second panel is wider and shorter at full screen width, with a logo in the middle. A two-line contact sentence sits at the bottom left.">
+          <rect class="dg-sub" x="0" y="0" width="320" height="200"/>
+          <rect class="dg-text" x="72" y="14" width="176" height="10"/>
+          <rect class="dg-text" x="92" y="28" width="136" height="10"/>
+          <rect class="dg-media" x="40" y="52" width="240" height="80"/>
+          <rect class="dg-text" x="130" y="88" width="60" height="10"/>
+          <rect class="dg-media" x="0" y="140" width="320" height="50"/>
+          <rect class="dg-text" x="120" y="160" width="80" height="10"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Font size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Fantasy</th><td>Sentence 41.7px / 400 centred on two lines, logo about 200px wide in white</td><td>45.8px</td><td>Sentence from 18.2%, 917px wide; first panel about 15.3–84.7%, then full-width panels</td><td>'chosen by leaders' sentence</td><td>'Let’s talk.' + Contact button</td><td>Browser · Estimate</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://fantasy.co/" target="_blank" rel="noopener noreferrer">Fantasy</a> — At the end of the black page, a centred two-line sentence (&#x27;chosen by leaders&#x27;), then one video panel per client with a large white logo in the middle (Mercedes-Benz, Meta, Spotify). The first panel starts inset (about 15–85%) and grows to full width as you scroll.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>On the real site the panels grow as you scroll. The demo splits that change into two panels: one inset, one full width.</li>
+          <li>The real logos are white over video. Because the .ph placeholder is light, the demo sets them in --fg; note that they switch to --fg-inverse once real footage is in.</li>
+          <li>The 41.7px sentence is reproduced with --fs-48.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="17-featured-engagements.html">← 17 Featured client engagements row</a>
+          <a class="pager__list" href="../../../home.html#clients">List</a>
+          <a class="pager__next" href="01-open-logo-grid.html">01 Centred heading + open logo grid →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

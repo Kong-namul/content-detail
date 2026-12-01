@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>커버 01 풀블리드 제목 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="01-full-bleed-title.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="01-full-bleed-title.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#cover">← 프로젝트 상세 블록 · 커버</a>
+    <h1 class="bar__title">커버 01 풀블리드 제목</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="01-full-bleed-title.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec cover cover--01">
+        <div class="ph ph--fill sec__media" role="img" aria-label="대표 영상 자리">COVER VIDEO</div>
+        <div class="cover__head">
+          <p class="sec__label">작업</p>
+          <p class="sec__statement">Northmere Library</p>
+          <p class="cover__framing">백 년 된 도서관에 <br>새 얼굴을 입혔습니다</p>
+        </div>
+        <p class="sec__label cover__next-label">개요</p>
+        <p class="cover__next">오래된 열람실은 지키고, 처음 온 사람도 길을 잃지 않게 만드는 일이었습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">대표 영상이나 사진 한 장이 프로젝트를 다 말해 줄 때 쓴다. 이름을 미디어 위 왼쪽 아래에 크게 얹어 첫 화면을 포스터처럼 만든다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="화면 전체를 미디어가 덮고, 그 위 왼쪽 아래에 경로 라벨, 1~12칸 폭의 큰 이름, 1~7칸 폭 두 줄 프레이밍이 쌓인다. 미디어 아래 첫 줄에 개요 라벨과 문장이 이어진다.">
+          <rect class="dg-media" x="0" y="0" width="320" height="176"/>
+          <rect class="dg-label" x="16" y="104" width="24" height="4"/>
+          <rect class="dg-text" x="16" y="112" width="230" height="26"/>
+          <rect class="dg-text" x="16" y="146" width="130" height="8"/>
+          <rect class="dg-text" x="16" y="158" width="110" height="8"/>
+          <rect class="dg-label" x="16" y="186" width="24" height="4"/>
+          <rect class="dg-sub" x="64" y="186" width="180" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Fantasy — Harrods</th><td>이름 167px / 400, 경로 17px</td><td>이름 158px (약 0.95)</td><td>영상 1440×900 (화면 전체). 경로 x 50 · y 661, 이름 x 42 · y 708 (화면 아래 끝에 거의 닿음)</td><td>경로 'Work /' 한 줄</td><td>스크롤하면 오른쪽 작은 영상 카드와 본문</td><td>브라우저</td></tr>
+              <tr><th scope="row">Huge — Google</th><td>이름 175px / 600, 프레이밍 57px / 600 두 줄</td><td>이름 157px (0.9), 프레이밍 52px (0.9)</td><td>이미지 1440×900. 경로 x 40 · y 148 (왼쪽 위), 이름 y 566, 프레이밍 y 748, 폭 52%</td><td>경로 'Work' 25px, 이름과 떨어져 위에</td><td>Overview 43px 제목 + 왼쪽 목록 · 오른쪽 The key 2단</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://fantasy.co/work/harrods" target="_blank" rel="noopener noreferrer">Fantasy — Harrods</a> — 첫 화면 전체가 영상이고, 왼쪽 아래에 작은 경로 한 줄과 167px 프로젝트 이름이 영상 위에 얹힌다.</li>
+          <li><a class="ref__link" href="https://www.hugeinc.com/case-study/google" target="_blank" rel="noopener noreferrer">Huge — Google</a> — 풀블리드 이미지 위 왼쪽 아래에 175px 이름과 57px 두 줄 프레이밍을 쌓고, 경로는 왼쪽 위에 따로 둔다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>공통 디스플레이 크기는 약 122px까지라 실제 사이트(167~175px)보다 한 단계 작다. 이름이 짧으면 화면이 비어 보이니 두 단어 이상 이름에 쓴다.</li>
+          <li>실제 사진 위에서는 글자 대비가 무너지기 쉽다. 사진 아래쪽을 어둡게 하거나 글자 뒤에 사람·제품이 오지 않는 장면을 고른다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="18-small-title-column.ko.html">← 18 작은 제목 + 가운데 칸</a>
+          <a class="pager__list" href="../../../blocks.html#cover">목록</a>
+          <a class="pager__next" href="02-full-bleed-side-title.ko.html">02 풀블리드 옆 제목 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,54 @@
+/* ==========================================================================
+   홈페이지 섹션 · 후기 03 어두운 띠 + 오른쪽 8칸 인용 — 참고: Pentagram
+   화면 폭 어두운 띠: 1~4칸 비움, 5~12칸에 인용 두 줄 + 이름 → 띠 아래 가운데 한 줄
+   ========================================================================== */
+.pat {
+  --band-hang: -0.45em;   /* 여는 따옴표를 왼쪽으로 내어 쓰는 들여쓰기 */
+}
+
+.testimonials--03 { padding-top: 0; }
+
+.testimonials--03 .testimonials__band {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  margin-inline: calc(var(--gutter) * -1);
+  padding: var(--space-48) var(--gutter) var(--space-96);
+  border-top: 1px solid var(--fg-inverse-muted);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.testimonials--03 .testimonials__band > * { grid-column: 1 / -1; }
+
+.testimonials--03 .sec__statement {
+  color: var(--fg-inverse);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+  text-indent: var(--band-hang);
+}
+
+.testimonials--03 .testimonials__by {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+}
+
+.testimonials--03 .testimonials__next {
+  margin-top: var(--space-72);
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+  text-align: center;
+}
+
+@media (min-width: 769px) {
+  .testimonials--03 .testimonials__band > * { grid-column: 5 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .testimonials--03 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .testimonials--03 .testimonials__band { padding: var(--space-48) var(--gutter); }
+  .testimonials--03 .sec__statement { font-size: var(--fs-24); text-indent: 0; }
+}

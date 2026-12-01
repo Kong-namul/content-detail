@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인트로 09 풀폭 문단 + 괘선 그리드 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="09-full-width-grid.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="09-full-width-grid.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#intro">← 홈페이지 섹션 · 인트로</a>
+    <h1 class="bar__title">인트로 09 풀폭 문단 + 괘선 그리드</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="09-full-width-grid.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec intro intro--09">
+        <p class="sec__statement">우리는 브랜드와 제품을 다섯 가지 감각으로 설계합니다. 보고, 만지고, 듣고, 기억하고, 다시 찾게 되는 방식으로. 그리고 파트너가 가장 오래 쓰일 모습에 닿을 때까지 <span class="sec__u">곁에</span>&nbsp;머뭅니다.</p>
+        <p class="sec__label">How we work</p>
+        <ul class="intro__grid">
+          <li class="intro__cell"><span class="intro__cell-num">01</span><span class="intro__cell-word">관찰</span></li>
+          <li class="intro__cell"><span class="intro__cell-num">02</span><span class="intro__cell-word">실험</span></li>
+          <li class="intro__cell"><span class="intro__cell-num">03</span><span class="intro__cell-word">정리</span></li>
+          <li class="intro__cell"><span class="intro__cell-num">04</span><span class="intro__cell-word">유지</span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">회사 소개를 신념처럼 단단하게 말하고 싶을 때 쓴다. 문단이 행간 1.0으로 화면 폭을 끝까지 채우고, 이어지는 괘선 그리드가 일하는 방식을 거대한 단어 네 개로 나눈다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="5줄 문단이 1~12칸을 꽉 채우고 줄 사이가 거의 붙어 있으며, 핵심 단어 하나에 밑줄이 있다. 그 아래 작은 라벨, 이어서 1px 괘선으로 나눈 2×2 그리드에 칸마다 큰 단어 하나가 가운데 놓인다.">
+          <rect class="dg-text" x="16" y="12" width="288" height="11"/>
+          <rect class="dg-text" x="16" y="26" width="288" height="11"/>
+          <rect class="dg-text" x="16" y="40" width="288" height="11"/>
+          <rect class="dg-text" x="16" y="54" width="288" height="11"/>
+          <rect class="dg-text" x="16" y="68" width="164" height="11"/>
+          <rect class="dg-text" x="92" y="81" width="40" height="2"/>
+          <rect class="dg-label" x="16" y="102" width="40" height="4"/>
+          <rect class="dg-label" x="16" y="112" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="152" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="192" width="288" height="1"/>
+          <rect class="dg-label" x="160" y="112" width="1" height="81"/>
+          <rect class="dg-label" x="20" y="116" width="8" height="3"/>
+          <rect class="dg-label" x="164" y="116" width="8" height="3"/>
+          <rect class="dg-label" x="20" y="156" width="8" height="3"/>
+          <rect class="dg-label" x="164" y="156" width="8" height="3"/>
+          <rect class="dg-text" x="60" y="126" width="56" height="12"/>
+          <rect class="dg-text" x="196" y="126" width="72" height="12"/>
+          <rect class="dg-text" x="70" y="166" width="36" height="12"/>
+          <rect class="dg-text" x="202" y="166" width="60" height="12"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Mother Design</th><td>60px, 5줄</td><td>1.0</td><td>0% / 100%</td><td>없음</td><td>핵심 단어 밑줄, 아래 괘선 그리드에 거대 단어 하나씩</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.motherdesign.com/" target="_blank" rel="noopener noreferrer">Mother Design</a> — 히어로 바로 아래, 화면 끝에서 끝까지 채운 행간 1.0 문단. 핵심 단어 몇 개에만 그은 가는 밑줄과, 그 아래 칸마다 거대한 단어 하나씩 놓인 2×2 괘선 그리드를 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>풀폭은 행간 1.0 안팎, 5줄 정도까지만 버틴다. 그보다 길면 아무도 읽지 않는 글자 벽이 된다.</li>
+          <li>밑줄은 한 단어, 많아야 두세 단어. 늘어날수록 하나하나의 힘이 빠진다.</li>
+          <li>칸마다 짧은 단어 하나. 두 단어 이상은 디스플레이 크기에서 칸 폭을 넘고, 모바일에서는 그리드가 1열로 내려가 긴 칸 네 개가 줄줄이 쌓인다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="08-run-in-label.ko.html">← 08 런인 라벨 + 밑줄</a>
+          <a class="pager__list" href="../../../home.html#intro">목록</a>
+          <a class="pager__next" href="10-centered-button.ko.html">10 가운데 + 버튼 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

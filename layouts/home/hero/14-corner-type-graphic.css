@@ -1,0 +1,141 @@
+/* ==========================================================================
+   홈페이지 섹션 · 히어로 14 모서리 작은 글 + 큰 그래픽 — 참고: Plus X · Mucho
+   그래픽이 첫 화면 전체(화면 양끝까지) · 글은 네 모서리: 왼쪽 위 1~4칸 네 줄, 왼쪽 아래 링크, 오른쪽 아래 번호 10~12칸, 오른쪽 끝 세로 탭
+   → 첫 화면 아래 '소개' 라벨 1~3칸 + 두 줄 문장 4~10칸
+   ========================================================================== */
+.pat {
+  --hero-h: 100vh;
+  --hero-h-m: 88svh;
+  --arrow-d: 32px;
+}
+
+.hero--14 { padding-top: 0; }
+
+.hero--14 .hero__screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+  min-height: var(--hero-h-m);
+  padding-block: var(--space-24);
+}
+.hero--14 .hero__screen > * { position: relative; z-index: 1; color: var(--fg); }
+
+.hero--14 .sec__media {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--gutter) * -1);
+  right: calc(var(--gutter) * -1);
+  z-index: 0;
+  width: auto;
+}
+
+.hero--14 .hero__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-32);
+}
+.hero--14 .hero__logo { font-size: var(--fs-24); font-weight: var(--fw-bold); line-height: var(--lh-none); }
+.hero--14 .hero__ticker { display: none; }
+.hero--14 .hero__menu-btn a {
+  display: inline-block;
+  padding: var(--space-4) var(--space-8);
+  border: 1px solid var(--fg);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.hero--14 .hero__menu-btn a:hover { background: var(--fg); color: var(--bg); }
+
+.hero--14 .hero__statement {
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+
+.hero--14 .hero__foot-left { margin-top: auto; }
+.hero--14 .hero__copy { margin-top: var(--space-8); font-size: var(--fs-14); }
+
+.hero--14 .hero__pager {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+}
+.hero--14 .hero__count {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-body);
+}
+.hero--14 .hero__count span { display: block; text-align: center; }
+.hero--14 .hero__count span:first-child { border-bottom: 1px solid var(--fg); }
+.hero--14 .hero__arrows { display: flex; flex-direction: column; gap: var(--space-4); }
+.hero--14 .hero__arrows a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--arrow-d);
+  height: var(--arrow-d);
+  border: 1px solid var(--fg);
+  font-size: var(--fs-14);
+}
+.hero--14 .hero__arrows a:hover { background: var(--fg); color: var(--bg); }
+
+.hero--14 .hero__tab {
+  position: absolute;
+  right: calc(var(--gutter) * -1);
+  top: 40%;
+  writing-mode: vertical-rl;
+  padding: var(--space-16) var(--space-8);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  font-size: var(--fs-14);
+  line-height: var(--lh-none);
+}
+
+.hero--14 .hero__next-label { margin-top: var(--space-96); }
+.hero--14 .hero__next-text {
+  margin-top: var(--space-8);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.hero--14 .hero__next-text br { display: none; }
+
+@media (min-width: 769px) {
+  .hero--14 .hero__screen {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-template-rows: auto auto 1fr auto;
+    gap: 0 var(--grid-gap);
+    min-height: var(--hero-h);
+  }
+  .hero--14 .hero__head { grid-column: 1 / -1; grid-row: 1; }
+  .hero--14 .hero__ticker {
+    display: block;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    font-size: var(--fs-14);
+    color: var(--fg-muted);
+  }
+  .hero--14 .hero__statement { grid-column: 1 / 5; grid-row: 2; margin-top: var(--space-48); }
+  .hero--14 .hero__foot-left { grid-column: 1 / 7; grid-row: 4; align-self: end; margin-top: 0; }
+  .hero--14 .hero__pager { grid-column: 10 / -1; grid-row: 4; justify-self: end; align-self: end; }
+
+  .hero--14 .hero__next-label { grid-column: 1 / 4; grid-row: 2; margin-top: var(--space-96); }
+  .hero--14 .hero__next-text {
+    grid-column: 4 / 11;
+    grid-row: 2;
+    margin-top: var(--space-96);
+    font-size: var(--fs-32);
+  }
+  .hero--14 .hero__next-text br { display: inline; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .hero--14 .hero__statement { grid-column: 1 / 7; }
+  .hero--14 .hero__next-text { grid-column: 4 / -1; }
+  .hero--14 .hero__next-text br { display: none; }
+}

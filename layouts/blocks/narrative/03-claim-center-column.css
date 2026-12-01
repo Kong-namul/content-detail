@@ -1,0 +1,44 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 본문 03 주장 뒤 가운데 단 — 참고: Instrument
+   라벨·주장 1~8칸(같은 32px, 라벨만 흐림) → 가운데 단 4~9칸(소제목 + 본문) → 이미지 1~12칸
+   ========================================================================== */
+.narrative--03 .sec__label,
+.narrative--03 .sec__statement {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.narrative--03 .sec__label { color: var(--fg-muted); }
+.narrative--03 .sec__statement { margin-top: var(--space-8); }
+
+.narrative--03 .narrative__column { margin-top: var(--space-72); text-align: left; }
+.narrative--03 .narrative__h {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.narrative--03 .narrative__column p:not(.narrative__h) {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.narrative--03 .narrative__column p:not(.narrative__h) + p:not(.narrative__h) { margin-top: var(--space-24); }
+.narrative--03 .narrative__column p + .narrative__h { margin-top: var(--space-48); }
+.narrative--03 .sec__media { margin-top: var(--space-72); }
+
+@media (min-width: 769px) {
+  .narrative--03 .sec__label,
+  .narrative--03 .sec__statement { grid-column: 1 / 9; }
+  .narrative--03 .narrative__column { grid-column: 4 / 10; margin-top: var(--space-96); }
+  .narrative--03 .sec__media { grid-column: 1 / -1; margin-top: var(--space-120); }
+}
+
+@media (max-width: 1200px) {
+  .narrative--03 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .narrative--03 .sec__label,
+  .narrative--03 .sec__statement { font-size: var(--fs-24); }
+}

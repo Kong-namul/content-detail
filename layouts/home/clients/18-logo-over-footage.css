@@ -1,0 +1,77 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 18 영상 위 클라이언트 로고 릴 — 참고: Fantasy
+   검은 바탕 · 가운데 두 줄 문장 1~12칸 → 영상 패널 두 장 (안쪽 2~11칸 → 화면 폭 1~12칸, 가운데 큰 로고) → 끝 문의 문장
+   ========================================================================== */
+.clients--18 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.clients--18 .sec__statement {
+  color: var(--fg-inverse);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  text-align: center;
+}
+
+.clients--18 .clients__panel { position: relative; }
+.clients--18 .clients__panel--inset { margin-top: var(--space-120); }
+.clients--18 .clients__panel--full {
+  margin-top: var(--space-24);
+  margin-inline: calc(var(--gutter) * -1);
+}
+
+/* 영상 자리 라벨은 구석으로 보내 가운데 로고와 겹치지 않게 한다 */
+.clients--18 .clients__panel .ph {
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: var(--space-24);
+}
+.clients--18 .clients__panel--inset .ph { border-radius: var(--radius-media); }
+
+/* 로고: 자리표시 바탕이 밝아서 진한 글자. 진짜 영상 위에서는 var(--fg-inverse)로 바꾼다 */
+.clients--18 .clients__panel-logo {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--fg);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  text-align: center;
+}
+.clients--18 .clients__panel--inset .clients__panel-logo { font-family: var(--font-serif); }
+
+.clients--18 .clients__next {
+  margin-top: var(--space-120);
+  color: var(--fg-inverse);
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.clients--18 .clients__next span { color: var(--fg-inverse-muted); }
+
+@media (min-width: 769px) {
+  .clients--18 .clients__panel--inset { grid-column: 2 / 12; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .clients--18 .clients__panel--inset { grid-column: 1 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .clients--18 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .clients--18 .sec__statement { font-size: var(--fs-32); }
+  .clients--18 .clients__panel--inset { margin-top: var(--space-72); }
+  .clients--18 .clients__panel--full { margin-inline: 0; }
+  .clients--18 .clients__panel--full .ph { aspect-ratio: 16 / 9; }
+  .clients--18 .clients__panel .ph { padding: var(--space-16); }
+  .clients--18 .clients__panel-logo { font-size: var(--fs-32); }
+  .clients--18 .clients__next { font-size: var(--fs-24); }
+}

@@ -1,0 +1,52 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 05 양끝으로 민 콜라주 — 참고: Order
+   어두운 섹션. 전폭 → 1~8 + 10~12칸 → 3~12칸(오른쪽에 붙음) → 1~4 + 6~12칸. 짝은 윗선만 맞춤, 캡션은 이미지 위 → 뒤: 소식 한 줄
+   ========================================================================== */
+.pat {
+  --mod-gap: 75px;
+}
+
+.work--05 {
+  align-items: start;
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.work--05 .work__cap {
+  margin-bottom: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.work--05 .work__name {
+  margin-right: var(--space-16);
+  color: var(--fg-inverse);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+.work--05 .work__tag {
+  margin-right: var(--space-16);
+  color: var(--fg-inverse-muted);
+}
+
+.work--05 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .work--05 .work__mod + .work__mod { margin-top: var(--mod-gap); }
+  .work--05 .work__mod--2 { grid-column: 1 / 9; grid-row: 2; }
+  .work--05 .work__mod--3 { grid-column: 10 / -1; grid-row: 2; }
+  .work--05 .work__mod--4 { grid-column: 3 / -1; grid-row: 3; }
+  .work--05 .work__mod--5 { grid-column: 1 / 5; grid-row: 4; }
+  .work--05 .work__mod--6 { grid-column: 6 / -1; grid-row: 4; }
+  .work--05 .work__next { grid-row: 5; }
+}
+
+@media (max-width: 768px) {
+  .work--05 .work__mod + .work__mod { margin-top: var(--space-48); }
+}

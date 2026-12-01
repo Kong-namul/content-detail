@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote 16 Quote card in the text — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="16-quote-card.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="16-quote-card.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← Project blocks · Quote</a>
+    <h1 class="bar__title">Quote 16 Quote card in the text</h1>
+    <p class="lang-switch"><a href="16-quote-card.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec quote quote--16">
+        <p class="quote__label">Simplifying claims</p>
+        <p class="quote__body">We cut the claim process from seven steps to four and rebuilt the document photo screen from scratch.</p>
+        <div class="quote__card">
+          <p class="sec__statement">“Since the claim screens were rebuilt, requests <br>to resubmit documents have dropped noticeably.”</p>
+          <div class="quote__by">
+            <div class="ph r-1x1 quote__photo" role="img" aria-label="Portrait placeholder">PHOTO</div>
+            <div class="quote__who">
+              <p class="quote__name">Sungwoo Bae</p>
+              <p class="quote__role">Director of Engineering, Nuri Insurance</p>
+            </div>
+          </div>
+        </div>
+        <p class="quote__label">What's next</p>
+        <p class="quote__body">We are now moving car insurance claims onto the same structure.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to slip a short testimony between text sections. The tinted card sets the words apart as someone else's while staying close to the text column, so the flow continues.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A text column in columns 4 to 9 with a label and paragraph, then a tinted rounded card in columns 3 to 10 holding the quote and a small photo with name and title, then another label and paragraph in columns 4 to 9.">
+          <rect class="dg-label" x="88" y="10" width="60" height="5"/>
+          <rect class="dg-sub" x="88" y="20" width="144" height="4"/>
+          <rect class="dg-sub" x="88" y="28" width="130" height="4"/>
+          <rect class="dg-sub" x="64" y="44" width="192" height="84"/>
+          <rect class="dg-text" x="80" y="58" width="160" height="8"/>
+          <rect class="dg-text" x="80" y="70" width="150" height="8"/>
+          <rect class="dg-media" x="80" y="90" width="14" height="14"/>
+          <rect class="dg-label" x="98" y="92" width="40" height="4"/>
+          <rect class="dg-sub" x="98" y="99" width="60" height="3"/>
+          <rect class="dg-label" x="88" y="144" width="50" height="5"/>
+          <rect class="dg-sub" x="88" y="156" width="144" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">thoughtbot · Vestmark</th><td>Quote 27px / 400, 3 lines. Name 18px / 700, title 15.8px</td><td>40.5px (1.5)</td><td>Card 22.9% · 54.2%, text inside 26.6% · 46.7% (columns 4–9). Radius 27px, inner padding 54px, dark fill</td><td>63px photo + name · title</td><td>Text sections with headings before and after</td><td>Browser</td></tr>
+              <tr><th scope="row">Halo Lab · 89transfers</th><td>17.8px / 500, 3 lines (body size)</td><td>26.7px (1.5)</td><td>4.9% · 61.6% (text column), grey #eee card, radius 23.8px, inner padding 31.7px</td><td>Team lead's quote</td><td>The next subheading</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://thoughtbot.com/case-studies/vestmark" target="_blank" rel="noopener noreferrer">thoughtbot — Vestmark</a> — Between body sections: a rounded colored card, a little wider than the text column, holding the quote with photo, name and title.</li>
+          <li><a class="ref__link" href="https://www.halo-lab.com/projects/89transfers" target="_blank" rel="noopener noreferrer">Halo Lab — 89transfers</a> — A team lead's short remark set in a grey card within the article flow.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Make the card only one column wider than the text on each side. Full width turns it into pattern 11.</li>
+          <li>Use --surface for the card. thoughtbot uses a dark card; if you go dark, switch the text to --fg-inverse as well.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="15-same-size-credit.html">← 15 Same-size credit into figures</a>
+          <a class="pager__list" href="../../../blocks.html#quote">List</a>
+          <a class="pager__next" href="17-interview-credits.html">17 Interview with team credits →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

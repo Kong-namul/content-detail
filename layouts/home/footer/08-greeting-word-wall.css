@@ -1,0 +1,90 @@
+/* ==========================================================================
+   홈페이지 섹션 · 푸터 08 인사말 단어 벽 — 참고: ustwo
+   어두운 면. 위 메뉴 1~3칸 · 안내 4~8칸 · 저작권 9~12칸 → 화면 끝에서 끝까지 거대한 대문자 두 줄 + 가운데 원형 '@' 버튼
+   ========================================================================== */
+.pat {
+  --at-size: 80px;
+}
+
+.footer--08 {
+  position: relative;
+  padding-top: var(--space-72);
+  padding-bottom: var(--space-48);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  overflow: hidden;
+}
+
+.footer--08 .footer__nav,
+.footer--08 .footer__about,
+.footer--08 .footer__meta {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.footer--08 .footer__about p + p { margin-top: var(--space-16); }
+.footer--08 .footer__about a,
+.footer--08 .footer__meta a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.footer--08 .footer__about { margin-top: var(--space-48); }
+.footer--08 .footer__meta { margin-top: var(--space-48); }
+
+.footer--08 .footer__wall {
+  position: relative;
+  margin-top: var(--space-96);
+}
+.footer--08 .footer__line {
+  display: flex;
+  justify-content: space-between;
+  column-gap: var(--space-8);
+  white-space: nowrap;
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  text-transform: uppercase;
+}
+.footer--08 .footer__at {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: var(--at-size);
+  height: var(--at-size);
+  border: 1px solid var(--fg-inverse);
+  border-radius: 50%;
+  background: var(--bg-inverse);
+  font-size: var(--fs-32);
+  line-height: var(--lh-none);
+}
+
+@media (min-width: 769px) {
+  .footer--08 .footer__nav { grid-column: 1 / 4; }
+  .footer--08 .footer__about { grid-column: 4 / 9; margin-top: 0; }
+  .footer--08 .footer__meta { grid-column: 9 / -1; margin-top: 0; align-self: end; text-align: right; }
+  .footer--08 .footer__wall { grid-column: 1 / -1; margin-top: var(--space-120); margin-inline: calc(var(--gutter) * -1); }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .footer--08 .footer__about { grid-column: 4 / -1; }
+  .footer--08 .footer__meta { grid-column: 1 / -1; margin-top: var(--space-48); text-align: left; }
+}
+
+@media (max-width: 768px) {
+  .footer--08 .footer__wall { margin-inline: 0; margin-top: var(--space-72); }
+  .footer--08 .footer__line {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    column-gap: var(--space-16);
+    white-space: normal;
+  }
+  .footer--08 .footer__at {
+    position: static;
+    transform: none;
+    margin-top: var(--space-24);
+  }
+}

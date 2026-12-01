@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>커버 09 문장 먼저 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="09-statement-first.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="09-statement-first.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#cover">← 프로젝트 상세 블록 · 커버</a>
+    <h1 class="bar__title">커버 09 문장 먼저</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="09-statement-first.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec cover cover--09">
+        <p class="cover__client">Tamo Bank</p>
+        <p class="sec__statement">Tamo Bank는 은행을 <br>친구에게 묻듯 쉽게 만들었습니다. <br>출시 석 달 만에 <br>가입자가 세 배가 됐습니다.</p>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="대표 영상 자리">COVER VIDEO · 16:9</div>
+        <p class="cover__next">우리는 숫자보다 말투를 먼저 바꿨습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">보여 줄 이미지보다 결과 한 문장이 더 셀 때 쓴다. 이름은 작은 라벨로 내리고 첫 화면을 결과 문장 하나로 채운다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="왼쪽 위 1~4칸에 작은 클라이언트 이름, 그 아래 1~12칸에 큰 결과 문장 네 줄이 첫 화면을 채운다. 접힌 선 바로 아래부터 화면 폭 미디어가 이어진다.">
+          <rect class="dg-label" x="16" y="20" width="30" height="5"/>
+          <rect class="dg-text" x="16" y="48" width="250" height="15"/>
+          <rect class="dg-text" x="16" y="68" width="288" height="15"/>
+          <rect class="dg-text" x="16" y="88" width="220" height="15"/>
+          <rect class="dg-text" x="16" y="108" width="200" height="15"/>
+          <rect class="dg-media" x="0" y="166" width="320" height="34"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Ragged Edge — Granola</th><td>클라이언트 20px, 문장 78px / 400</td><td>문장 89.7px (1.15)</td><td>클라이언트 x 32 · y 111, 문장 x 32 · y 234 · 폭 1376 (96%) · 4줄 (높이 359), 영상 y 751 · 1440×810</td><td>클라이언트 이름 h2 20px (라벨 역할)</td><td>화면 폭 영상 → 56px 문단</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://raggededge.com/partnerships/granola" target="_blank" rel="noopener noreferrer">Ragged Edge — Granola</a> — 20px 클라이언트 이름 아래 78px 결과 문장 네 줄이 화면 폭(96%)을 채운다. 미디어는 그다음 화면 폭 16:9 영상.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>문장 안에 숫자나 구체적인 변화가 있어야 한다. 형용사뿐인 문장이면 첫 화면이 광고 문구처럼 빈다.</li>
+          <li>국문은 72px에서 한 줄 약 18자가 들어간다. 네 줄을 넘기지 않게 문장을 다듬는다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="08-type-corners.ko.html">← 08 글자 첫 화면 + 모서리 정보</a>
+          <a class="pager__list" href="../../../blocks.html#cover">목록</a>
+          <a class="pager__next" href="10-title-media-strip.ko.html">10 제목 + 미디어 줄 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

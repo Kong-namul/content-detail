@@ -1,0 +1,38 @@
+/* ==========================================================================
+   홈페이지 섹션 · 숫자·성과 01 맨바닥 숫자 3열 + 단어 사실 — 참고: Clay
+   4칸씩 숫자 3열 → 같은 크기의 단어 사실 한 줄 → 뒤: 다음 섹션 첫 줄 (카드·선 없음)
+   ========================================================================== */
+.stats--01 .stats__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+}
+.stats--01 .stats__num {
+  display: block;
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.stats--01 .stats__label {
+  display: block;
+  margin-top: var(--space-12);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.stats--01 .stats__fact { margin-top: var(--space-120); }
+.stats--01 .stats__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (max-width: 768px) {
+  .stats--01 .stats__list {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-32);
+  }
+  .stats--01 .stats__fact { margin-top: var(--space-72); }
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Numbers 03 Stat bar at the foot of the hero — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="03-hero-stat-bar.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="03-hero-stat-bar.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#stats">← Homepage sections · Numbers</a>
+    <h1 class="bar__title">Numbers 03 Stat bar at the foot of the hero</h1>
+    <p class="lang-switch"><a href="03-hero-stat-bar.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec stats stats--03">
+        <div class="stats__hero">
+          <div class="ph ph--fill sec__media" role="img" aria-label="Hero image placeholder">HERO IMAGE</div>
+          <p class="sec__statement">We make brands and interfaces <br>that raise the temperature.</p>
+          <dl class="stats__list">
+            <div><dt>Years in business</dt><dd>12</dd></div>
+            <div><dt>Projects shipped</dt><dd>240+</dd></div>
+            <div><dt>People</dt><dd>38</dd></div>
+            <div><dt>Studios</dt><dd>2</dd></div>
+          </dl>
+          <p class="stats__credit">Photo · Yeongdo studio floor</p>
+        </div>
+        <p class="stats__next">Services · Brand, interface, wayfinding</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when the studio's numbers belong on the first screen as one line along its foot rather than in their own section. Labels above the figures make it scan like a table.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Over a hero image placeholder that fills columns 1 to 12, a two-line headline sits in columns 1 to 8, with four label-over-figure pairs in one row beneath it and an image caption box in the bottom-right columns 10 to 12. A next-section title and a thin rule follow below the hero.">
+          <rect class="dg-media" x="0" y="0" width="320" height="150"/>
+          <rect class="dg-text" x="16" y="36" width="150" height="12"/>
+          <rect class="dg-text" x="16" y="52" width="120" height="12"/>
+          <rect class="dg-label" x="16" y="116" width="32" height="4"/>
+          <rect class="dg-text" x="16" y="124" width="24" height="10"/>
+          <rect class="dg-label" x="66" y="116" width="40" height="4"/>
+          <rect class="dg-text" x="66" y="124" width="34" height="10"/>
+          <rect class="dg-label" x="116" y="116" width="34" height="4"/>
+          <rect class="dg-text" x="116" y="124" width="26" height="10"/>
+          <rect class="dg-label" x="166" y="116" width="28" height="4"/>
+          <rect class="dg-text" x="166" y="124" width="20" height="10"/>
+          <rect class="dg-sub" x="250" y="122" width="54" height="14"/>
+          <rect class="dg-text" x="16" y="164" width="96" height="8"/>
+          <rect class="dg-sub" x="16" y="182" width="288" height="1"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Font size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">pxd — Home</th><td>Headline 60px / 700, label 15px / 400 (white at 83%), figures 36px / 700</td><td>Headline 78px (1.3), figures 54px (1.5)</td><td>Hero 720px (80% of screen height); figure row 60px above the hero bottom, four columns of 200px with 10px gaps (3.8% · 18.3% · 32.9% · 47.5%); image caption box bottom right (from 1066px, 320px wide)</td><td>Label above the figure (dt → dd)</td><td>'Our Services' 32px title + a thin rule beneath</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.pxd.co.kr/ko" target="_blank" rel="noopener noreferrer">pxd — Home</a> — On the full-bleed first screen, four pairs of small label (above) and bold figure (below) run from the left along the bottom edge under the headline, with an image caption box in the bottom-right corner.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>On a real hero image the text is white. Over the light placeholder it stays --fg; switch to --fg-inverse when a real image goes in.</li>
+          <li>Keeping the figures small, around 36px, is the point. Larger figures fight the hero headline for attention.</li>
+          <li>Use short values only, like '2' in the fourth slot. A long value such as 'Seongsu · Yeongdo' overflows the 200px column.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="02-rule-titled-trio.html">← 02 Titled rule + centred three</a>
+          <a class="pager__list" href="../../../home.html#stats">List</a>
+          <a class="pager__next" href="04-statement-stat-column.html">04 Statement with a stat column →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

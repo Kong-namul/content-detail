@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인용 07 왼쪽으로 내민 인용 + 굵은 구절 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="07-outdent-bold.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="07-outdent-bold.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← 프로젝트 상세 블록 · 인용</a>
+    <h1 class="bar__title">인용 07 왼쪽으로 내민 인용 + 굵은 구절</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="07-outdent-bold.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec quote quote--07">
+        <p class="quote__label">한 일</p>
+        <p class="quote__body">진료 예약, 접수, 결제를 하나의 흐름으로 묶었습니다. 3주 동안 접수 창구를 지켜보고 가장 오래 걸리는 단계부터 고쳤습니다.</p>
+        <p class="sec__statement">“가장 좋았던 건 <b>회의가 끝나면 바로 화면이 바뀌어 있던 속도</b>였습니다. <br>접수 창구 직원들이 먼저 새 시스템을 찾았습니다.”</p>
+        <div class="quote__by">
+          <div class="ph r-1x1 quote__photo" role="img" aria-label="인물 사진 자리">PHOTO</div>
+          <div class="quote__who">
+            <p class="quote__name">오세진</p>
+            <p class="quote__role">Daon Clinic 디지털 전략 이사</p>
+          </div>
+        </div>
+        <p class="quote__label quote__label--after">예약 흐름</p>
+        <p class="quote__body">첫 화면에서 진료과를 고르면 가장 빠른 시간이 바로 보이도록 바꿨습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">긴 인용에서 꼭 읽혀야 할 한 마디가 있을 때 쓴다. 본문 칼럼에서 왼쪽으로 내밀어 흐름 속에서 눈에 띄게 하고, 굵은 구절이 요지를 짚는다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="앞 소제목과 본문은 4~9칸에 놓이고, 인용은 1~8칸에서 시작해 본문보다 세 칸 왼쪽으로 나온다. 그 아래 원형 사진과 이름 줄이 같은 왼쪽 선에 붙고, 4~9칸에 다음 소제목과 본문이 이어진다.">
+          <rect class="dg-label" x="88" y="10" width="40" height="5"/>
+          <rect class="dg-sub" x="88" y="22" width="144" height="4"/>
+          <rect class="dg-sub" x="88" y="30" width="144" height="4"/>
+          <rect class="dg-sub" x="88" y="38" width="90" height="4"/>
+          <rect class="dg-text" x="16" y="58" width="192" height="9"/>
+          <rect class="dg-text" x="16" y="70" width="150" height="9"/>
+          <rect class="dg-text" x="16" y="82" width="176" height="9"/>
+          <rect class="dg-media" x="16" y="100" width="14" height="14"/>
+          <rect class="dg-label" x="34" y="102" width="50" height="4"/>
+          <rect class="dg-sub" x="34" y="109" width="70" height="3"/>
+          <rect class="dg-label" x="88" y="136" width="50" height="5"/>
+          <rect class="dg-sub" x="88" y="148" width="144" height="4"/>
+          <rect class="dg-sub" x="88" y="156" width="120" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">출처 표기</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">thoughtbot · HBR</th><td>인용 27px / 400, 굵은 구절 700. 본문 22.5px</td><td>40.5px (1.5)</td><td>인용 2.5% · 62.4%, 본문 26.9% · 46.3%(4~9칸) → 세 칸 왼쪽으로 내밂</td><td>63px 사진 + 이름 18px / 700 · 직함 15.8px</td><td>다음 소제목 + 본문</td><td>브라우저</td></tr>
+              <tr><th scope="row">thoughtbot · Underdog</th><td>같은 quote--bg-none, 4개</td><td>—</td><td>figure.container.basic-grid &gt; .quote.text-grid</td><td>같음</td><td>—</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://thoughtbot.com/case-studies/HBR-new-mobile-app" target="_blank" rel="noopener noreferrer">thoughtbot — HBR mobile app</a> — 본문은 4~9칸인데 인용은 왼쪽 끝에서 시작해 세 칸 내밀고, 핵심 구절만 굵게 한 것을 본다. 아래 사진 + 이름 · 직함.</li>
+          <li><a class="ref__link" href="https://thoughtbot.com/case-studies/underdog-fantasy" target="_blank" rel="noopener noreferrer">thoughtbot — Underdog</a> — 같은 quote--bg-none 블록이 다른 사례에서도 같은 자리에 쓰이는 것을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>굵은 구절은 한 군데, 10단어 안으로. 두 군데가 넘으면 강조가 흩어진다.</li>
+          <li>내미는 폭은 본문 시작 칸보다 정확히 몇 칸 왼쪽으로 정한다(여기서는 3칸). 어중간하게 1칸만 내밀면 정렬이 틀린 것처럼 보인다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="06-in-column.ko.html">← 06 본문 칼럼 안 인용</a>
+          <a class="pager__list" href="../../../blocks.html#quote">목록</a>
+          <a class="pager__next" href="08-margin-mark.ko.html">08 여백에 건 따옴표 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

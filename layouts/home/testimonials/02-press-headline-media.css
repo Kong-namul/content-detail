@@ -1,0 +1,49 @@
+/* ==========================================================================
+   홈페이지 섹션 · 후기 02 반 화면 언론 인용 + 영상 — 참고: BASIC/DEPT®
+   인용 · 출처 · 버튼 1~6칸 (sticky) + 영상 자리 7~12칸 → 가는 선 + 소제목 한 줄
+   ========================================================================== */
+.testimonials--02 .sec__statement {
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  text-transform: uppercase;
+}
+
+.testimonials--02 .testimonials__source {
+  margin-top: var(--space-24);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+}
+.testimonials--02 .testimonials__source b { font-weight: var(--fw-bold); }
+
+.testimonials--02 .sec__btn { margin-top: var(--space-24); }
+
+.testimonials--02 .sec__media { border-radius: var(--radius-card); }
+
+.testimonials--02 .testimonials__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-24);
+}
+
+@media (min-width: 769px) {
+  .testimonials--02 .testimonials__press {
+    grid-column: 1 / 7;
+    grid-row: 1;
+    align-self: start;
+    position: sticky;
+    top: var(--space-48);
+  }
+  .testimonials--02 .sec__media { grid-column: 7 / -1; grid-row: 1; }
+  .testimonials--02 .testimonials__next { grid-row: 2; }
+}
+
+@media (max-width: 1200px) {
+  .testimonials--02 .sec__statement:lang(en) br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .testimonials--02 .testimonials__press { position: static; margin-bottom: var(--space-48); }
+  .testimonials--02 .testimonials__next { margin-top: var(--space-72); }
+}

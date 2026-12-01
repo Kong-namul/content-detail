@@ -1,0 +1,78 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 개요·메타 07 소개 + 번호 목차 — 참고: AREA 17
+   클라이언트 줄 1~12칸 · 큰 제목 1~10칸 · 소개 4~9칸 · 번호 목차 4~9칸 (소개와 같은 칸) → 16:9 이미지
+   ========================================================================== */
+.pat {
+  --toc-num-w: 48px;          /* 번호 칸 고정 폭 */
+}
+
+.overview--07 .overview__client {
+  display: flex;
+  gap: var(--space-12);
+  font-size: var(--fs-18);
+}
+
+.overview--07 .sec__statement {
+  margin-top: var(--space-24);
+  font-size: var(--fs-intro-m);
+  line-height: var(--lh-tight);
+}
+
+.overview--07 .overview__intro {
+  margin-top: var(--space-120);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  text-wrap: pretty;
+}
+
+.overview--07 .overview__toc {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: var(--space-72);
+}
+.overview--07 .overview__toc-head {
+  margin-bottom: var(--space-24);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.overview--07 .overview__toc-list {
+  display: grid;
+  gap: var(--space-16);
+  width: 100%;
+}
+.overview--07 .overview__toc-link {
+  display: flex;
+  font-size: var(--fs-18);
+}
+.overview--07 .overview__toc-num {
+  flex: none;
+  min-width: var(--toc-num-w);
+  color: var(--fg-muted);
+}
+.overview--07 .overview__toc-link:hover .overview__toc-text {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+.overview--07 .sec__btn { margin-top: var(--space-48); }
+
+.overview--07 .sec__media { margin-top: var(--space-120); }
+
+@media (min-width: 769px) {
+  .overview--07 .overview__client { grid-column: 1 / -1; }
+  .overview--07 .sec__statement { grid-column: 1 / 11; }
+  .overview--07 .overview__intro { grid-column: 4 / 10; }
+  .overview--07 .overview__toc { grid-column: 4 / 10; }
+  .overview--07 .sec__media { grid-column: 1 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .overview--07 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .overview--07 .sec__statement { font-size: var(--fs-32); }
+  .overview--07 .overview__intro { margin-top: var(--space-72); }
+  .overview--07 .sec__media { margin-top: var(--space-72); }
+}

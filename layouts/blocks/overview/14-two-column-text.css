@@ -1,0 +1,55 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 개요·메타 14 가운데 제목 + 2단 — 참고: studio fnt (삼양그룹 100주년)
+   가운데 제목 1~12칸 → 문단 1~6칸 · 7~12칸 → 16:9 영상 → 크레딧 1~6칸 · 7~12칸
+   ========================================================================== */
+.pat {
+  --role-w: 160px;            /* 크레딧 역할 열 폭 */
+}
+
+.overview--14 .sec__statement {
+  font-size: var(--fs-32);
+  line-height: var(--lh-tight);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.overview--14 .overview__col {
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  text-align: left;
+  align-self: start;
+}
+.overview--14 .overview__col + .overview__col { margin-top: var(--space-16); }
+
+.overview--14 .sec__media {
+  margin-top: var(--space-48);
+  border-radius: var(--radius-card);
+}
+
+.overview--14 .overview__credits {
+  margin-top: var(--space-48);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  align-self: start;
+}
+.overview--14 .overview__credits + .overview__credits { margin-top: var(--space-24); }
+.overview--14 .overview__credits li {
+  display: flex;
+  gap: var(--space-8);
+}
+.overview--14 .overview__credits li::before { content: "– "; flex: none; }
+.overview--14 .overview__role { flex: none; width: var(--role-w); color: var(--fg-muted); }
+
+@media (min-width: 769px) {
+  .overview--14 .sec__statement { grid-column: 1 / -1; font-size: var(--fs-48); }
+  .overview--14 .overview__col,
+  .overview--14 .overview__col + .overview__col { margin-top: var(--space-72); }
+  .overview--14 .sec__statement + .overview__col { grid-column: 1 / 7; }
+  .overview--14 .overview__col + .overview__col { grid-column: 7 / -1; }
+  .overview--14 .sec__media { grid-column: 1 / -1; margin-top: var(--space-72); }
+  .overview--14 .overview__credits,
+  .overview--14 .overview__credits + .overview__credits { margin-top: var(--space-72); }
+  .overview--14 .overview__credits:nth-of-type(1) { grid-column: 1 / 7; }
+  .overview--14 .overview__credits:nth-of-type(2) { grid-column: 7 / -1; }
+}

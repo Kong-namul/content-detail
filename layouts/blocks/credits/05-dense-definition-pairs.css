@@ -1,0 +1,52 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 05 촘촘한 정의목록 — 참고: 바이널씨 VinylC
+   화면 이미지 3~10칸 → 제목 3~12칸 → 정의목록 3~6칸 · 7~10칸 (역할 칸 120px 고정) → 버튼 + 다음 프로젝트 줄 3~12칸
+   ========================================================================== */
+.pat {
+  --credits-dt-w: 120px;
+}
+
+.credits--05 .sec__media { margin-bottom: var(--space-96); }
+
+.credits--05 .credits__title {
+  margin-bottom: var(--space-24);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  color: var(--fg);
+}
+
+.credits--05 .credits__dl {
+  display: grid;
+  grid-template-columns: var(--credits-dt-w) minmax(0, 1fr);
+  column-gap: var(--space-8);
+  row-gap: var(--space-8);
+  align-content: start;
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+.credits--05 .credits__dl dt { font-weight: var(--fw-medium); }
+.credits--05 .credits__dl span { white-space: nowrap; }
+.credits--05 .credits__dl + .credits__dl { margin-top: var(--space-24); }
+
+.credits--05 .credits__after {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-24);
+  margin-top: var(--space-72);
+}
+.credits--05 .credits__next {
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.credits--05 .credits__next a { text-decoration: underline; text-decoration-thickness: 1px; }
+
+@media (min-width: 769px) {
+  .credits--05 .sec__media { grid-column: 3 / 11; }
+  .credits--05 .credits__title { grid-column: 3 / -1; }
+  .credits--05 .credits__dl { grid-column: 3 / 7; }
+  .credits--05 .credits__dl + .credits__dl { grid-column: 7 / 11; margin-top: 0; }
+  .credits--05 .credits__after { grid-column: 3 / -1; }
+}

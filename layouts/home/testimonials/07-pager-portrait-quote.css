@@ -1,0 +1,121 @@
+/* ==========================================================================
+   홈페이지 섹션 · 후기 07 세로 번호 + 사진 + 인용 — 참고: Refokus
+   라벨 · 세리프 제목 1~4칸 → 세로 번호 + 3:4 사진 5~7칸 → 인용 · 이름 · 회사 8~11칸 (한 줄에 제목 → 번호 → 사진 → 말)
+   ========================================================================== */
+.pat {
+  --tick-h: 18px;                 /* 번호 막대 길이 */
+  --tick-h-on: 40px;              /* 현재 번호 막대 길이 */
+  --pv-photo-max: min(256px, 100%);
+}
+
+.testimonials--07 { align-items: start; }
+
+.testimonials--07 .sec__label::before { content: "• "; }
+.testimonials--07 .sec__label::after { content: " /"; }
+
+.testimonials--07 .sec__statement {
+  margin-top: var(--space-16);
+  font-family: var(--font-serif);
+  font-size: var(--fs-32);
+  line-height: var(--lh-tight);
+}
+
+.testimonials--07 .testimonials__visual {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  min-width: 0;
+}
+.testimonials--07 .testimonials__pager {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  flex: none;
+}
+.testimonials--07 .testimonials__pager a {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+.testimonials--07 .testimonials__pager a::before {
+  content: "";
+  width: 2px;
+  height: var(--tick-h);
+  background: var(--line);
+}
+.testimonials--07 .testimonials__pager a[aria-current="true"] { color: var(--fg); }
+.testimonials--07 .testimonials__pager a[aria-current="true"]::before {
+  height: var(--tick-h-on);
+  background: var(--fg);
+}
+.testimonials--07 .sec__media {
+  flex: 1;
+  min-width: 0;
+  border-radius: var(--radius-card);
+}
+
+.testimonials--07 .testimonials__voice { padding-top: var(--space-48); }
+.testimonials--07 .testimonials__quote {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  text-wrap: pretty;
+}
+.testimonials--07 .testimonials__name {
+  margin-top: var(--space-24);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+}
+.testimonials--07 .testimonials__company {
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+}
+.testimonials--07 .testimonials__next {
+  justify-self: start;
+  margin-top: var(--space-48);
+  font-size: var(--fs-14);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+
+@media (min-width: 769px) {
+  .testimonials--07 .sec__label { grid-column: 1 / 5; grid-row: 1; }
+  .testimonials--07 .sec__statement { grid-column: 1 / 5; grid-row: 2; }
+  .testimonials--07 .testimonials__visual { grid-column: 5 / 8; grid-row: 1 / 3; }
+  .testimonials--07 .testimonials__voice { grid-column: 8 / 12; grid-row: 1 / 3; }
+  .testimonials--07 .testimonials__next { grid-column: 8 / 12; grid-row: 3; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .testimonials--07 .testimonials__visual { grid-column: 5 / 9; }
+  .testimonials--07 .testimonials__voice { grid-column: 9 / 13; }
+  .testimonials--07 .testimonials__next { grid-column: 9 / 13; }
+}
+
+@media (max-width: 768px) {
+  .testimonials--07 .testimonials__visual {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: var(--space-32);
+  }
+  .testimonials--07 .sec__media {
+    flex: none;
+    width: 100%;
+    max-width: var(--pv-photo-max);
+  }
+  .testimonials--07 .testimonials__pager {
+    order: 2;
+    flex-direction: row;
+    gap: var(--space-12);
+  }
+  .testimonials--07 .testimonials__pager a::before,
+  .testimonials--07 .testimonials__pager a[aria-current="true"]::before {
+    width: var(--tick-h);
+    height: 2px;
+  }
+  .testimonials--07 .testimonials__voice { padding-top: var(--space-32); }
+  .testimonials--07 .testimonials__next { margin-top: var(--space-32); }
+}

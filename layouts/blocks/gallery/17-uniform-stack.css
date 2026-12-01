@@ -1,0 +1,32 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 이미지 갤러리 17 같은 크기 세로 쌓기 — 참고: studio fnt (삼양그룹 100주년), BKID (N Pay Connect)
+   검은 배경 위 라벨 2~7칸 → 3:2 미디어 세 장 2~11칸 (간격 48) → 문단 2~7칸
+   ========================================================================== */
+.gallery--17 {
+  row-gap: var(--space-48);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.gallery--17 .sec__label {
+  margin-bottom: 0;
+  color: var(--fg-inverse-muted);
+}
+.gallery--17 .sec__sub {
+  margin-top: var(--space-48);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .gallery--17 .sec__label { grid-column: 2 / 8; }
+  .gallery--17 .sec__media { grid-column: 2 / 12; }
+  .gallery--17 .sec__sub { grid-column: 2 / 8; }
+}
+
+@media (max-width: 1200px) {
+  .gallery--17 .sec__sub br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .gallery--17 { row-gap: var(--space-24); }
+  .gallery--17 .sec__sub { margin-top: var(--space-24); }
+}

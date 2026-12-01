@@ -1,0 +1,89 @@
+/* ==========================================================================
+   홈페이지 섹션 · 푸터 11 가운데 큰 메뉴 — 참고: COLLINS, Landor
+   어두운 화면 한 장. 가운데 72px 세리프 메뉴 3줄 + 알약 버튼 · 작은 링크 → 바닥 왼쪽 뉴스레터 2~5칸 · 오른쪽 소셜 8~11칸
+   ========================================================================== */
+.pat {
+  --nav-h: 100vh;
+}
+
+.footer--11 {
+  min-height: var(--nav-h);
+  grid-template-rows: 1fr auto;
+  padding-top: var(--space-120);
+  padding-bottom: var(--space-72);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.footer--11 .footer__center {
+  align-self: center;
+  justify-self: center;
+  text-align: center;
+  padding-block: var(--space-72);
+}
+.footer--11 .footer__menu a {
+  font-family: var(--font-serif);
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+}
+.footer--11 .footer__menu li + li { margin-top: var(--space-16); }
+
+.footer--11 .footer__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-32);
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+}
+.footer--11 .footer__cta {
+  padding: var(--space-12) var(--space-24);
+  border-radius: var(--radius-pill);
+  background: var(--fg-inverse);
+  color: var(--bg-inverse);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+}
+
+.footer--11 .footer__news-label {
+  margin-bottom: var(--space-12);
+  font-size: var(--fs-18);
+}
+.footer--11 .footer__news input {
+  width: 100%;
+  padding: var(--space-12) var(--space-24);
+  border: 1px solid var(--fg-inverse-muted);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: var(--fs-18);
+}
+.footer--11 .footer__news input::placeholder { color: var(--fg-inverse-muted); }
+
+.footer--11 .footer__social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8) var(--space-32);
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .footer--11 .footer__center { grid-column: 1 / -1; grid-row: 1; }
+  .footer--11 .footer__news { grid-column: 2 / 6; grid-row: 2; align-self: end; }
+  .footer--11 .footer__social { grid-column: 8 / 12; grid-row: 2; align-self: end; justify-self: end; margin-top: 0; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .footer--11 .footer__menu a { font-size: var(--fs-48); }
+  .footer--11 .footer__news { grid-column: 1 / 7; }
+  .footer--11 .footer__social { grid-column: 7 / -1; }
+}
+
+@media (max-width: 768px) {
+  .footer--11 { min-height: 0; grid-template-rows: auto; padding-top: 0; }
+  .footer--11 .footer__menu a { font-size: var(--fs-48); }
+}

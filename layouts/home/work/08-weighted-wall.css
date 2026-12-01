@@ -1,0 +1,75 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 08 크기 가중 갤러리 벽 — 참고: 일상의실천 (Everyday Practice)
+   분류 칩 + 보기 전환 → 크기 값 2~6(180~670px)이 flex-grow·flex-basis인 갤러리 벽, 줄은 아랫선 정렬, 캡션 높이 110px 고정 · 뒤: 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --wall-gap: 8px;
+  --wall-s2: 180px;
+  --wall-s3: 230px;
+  --wall-s4: 280px;
+  --wall-s5: 350px;
+  --wall-s6: 670px;
+  --wall-cap-h: 110px;
+}
+
+.work--08 .work__tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-16);
+}
+.work--08 .work__view {
+  display: flex;
+  gap: var(--space-12);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.work--08 .work__view [aria-current] { color: var(--fg); }
+
+.work--08 .work__wall {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--wall-gap);
+  margin-top: var(--space-48);
+}
+/* 마지막 줄은 늘리지 않고 왼쪽에 붙인다 */
+.work--08 .work__wall::after {
+  content: "";
+  flex: 10000 0 0;
+}
+.work--08 .work__item { flex-shrink: 0; min-width: 0; }
+.work--08 .work__item--s2 { flex-grow: 180; flex-basis: min(var(--wall-s2), 100%); }
+.work--08 .work__item--s3 { flex-grow: 230; flex-basis: min(var(--wall-s3), 100%); }
+.work--08 .work__item--s4 { flex-grow: 280; flex-basis: min(var(--wall-s4), 100%); }
+.work--08 .work__item--s5 { flex-grow: 350; flex-basis: min(var(--wall-s5), 100%); }
+.work--08 .work__item--s6 { flex-grow: 670; flex-basis: min(var(--wall-s6), 100%); }
+
+.work--08 .work__link { display: block; }
+.work--08 .work__cap {
+  height: var(--wall-cap-h);
+  padding-top: var(--space-8);
+  overflow: hidden;
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+.work--08 .work__t1 { font-weight: var(--fw-medium); }
+.work--08 .work__type {
+  margin-top: var(--space-4);
+  color: var(--fg-muted);
+}
+.work--08 .work__link:hover .work__t1 { color: var(--fg-muted); }
+
+.work--08 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (max-width: 768px) {
+  .work--08 .work__item { flex: 1 1 calc(50% - var(--wall-gap)); }
+  .work--08 .work__item--s6 { flex-basis: 100%; }
+  .work--08 .work__cap { height: auto; padding-bottom: var(--space-16); }
+}

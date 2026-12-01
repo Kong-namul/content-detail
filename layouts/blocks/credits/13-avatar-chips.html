@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Credits 13 Avatar chips — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="13-avatar-chips.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="13-avatar-chips.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#credits">← Project blocks · Credits</a>
+    <h1 class="bar__title">Credits 13 Avatar chips</h1>
+    <p class="lang-switch"><a href="13-avatar-chips.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec credits credits--13">
+        <p class="credits__date">Site of the Day · 12 March 2026</p>
+        <p class="credits__project">Tamo Bank</p>
+        <ul class="credits__chips">
+          <li class="credits__by">by</li>
+          <li class="credits__chip"><div class="ph r-1x1 credits__avatar" role="img" aria-label="Ondo Studio logo placeholder"></div><a href="#">Ondo Studio</a></li>
+          <li class="credits__chip"><div class="ph r-1x1 credits__avatar" role="img" aria-label="Bareum Type logo placeholder"></div><a href="#">Bareum Type</a></li>
+          <li class="credits__stack"><div class="ph r-1x1 credits__avatar-s" role="img" aria-label="Team member photo placeholder"></div><div class="ph r-1x1 credits__avatar-s" role="img" aria-label="Team member photo placeholder"></div><div class="ph r-1x1 credits__avatar-s" role="img" aria-label="Team member photo placeholder"></div><span class="credits__count">+4</span></li>
+        </ul>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="Site screen placeholder">SITE SCREEN · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to credit the makers as logo chips right under the project name. Company credits finish in one top line; everyone else collapses into an overlapping avatar stack and a count.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Centred. A date line over columns 1-12, the huge project name below it. Next, in the centre, a "by" label, two chips of a round avatar plus name, and a stack of three overlapping round avatars with a count. At the bottom, columns 2-11 hold the site screen at 16:9.">
+          <rect class="dg-label" x="128" y="14" width="64" height="4"/>
+          <rect class="dg-text" x="88" y="24" width="144" height="30"/>
+          <rect class="dg-label" x="98" y="68" width="10" height="4"/>
+          <rect class="dg-media" x="112" y="64" width="10" height="10"/>
+          <rect class="dg-text" x="125" y="67" width="32" height="5"/>
+          <rect class="dg-media" x="164" y="64" width="10" height="10"/>
+          <rect class="dg-text" x="177" y="67" width="30" height="5"/>
+          <rect class="dg-media" x="214" y="64" width="11" height="11"/>
+          <rect class="dg-media" x="221" y="64" width="11" height="11"/>
+          <rect class="dg-media" x="228" y="64" width="11" height="11"/>
+          <rect class="dg-label" x="243" y="68" width="10" height="4"/>
+          <rect class="dg-media" x="40" y="88" width="236" height="104"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Position · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Awwwards</th><td>Site name 127px 600 · chip name 21px 700 · avatar 32px round (greyscale)</td><td>Name 1.0</td><td>Centred under the title, chips at x 605 and 718, about 19px apart · stack of three 36px avatars in 80px (-1em overlap)</td><td>by + avatar chips</td><td>Site screenshot · score</td><td>Browser · Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.awwwards.com/sites/igloo-inc" target="_blank" rel="noopener noreferrer">Awwwards</a> — Centred under the huge site name: 'by' plus two chips, each a round avatar and a bold name. Elsewhere, an overlapping avatar stack with a count.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Two or three company chips at most. Listing every person as a chip overflows the line; fold the rest into the stack and count.</li>
+          <li>Avatars are round placeholders. Put no text inside the 32px circle; the name lives in aria-label.</li>
+          <li>The title is display size, so a long single-word English name overflows at 375px. Use a short name or one with spaces.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="12-tile-header.html">← 12 Tile header</a>
+          <a class="pager__list" href="../../../blocks.html#credits">List</a>
+          <a class="pager__next" href="14-end-credit-cards.html">14 End-credit cards →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

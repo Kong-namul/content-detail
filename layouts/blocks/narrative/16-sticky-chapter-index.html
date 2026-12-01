@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narrative 16 Sticky chapter index — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="16-sticky-chapter-index.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="16-sticky-chapter-index.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#narrative">← Project blocks · Narrative</a>
+    <h1 class="bar__title">Narrative 16 Sticky chapter index</h1>
+    <p class="lang-switch"><a href="16-sticky-chapter-index.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec narrative narrative--16">
+        <aside class="narrative__aside">
+          <p class="narrative__name">Meridian Rail</p>
+          <p class="narrative__tagline">Seven cities, <br>one line</p>
+          <p class="narrative__meta">Transport · 2026</p>
+          <ol class="narrative__toc">
+            <li><a href="#" aria-current="true">Challenge</a></li>
+            <li><a href="#">Symbol</a></li>
+            <li><a href="#">Signage system</a></li>
+            <li><a href="#">App</a></li>
+            <li><a href="#">Outcome</a></li>
+          </ol>
+        </aside>
+        <div class="narrative__main">
+          <div class="narrative__chapter">
+            <p class="sec__label">Challenge</p>
+            <p class="narrative__h">Three booking sites, <br>seven kinds of signs</p>
+            <p class="narrative__body">While the network doubled, each station kept its own signs and booking site. To first-time riders, Meridian Rail looked less like one railway than seven different companies.</p>
+            <div class="ph r-16x9 sec__media" role="img" aria-label="Route map placeholder">ROUTE MAP · 16:9</div>
+          </div>
+          <div class="narrative__chapter">
+            <p class="sec__label">Symbol</p>
+            <p class="narrative__h">A small circle <br>on the first ticket</p>
+            <p class="narrative__body">We redrew the circle stamped on the 1974 opening-day ticket into a single mark placed before every station name. On the route map the circle is a station; in the app it shows where you are.</p>
+            <div class="ph r-16x9 sec__media" role="img" aria-label="Symbol placeholder">SYMBOL · 16:9</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for long case studies with five or more chapters. The index follows along, showing where you are and what is left.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A pinned index in columns 1-3 stacks the name, a one-line tagline, meta and five chapters. In columns 4-12, chapters follow one another, each starting with a rule and holding a label, a two-line heading, body text and a 16:9 image.">
+          <rect class="dg-text" x="16" y="18" width="56" height="7"/>
+          <rect class="dg-sub" x="16" y="29" width="60" height="7"/>
+          <rect class="dg-label" x="16" y="42" width="40" height="3"/>
+          <rect class="dg-label" x="16" y="56" width="32" height="4"/>
+          <rect class="dg-label" x="16" y="64" width="40" height="4"/>
+          <rect class="dg-label" x="16" y="72" width="44" height="4"/>
+          <rect class="dg-label" x="16" y="80" width="24" height="4"/>
+          <rect class="dg-label" x="16" y="88" width="30" height="4"/>
+          <rect class="dg-sub" x="88" y="18" width="216" height="1"/>
+          <rect class="dg-label" x="88" y="26" width="30" height="4"/>
+          <rect class="dg-text" x="88" y="38" width="150" height="9"/>
+          <rect class="dg-text" x="88" y="51" width="112" height="9"/>
+          <rect class="dg-sub" x="88" y="66" width="108" height="5"/>
+          <rect class="dg-sub" x="88" y="75" width="104" height="5"/>
+          <rect class="dg-sub" x="88" y="84" width="80" height="5"/>
+          <rect class="dg-media" x="88" y="98" width="216" height="98"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Type size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label · device</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Koto</th><td>Name and tagline 24px condensed 300, meta 11px mono, index 16px</td><td>1.2 / 1.25</td><td>Sidebar 20rem (320px), sticky top 0, height 100svh · content on the right</td><td>3px dot before the current chapter</td><td>Challenge chapter → image</td><td>Source CSS</td></tr>
+              <tr><th scope="row">Ragged Edge</th><td>Button default size</td><td>—</td><td>Fixed at the bottom left of the screen (30px margin)</td><td>‘Chapters’ button → 5 links</td><td>Overview</td><td>Source CSS</td></tr>
+              <tr><th scope="row">Basic/Dept</th><td>Running header 14px uppercase</td><td>—</td><td>6 columns · 6 columns (company / chapter), 90px below</td><td>Rule above each chapter + running header</td><td>Chapter heading</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://koto.com/projects/nubank" target="_blank" rel="noopener noreferrer">Koto</a> — Nubank’s 320px left sidebar sticks at full height: name, one line and meta, then nine chapters from Challenge to Outcome with a dot on the current one.</li>
+          <li><a class="ref__link" href="https://raggededge.com/partnerships/granola" target="_blank" rel="noopener noreferrer">Ragged Edge</a> — Granola’s ‘Chapters’ button fixed at the bottom left; it opens five chapters from Overview to The different reality.</li>
+          <li><a class="ref__link" href="https://basicagency.com/case-studies/patagonia-ecommerce-website" target="_blank" rel="noopener noreferrer">Basic/Dept</a> — A 14px uppercase running header such as ‘BASIC/DEPT® / Content Strategy’ above each chapter.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep index items to one or two words. If they wrap in three columns, the index outgrows the viewport and the pin breaks.</li>
+          <li>Use it only when the right side runs three or four screens or more; otherwise the pinned index never moves and looks decorative.</li>
+          <li>A dot and full color are enough for the current chapter. Adding underlines or fills makes the index louder than the text.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="15-clipped-read-more.html">← 15 Clipped read more</a>
+          <a class="pager__list" href="../../../blocks.html#narrative">List</a>
+          <a class="pager__next" href="17-big-heading-narrow-body.html">17 Big heading, narrow body →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,71 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 개요·메타 09 링크 헤드라인 — 참고: Locomotive
+   머리줄 (라벨 1~6 · 링크 글 7~12) → 화면 폭 디스플레이 헤드라인(앞부분이 밑줄 링크) → 괘선 아래 소개 (라벨 1~6 · 문단 7~12) → 21:9 이미지
+   ========================================================================== */
+.pat {
+  --link-ul: 0.05em;          /* 큰 글자에 맞춘 링크 밑줄 두께 */
+}
+
+.overview--09 .overview__head,
+.overview--09 .overview__about {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  column-gap: var(--grid-gap);
+}
+.overview--09 .overview__head {
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+
+.overview--09 .sec__statement {
+  margin-top: var(--space-48);
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.overview--09 .sec__statement .sec__u { text-decoration-thickness: var(--link-ul); }
+.overview--09 .sec__statement:lang(en) br { display: none; }
+
+.overview--09 .overview__about {
+  margin-top: var(--space-120);
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--fg);
+}
+.overview--09 .overview__about-label {
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+.overview--09 .overview__about-body {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.overview--09 .overview__about-body p + p { margin-top: var(--space-16); }
+.overview--09 .overview__about-body p { text-wrap: pretty; }
+
+.overview--09 .sec__media { margin-top: var(--space-120); }
+
+@media (min-width: 769px) {
+  .overview--09 .overview__head { grid-column: 1 / -1; }
+  .overview--09 .overview__head-label { grid-column: 1 / 7; }
+  .overview--09 .overview__head-link { grid-column: 7 / -1; }
+  .overview--09 .sec__statement { grid-column: 1 / -1; }
+  .overview--09 .overview__about { grid-column: 1 / -1; }
+  .overview--09 .overview__about-label { grid-column: 1 / 7; }
+  .overview--09 .overview__about-body { grid-column: 7 / -1; }
+  .overview--09 .sec__media { grid-column: 1 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .overview--09 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .overview--09 .overview__head,
+  .overview--09 .overview__about { grid-template-columns: 1fr; }
+  .overview--09 .overview__head-link { margin-top: var(--space-4); }
+  .overview--09 .overview__about-label { margin-bottom: var(--space-16); }
+  .overview--09 .overview__about { margin-top: var(--space-96); }
+  .overview--09 .sec__media { margin-top: var(--space-72); }
+}

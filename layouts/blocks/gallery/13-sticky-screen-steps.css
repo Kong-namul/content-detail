@@ -1,0 +1,84 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 이미지 갤러리 13 고정 화면 + 번호 캡션 — 참고: Fantasy (Harrods)
+   화면 가득 미디어는 sticky로 멈추고, 그 위로 번호 캡션 네 개가 9~11칸(약 66% 지점)에서 지나간다 → 7~12칸 문단
+   ========================================================================== */
+.pat {
+  --stage-h: 100vh;
+  --step-gap: 50vh;
+  --step-top: 30vh;
+}
+
+.gallery--13 { padding-top: 0; }
+
+.gallery--13 .gallery__stage {
+  display: grid;
+  margin-inline: calc(var(--gutter) * -1);
+}
+.gallery--13 .gallery__sticky,
+.gallery--13 .gallery__steps { grid-area: 1 / 1; }
+.gallery--13 .gallery__sticky {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: var(--stage-h);
+}
+
+.gallery--13 .gallery__steps {
+  position: relative;
+  display: grid;
+  row-gap: var(--step-gap);
+  padding: var(--step-top) var(--gutter) var(--step-gap);
+}
+.gallery--13 .gallery__no {
+  display: block;
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-label);
+  color: var(--fg);
+}
+.gallery--13 .gallery__t {
+  margin-top: var(--space-8);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+  color: var(--fg);
+}
+.gallery--13 .gallery__d {
+  margin-top: var(--space-12);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body-l);
+  color: var(--fg-muted);
+}
+
+.gallery--13 .sec__sub { margin-top: var(--space-96); }
+
+@media (min-width: 769px) {
+  .gallery--13 .gallery__stage { grid-column: 1 / -1; }
+  .gallery--13 .gallery__steps {
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: var(--grid-gap);
+  }
+  .gallery--13 .gallery__step { grid-column: 9 / 12; }
+  .gallery--13 .sec__sub { grid-column: 7 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .gallery--13 .sec__sub br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .gallery--13 .gallery__stage { display: block; }
+  .gallery--13 .gallery__sticky {
+    position: static;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+  .gallery--13 .gallery__steps {
+    row-gap: var(--space-32);
+    padding: var(--space-32) var(--gutter) 0;
+  }
+  .gallery--13 .gallery__t { font-size: var(--fs-24); }
+  .gallery--13 .gallery__d { color: var(--fg-muted); }
+  .gallery--13 .sec__sub { margin-top: var(--space-48); }
+}

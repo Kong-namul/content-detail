@@ -1,0 +1,94 @@
+/* ==========================================================================
+   홈페이지 섹션 · 히어로 17 라벨 칸 + 문장 + 최신 작업 — 참고: Work & Co · Gretel
+   라벨 칸 2~4칸(로고 · '최신') + 내용 칸 5~11칸(두 줄 문장 · 인용 · 링크) → 가는 선 → 같은 두 칸에 16:9 최신 영상 (첫 화면 아래 끝까지)
+   ========================================================================== */
+.pat {
+  --latest-gap: 96px;
+}
+
+.hero--17 { padding-top: var(--space-96); }
+
+.hero--17 .hero__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  margin-bottom: var(--space-32);
+}
+.hero--17 .hero__logo {
+  padding: var(--space-8) var(--space-12);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+}
+.hero--17 .hero__brand-sub { font-size: var(--fs-14); line-height: var(--lh-snug); }
+
+.hero--17 .sec__statement {
+  font-size: var(--fs-intro-m);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+}
+
+.hero--17 .hero__quote {
+  margin-top: var(--space-32);
+  font-family: var(--font-serif);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.hero--17 .hero__source {
+  margin-top: var(--space-8);
+  font-family: var(--font-serif);
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+}
+.hero--17 .hero__link {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+}
+.hero--17 .hero__link a { text-decoration: underline; text-decoration-thickness: 1px; }
+.hero--17 .hero__link a:hover { color: var(--fg-muted); }
+
+.hero--17 .hero__rule {
+  margin-top: var(--space-48);
+  border-top: 1px solid var(--line);
+}
+
+.hero--17 .sec__label {
+  margin-top: var(--space-24);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+}
+.hero--17 .hero__latest { margin-top: var(--space-16); }
+.hero--17 .hero__latest-title {
+  margin-top: var(--space-16);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+.hero--17 .hero__latest-text { font-size: var(--fs-18); color: var(--fg-muted); }
+.hero--17 .sec__statement br { display: none; }
+
+@media (min-width: 769px) {
+  .hero--17 .hero__brand { grid-column: 2 / 5; grid-row: 1; align-self: start; margin-bottom: 0; }
+  .hero--17 .sec__statement { grid-column: 5 / 12; grid-row: 1; }
+  .hero--17 .sec__statement br { display: inline; }
+  .hero--17 .hero__quote { grid-column: 5 / 12; grid-row: 2; }
+  .hero--17 .hero__source { grid-column: 5 / 12; grid-row: 3; }
+  .hero--17 .hero__link { grid-column: 5 / 12; grid-row: 4; }
+  .hero--17 .hero__rule { grid-column: 2 / 12; grid-row: 5; margin-top: var(--latest-gap); }
+  .hero--17 .sec__label { grid-column: 2 / 5; grid-row: 6; margin-top: var(--space-32); }
+  .hero--17 .hero__latest { grid-column: 5 / 12; grid-row: 6; margin-top: var(--space-32); }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .hero--17 .hero__brand { grid-column: 1 / 4; }
+  .hero--17 .sec__statement { grid-column: 4 / -1; }
+  .hero--17 .sec__statement br { display: none; }
+  .hero--17 .hero__quote,
+  .hero--17 .hero__source,
+  .hero--17 .hero__link,
+  .hero--17 .hero__latest { grid-column: 4 / -1; }
+  .hero--17 .hero__rule { grid-column: 1 / -1; }
+  .hero--17 .sec__label { grid-column: 1 / 4; }
+}

@@ -1,0 +1,35 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 본문 13 같은 폭 두 단 — 참고: studio fnt
+   가운데 정렬 제목 1~12칸 → 문단 두 단 1~6칸 · 7~12칸 (같은 줄) → 16:9 영상 1~12칸
+   ========================================================================== */
+.narrative--13 .sec__statement {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  text-align: center;
+}
+
+.narrative--13 .narrative__col {
+  margin-top: var(--space-24);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  text-align: left;
+  text-wrap: pretty;
+}
+.narrative--13 .sec__statement + .narrative__col { margin-top: var(--space-32); }
+
+.narrative--13 .sec__media {
+  margin-top: var(--space-72);
+  border-radius: var(--radius-media);
+}
+
+@media (min-width: 769px) {
+  .narrative--13 .narrative__col,
+  .narrative--13 .sec__statement + .narrative__col { margin-top: var(--space-48); }
+  .narrative--13 .sec__statement + .narrative__col { grid-column: 1 / 7; }
+  .narrative--13 .narrative__col + .narrative__col { grid-column: 7 / -1; }
+}
+
+@media (max-width: 768px) {
+  .narrative--13 .sec__statement { text-align: left; }
+}

@@ -1,0 +1,72 @@
+/* ==========================================================================
+   홈페이지 섹션 · 푸터 17 한 줄 법적 고지 바 — 참고: INNOCEAN, Koto, studio fnt
+   낮은 검은 띠 한 줄: 로고 + 저작권 1~3칸 · 정책 링크 4~9칸 · 원형 약어 아이콘 10~12칸(오른쪽 끝). 뒤: 없음
+   ========================================================================== */
+.pat {
+  --icon-size: 32px;
+}
+
+.footer--17 {
+  align-items: center;
+  padding-block: var(--space-24);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.footer--17 .footer__logo {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.footer--17 .footer__copy {
+  margin-top: var(--space-4);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+.footer--17 .footer__policy {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-16);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+}
+.footer--17 .footer__policy li:first-child { font-weight: var(--fw-bold); }
+.footer--17 .footer__policy a:hover { color: var(--fg-inverse-muted); }
+
+.footer--17 .footer__icons {
+  display: flex;
+  gap: var(--space-8);
+  justify-self: end;
+}
+.footer--17 .footer__icons a {
+  display: grid;
+  place-items: center;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  border: 1px solid var(--fg-inverse-muted);
+  border-radius: 50%;
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+}
+.footer--17 .footer__icons a:hover { background: var(--fg-inverse); color: var(--fg); }
+
+@media (min-width: 769px) {
+  .footer--17 .footer__brand { grid-column: 1 / 4; }
+  .footer--17 .footer__policy { grid-column: 4 / 10; }
+  .footer--17 .footer__icons { grid-column: 10 / -1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .footer--17 .footer__brand { grid-column: 1 / 5; }
+  .footer--17 .footer__policy { grid-column: 5 / -1; }
+  .footer--17 .footer__icons { grid-column: 5 / -1; justify-self: start; margin-top: var(--space-12); }
+}
+
+@media (max-width: 768px) {
+  .footer--17 { padding-block: var(--space-48); }
+  .footer--17 .footer__policy { margin-top: var(--space-24); }
+  .footer--17 .footer__icons { justify-self: start; margin-top: var(--space-24); }
+}

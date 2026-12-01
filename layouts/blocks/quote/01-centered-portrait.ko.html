@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인용 01 가운데 정렬 + 인물 행 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="01-centered-portrait.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="01-centered-portrait.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← 프로젝트 상세 블록 · 인용</a>
+    <h1 class="bar__title">인용 01 가운데 정렬 + 인물 행</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="01-centered-portrait.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec quote quote--01">
+        <div class="ph r-16x9 sec__media" role="img" aria-label="프로젝트 영상 자리">PROJECT FILM · 16:9</div>
+        <p class="sec__statement">“결과보다 일하는 방식이 먼저 <br>달라졌습니다. 이런 파트너는 <br>처음이었습니다.”</p>
+        <div class="quote__by">
+          <div class="ph r-1x1 quote__photo" role="img" aria-label="인물 사진 자리"></div>
+          <div class="quote__who">
+            <p class="quote__name">한서윤</p>
+            <p class="quote__role">Tamo Bank 프로덕트 총괄</p>
+          </div>
+        </div>
+        <a class="sec__btn" href="#">라이브 사이트 보기</a>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">클라이언트 한 사람의 말로 이야기를 맺을 때 쓴다. 사진과 이름이 한 줄로 붙어 누가 말했는지 바로 보이고, 뒤의 버튼으로 자연스럽게 넘어간다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="앞 영상 자리가 1~12칸 전체 폭을 차지한다. 그 아래 3~10칸에 가운데 정렬 세리프 인용 3줄, 그 아래 가운데에 원형 사진과 이름 · 직함 두 줄이 한 행으로 놓이고, 맨 아래 가운데에 알약 버튼이 온다.">
+          <rect class="dg-media" x="16" y="8" width="288" height="64"/>
+          <rect class="dg-text" x="64" y="84" width="192" height="12"/>
+          <rect class="dg-text" x="72" y="100" width="176" height="12"/>
+          <rect class="dg-text" x="108" y="116" width="104" height="12"/>
+          <rect class="dg-media" x="116" y="140" width="12" height="12"/>
+          <rect class="dg-label" x="132" y="141" width="56" height="4"/>
+          <rect class="dg-sub" x="132" y="148" width="72" height="3"/>
+          <rect class="dg-label" x="136" y="172" width="48" height="10"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">출처 모양</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Instrument · Oura</th><td>인용 64px 세리프 / 400, 5줄. 이름 15px, 직함 10px 대문자</td><td>72px (1.13)</td><td>19% 시작 · 폭 62%(3~10칸), 가운데 정렬. 사진 64px 원</td><td>원형 사진 + 이름 · 직함 한 줄, 가운데</td><td>‘Visit OuraRing.com’ 알약 버튼 → 갤러리. 앞 영상과 48px</td><td>브라우저</td></tr>
+              <tr><th scope="row">Instrument · Uber for Business 외 5쪽</th><td>같은 모듈, 글자 등급만 다름 (display-1 · headline-3 · headline-4)</td><td>—</td><td>grid-column 3 / span 8, 가운데</td><td>quote__image max-width 64px, border-radius 50%</td><td>—</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.instrument.com/work/oura-smart-ring" target="_blank" rel="noopener noreferrer">Instrument — Oura</a> — 영상 바로 뒤 3~10칸 가운데 세리프 인용, 그 아래 원형 사진 + 이름 · 직함 한 줄, 이어서 사이트 버튼이 붙는 흐름을 본다.</li>
+          <li><a class="ref__link" href="https://www.instrument.com/work/uber-for-business" target="_blank" rel="noopener noreferrer">Instrument — Uber for Business</a> — 같은 가운데 인용 모듈(quote--standalone quote--center). 사례마다 글자 등급만 바꿔 쓰는 것을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>72px 세리프 가운데 정렬은 5줄을 넘기면 읽기 어렵다. 인용을 40단어 안으로 줄이거나 48px로 내린다.</li>
+          <li>사진 · 이름 · 직함은 한 덩어리로 가운데 둔다. 사진을 이름 위에 쌓으면 출처가 세로로 길어져 인용보다 눈에 띈다.</li>
+          <li>뒤에 버튼이 없으면 아래 여백을 --space-96 이상 둬서 인용이 블록의 끝이라는 걸 보여 준다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="17-interview-credits.ko.html">← 17 인터뷰 + 팀 크레딧</a>
+          <a class="pager__list" href="../../../blocks.html#quote">목록</a>
+          <a class="pager__next" href="02-centered-mark.ko.html">02 큰 따옴표 + 가운데 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

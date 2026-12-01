@@ -1,0 +1,81 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 08 괘선 라벨 + 큰 로고 한 줄 — 참고: Big Human
+   괘선 + 라벨 1~12칸 → 큰 로고 한 줄(양끝 반 칸은 잘린 로고, 화면 끝까지) → 회색 둥근 카드 한 줄
+   ========================================================================== */
+.pat {
+  --row-cell-h: 100px;
+}
+
+.clients--08 .clients__title {
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+}
+
+.clients--08 .clients__row {
+  display: grid;
+  grid-template-columns: minmax(0, .5fr) repeat(4, minmax(0, 1fr)) minmax(0, .5fr);
+  column-gap: var(--space-72);
+  align-items: center;
+  min-height: var(--row-cell-h);
+  margin-top: var(--space-120);
+  margin-inline: calc(var(--gutter) * -1);
+}
+.clients--08 .clients__logo {
+  text-align: center;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  overflow-wrap: anywhere;
+}
+.clients--08 .clients__logo--serif {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-regular);
+}
+.clients--08 .clients__logo--caps {
+  font-size: var(--fs-24);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.clients--08 .clients__cut--start {
+  display: flex;
+  justify-content: flex-end;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.clients--08 .clients__cut--start span { flex: none; }
+.clients--08 .clients__cut--end { overflow: hidden; }
+.clients--08 .clients__cut--end span { display: block; white-space: nowrap; }
+
+.clients--08 .clients__next {
+  margin-top: var(--space-120);
+  padding: var(--space-32);
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .clients--08 .clients__row {
+    grid-template-columns: minmax(0, .5fr) repeat(3, minmax(0, 1fr)) minmax(0, .5fr);
+    column-gap: var(--space-48);
+  }
+  .clients--08 .clients__row > li:nth-child(5) { display: none; }
+}
+
+@media (max-width: 768px) {
+  .clients--08 .clients__row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-32) var(--space-16);
+    min-height: 0;
+    margin-top: var(--space-72);
+    margin-inline: 0;
+  }
+  .clients--08 .clients__cut--start,
+  .clients--08 .clients__cut--end { display: none; }
+  .clients--08 .clients__logo { font-size: var(--fs-24); }
+  .clients--08 .clients__next { margin-top: var(--space-72); }
+}

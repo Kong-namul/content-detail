@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인용 13 출처 먼저 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="13-speaker-first.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="13-speaker-first.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← 프로젝트 상세 블록 · 인용</a>
+    <h1 class="bar__title">인용 13 출처 먼저</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="13-speaker-first.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec quote quote--13">
+        <div class="ph r-16x9 sec__media" role="img" aria-label="앱 화면 흐름 이미지 자리">APP FLOW · 16:9</div>
+        <div class="quote__rule"></div>
+        <p class="sec__label">클라이언트 피드백</p>
+        <p class="quote__credit"><span class="quote__dash"></span><span>서민호, Haru Fitness 대표</span></p>
+        <p class="sec__statement">출시 2주 만에 운동 기록을 남기는 회원이 <br>두 배가 되었습니다. 매주 화면이 하나씩 <br>나아지는 게 눈에 보였습니다.</p>
+        <p class="quote__next"><a href="#">다음 프로젝트 — Tamo Bank</a></p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">누가 말했는지가 내용만큼 중요할 때 쓴다. 이름 · 직함이 인용보다 먼저 읽혀서, 실명 추천이나 잘 알려진 클라이언트의 말에 맞는다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="2~12칸 16:9 이미지 아래 1px 구분선, 그 아래 2~4칸 작은 라벨과 5~10칸 짧은 선 + 이름 · 직함, 그 밑에 인용, 맨 아래 2~12칸 다음 프로젝트 한 줄.">
+          <rect class="dg-media" x="40" y="8" width="240" height="80"/>
+          <rect class="dg-sub" x="40" y="104" width="240" height="1"/>
+          <rect class="dg-label" x="40" y="114" width="50" height="4"/>
+          <rect class="dg-label" x="40" y="121" width="40" height="4"/>
+          <rect class="dg-sub" x="112" y="116" width="8" height="1"/>
+          <rect class="dg-label" x="124" y="114" width="90" height="4"/>
+          <rect class="dg-text" x="112" y="128" width="144" height="8"/>
+          <rect class="dg-text" x="112" y="140" width="144" height="8"/>
+          <rect class="dg-text" x="112" y="152" width="110" height="8"/>
+          <rect class="dg-label" x="40" y="182" width="120" height="6"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Cuberto · Cisco</th><td>인용 23px / 400, 5줄. 라벨 · 출처 14.4px 대문자</td><td>30px (1.3)</td><td>구분선 15%~85%. 라벨 15% · 19.6%, 오른쪽 열 34.6% · 50.4%, 인용 폭 42.3%. 섹션 높이 290px</td><td>20px 가로선 + ‘이름, 직함’이 인용 위</td><td>앞 Splitshow 이미지, 뒤 다음 케이스 릴</td><td>브라우저</td></tr>
+              <tr><th scope="row">Cuberto · Potion 외 7쪽</th><td>같은 FeedbackSection(h2 ‘Feedback from client’, author__line, author__name, text)</td><td>—</td><td>grid__col -left · -right</td><td>같음</td><td>—</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://cuberto.com/projects/cisco/" target="_blank" rel="noopener noreferrer">Cuberto — Cisco</a> — 1px 구분선 아래 왼쪽 ‘Feedback from client’ 라벨, 오른쪽은 짧은 선 + 이름 · 직함이 먼저 오고 인용이 그 아래 따라오는 것을 본다.</li>
+          <li><a class="ref__link" href="https://cuberto.com/projects/potion/" target="_blank" rel="noopener noreferrer">Cuberto — Potion</a> — 같은 FeedbackSection이 프로젝트마다 같은 자리(다음 케이스 바로 앞)에 반복되는 것을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>출처 줄은 인용보다 작고 대문자 · 자간으로 라벨처럼. 출처를 인용 크기로 키우면 제목과 본문처럼 읽혀 순서의 의미가 사라진다.</li>
+          <li>왼쪽 라벨과 오른쪽 출처 줄의 윗선을 맞춘다. 실제 사이트도 두 줄이 같은 높이에서 시작한다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="12-label-column.ko.html">← 12 라벨 칼럼 + 반쪽 인용</a>
+          <a class="pager__list" href="../../../blocks.html#quote">목록</a>
+          <a class="pager__next" href="14-photo-split.ko.html">14 사진 2단 사이 인용 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

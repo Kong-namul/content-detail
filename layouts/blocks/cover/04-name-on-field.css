@@ -1,0 +1,71 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 커버 04 면 아래 이름 — 참고: 14islands
+   면(--surface, 화면 끝까지) 위쪽 1~4칸 산업 정보, 아래 끝에 1~12칸 이름. 면 바로 아래 위 모서리 둥근 풀폭 미디어 → 개요 첫 줄 (라벨 1~3칸 + 문장 4~10칸)
+   ========================================================================== */
+.pat {
+  --field-h: 90vh;
+  --field-h-m: 70svh;
+}
+
+.cover--04 { padding: 0 var(--gutter) var(--space-120); }
+
+.cover--04 .cover__field {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: var(--field-h);
+  margin: 0 calc(-1 * var(--gutter));
+  padding: var(--space-120) var(--gutter) var(--space-24);
+  background: var(--surface);
+}
+
+.cover--04 .cover__meta {
+  align-self: start;
+  margin-top: var(--space-96);
+  font-size: var(--fs-label);
+  line-height: var(--lh-body);
+}
+.cover--04 .cover__meta-label { color: var(--fg-muted); }
+.cover--04 .cover__meta-value { color: var(--fg); }
+
+.cover--04 .sec__statement {
+  align-self: end;
+  font-size: var(--fs-display-0);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  text-align: left;
+}
+
+.cover--04 .sec__media {
+  margin: 0 calc(-1 * var(--gutter));
+  width: auto;
+  border-radius: var(--radius-media) var(--radius-media) 0 0;
+}
+
+.cover--04 .cover__next-label { margin-top: var(--space-96); }
+.cover--04 .cover__next {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  text-wrap: pretty;
+}
+
+@media (min-width: 769px) {
+  .cover--04 .cover__field {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: var(--grid-gap);
+  }
+  .cover--04 .cover__meta { grid-column: 1 / 5; }
+  .cover--04 .sec__statement { grid-column: 1 / -1; }
+  .cover--04 .cover__next-label { grid-column: 1 / 4; }
+  .cover--04 .cover__next { grid-column: 4 / 11; margin-top: var(--space-96); }
+}
+
+@media (max-width: 768px) {
+  .cover--04 .cover__field { min-height: var(--field-h-m); padding-top: var(--space-72); }
+  .cover--04 .cover__meta { margin-top: 0; }
+  .cover--04 .sec__media { aspect-ratio: 4 / 3; }
+  .cover--04 .cover__next-label { margin-top: var(--space-48); }
+  .cover--04 .cover__next { margin-top: var(--space-8); }
+}
+
+.cover--04 .sec__statement { overflow-wrap: break-word; }

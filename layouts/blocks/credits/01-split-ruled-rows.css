@@ -1,0 +1,61 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 01 분할 괘선 표 — 참고: Locomotive, Dogstudio
+   이미지 1~12칸 → 2px 선 1~12칸 → 제목 1~4칸 + 역할 | 이름 표 7~12칸 → 다음 프로젝트 줄
+   ========================================================================== */
+.credits--01 .sec__media { margin-bottom: var(--space-120); }
+
+.credits--01 .credits__rule {
+  display: block;
+  border-top: 2px solid var(--fg);
+  margin-bottom: var(--space-12);
+}
+
+.credits--01 .credits__title {
+  padding-top: var(--space-12);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+  color: var(--fg);
+  margin-bottom: var(--space-24);
+}
+
+.credits--01 .credits__rows { align-self: start; }
+.credits--01 .credits__rows li {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  column-gap: var(--grid-gap);
+  padding: var(--space-12) 0;
+  border-bottom: 1px solid var(--line);
+}
+.credits--01 .credits__rows li:last-child { border-bottom: 0; }
+.credits--01 .credits__role,
+.credits--01 .credits__name {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  color: var(--fg);
+}
+
+.credits--01 .credits__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.credits--01 .credits__next a { text-decoration: underline; text-decoration-thickness: 1px; }
+
+@media (min-width: 769px) {
+  .credits--01 .sec__media,
+  .credits--01 .credits__rule,
+  .credits--01 .credits__next { grid-column: 1 / -1; }
+  .credits--01 .credits__title { grid-column: 1 / 5; margin-bottom: 0; }
+  .credits--01 .credits__rows { grid-column: 7 / -1; }
+}
+
+@media (max-width: 768px) {
+  .credits--01 .credits__title { padding-top: 0; }
+  .credits--01 .credits__role,
+  .credits--01 .credits__name { font-size: var(--fs-18); }
+  .credits--01 .credits__next { font-size: var(--fs-18); }
+}

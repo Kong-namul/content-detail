@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>본문 14 이미지 띠 위 문장 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="14-text-on-image-band.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="14-text-on-image-band.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#narrative">← 프로젝트 상세 블록 · 본문</a>
+    <h1 class="bar__title">본문 14 이미지 띠 위 문장</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="14-text-on-image-band.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec narrative narrative--14">
+        <div class="narrative__band">
+          <div class="ph ph--fill sec__media" role="img" aria-label="항구 사진 자리">HARBOR PHOTO · FULL BLEED</div>
+          <p class="sec__statement">바다를 건너는 10분이 <br>도시를 기억하는 방법이 되도록</p>
+        </div>
+        <p class="sec__sub">영도 페리 리브랜딩은 선착장 사인, 승선권, 웹사이트를 함께 다시 만든 1년짜리 프로젝트입니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">과제나 목표를 사진 한 장의 분위기와 함께 선언할 때 쓴다. 글이 이미지에 얹혀 있어 한 화면이 포스터처럼 읽힌다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="화면 끝에서 끝까지 이어지는 이미지 띠 위에 큰 문장 두 줄이 왼쪽 2칸부터 세로 가운데에 놓인다. 띠 아래 1~7칸에 설명 한 문단이 이어진다.">
+          <rect class="dg-media" x="0" y="16" width="320" height="124"/>
+          <rect class="dg-text" x="40" y="62" width="156" height="12"/>
+          <rect class="dg-text" x="40" y="78" width="124" height="12"/>
+          <rect class="dg-sub" x="16" y="156" width="180" height="5"/>
+          <rect class="dg-sub" x="16" y="165" width="140" height="5"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨·장치</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">이모션</th><td>44px/700 (project-desc), 26px 대문자 + 18px (project-goal)</td><td>70px (1.59), 30px</td><td>띠 높이 600px · 880px, 안쪽 1264px 가운데, 세로 가운데(flex)</td><td>project-goal 제목 26px 대문자 흰색</td><td>라벨 + 24px 굵은 설명 줄 (project-info)</td><td>원본 CSS</td></tr>
+              <tr><th scope="row">Manual</th><td>—</td><td>—</td><td>이미지 줄(width-narrow 3/span 8, width-flush 풀폭) 위 버튼</td><td>제목 버튼 → 글 오버레이</td><td>다음 content-row</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.emotion.co.kr/works/30064" target="_blank" rel="noopener noreferrer">이모션</a> — 작업 상세의 project-desc. 높이 600px 배경 이미지 띠 위에 44px 굵은 국문 문장이 세로 가운데. project-goal은 880px 띠에 26px 대문자 제목 + 18px 설명.</li>
+          <li><a class="ref__link" href="https://manual.studio/work/obama-foundation" target="_blank" rel="noopener noreferrer">Manual</a> — Obama Foundation의 content-row. 이미지 위에 ‘Refining an Icon’ 같은 제목 버튼이 있고 누르면 글이 이미지를 덮는다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제 사진이면 글 색은 사진 밝기에 맞춘다. 데모는 자리표시가 밝아 검정 글자를 쓴다.</li>
+          <li>문장은 두 줄을 넘기지 않는다. 띠 위에서 세 줄이면 사진이 글 뒤로 숨는다.</li>
+          <li>띠 위에 문단을 올리지 않는다. 긴 설명은 띠 아래 .sec__sub로 내린다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="13-two-equal-columns.ko.html">← 13 같은 폭 두 단</a>
+          <a class="pager__list" href="../../../blocks.html#narrative">목록</a>
+          <a class="pager__next" href="15-clipped-read-more.ko.html">15 접힌 본문 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

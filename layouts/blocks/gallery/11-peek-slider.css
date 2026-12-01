@@ -1,0 +1,65 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 이미지 갤러리 11 다음 장이 보이는 슬라이더 — 참고: Locomotive (Scout Motors)
+   라벨 1~6칸 → 슬라이드 1~9칸 폭, 둘째 장이 10칸 선에서 시작해 화면 끝에서 잘림 → 컨트롤 한 줄 → 문단 7~12칸
+   ========================================================================== */
+.pat {
+  --slide-w: 1014px;
+  --slide-w-m: 85%;
+}
+
+.gallery--11 .sec__label { margin-bottom: var(--space-48); }
+
+.gallery--11 .gallery__slider {
+  display: flex;
+  gap: var(--grid-gap);
+  margin-right: calc(var(--gutter) * -1);
+  overflow: hidden;
+}
+.gallery--11 .gallery__slider .ph { flex: none; width: var(--slide-w); }
+
+.gallery--11 .gallery__controls {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-16);
+  margin-top: var(--space-12);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.gallery--11 .gallery__count { color: var(--fg-muted); }
+.gallery--11 .gallery__arrows { display: flex; gap: var(--space-16); margin-left: auto; }
+.gallery--11 .gallery__arrows button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--fg);
+  cursor: pointer;
+}
+.gallery--11 .gallery__arrows button:hover { color: var(--fg-muted); }
+
+.gallery--11 .sec__sub { margin-top: var(--space-96); }
+
+@media (min-width: 769px) {
+  .gallery--11 .sec__label { grid-column: 1 / 7; }
+  .gallery--11 .gallery__slider { grid-column: 1 / -1; }
+  .gallery--11 .gallery__controls {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: var(--grid-gap);
+  }
+  .gallery--11 .gallery__ctl-label { grid-column: 1 / 4; }
+  .gallery--11 .gallery__count { grid-column: 4 / 7; }
+  .gallery--11 .gallery__arrows { grid-column: 10 / -1; justify-self: end; margin-left: 0; }
+  .gallery--11 .sec__sub { grid-column: 7 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .gallery--11 .sec__sub br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .gallery--11 .sec__label { margin-bottom: var(--space-24); }
+  .gallery--11 .gallery__slider .ph { width: var(--slide-w-m); }
+  .gallery--11 .gallery__controls { margin-right: 0; }
+}

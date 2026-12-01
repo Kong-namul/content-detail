@@ -1,0 +1,70 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 05 흐르는 초대 문구 + 원형 버튼 — 참고: MadeByShape
+   좌우 여백 0 · 글자 띠 두 줄이 화면 양끝을 넘고 서로 어긋남(정지 상태) · 가운데 원형 버튼 · 푸터 한 줄
+   ========================================================================== */
+.pat {
+  --mq-shift-1: -18%;
+  --mq-shift-2: -42%;
+  --orb-d: 96px;
+  --orb-d-m: 64px;
+}
+
+.cta--05 {
+  padding-inline: 0;
+  overflow: clip;
+}
+
+.cta--05 .cta__rows {
+  position: relative;
+  overflow: clip;
+}
+
+.cta--05 .cta__row {
+  white-space: nowrap;
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+.cta--05 .cta__row:first-child { transform: translateX(var(--mq-shift-1)); }
+.cta--05 .cta__row:nth-child(2) { transform: translateX(var(--mq-shift-2)); }
+
+.cta--05 .cta__phrase {
+  display: inline-block;
+  margin-right: var(--space-48);
+}
+
+.cta--05 .cta__orb {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--orb-d);
+  height: var(--orb-d);
+  border-radius: 50%;
+  background: var(--fg);
+  color: var(--bg);
+  font-size: var(--fs-32);
+  line-height: var(--lh-none);
+}
+.cta--05 .cta__orb:hover {
+  background: var(--fg-muted);
+}
+
+.cta--05 .cta__next {
+  padding-inline: var(--gutter);
+  margin-top: var(--space-72);
+  font-size: var(--fs-18);
+}
+
+@media (max-width: 768px) {
+  .cta--05 .cta__orb {
+    width: var(--orb-d-m);
+    height: var(--orb-d-m);
+    font-size: var(--fs-24);
+  }
+}

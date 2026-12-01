@@ -1,0 +1,60 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 02 가운데 질문 + 알약 버튼 — 참고: Cuberto, Cheil
+   모두 가운데 정렬 · 배경 그래픽 2~12칸 · 질문 3~11칸(그래픽 아래 1/4에 겹침) · 설명 4~10칸 · 알약 하나 · 푸터 한 줄
+   ========================================================================== */
+.pat {
+  --cta-glow-lift: var(--space-120);
+  --cta-glow-lift-m: var(--space-48);
+}
+
+.cta--02 { text-align: center; }
+
+.cta--02 .cta__glow {
+  border-radius: var(--radius-media);
+}
+
+.cta--02 .sec__statement {
+  position: relative;
+  margin-top: calc(-1 * var(--cta-glow-lift));
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.cta--02 .sec__sub {
+  margin-top: var(--space-32);
+  text-align: center;
+}
+
+.cta--02 .sec__btn {
+  justify-self: center;
+  margin-top: var(--space-48);
+  padding: var(--space-16) var(--space-32);
+  font-size: var(--fs-18);
+}
+
+.cta--02 .cta__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+  text-align: center;
+}
+
+@media (min-width: 769px) {
+  .cta--02 .cta__glow { grid-column: 2 / 12; }
+  .cta--02 .sec__statement { grid-column: 3 / 11; }
+  .cta--02 .sec__sub { grid-column: 4 / 10; }
+}
+
+@media (max-width: 1200px) {
+  .cta--02 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .cta--02 .sec__statement { margin-top: calc(-1 * var(--cta-glow-lift-m)); }
+  .cta--02 .cta__next { margin-top: var(--space-72); }
+}

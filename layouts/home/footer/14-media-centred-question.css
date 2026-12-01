@@ -1,0 +1,86 @@
+/* ==========================================================================
+   홈페이지 섹션 · 푸터 14 영상 위 가운데 질문 — 참고: AKQA, Immersive Garden
+   화면 높이 영상 자리 위 · 가운데 큰 질문 2줄 → 입력 상자 + 칩 5개 → 바닥 왼쪽 1~4칸 법적 링크 · 오른쪽 7~12칸 회사 링크. 뒤: 없음
+   ========================================================================== */
+.pat {
+  --q-h: 100vh;
+  --ask-w: 600px;
+}
+
+.footer--14 {
+  position: relative;
+  min-height: var(--q-h);
+  padding: var(--space-120) var(--gutter) var(--space-48);
+  overflow: hidden;
+}
+
+/* 자리표시 글자는 왼쪽 아래로 보내 질문과 겹치지 않게 */
+.footer--14 .footer__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  height: auto;
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+.footer--14 > :not(.footer__media) {
+  position: relative;
+  z-index: 1;
+}
+
+.footer--14 .footer__q {
+  justify-self: center;
+  text-align: center;
+  text-wrap: balance;
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.footer--14 .footer__q:lang(en) { text-transform: uppercase; }
+
+.footer--14 .footer__ask {
+  justify-self: center;
+  width: min(var(--ask-w), 100%);
+  margin-top: var(--space-96);
+  padding: var(--space-16);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--bg);
+}
+.footer--14 .footer__ask-ph {
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+}
+.footer--14 .sec__chips { margin-top: var(--space-32); }
+
+.footer--14 .footer__legal,
+.footer--14 .footer__more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-24);
+  font-size: var(--fs-14);
+}
+.footer--14 .footer__more { justify-self: end; }
+.footer--14 .footer__legal a,
+.footer--14 .footer__more a { text-decoration: underline; text-decoration-thickness: 1px; }
+
+@media (min-width: 769px) {
+  .footer--14 { grid-template-rows: auto auto 1fr auto; }
+  .footer--14 .footer__q { grid-row: 1; }
+  .footer--14 .footer__ask { grid-row: 2; }
+  .footer--14 .footer__legal { grid-column: 1 / 5; grid-row: 4; align-self: end; }
+  .footer--14 .footer__more { grid-column: 7 / -1; grid-row: 4; align-self: end; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .footer--14 .footer__legal { grid-column: 1 / 7; }
+}
+
+@media (max-width: 768px) {
+  .footer--14 { min-height: auto; }
+  .footer--14 .footer__q br { display: none; }
+  .footer--14 .footer__ask { margin-top: var(--space-48); }
+  .footer--14 .footer__legal { margin-top: var(--space-96); }
+  .footer--14 .footer__more { justify-self: start; margin-top: var(--space-12); }
+}

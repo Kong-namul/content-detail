@@ -1,0 +1,53 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 14 엔딩 크레딧 카드 — 참고: Awwwards Become RSTLSS
+   흰 페이지의 마지막 장면 21:9 → 전체 폭 어두운 띠(카드 3장, 56vh) → 다시 흰 페이지의 다음 프로젝트
+   ========================================================================== */
+.pat {
+  --card-h: 56vh;
+  --card-h-m: 40vh;
+}
+
+.credits--14 .sec__media { margin-bottom: var(--space-120); }
+
+.credits--14 .credits__roll {
+  margin-inline: calc(var(--gutter) * -1);
+  padding: var(--space-120) var(--gutter);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  text-align: center;
+}
+.credits--14 .credits__card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: var(--card-h);
+}
+.credits--14 .credits__role {
+  margin-bottom: var(--space-12);
+  font-size: var(--fs-14);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+  color: var(--fg-inverse-muted);
+}
+.credits--14 .credits__person {
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.credits--14 .credits__person:lang(en) { text-transform: uppercase; }
+.credits--14 .credits__studio {
+  margin-top: var(--space-48);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+.credits--14 .credits__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+}
+
+@media (max-width: 768px) {
+  .credits--14 .credits__card { min-height: var(--card-h-m); }
+}

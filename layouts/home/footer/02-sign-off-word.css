@@ -1,0 +1,106 @@
+/* ==========================================================================
+   홈페이지 섹션 · 푸터 02 작별 인사 한 단어 — 참고: Huge
+   검은 면 · 맨 위 1~12칸 인사 한 단어 → 굵은 메뉴 1~3칸 · 작은 링크 4~6칸 · 뉴스레터 7~12칸 → 저작권 줄
+   ========================================================================== */
+.footer--02 {
+  padding-top: var(--space-120);
+  padding-bottom: var(--space-24);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.footer--02 .footer__bye {
+  font-size: var(--fs-display-0);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  margin-bottom: var(--space-120);
+}
+
+.footer--02 .footer__nav {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+.footer--02 .footer__nav li + li { margin-top: var(--space-16); }
+
+.footer--02 .footer__minor {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-inverse-muted);
+}
+.footer--02 .footer__minor li + li { margin-top: var(--space-12); }
+
+.footer--02 .footer__news-title {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+.footer--02 .footer__form {
+  display: flex;
+  align-items: center;
+  margin-top: var(--space-24);
+  padding-block: var(--space-12);
+  border-bottom: 1px solid var(--fg-inverse-muted);
+}
+.footer--02 .footer__form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  color: inherit;
+  font: inherit;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+}
+.footer--02 .footer__form input::placeholder { color: var(--fg-inverse-muted); }
+.footer--02 .footer__send {
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font-size: var(--fs-24);
+  line-height: var(--lh-none);
+}
+.footer--02 .footer__fine {
+  margin-top: var(--space-12);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+.footer--02 .footer__fine a { text-decoration: underline; text-decoration-thickness: 1px; }
+
+.footer--02 .footer__legal {
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+.footer--02 .footer__legal-link {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+}
+.footer--02 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+
+@media (min-width: 769px) {
+  .footer--02 .footer__bye { grid-row: 1; }
+  .footer--02 .footer__nav { grid-column: 1 / 4; grid-row: 2; }
+  .footer--02 .footer__minor { grid-column: 4 / 7; grid-row: 2; }
+  .footer--02 .footer__news { grid-column: 7 / -1; grid-row: 2; }
+  .footer--02 .footer__legal { grid-column: 1 / 10; grid-row: 3; margin-top: var(--space-120); }
+  .footer--02 .footer__legal-link { grid-column: 10 / -1; grid-row: 3; justify-self: end; margin-top: var(--space-120); }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .footer--02 .footer__nav { grid-column: 1 / 5; }
+  .footer--02 .footer__minor { grid-column: 5 / 9; }
+  .footer--02 .footer__news { grid-column: 1 / -1; grid-row: 3; margin-top: var(--space-72); }
+  .footer--02 .footer__legal,
+  .footer--02 .footer__legal-link { grid-row: 4; }
+}
+
+@media (max-width: 768px) {
+  .footer--02 .footer__bye { margin-bottom: var(--space-72); }
+  .footer--02 .footer__minor,
+  .footer--02 .footer__news,
+  .footer--02 .footer__legal { margin-top: var(--space-48); }
+  .footer--02 .footer__legal-link { justify-self: start; margin-top: var(--space-12); }
+}

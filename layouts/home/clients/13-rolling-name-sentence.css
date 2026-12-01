@@ -1,0 +1,95 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 13 문장 + 넘어가는 클라이언트 이름 — 참고: AREA 17
+   화면 끝까지 영상 무대 · 문장 1~3칸 + 이름 4~12칸 (지나간 이름 3개는 흐리게, 지금 이름만 흰색) · 버튼 1~4칸 → 무대 밖 회사 소개 문장 1~9칸
+   ========================================================================== */
+.pat {
+  --roll-stage-h: 760px;
+}
+
+.clients--13 {
+  padding-top: 0;
+  padding-bottom: var(--space-120);
+}
+
+.clients--13 .clients__stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  align-content: end;
+  min-height: var(--roll-stage-h);
+  margin-inline: calc(var(--gutter) * -1);
+  padding: var(--space-72) var(--gutter);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+/* 영상 자리: 흰 글자 대비를 보이려고 어둡게, 라벨은 오른쪽 아래로 */
+.clients--13 .clients__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: var(--space-24);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse-muted);
+}
+
+.clients--13 .clients__lead,
+.clients--13 .clients__names,
+.clients--13 .sec__btn {
+  position: relative;
+  z-index: 1;
+}
+
+.clients--13 .clients__lead,
+.clients--13 .clients__names li {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+.clients--13 .clients__lead { align-self: end; }
+
+.clients--13 .clients__names {
+  display: grid;
+  row-gap: var(--space-4);
+  align-self: end;
+}
+.clients--13 .clients__names li { color: var(--fg-inverse-muted); }
+.clients--13 .clients__names li[aria-current="true"] { color: var(--fg-inverse); }
+
+.clients--13 .clients__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+
+@media (min-width: 769px) {
+  .clients--13 .clients__lead { grid-column: 1 / 4; grid-row: 1; }
+  .clients--13 .clients__names { grid-column: 4 / -1; grid-row: 1; }
+  .clients--13 .sec__btn { grid-column: 1 / 5; grid-row: 2; margin-top: var(--space-48); }
+  .clients--13 .clients__next { grid-column: 1 / 10; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .clients--13 .clients__lead,
+  .clients--13 .clients__names li { font-size: var(--fs-32); }
+}
+
+@media (max-width: 768px) {
+  .clients--13 .clients__stage {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    padding: var(--space-48) var(--gutter);
+  }
+  .clients--13 .clients__lead,
+  .clients--13 .clients__names li { font-size: var(--fs-32); }
+  .clients--13 .clients__names { margin-top: var(--space-24); }
+  /* 지나간 이름은 마지막 하나만 남긴다 */
+  .clients--13 .clients__names li:nth-child(-n + 2) { display: none; }
+  .clients--13 .sec__btn { margin-top: var(--space-32); }
+  .clients--13 .clients__next { font-size: var(--fs-24); }
+}

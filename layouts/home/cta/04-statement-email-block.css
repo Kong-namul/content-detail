@@ -1,0 +1,67 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 04 문장 + 같은 크기 이메일 — 참고: basement.studio
+   어두운 면 · 라벨 → 문장 2줄 → 이메일이 문장과 같은 크기 · 같은 굵기로 이어짐 (모두 2~11칸) → 푸터 한 줄
+   ========================================================================== */
+.cta--04 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.cta--04 .sec__label {
+  font-size: var(--fs-24);
+  color: var(--fg-inverse-muted);
+}
+
+.cta--04 .sec__statement,
+.cta--04 .cta__email {
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.cta--04 .sec__statement {
+  margin-top: var(--space-16);
+  color: var(--fg-inverse);
+}
+.cta--04 .cta__email {
+  justify-self: start;
+  max-width: 100%;
+  color: var(--fg-inverse);
+  text-decoration: none;
+}
+.cta--04 .cta__email:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: var(--ul-offset);
+}
+
+.cta--04 .cta__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-18);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .cta--04 .sec__label,
+  .cta--04 .sec__statement,
+  .cta--04 .cta__email,
+  .cta--04 .cta__next { grid-column: 2 / 11; }
+}
+
+@media (max-width: 1200px) {
+  .cta--04 .sec__statement:lang(en) br { display: none; }
+}
+
+/* 769~1200px: 72px 주소가 2~10칸 폭을 넘는다 → 48px */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cta--04 .cta__email { font-size: var(--fs-48); }
+}
+
+@media (max-width: 768px) {
+  .cta--04 .sec__label { font-size: var(--fs-18); }
+  .cta--04 .cta__email {
+    font-size: var(--fs-32);
+    overflow-wrap: anywhere;
+  }
+  .cta--04 .cta__next { margin-top: var(--space-72); }
+}

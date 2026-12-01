@@ -1,0 +1,136 @@
+/* ==========================================================================
+   홈페이지 섹션 · 푸터 15 둥근 패널 + 사이트맵 — 참고: Big Human
+   화면 가장자리에서 들어간 둥근 패널 1개 · 안쪽 12칸: 로고 + 문의 문장 → 선 → 연락처 · 메뉴 · 목록 3열 → 뉴스레터 → 법적 줄. 뒤: 없음
+   ========================================================================== */
+.footer--15 { padding: var(--space-48) var(--gutter); }
+
+.footer--15 .footer__panel {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  padding: var(--space-48);
+  border-radius: var(--radius-media);
+  background: var(--surface);
+}
+
+.footer--15 .footer__logo {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+
+.footer--15 .footer__pitch {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: var(--space-24);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.footer--15 .footer__pitch p a { font-weight: var(--fw-medium); }
+.footer--15 .footer__arrow {
+  flex: none;
+  padding: var(--space-16) var(--space-24);
+  border-radius: var(--radius-pill);
+  background: var(--bg);
+  font-size: var(--fs-24);
+  line-height: var(--lh-none);
+}
+
+.footer--15 .footer__rule {
+  height: 1px;
+  margin-block: var(--space-48);
+  background: var(--line);
+}
+
+.footer--15 .footer__contact,
+.footer--15 .footer__menu,
+.footer--15 .footer__col {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.footer--15 .footer__social { margin-top: var(--space-24); }
+.footer--15 .footer__menu { font-weight: var(--fw-semibold); }
+.footer--15 .footer__h {
+  margin-bottom: var(--space-12);
+  font-weight: var(--fw-semibold);
+}
+
+.footer--15 .footer__news {
+  margin-top: var(--space-72);
+  font-size: var(--fs-18);
+}
+.footer--15 .footer__field {
+  display: flex;
+  margin-top: var(--space-12);
+  padding: var(--space-8) var(--space-8) var(--space-8) var(--space-24);
+  border-radius: var(--radius-pill);
+  background: var(--bg);
+}
+.footer--15 .footer__field input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--fg);
+  font-family: inherit;
+  font-size: var(--fs-22);
+}
+.footer--15 .footer__field input::placeholder { color: var(--fg-muted); }
+.footer--15 .footer__field button {
+  padding: var(--space-8) var(--space-16);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--fg);
+  font-family: inherit;
+  font-size: var(--fs-22);
+  cursor: pointer;
+}
+
+.footer--15 .footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-24);
+  margin-top: var(--space-72);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+}
+
+@media (min-width: 769px) {
+  .footer--15 .footer__logo { grid-column: 1 / 4; grid-row: 1; }
+  .footer--15 .footer__pitch { grid-column: 5 / -1; grid-row: 1; }
+  .footer--15 .footer__rule { grid-column: 1 / -1; grid-row: 2; }
+  .footer--15 .footer__contact { grid-column: 1 / 3; grid-row: 3; }
+  .footer--15 .footer__menu { grid-column: 3 / 5; grid-row: 3; }
+  .footer--15 .footer__menu + .footer__col { grid-column: 6 / 8; grid-row: 3; }
+  .footer--15 .footer__menu + .footer__col + .footer__col { grid-column: 8 / 10; grid-row: 3; }
+  .footer--15 .footer__menu + .footer__col + .footer__col + .footer__col { grid-column: 10 / -1; grid-row: 3; }
+  .footer--15 .footer__news { grid-column: 1 / 5; grid-row: 4; }
+  .footer--15 .footer__legal { grid-column: 1 / -1; grid-row: 5; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .footer--15 .footer__pitch { grid-column: 1 / -1; grid-row: 2; justify-self: start; margin-top: var(--space-24); }
+  .footer--15 .footer__rule { grid-row: 3; }
+  .footer--15 .footer__contact { grid-column: 1 / 5; grid-row: 4; }
+  .footer--15 .footer__menu { grid-column: 5 / 9; grid-row: 4; }
+  .footer--15 .footer__menu + .footer__col { grid-column: 1 / 5; grid-row: 5; margin-top: var(--space-48); }
+  .footer--15 .footer__menu + .footer__col + .footer__col { grid-column: 5 / 9; grid-row: 5; margin-top: var(--space-48); }
+  .footer--15 .footer__menu + .footer__col + .footer__col + .footer__col { grid-column: 9 / -1; grid-row: 5; margin-top: var(--space-48); }
+  .footer--15 .footer__news { grid-column: 1 / 7; grid-row: 6; }
+  .footer--15 .footer__legal { grid-row: 7; }
+}
+
+@media (max-width: 768px) {
+  .footer--15 .footer__panel {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-32);
+    padding: var(--space-24);
+  }
+  .footer--15 .footer__panel > * { grid-column: 1 / -1; }
+  .footer--15 .footer__pitch { flex-wrap: wrap; justify-self: start; }
+  .footer--15 .footer__rule { margin-block: 0; }
+  .footer--15 .footer__news,
+  .footer--15 .footer__legal { margin-top: 0; }
+}

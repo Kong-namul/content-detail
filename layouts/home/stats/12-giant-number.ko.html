@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>숫자·성과 12 문장 + 화면을 채우는 숫자 하나 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="12-giant-number.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="12-giant-number.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#stats">← 홈페이지 섹션 · 숫자·성과</a>
+    <h1 class="bar__title">숫자·성과 12 문장 + 화면을 채우는 숫자 하나</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="12-giant-number.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec stats stats--12">
+        <p class="sec__statement">지난 12년 동안 <br>240개가 넘는 브랜드와 프로덕트를 <br>세상에 내보냈습니다.</p>
+        <p class="sec__sub">개수가 중요하지는 않습니다. 다만 한 번 맡은 일을 출시 뒤까지 운영해 본 경험이 쌓여, 다음 프로젝트의 첫 질문이 더 정확해졌습니다.</p>
+        <p class="stats__giant">247</p>
+        <p class="stats__next">클라이언트 · 함께한 86개 브랜드</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">회사를 대표하는 숫자가 하나이고, 그 숫자를 설명하는 문장을 먼저 읽힌 뒤 숫자로 쾅 찍고 싶을 때 쓴다. 문장에는 어림수, 숫자에는 정확한 값을 쓰면 숫자가 '증거'로 읽힌다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="2~12칸에 굵은 세 줄 문장과 두 줄 문단이 놓인다. 그 아래 1~11칸 안쪽 오른쪽 끝에 맞춘 거대한 숫자 하나가 화면을 채운다. 맨 아래에 선과 다음 섹션 줄이 있다.">
+          <rect class="dg-text" x="40" y="14" width="110" height="10"/>
+          <rect class="dg-text" x="40" y="28" width="220" height="10"/>
+          <rect class="dg-text" x="40" y="42" width="140" height="10"/>
+          <rect class="dg-sub" x="40" y="60" width="230" height="4"/>
+          <rect class="dg-sub" x="40" y="68" width="210" height="4"/>
+          <rect class="dg-text" x="110" y="86" width="180" height="78"/>
+          <rect class="dg-sub" x="16" y="176" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="186" width="110" height="5"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">VinylC — About</th><td>문장 54px / 700(자간 -2.25px), 문단 18px / 500, 숫자 480px / 400</td><td>문장 80px(1.49), 숫자 566px</td><td>문장 · 문단 14.1%부터(문단 960px), 숫자 상자 6.8%~86% 오른쪽 정렬, 문장 위 여백 210</td><td>없음</td><td>'대한민국의 경제를 선도하는…' 문장 + 클라이언트 슬라이드</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.vinylc.com/ko/about" target="_blank" rel="noopener noreferrer">VinylC — About</a> — 회사 소개 중간. '지난 20년 동안 500여 개…' 굵은 세 줄 문장과 문단 아래에, 정확한 숫자 '558' 하나가 480px로 오른쪽 정렬되어 화면을 채우는 모양을 본다. 문장은 어림수, 숫자는 정확한 값이다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제 480px은 공통 최대를 크게 넘는다. 200px 넘는 거대 숫자 전용 --fs-display-0(1440px에서 288px)으로 재현하고, 실제보다 작다는 점을 노트에 적는다.</li>
+          <li>숫자 아래에 라벨을 달지 않는다. 바로 위 문장이 설명이라서, 라벨을 붙이면 같은 말을 두 번 하게 된다.</li>
+          <li>문장의 어림수(240개가 넘는)와 숫자(247)가 서로 맞아야 한다. 어긋나면 증거가 아니라 오류로 보인다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="11-giant-rows.ko.html">← 11 화면 폭 거대 숫자 줄</a>
+          <a class="pager__list" href="../../../home.html#stats">목록</a>
+          <a class="pager__next" href="13-map-numbers.ko.html">13 지도 위 숫자 세 줄 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

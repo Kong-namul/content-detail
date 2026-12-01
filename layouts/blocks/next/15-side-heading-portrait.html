@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Next project 15 Side heading, portrait cards — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="15-side-heading-portrait.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="15-side-heading-portrait.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#next">← Project blocks · Next project</a>
+    <h1 class="bar__title">Next project 15 Side heading, portrait cards</h1>
+    <p class="lang-switch"><a href="15-side-heading-portrait.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec next next--15">
+        <p class="next__credits">Credits — Design lead Hayun Kim · Development Seojun Park</p>
+        <div class="next__side">
+          <span class="next__heading">More projects</span>
+          <a class="next__all" href="#">View all work</a>
+        </div>
+        <a class="next__card" href="#">
+          <div class="ph r-3x4 sec__media" role="img" aria-label="Work image placeholder">WORK · 3:4</div>
+          <p class="next__cap">Yeongdo Ferry — Wayfinding</p>
+        </a>
+        <a class="next__card" href="#">
+          <div class="ph r-3x4 sec__media" role="img" aria-label="Work image placeholder">WORK · 3:4</div>
+          <p class="next__cap">Northmere Library — Visual identity</p>
+        </a>
+        <a class="next__card" href="#">
+          <div class="ph r-3x4 sec__media" role="img" aria-label="Work image placeholder">WORK · 3:4</div>
+          <p class="next__cap">Onuljang App Renewal — Digital product</p>
+        </a>
+        <p class="next__foot">Ondo Studio · Seongsu, Seoul · Yeongdo, Busan</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to show related work as weighty portrait images with the heading set aside in its own column. The dark ground and deep padding mark it as the last spread of the page.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A dark ground across the full width. The heading and link sit in columns 1 to 3 on the left; three portrait images with captions sit in columns 4 to 6, 7 to 9 and 10 to 12.">
+          <rect class="dg-sub" x="0" y="16" width="320" height="168"/>
+          <rect class="dg-text" x="16" y="40" width="60" height="8"/>
+          <rect class="dg-label" x="16" y="54" width="40" height="4"/>
+          <rect class="dg-media" x="88" y="40" width="68" height="92"/>
+          <rect class="dg-label" x="88" y="138" width="52" height="4"/>
+          <rect class="dg-media" x="160" y="40" width="68" height="92"/>
+          <rect class="dg-label" x="160" y="138" width="56" height="4"/>
+          <rect class="dg-media" x="232" y="40" width="72" height="92"/>
+          <rect class="dg-label" x="232" y="138" width="60" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Studio Dumbar</th><td>Heading h3 30px (at 1240px and up; 20→30px proportional between 480 and 1240px)</td><td>—</td><td>At 1240px and up the heading column is 3/12 and each card 4/12 of a 9/12 group. Video aspect-ratio 4/5. At 64em and up padding 240px top and bottom, background #000</td><td>More projects heading + grey link (visible only at 64em and up)</td><td>Caption names grey, white on hover. On mobile the cards are a swipe row at 9/12 width</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://studiodumbar.com/work/apple" target="_blank" rel="noopener noreferrer">Studio Dumbar</a> — Black background, a More projects heading and grey link in the left three columns, three 4:5 portrait cards with grey captions in the right nine (source CSS)</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Put the link in the left column too, so it carries weight. A heading alone leaves the left empty and the cards lean right.</li>
+          <li>Portrait cards (3:4) are about 430px tall at 1440. With 240px padding top and bottom the block exceeds one screen; scale the padding down with them.</li>
+          <li>Captions are --fg-inverse-muted and go --fg-inverse on hover. Start them white and there is nothing left to highlight with.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="14-four-up-row.html">← 14 Four-up row</a>
+          <a class="pager__list" href="../../../blocks.html#next">List</a>
+          <a class="pager__next" href="16-overflow-row-back.html">16 Overflowing row with back button →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

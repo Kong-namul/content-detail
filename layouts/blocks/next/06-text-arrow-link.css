@@ -1,0 +1,49 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 06 글자와 화살표 링크 — 참고: Dogstudio
+   선 아래 라벨 · 이름 48px · 화살표 링크가 3~10칸에 쌓이고 링크만 한 단 들여 쓴다. 이미지 없음
+   ========================================================================== */
+.next--06 { padding: var(--space-48) var(--gutter); }
+
+.next--06 .next__credits {
+  padding-bottom: var(--space-24);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.next--06 .next__footer {
+  margin-top: var(--space-72);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+}
+
+.next--06 .sec__label {
+  margin-top: var(--space-96);
+  font-weight: var(--fw-bold);
+}
+.next--06 .sec__label:lang(en) {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.next--06 .sec__statement {
+  margin-top: var(--space-24);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+}
+.next--06 .next__go {
+  display: block;
+  justify-self: start;
+  margin-top: var(--space-48);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  text-decoration: none;
+}
+
+@media (min-width: 769px) {
+  .next--06 .sec__label,
+  .next--06 .sec__statement,
+  .next--06 .next__go { grid-column: 3 / 11; }
+  .next--06 .sec__statement { font-size: var(--fs-48); }
+  .next--06 .next__go { padding-left: var(--space-48); }
+}

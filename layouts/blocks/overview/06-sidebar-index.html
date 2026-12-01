@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overview & meta 06 Sticky sidebar index — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="06-sidebar-index.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="06-sidebar-index.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#overview">← Project blocks · Overview & meta</a>
+    <h1 class="bar__title">Overview & meta 06 Sticky sidebar index</h1>
+    <p class="lang-switch"><a href="06-sidebar-index.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec overview overview--06">
+        <aside class="overview__side" aria-label="Chapter contents">
+          <p class="sec__statement overview__title">Tamo Bank</p>
+          <p class="sec__statement overview__tagline">Banking that fits in one line</p>
+          <p class="overview__meta"><span>Banking</span><span class="overview__dot" aria-hidden="true">·</span><span>2026</span></p>
+          <ol class="overview__toc">
+            <li><a href="#" aria-current="true">Challenge</a></li>
+            <li><a href="#">Symbol and grid</a></li>
+            <li><a href="#">Photography</a></li>
+            <li><a href="#">Illustration</a></li>
+            <li><a href="#">App screens</a></li>
+            <li><a href="#">Launch</a></li>
+          </ol>
+        </aside>
+        <div class="overview__main">
+          <p class="sec__label">Challenge</p>
+          <p class="overview__text">Tamo Bank started with a single fee-free account. Past four million customers, its products had grown to ten, from cards and loans to insurance.</p>
+          <p class="overview__text">Each new product made the app more complex, and the original promise of simple banking began to blur.</p>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="App screen video placeholder">APP SCREEN VIDEO · 16:9</div>
+          <p class="sec__label overview__next">Symbol and grid</p>
+          <p class="overview__text-s">We built a system that explains every product with a single rounded square.</p>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for full rebrand cases with four to six chapters. Pinning the title, meta and contents in one sidebar turns the overview into a map that stays with the reader.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Columns 1 to 3 hold the title, a tagline and a small meta line, followed by a contents list with a dot on the current entry and five more lines. After a one-column gap, columns 5 to 12 run down from a chapter label and two paragraph lines to a large image placeholder, then the next chapter label and one line.">
+          <rect class="dg-text" x="16" y="16" width="52" height="7"/>
+          <rect class="dg-sub" x="16" y="26" width="60" height="7"/>
+          <rect class="dg-label" x="16" y="38" width="40" height="3"/>
+          <rect class="dg-text" x="16" y="55" width="4" height="4"/>
+          <rect class="dg-label" x="24" y="54" width="30" height="5"/>
+          <rect class="dg-sub" x="24" y="63" width="44" height="4"/>
+          <rect class="dg-sub" x="24" y="71" width="50" height="4"/>
+          <rect class="dg-sub" x="24" y="79" width="40" height="4"/>
+          <rect class="dg-sub" x="24" y="87" width="46" height="4"/>
+          <rect class="dg-sub" x="24" y="95" width="30" height="4"/>
+          <rect class="dg-label" x="112" y="16" width="24" height="3"/>
+          <rect class="dg-text" x="112" y="24" width="176" height="7"/>
+          <rect class="dg-text" x="112" y="35" width="168" height="7"/>
+          <rect class="dg-text" x="112" y="46" width="180" height="7"/>
+          <rect class="dg-text" x="112" y="57" width="120" height="7"/>
+          <rect class="dg-media" x="112" y="74" width="192" height="90"/>
+          <rect class="dg-label" x="112" y="176" width="40" height="3"/>
+          <rect class="dg-sub" x="112" y="184" width="160" height="5"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Koto — Nubank</th><td>Title and tagline 1.5rem (24px) / 300 condensed, meta 11px mono caps, contents 1rem (16px)</td><td>Title 1.2, contents 1.25</td><td>Sidebar width 20rem (320px), sticky top 0 · height 100svh from md up, contents items 0.5rem above and below</td><td>BANKING · 2026 — separated by 2px dots</td><td>Right-hand text (Challenge) scrolls</td><td>Source CSS</td></tr>
+              <tr><th scope="row">Ragged Edge — Granola</th><td>Chapters button at default size</td><td>—</td><td>fixed bottom 0 · left 0, 30px away from 1200px up, pressing opens the list above the button</td><td>Overview · Define · Create · Commit · The different reality</td><td>Anchors such as #overview</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://koto.com/projects/nubank" target="_blank" rel="noopener noreferrer">Koto — Nubank</a> — A 320px sidebar pinned at full screen height: title and tagline in light 24px, a mono BANKING · 2026 line, then the chapter list from Challenge, with a small dot before the current chapter.</li>
+          <li><a class="ref__link" href="https://raggededge.com/partnerships/granola" target="_blank" rel="noopener noreferrer">Ragged Edge — Granola</a> — The same chapter list folded into one Chapters button at the bottom left; pressing it unfolds Overview, Define, Create and Commit upwards.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Six entries at most. More and the sidebar outgrows the screen, which breaks the pinning.</li>
+          <li>Mark the current chapter quietly, with a dot or darker text. Heavy emphasis in the sidebar draws the eye before the text.</li>
+          <li>Leave one empty column between the sidebar (1–3) and the text (from 5). Without it the contents and text read as one block.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="05-push-panel.html">← 05 Push-open panel</a>
+          <a class="pager__list" href="../../../blocks.html#overview">List</a>
+          <a class="pager__next" href="07-numbered-contents.html">07 Intro + numbered contents →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

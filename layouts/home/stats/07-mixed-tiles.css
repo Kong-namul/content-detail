@@ -1,0 +1,110 @@
+/* ==========================================================================
+   홈페이지 섹션 · 숫자·성과 07 숫자 타일과 문장 타일 섞기 (3+2) — 참고: Cuberto — Home
+   라벨 2~4칸 + 문단 5~11칸 → 타일 2~11칸 (윗줄 2칸 폭 3장 · 아랫줄 3칸 폭 2장, 숫자 타일만 채움) → 뒤: 다음 섹션 제목 줄
+   ========================================================================== */
+.pat {
+  --tile-h: 270px;
+  --icon-size: 32px;
+  --tile-text-w: 300px;
+}
+
+.stats--07 .sec__label {
+  font-weight: var(--fw-medium);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.stats--07 .sec__sub {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  color: var(--fg);
+}
+
+.stats--07 .stats__tiles {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--space-16);
+  margin-top: var(--space-72);
+}
+.stats--07 .stats__tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-48);
+  min-height: var(--tile-h);
+  padding: var(--space-32);
+  border-radius: var(--radius-card);
+  grid-column: span 2;
+}
+.stats--07 .stats__tile--num { background: var(--surface); }
+.stats--07 .stats__tile--text { background: transparent; border: 1px solid var(--line); }
+
+.stats--07 .stats__icon {
+  display: block;
+  flex: none;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  border: 2px solid currentColor;
+  border-radius: var(--radius-pill);
+}
+
+.stats--07 .stats__figure { display: block; }
+.stats--07 .stats__num {
+  display: block;
+  font-size: var(--fs-72);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.stats--07 .stats__caption {
+  display: block;
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.stats--07 .stats__text {
+  display: block;
+  max-width: var(--tile-text-w);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+/* 영문은 문장이 길어 타일 안에서 저절로 줄을 바꾼다 */
+.stats--07 .stats__text:lang(en) br { display: none; }
+
+.stats--07 .stats__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+
+@media (min-width: 769px) {
+  .stats--07 .sec__label { grid-column: 2 / 5; }
+  .stats--07 .sec__sub { grid-column: 5 / 12; }
+  .stats--07 .stats__tiles { grid-column: 2 / 12; }
+  .stats--07 .stats__tile:nth-child(n + 4) { grid-column: span 3; }
+  .stats--07 .stats__next { grid-column: 2 / 12; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .stats--07 .sec__label,
+  .stats--07 .stats__tiles,
+  .stats--07 .stats__next { grid-column: 1 / -1; }
+  .stats--07 .sec__sub { grid-column: 1 / -1; margin-top: var(--space-16); }
+  .stats--07 .stats__tile { padding: var(--space-24); }
+  .stats--07 .stats__num { font-size: var(--fs-48); }
+  .stats--07 .stats__text { font-size: var(--fs-18); }
+  .stats--07 .stats__text br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .stats--07 .sec__sub { margin-top: var(--space-16); }
+  .stats--07 .stats__tiles { grid-template-columns: minmax(0, 1fr); gap: var(--space-12); margin-top: var(--space-48); }
+  .stats--07 .stats__tile,
+  .stats--07 .stats__tile:nth-child(n + 4) { grid-column: span 1; min-height: 0; gap: var(--space-32); padding: var(--space-24); }
+  .stats--07 .stats__num { font-size: var(--fs-48); }
+  .stats--07 .stats__text br { display: none; }
+  .stats--07 .stats__next { font-size: var(--fs-32); }
+}

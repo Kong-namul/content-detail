@@ -112,8 +112,32 @@ button {
 .r-9x16 { aspect-ratio: 9 / 16; }
 
 /* --------------------------------------------------------------------------
-   확인용 index.html 목록 (상세 페이지에서는 쓰지 않음)
+   확인용 목록 index.html · blocks.html · home.html · about.html (상세 페이지에서는 쓰지 않음)
+   탭 4개가 좁은 화면에서 넘치지 않게 줄바꿈한다.
    -------------------------------------------------------------------------- */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 32px;
+  margin-bottom: 48px;
+  border-bottom: 1px solid var(--line);
+}
+
+.tabs__item {
+  padding: 12px 0;
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.tabs__item[aria-current="page"] {
+  color: var(--fg);
+  border-bottom-color: var(--fg);
+}
+
+.tabs__item:hover { color: var(--fg); }
+
 .catalog {
   max-width: 880px;
   margin: 0 auto;
@@ -163,6 +187,39 @@ button {
 
 .catalog__note {
   margin-top: 48px;
+  color: var(--fg-muted);
+  font-size: var(--fs-14);
+}
+
+/* 레이아웃 라이브러리 목록: 종류 묶음 제목의 영문 이름, 패턴 줄(국문 링크 + 작은 EN 링크), 빈 종류 */
+.catalog__muted {
+  color: var(--fg-muted);
+}
+
+.catalog__item {
+  display: flex;
+  gap: 24px;
+}
+
+.catalog__item > a:first-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.catalog__list .catalog__en {
+  flex: none;
+  color: var(--fg-muted);
+  font-size: var(--fs-14);
+}
+
+.catalog__list .catalog__en:hover {
+  color: var(--fg);
+}
+
+.catalog__empty {
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
   color: var(--fg-muted);
   font-size: var(--fs-14);
 }

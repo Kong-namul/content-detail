@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>히어로 11 돌아가는 이름 목록 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="11-rotating-names.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="11-rotating-names.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← 홈페이지 섹션 · 히어로</a>
+    <h1 class="bar__title">히어로 11 돌아가는 이름 목록</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="11-rotating-names.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec hero hero--11">
+        <div class="hero__screen">
+          <div class="hero__nav"><p class="hero__logo"><a href="#">Ondo Studio</a></p><ul class="hero__menu"><li><a href="#">클라이언트</a></li><li><a href="#">역량</a></li><li><a href="#">문화</a></li><li><a href="#">문의</a></li></ul></div>
+          <p class="hero__lead">함께 일하는 곳</p>
+          <ul class="hero__names">
+            <li>Northmere Library</li>
+            <li>Meridian Rail</li>
+            <li aria-current="true">Tamo Bank</li>
+            <li>Fieldnote</li>
+            <li>오늘장</li>
+          </ul>
+        </div>
+        <div class="ph r-21x9 sec__media" role="img" aria-label="스튜디오 영상 자리">STUDIO REEL · 21:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">클라이언트 이름이 곧 신뢰가 되는 곳에서 쓴다. 문장 앞부분은 고정하고, 뒷부분 자리에 클라이언트 이름이 위아래로 굴러가며 하나씩 진해진다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="어두운 첫 화면. 1~4칸 문장 앞부분이 5~12칸 세로 이름 다섯 개 중 가운데 이름과 같은 높이에 있고, 가운데 이름만 진하다. 아래 화면 폭 영상이 첫 화면 아래 끝에 걸린다.">
+          <rect class="dg-label" x="16" y="6" width="40" height="4"/>
+          <rect class="dg-label" x="216" y="6" width="88" height="4"/>
+          <rect class="dg-text" x="16" y="78" width="64" height="10"/>
+          <rect class="dg-sub" x="112" y="46" width="120" height="8"/>
+          <rect class="dg-sub" x="112" y="62" width="80" height="8"/>
+          <rect class="dg-text" x="112" y="78" width="96" height="10"/>
+          <rect class="dg-sub" x="112" y="94" width="90" height="8"/>
+          <rect class="dg-sub" x="112" y="110" width="140" height="8"/>
+          <rect class="dg-media" x="0" y="150" width="320" height="50"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">AREA 17</th><td>문장 · 이름 모두 55px / 500</td><td>60.5px (1.1)</td><td>문장 x 16 · y 296 · 폭 81%, 바뀐 뒤 고정부 x 16 · 이름 목록 x 413 (29%)부터 줄 간격 60px, 영상 y 670부터 화면 폭</td><td>왼쪽 위 'A/' 마크</td><td>화면 폭 영상 → 'Describe your challenge' 문의 폼</td><td>브라우저</td></tr>
+              <tr><th scope="row">MetaLab</th><td>이름 알약 16px / 350</td><td>32px (2.0)</td><td>x 41 (3%) · y 263부터 605까지 10개 (간격 38px)</td><td>목록 끝 'All Work'</td><td>가운데 88px 세리프 두 줄 + 3D 영상</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://area17.com/" target="_blank" rel="noopener noreferrer">AREA 17</a> — 55px 세 줄 문장이 'We partner with' + 세로 클라이언트 이름 목록으로 바뀌며 가운데 한 이름만 진하고 위아래는 흐리다. 화면 아래 끝에서 영상이 올라온다.</li>
+          <li><a class="ref__link" href="https://www.metalab.com/" target="_blank" rel="noopener noreferrer">MetaLab</a> — 3D 영상 왼쪽에 16px 클라이언트 이름 알약 10개를 세로로 쌓고 마지막에 'All Work'를 둔다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제는 이름이 위로 굴러가며 바뀐다. 재현은 멈춘 한 장면이라 가운데 이름만 진하게, 위아래는 흐리게 둔다.</li>
+          <li>이름은 4~6개. 길이가 들쭉날쭉해야 오른쪽 끝이 출렁여 목록처럼 보인다 (AREA 17도 세 단어 이름을 섞는다).</li>
+          <li>국문은 '함께 일하는 곳'처럼 앞부분을 라벨 성격의 짧은 말로 둔다. 국문 어순상 이름 뒤에 동사를 붙이면 목록이 문장 가운데 끼어 읽기 어렵다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="10-sentence-picker.ko.html">← 10 고르는 문장 + 대표 작업</a>
+          <a class="pager__list" href="../../../home.html#hero">목록</a>
+          <a class="pager__next" href="12-staggered-words.ko.html">12 엇갈린 두 단어 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

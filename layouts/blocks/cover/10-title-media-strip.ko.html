@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>커버 10 제목 + 미디어 줄 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="10-title-media-strip.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="10-title-media-strip.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#cover">← 프로젝트 상세 블록 · 커버</a>
+    <h1 class="bar__title">커버 10 제목 + 미디어 줄</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="10-title-media-strip.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec cover cover--10">
+        <p class="sec__label">케이스 스터디</p>
+        <p class="sec__statement">Kiwa Tiles</p>
+        <p class="cover__framing">타일 공장을 디자인 브랜드로 키웠습니다</p>
+        <ul class="cover__strip">
+          <li class="cover__shot cover__shot--wide"><div class="ph ph--fill sec__media" role="img" aria-label="가로 이미지 자리">IMAGE 01</div></li>
+          <li class="cover__shot"><div class="ph ph--fill sec__media" role="img" aria-label="세로 이미지 자리">IMAGE 02</div></li>
+          <li class="cover__shot"><div class="ph ph--fill sec__media" role="img" aria-label="잘리는 세로 이미지 자리">IMAGE 03</div></li>
+        </ul>
+        <p class="cover__lead">1972년부터 같은 가마를 쓰는 공장이었습니다. 우리는 그 가마의 온도를 브랜드의 언어로 옮겼습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">대표 이미지 하나로 고르기 어렵고 결과물의 종류가 여러 가지일 때 쓴다. 비율이 다른 이미지 몇 장을 가로 줄로 세워 &#x27;더 있다&#x27;는 느낌을 준다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="위쪽 1~4칸에 작은 라벨, 같은 줄 6~12칸에 세리프 이름과 한 줄 설명. 그 아래 같은 높이의 이미지 줄: 가로 이미지(약 62%), 세로 이미지, 오른쪽 끝에서 잘린 세로 이미지.">
+          <rect class="dg-label" x="16" y="30" width="40" height="4"/>
+          <rect class="dg-text" x="136" y="26" width="100" height="16"/>
+          <rect class="dg-sub" x="136" y="48" width="90" height="4"/>
+          <rect class="dg-media" x="16" y="72" width="188" height="118"/>
+          <rect class="dg-media" x="210" y="72" width="88" height="118"/>
+          <rect class="dg-media" x="304" y="72" width="16" height="118"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">COLLINS — Robinhood</th><td>이름 72px 세리프 / 400, 라벨·설명 18px</td><td>이름 72px (1.0), 18px 줄 21.5px</td><td>라벨 x 98 (7%) · y 224, 이름 x 602 (42%) · y 211, 설명 y 303. 이미지 줄 y 376: 899×547 (62%, 1.64) + 410×547 (28%, 0.75) + 세 번째 x 1439 (잘림)</td><td>&#x27;Case Study&#x27; 18px</td><td>Program · Industry · Stage 정의 목록(16%) + 36px 세리프 문단(42%)</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.wearecollins.com/case-studies/robinhood" target="_blank" rel="noopener noreferrer">COLLINS — Robinhood</a> — 왼쪽 7%에 &#x27;Case Study&#x27; 라벨, 42% 지점에 72px 세리프 이름과 한 줄 설명. 아래에 가로 62% 이미지 + 세로 28% 이미지가 나란히 서고 세 번째는 오른쪽 끝에서 잘린다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>줄의 높이를 한 값으로 고정해야 비율이 다른 이미지가 가지런해 보인다. 이미지마다 높이가 다르면 갤러리처럼 흩어진다.</li>
+          <li>잘린 세 번째 이미지가 실수처럼 보이지 않게 최소 1/3은 보이게 둔다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="09-statement-first.ko.html">← 09 문장 먼저</a>
+          <a class="pager__list" href="../../../blocks.html#cover">목록</a>
+          <a class="pager__next" href="11-side-index.ko.html">11 옆 칸 목차 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

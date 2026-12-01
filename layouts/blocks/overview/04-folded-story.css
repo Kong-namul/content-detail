@@ -1,0 +1,88 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 개요·메타 04 접힌 본문 — 참고: Wolff Olins (Blank Street)
+   왼쪽 1~6칸 제목 · 메타 · 숫자 3개 · 버튼 / 오른쪽 7~12칸 헤드라인 + 400px에서 잘린 본문 + 더 보기 → 이미지
+   ========================================================================== */
+.pat {
+  --fold-h: 400px;
+  --fold-fade: 160px;
+  --fold-h-m: 320px;
+  --stat-text-w: 320px;
+}
+
+.overview--04 .sec__statement {
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+}
+
+.overview--04 .overview__meta { margin-top: var(--space-24); }
+.overview--04 .overview__group + .overview__group { margin-top: var(--space-12); }
+.overview--04 .overview__k {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+}
+.overview--04 .overview__v {
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+}
+
+.overview--04 .overview__stats { margin-top: var(--space-48); }
+.overview--04 .overview__stats li + li { margin-top: var(--space-24); }
+.overview--04 .overview__stat-num {
+  display: block;
+  font-size: var(--fs-32);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.overview--04 .overview__stat-text {
+  display: block;
+  max-width: var(--stat-text-w);
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+.overview--04 .overview__facts .sec__btn { margin-top: var(--space-48); }
+
+.overview--04 .overview__story { margin-top: var(--space-72); }
+.overview--04 .overview__headline {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.overview--04 .overview__fold {
+  position: relative;
+  height: var(--fold-h-m);
+  margin-top: var(--space-24);
+  overflow: hidden;
+  font-family: var(--font-serif);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.overview--04 .overview__fold p + p { margin-top: var(--space-16); }
+.overview--04 .overview__fold .overview__fold-sub {
+  margin-top: var(--space-24);
+  font-family: var(--font-sans);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.overview--04 .overview__fold::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--fold-fade);
+  background: linear-gradient(to bottom, transparent, var(--bg));
+}
+.overview--04 .overview__story .sec__btn { margin-top: var(--space-16); }
+.overview--04 .sec__media { margin-top: var(--space-120); }
+
+@media (min-width: 769px) {
+  .overview--04 .overview__facts { grid-column: 1 / 7; grid-row: 1; align-self: start; }
+  .overview--04 .overview__story { grid-column: 7 / -1; grid-row: 1; align-self: start; margin-top: 0; }
+  .overview--04 .overview__stat-num { font-size: var(--fs-48); }
+  .overview--04 .overview__headline { font-size: var(--fs-32); }
+  .overview--04 .overview__fold { height: var(--fold-h); }
+  .overview--04 .sec__media { grid-column: 1 / -1; grid-row: 2; }
+}

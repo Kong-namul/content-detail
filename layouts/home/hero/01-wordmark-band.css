@@ -1,0 +1,95 @@
+/* ==========================================================================
+   홈페이지 섹션 · 히어로 01 화면 폭 워드마크 + 릴 카드 — 참고: Instrument, Rejouice, Landor
+   알약 메뉴 줄 → 워드마크 1~8칸 + 설명 9~12칸(아래 맞춤) → 릴 카드 1~12칸 (접힌 선에 걸림) → 뒤: 소개 라벨 + 문장
+   ========================================================================== */
+.pat {
+  --play-d: 96px;
+}
+
+.hero--01 { padding-top: var(--space-16); }
+
+.hero--01 .hero__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  font-size: var(--fs-14);
+}
+.hero--01 .hero__menu {
+  display: flex;
+  gap: var(--space-8);
+}
+.hero--01 .hero__menu a,
+.hero--01 .hero__contact a {
+  display: inline-block;
+  padding: var(--space-4) var(--space-12);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+}
+.hero--01 .hero__menu a:hover,
+.hero--01 .hero__contact a:hover { border-color: var(--fg); }
+.hero--01 .hero__news { color: var(--fg-muted); }
+
+.hero--01 .hero__mark {
+  margin-top: var(--space-16);
+  font-size: var(--fs-display-0);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.hero--01 .hero__desc {
+  margin-top: var(--space-12);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+
+.hero--01 .hero__reel {
+  position: relative;
+  margin-top: var(--space-24);
+}
+.hero--01 .hero__reel .ph { border-radius: var(--radius-media); }
+.hero--01 .hero__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--play-d);
+  height: var(--play-d);
+  border-radius: 50%;
+  background: var(--fg);
+  color: var(--bg);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+}
+
+.hero--01 .hero__next-label,
+.hero--01 .hero__next-text { margin-top: var(--space-72); }
+.hero--01 .hero__next-text {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .hero--01 .hero__mark { grid-column: 1 / 9; }
+  .hero--01 .hero__desc {
+    grid-column: 9 / -1;
+    align-self: end;
+    margin-top: 0;
+    padding-bottom: var(--space-48);
+  }
+  .hero--01 .hero__next-label { grid-column: 1 / 4; margin-top: var(--space-120); }
+  .hero--01 .hero__next-text {
+    grid-column: 4 / 11;
+    margin-top: var(--space-120);
+    font-size: var(--fs-32);
+  }
+}
+
+@media (max-width: 1200px) {
+  .hero--01 .hero__news { display: none; }
+  .hero--01 .hero__next-text br { display: none; }
+}

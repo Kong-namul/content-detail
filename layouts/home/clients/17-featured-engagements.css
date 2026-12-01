@@ -1,0 +1,91 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 17 대표 클라이언트 설명 줄 — 참고: BASIC/DEPT
+   위 가는 선 + 숫자 바 1~12칸 → 대문자 제목 1~4칸 → 클라이언트 4장 (칸 3개씩: 로고 · 짧은 막대 · 이름 · 설명 + 링크) → 다음 섹션 첫 줄
+   ========================================================================== */
+.pat {
+  --feat-mark-h: 40px;
+  --feat-dash-w: 20px;
+}
+
+.clients--17 .clients__meta {
+  display: flex;
+  justify-content: space-between;
+  padding-top: var(--space-12);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.clients--17 .clients__meta-total { color: var(--fg-muted); }
+
+.clients--17 .sec__statement {
+  margin-top: var(--space-48);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  text-transform: uppercase;
+}
+
+.clients--17 .clients__features {
+  margin-top: var(--space-96);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  row-gap: var(--space-72);
+}
+
+.clients--17 .clients__mark {
+  display: flex;
+  align-items: center;
+  height: var(--feat-mark-h);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-heading);
+}
+.clients--17 .clients__name {
+  position: relative;
+  margin-top: var(--space-72);
+  padding-top: var(--space-24);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.clients--17 .clients__name::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--feat-dash-w);
+  height: 2px;
+  background: var(--fg);
+}
+.clients--17 .clients__desc {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+
+.clients--17 .clients__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .clients--17 .sec__statement { grid-column: 1 / 5; }
+}
+
+@media (max-width: 1200px) {
+  .clients--17 .clients__features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .clients--17 .clients__features {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: var(--space-72);
+    row-gap: var(--space-48);
+  }
+  .clients--17 .clients__name { margin-top: var(--space-32); }
+}

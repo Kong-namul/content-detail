@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>히어로 02 아래 워드마크 + 작업 카드 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="02-wordmark-foot-card.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="02-wordmark-foot-card.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← 홈페이지 섹션 · 히어로</a>
+    <h1 class="bar__title">히어로 02 아래 워드마크 + 작업 카드</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="02-wordmark-foot-card.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec hero hero--02">
+        <div class="hero__screen">
+          <div class="hero__nav">
+            <p class="hero__logo"><a href="#">Ondo Studio</a></p>
+            <ul class="hero__menu"><li><a href="#">작업</a></li><li><a href="#">스튜디오</a></li><li><a href="#">문의</a></li></ul>
+          </div>
+          <div class="hero__card">
+            <div class="ph r-16x9 sec__media" role="img" aria-label="캠페인 영상 자리">CAMPAIGN · 16:9</div>
+            <p class="hero__card-client">Tamo Bank</p>
+            <p class="hero__card-title">돈 이야기를 쉽게 하는 은행</p>
+          </div>
+          <p class="sec__statement">새 브랜드의 첫 화면부터 <br>손에 쥐는 패키지까지 설계합니다.</p>
+          <p class="hero__mark">ONDO</p>
+        </div>
+        <p class="sec__label hero__next-label">최근 작업</p>
+        <p class="hero__next-text">Meridian Rail — 열차 시간표를 다시 읽기 쉽게 →</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">이름을 크게 걸되 첫 화면에서 지금 하는 작업 하나도 같이 보여 주고 싶을 때 쓴다. 워드마크는 화면 아래 끝을 누르고, 오른쪽 위 작은 카드가 최신 캠페인을 맡는다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="맨 위 로고와 메뉴. 오른쪽 위 10~12칸에 작은 16:9 작업 카드와 두 줄 캡션. 왼쪽 아래 1~6칸에 두 줄 문장, 그 바로 밑 화면 아래 끝에 거대 워드마크. 첫 화면 아래 라벨과 프로젝트 한 줄.">
+          <rect class="dg-label" x="16" y="6" width="32" height="4"/>
+          <rect class="dg-label" x="248" y="6" width="56" height="4"/>
+          <rect class="dg-media" x="232" y="18" width="72" height="40"/>
+          <rect class="dg-sub" x="232" y="62" width="40" height="3"/>
+          <rect class="dg-label" x="232" y="68" width="60" height="3"/>
+          <rect class="dg-text" x="16" y="108" width="110" height="8"/>
+          <rect class="dg-text" x="16" y="120" width="96" height="8"/>
+          <rect class="dg-text" x="16" y="136" width="190" height="38"/>
+          <rect class="dg-label" x="16" y="188" width="32" height="4"/>
+          <rect class="dg-sub" x="88" y="188" width="150" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">INNOCEAN</th><td>문장 30px / 600, 워드마크 이미지 1360×194px, 카드 캡션 약 14px (추정)</td><td>문장 45px (1.5)</td><td>카드 x 1067 · y 70 · 333×208, 문장 x 40 · y 528~573, 워드마크 x 40 · y 658 (폭 94%)</td><td>카드 아래 클라이언트명 + 캠페인명 두 줄</td><td>스크롤하면 카드가 화면 전체 캠페인 영상으로 커지고 오른쪽 아래 48px 'View Our All Work' 링크</td><td>브라우저 · 추정</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.innocean.com/" target="_blank" rel="noopener noreferrer">INNOCEAN</a> — 흰 첫 화면 오른쪽 위에 333×208px 캠페인 영상 카드와 두 줄 캡션, 왼쪽 아래 30px 국문 두 줄, 맨 아래 화면 폭 워드마크(1360×194px).</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>워드마크가 화면 폭을 다 채우지 못한다(--fs-display-0에서 'ONDO'가 약 65%). 오른쪽에 빈자리가 생기니 카드를 오른쪽 위에 두어 대각선으로 무게를 맞춘다.</li>
+          <li>카드는 지금 가장 자랑하고 싶은 작업 하나만. 두 장 이상이면 워드마크보다 카드 줄이 먼저 읽힌다.</li>
+          <li>실제 사이트는 스크롤하면 카드가 화면 전체로 커진다. 재현은 시작 장면만 보여 준다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="01-wordmark-band.ko.html">← 01 화면 폭 워드마크 + 릴 카드</a>
+          <a class="pager__list" href="../../../home.html#hero">목록</a>
+          <a class="pager__next" href="03-word-sandwich.ko.html">03 두 단어 사이 한 줄 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

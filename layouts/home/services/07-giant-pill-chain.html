@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services 07 Giant pill chain — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="07-giant-pill-chain.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="07-giant-pill-chain.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#services">← Homepage sections · Services</a>
+    <h1 class="bar__title">Services 07 Giant pill chain</h1>
+    <p class="lang-switch"><a href="07-giant-pill-chain.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec services services--07">
+        <p class="services__tag">Services</p>
+        <p class="sec__statement">We're small and quick, <br>so we can start with you <br>at any stage.</p>
+        <ul class="services__pills">
+          <li><a class="services__pill" href="#">Strategy <span class="services__arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="services__pill" href="#">Branding <span class="services__arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="services__pill" href="#">Product design <span class="services__arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="services__pill" href="#">Development <span class="services__arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="services__pill" href="#">Signage <span class="services__arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+        <p class="services__tag services__tag--next">Awards</p>
+        <p class="services__next">Named six times, including the Seoul Interaction Awards Grand Prix.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when there are about five services, each linking to its own page. Pills joined by dashes read as a chain of clickable buttons.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A small pill label sits in columns 1–2 with a three-line statement in columns 1–8 below it. Below that, five pills across all twelve columns are joined by short dashes and wrap onto two rows, with no dash after the last pill.">
+          <rect class="dg-sub" x="16" y="14" width="28" height="7"/>
+          <rect class="dg-text" x="16" y="28" width="170" height="13"/>
+          <rect class="dg-text" x="16" y="44" width="150" height="13"/>
+          <rect class="dg-text" x="16" y="60" width="120" height="13"/>
+          <rect class="dg-sub" x="16" y="104" width="76" height="24"/>
+          <rect class="dg-sub" x="94" y="115" width="8" height="1"/>
+          <rect class="dg-sub" x="104" y="104" width="80" height="24"/>
+          <rect class="dg-sub" x="186" y="115" width="8" height="1"/>
+          <rect class="dg-sub" x="16" y="134" width="110" height="24"/>
+          <rect class="dg-sub" x="128" y="145" width="8" height="1"/>
+          <rect class="dg-sub" x="138" y="134" width="100" height="24"/>
+          <rect class="dg-sub" x="240" y="145" width="8" height="1"/>
+          <rect class="dg-sub" x="16" y="164" width="96" height="24"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Font size</th><th scope="col">Line height</th><th scope="col">Start &amp; width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Big Human</th><td>Label 14px (1px outlined pill), statement 79px / 400, pill text 70px / 400</td><td>Statement 90.85px (1.15), pills 70px (1.0)</td><td>All start at 3.1%. Statement 811 wide, statement to pills about 150px, pill 106px tall with a 2px outline and 90px radius, row gap 116px, a dash of about 40px after every pill</td><td>Small &quot;Services&quot; pill</td><td>Small &quot;Awards&quot; pill + sentence + ruled awards list</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.bighuman.com/" target="_blank" rel="noopener noreferrer">Big Human</a> — Services on the homepage: below a small pill label and a 79px statement, 70px service names sit in 2px-outlined pills, linked by short horizontal dashes and wrapping across rows.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The real pill text is 70px, so use --fs-72. Short Korean names fit three or more per row, denser than the real two per row; that is fine, or cap the list with max-width to keep two per row.</li>
+          <li>A dash also trails the last pill of each row, as on the real site. Remove it only after the final item.</li>
+          <li>At --fs-72 on mobile the &#x27;Product design&#x27; pill overflows 375px. Always drop to --fs-32.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="06-centred-highlight-list.html">← 06 Centred highlight list</a>
+          <a class="pager__list" href="../../../home.html#services">List</a>
+          <a class="pager__next" href="08-accordion-open-subgrid.html">08 Accordion with an open two-column panel →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

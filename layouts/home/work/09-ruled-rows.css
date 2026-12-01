@@ -1,0 +1,90 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 09 선 긋는 줄 + 넓은 영상 — 참고: Ragged Edge
+   줄마다 위 가는 선 · 글 1~3칸(이름 위, 설명·숫자 아래) · 4칸 비움 · 넓은 16:9 영상 5~12칸 → 가운데 버튼 · 뒤: 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --badge-w: 33px;
+  --badge-h: 22px;
+}
+
+.work--09 .work__row {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+}
+.work--09 .work__row + .work__row { margin-top: var(--space-96); }
+
+.work--09 .work__text {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-32);
+}
+.work--09 .work__name {
+  font-size: var(--fs-32);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.work--09 .work__desc {
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.work--09 .work__stat {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  margin-top: var(--space-32);
+}
+.work--09 .work__badge {
+  display: inline-grid;
+  place-items: center;
+  width: var(--badge-w);
+  height: var(--badge-h);
+  border-radius: var(--radius-pill);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  font-size: var(--fs-14);
+}
+.work--09 .work__num {
+  font-size: var(--fs-32);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-heading);
+}
+.work--09 .work__cap {
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.work--09 .work__row:hover .work__name { color: var(--fg-muted); }
+
+.work--09 .work__all {
+  justify-self: center;
+  margin-top: var(--space-96);
+}
+
+.work--09 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .work--09 .work__text { grid-column: 1 / 4; }
+  .work--09 .work__row .sec__media { grid-column: 5 / -1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .work--09 .work__text { grid-column: 1 / 6; }
+  .work--09 .work__row .sec__media { grid-column: 6 / -1; }
+}
+
+@media (max-width: 768px) {
+  .work--09 .work__row { grid-template-columns: minmax(0, 1fr); }
+  .work--09 .work__row + .work__row { margin-top: var(--space-48); }
+  .work--09 .work__row .sec__media { order: -1; }
+  .work--09 .work__text { margin-top: var(--space-16); }
+  .work--09 .work__name { font-size: var(--fs-24); }
+}

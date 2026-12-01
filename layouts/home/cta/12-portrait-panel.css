@@ -1,0 +1,149 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 12 인물 사진 + 연락 판 — 참고: Odd Common
+   화면을 반으로: 왼쪽 1~5칸 질감·단어 타일 + 인물 사진 2장 | 오른쪽 6~12칸 판(라벨 띠 → 제목 → 본문 → 이메일 2줄 → 바닥 문의 줄) → 메뉴 줄
+   ========================================================================== */
+.pat {
+  --go-size: 72px;
+  --panel-px: var(--space-48);
+  --panel-px-t: var(--space-32);
+  --panel-px-m: var(--space-24);
+}
+
+/* 판이 화면 끝까지: 좌우 여백 0, 칸 사이 간격 0. 위는 히어로에 바로 붙이고 아래만 메뉴 줄 여백을 둔다 */
+.cta--12 {
+  padding-inline: 0;
+  padding-top: 0;
+  padding-bottom: var(--space-48);
+  column-gap: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.cta--12 .cta__media {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+.cta--12 .cta__tex {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--line);
+}
+.cta--12 .cta__tile {
+  flex: 1;
+  padding: var(--space-24) 0 var(--space-24) var(--space-16);
+  overflow: hidden;
+  white-space: nowrap;
+  background: var(--surface);
+  font-size: var(--fs-48);
+  line-height: var(--lh-none);
+}
+.cta--12 .cta__people .ph + .ph { border-top: 1px solid var(--line); }
+
+.cta--12 .cta__panel {
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--line);
+}
+.cta--12 .cta__band {
+  padding: var(--space-24) var(--panel-px);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  font-size: var(--fs-18);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.cta--12 .sec__statement {
+  margin-top: var(--space-48);
+  padding-inline: var(--panel-px);
+  font-size: var(--fs-intro-l);
+  line-height: var(--lh-tight);
+}
+.cta--12 .cta__body {
+  margin-top: var(--space-48);
+  padding-inline: var(--panel-px);
+  font-size: var(--fs-22);
+  line-height: var(--lh-body-l);
+}
+.cta--12 .cta__line {
+  margin-top: var(--space-16);
+  padding-inline: var(--panel-px);
+  font-size: var(--fs-22);
+  line-height: var(--lh-body-l);
+}
+.cta--12 .cta__line a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.cta--12 .cta__line a:hover { color: var(--fg-muted); }
+
+.cta--12 .cta__bar {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.cta--12 .cta__bar > span:first-child {
+  display: flex;
+  align-items: center;
+  padding: var(--space-24) var(--panel-px);
+}
+.cta--12 .cta__bar-go {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--go-size);
+  height: var(--go-size);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.cta--12 .cta__bar:hover > span:first-child { color: var(--fg-muted); }
+
+.cta--12 .cta__next {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-12);
+  padding: var(--space-24) var(--gutter) 0;
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+@media (min-width: 769px) {
+  .cta--12 .cta__media { grid-column: 1 / 6; grid-row: 1; }
+  .cta--12 .cta__panel { grid-column: 6 / -1; grid-row: 1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cta--12 .cta__media { grid-column: 1 / 5; }
+  .cta--12 .cta__panel { grid-column: 5 / -1; }
+  .cta--12 .cta__band,
+  .cta--12 .sec__statement,
+  .cta--12 .cta__body,
+  .cta--12 .cta__line { padding-inline: var(--panel-px-t); }
+  .cta--12 .cta__bar > span:first-child { padding-inline: var(--panel-px-t); }
+}
+
+/* 모바일: 질감 · 단어 타일은 빼고 인물 두 장만 2열로, 판은 그 아래 전체 폭 */
+@media (max-width: 768px) {
+  .cta--12 .cta__media { grid-template-columns: minmax(0, 1fr); }
+  .cta--12 .cta__tex { display: none; }
+  .cta--12 .cta__people {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cta--12 .cta__people .ph + .ph { border-top: 0; border-left: 1px solid var(--line); }
+  .cta--12 .cta__panel { border-left: 0; border-top: 1px solid var(--line); }
+  .cta--12 .cta__band,
+  .cta--12 .sec__statement,
+  .cta--12 .cta__body,
+  .cta--12 .cta__line { padding-inline: var(--panel-px-m); }
+  .cta--12 .cta__bar > span:first-child { padding-inline: var(--panel-px-m); }
+  .cta--12 .cta__bar { margin-top: var(--space-48); }
+  .cta--12 .cta__next { flex-wrap: wrap; padding-inline: var(--gutter); }
+}

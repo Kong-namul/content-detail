@@ -1,0 +1,35 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 본문 18 가장자리 메모 — 참고: Hello Monday
+   16:9 → 메모 A 9~12칸(오른쪽 끝) → 세로 이미지 1~6 · 7~12칸 → 메모 B 1~4칸(왼쪽 끝) → 21:9
+   ========================================================================== */
+.narrative--18 { row-gap: var(--space-24); }
+
+.narrative--18 .sec__media { border-radius: var(--radius-card); }
+
+.narrative--18 .narrative__note {
+  padding-top: var(--space-48);
+  margin-bottom: var(--space-48);
+}
+.narrative--18 .narrative__note .sec__label {
+  margin-bottom: var(--space-24);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.narrative--18 .narrative__note p:not(.sec__label) {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-body);
+  text-wrap: pretty;
+}
+
+@media (min-width: 769px) {
+  .narrative--18 .narrative__note {
+    padding-top: var(--space-72);
+    margin-bottom: var(--space-96);
+  }
+  .narrative--18 .r-16x9 + .narrative__note { grid-column: 9 / -1; }
+  .narrative--18 .narrative__note + .r-3x4 { grid-column: 1 / 7; }
+  .narrative--18 .r-3x4 + .r-3x4 { grid-column: 7 / -1; }
+  .narrative--18 .r-3x4 + .narrative__note { grid-column: 1 / 5; }
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact CTA 18 Floating contact pill — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="18-floating-pill.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="18-floating-pill.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#cta">← Homepage sections · Contact CTA</a>
+    <h1 class="bar__title">Contact CTA 18 Floating contact pill</h1>
+    <p class="lang-switch"><a href="18-floating-pill.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec cta cta--18">
+        <p class="sec__label">Sectors</p>
+        <ol class="cta__fields">
+          <li><span class="cta__no">01</span>Finance</li>
+          <li><span class="cta__no">02</span>Public</li>
+          <li><span class="cta__no">03</span>Retail</li>
+          <li><span class="cta__no">04</span>Education</li>
+          <li><span class="cta__no">05</span>Mobility</li>
+        </ol>
+        <div class="ph r-4x3 sec__media" role="img" aria-label="Work screen placeholder">WORK · 4:3</div>
+        <div class="cta__pill">
+          <span class="cta__pill-text">Got a new project?</span>
+          <a class="sec__btn cta__pill-btn" href="#">Contact us</a>
+        </div>
+        <p class="cta__next">Want to work together? Write to us →</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it on long pages so people can get in touch from anywhere. It is not a section but a call to action that travels with the screen, so pair it with another pattern.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Columns 1-7 hold a label and a numbered five-line list; columns 9-12 hold a 4:3 work photo. A black contact pill sits at the right below the list (columns 7-12) and follows the bottom of the screen while scrolling. A grey rounded panel with a right-aligned sentence closes the section.">
+          <rect class="dg-label" x="16" y="16" width="24" height="4"/>
+          <rect class="dg-text" x="16" y="28" width="80" height="14"/>
+          <rect class="dg-text" x="16" y="46" width="64" height="14"/>
+          <rect class="dg-text" x="16" y="64" width="96" height="14"/>
+          <rect class="dg-text" x="16" y="82" width="56" height="14"/>
+          <rect class="dg-text" x="16" y="100" width="110" height="14"/>
+          <rect class="dg-media" x="208" y="28" width="96" height="72"/>
+          <rect class="dg-text" x="188" y="128" width="116" height="22"/>
+          <rect class="dg-sub" x="268" y="132" width="32" height="14"/>
+          <rect class="dg-sub" x="16" y="166" width="288" height="24"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start·width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Big Human</th><td>Pill 338×69, text 19px / 400, inner white pill 99×39 · 15px / 600</td><td>Text 24.3px</td><td>position fixed, from 74.9%, about 35px above the screen bottom, radius 20px, blue background</td><td>None</td><td>Rounded grey footer panel (a work-together sentence plus an arrow button)</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.bighuman.com/" target="_blank" rel="noopener noreferrer">Big Human</a> — The blue pill fixed at the bottom right of the screen throughout the scroll, ‘Ready to get started?’ with a white ‘Contact Us’ pill inside, staying visible past the sector list and client logos down to the footer.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The real pill is position: fixed; across the whole demo page it would cover the notes. Use sticky so it only travels within the root. The pill’s grid area runs down to a spare last row under the list and photo, which is where it comes to rest.</li>
+          <li>Sticky only shows if the root is taller than the screen. The five-line list plus the photo provide the height. On narrow screens the root flows as one block, so the pill starts under the photo and sticks to the screen bottom.</li>
+          <li>Swap the real blue for --bg-inverse. At 375px check the pill is full width and its text stays on one line.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="17-three-cell-band.html">← 17 Three-cell band</a>
+          <a class="pager__list" href="../../../home.html#cta">List</a>
+          <a class="pager__next" href="01-avatar-orb-rule.html">01 Avatar line + orb on a rule →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

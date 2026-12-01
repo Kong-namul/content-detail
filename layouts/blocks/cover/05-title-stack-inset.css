@@ -1,0 +1,64 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 커버 05 제목 묶음 + 인셋 미디어 — 참고: Pentagram, Base Design
+   이름 1~9칸 · 설명 1~6칸 · 칩 1~9칸 + 같은 줄 10~12칸 버튼 → 1~12칸 16:9 미디어 → 개요 문단 8~12칸
+   ========================================================================== */
+.pat {
+  --cover-btn-nudge: 20px;
+}
+
+.cover--05 { padding: var(--space-72) var(--gutter) var(--space-120); }
+
+.cover--05 .sec__statement {
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+}
+
+.cover--05 .cover__framing {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body-l);
+  color: var(--fg);
+}
+
+.cover--05 .sec__chips { margin-top: var(--space-24); }
+
+.cover--05 .sec__btn {
+  margin-top: var(--space-24);
+  padding: var(--space-8) var(--space-24);
+}
+
+.cover--05 .sec__media {
+  margin-top: var(--space-48);
+  border-radius: 0;
+}
+
+.cover--05 .cover__next {
+  margin-top: var(--space-72);
+  font-size: var(--fs-22);
+  line-height: var(--lh-body-l);
+  text-wrap: pretty;
+}
+
+@media (min-width: 769px) {
+  .cover--05 .sec__statement { grid-column: 1 / 10; grid-row: 1; }
+  .cover--05 .cover__framing { grid-column: 1 / 7; grid-row: 2; }
+  .cover--05 .sec__chips { grid-column: 1 / 10; grid-row: 3; }
+  .cover--05 .sec__btn {
+    grid-column: 10 / -1;
+    grid-row: 3;
+    justify-self: end;
+    align-self: start;
+    margin-top: var(--cover-btn-nudge);
+  }
+  .cover--05 .sec__media { grid-row: 4; }
+  .cover--05 .cover__next { grid-column: 8 / -1; grid-row: 5; }
+}
+
+@media (max-width: 768px) {
+  .cover--05 { padding-top: var(--space-48); }
+  .cover--05 .sec__statement { font-size: var(--fs-32); }
+  .cover--05 .sec__btn { justify-self: start; }
+  .cover--05 .cover__next { margin-top: var(--space-48); }
+}
+
+.cover--05 .sec__statement { overflow-wrap: break-word; }

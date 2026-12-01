@@ -1,0 +1,54 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 커버 13 로고 마크 첫 화면 — 참고: JKR (Burger King)
+   첫 화면 전체가 면 + 가운데 마크 하나 → 스크롤 뒤 헤드라인 2~8칸 · 소개 2~7칸
+   ========================================================================== */
+.pat {
+  --cover-h: 100vh;
+  --cover-h-m: 70svh;
+  --mark-w: 160px;
+  --mark-w-m: 112px;
+}
+
+.cover--13 { padding-top: 0; }
+
+.cover--13 .cover__field {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: var(--cover-h);
+  margin: 0 calc(-1 * var(--gutter));
+  background: var(--surface);
+}
+.cover--13 .cover__field .sec__label {
+  position: absolute;
+  top: var(--space-24);
+  left: var(--gutter);
+}
+.cover--13 .cover__field .sec__media {
+  width: var(--mark-w);
+  border-radius: 0;
+}
+
+.cover--13 .sec__statement {
+  margin-top: var(--space-120);
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  overflow-wrap: break-word;
+}
+.cover--13 .sec__statement:lang(en) br { display: none; }
+.cover--13 .sec__sub { margin-top: var(--space-32); }
+
+@media (min-width: 769px) {
+  .cover--13 .sec__statement { grid-column: 2 / 9; }
+  .cover--13 .sec__sub { grid-column: 2 / 8; }
+}
+
+@media (max-width: 1200px) {
+  .cover--13 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .cover--13 .cover__field { min-height: var(--cover-h-m); }
+  .cover--13 .cover__field .sec__media { width: var(--mark-w-m); }
+}

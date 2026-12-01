@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>커버 14 미디어 먼저 + 두 단 소개 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="14-media-first-split.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="14-media-first-split.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#cover">← 프로젝트 상세 블록 · 커버</a>
+    <h1 class="bar__title">커버 14 미디어 먼저 + 두 단 소개</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="14-media-first-split.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec cover cover--14">
+        <div class="ph r-3x2 sec__media" role="img" aria-label="대표 이미지 자리">COVER IMAGE · 3:2</div>
+        <div class="cover__left">
+          <p class="sec__statement">Seongsu Art Hall</p>
+          <ul class="cover__facts">
+            <li><span class="cover__fact-label">산업</span><span class="cover__fact-value">문화 · 전시</span></li>
+            <li><span class="cover__fact-label">한 일</span><span class="cover__fact-value">브랜드 전략, 아이덴티티, 웹사이트</span></li>
+          </ul>
+          <p class="cover__stat"><span class="cover__stat-num">48%</span><span class="cover__stat-text">첫해 관람객 증가</span></p>
+        </div>
+        <div class="cover__right">
+          <p class="cover__headline">공장 골목의 전시장을 <br>동네의 거실로</p>
+          <p class="sec__sub">성수동 공장 사이 작은 전시장은 지나가는 사람이 들어오기 어려운 곳이었습니다.</p>
+          <p class="sec__sub">문을 여는 순간부터 동네 거실처럼 느껴지도록 이름 쓰는 법과 간판, 웹사이트를 같이 바꿨습니다.</p>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">대표 이미지가 아주 좋고, 그다음 사실과 이야기를 한 화면에서 나란히 보여 주고 싶을 때 쓴다. 이미지를 먼저 크게, 아래를 왼쪽 사실 · 오른쪽 이야기 두 단으로 나눈다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="위쪽 1~12칸 폭 3:2 미디어가 첫 화면을 거의 채운다. 그 아래 왼쪽 1~6칸에 이름·사실·숫자, 오른쪽 7~12칸에 두 줄 헤드라인과 본문.">
+          <rect class="dg-media" x="16" y="10" width="288" height="152"/>
+          <rect class="dg-text" x="16" y="170" width="100" height="10"/>
+          <rect class="dg-label" x="16" y="184" width="24" height="4"/>
+          <rect class="dg-sub" x="16" y="190" width="70" height="4"/>
+          <rect class="dg-text" x="160" y="170" width="130" height="7"/>
+          <rect class="dg-text" x="160" y="180" width="100" height="7"/>
+          <rect class="dg-sub" x="160" y="192" width="140" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Wolff Olins — Blank Street</th><td>이름 55px / 400, 메타 16px, 숫자 55px, 헤드라인 30px, 본문 20px 세리프</td><td>이름 60.5px (1.1), 본문 24px (1.2)</td><td>이미지 x 62 · y 88 · 1316×877 (3:2). 이름 x 62 · y 1013 (왼쪽 45%), 헤드라인 x 730 (51%) · y 1032</td><td>Industry · What We Did 16px</td><td>오른쪽 세리프 본문</td><td>브라우저</td></tr>
+              <tr><th scope="row">Hello Monday — Bearaby</th><td>메타 12px, 이름 50px / 300, 소개 26px / 300</td><td>이름 58px (1.16), 소개 35.9px (1.38)</td><td>이미지 0 · 0 · 1440×810. 메타 줄 y 840 · x 529 (37%)부터, 이름 x 70 · y 952 · 폭 26%, 소개 x 529 · 폭 58%</td><td>'Type:' 'Client:' 'Deliverables:' 흐린 라벨 + 값 한 줄</td><td>26px 소개 문단</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.wolffolins.com/work/blank-street" target="_blank" rel="noopener noreferrer">Wolff Olins — Blank Street</a> — 첫 화면은 양옆 4%만 남긴 3:2 이미지. 그 아래 왼쪽 반에 55px 이름·산업·한 일·55px 숫자, 오른쪽 반에 30px 헤드라인과 세리프 본문.</li>
+          <li><a class="ref__link" href="https://www.hellomonday.com/work/bearaby" target="_blank" rel="noopener noreferrer">Hello Monday — Bearaby</a> — 맨 위 풀폭 16:9 이미지, 바로 아래 12px 'Type · Client · Deliverables' 한 줄, 그 아래 왼쪽 26%에 50px 가는 이름, 37%부터 26px 소개.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>첫 화면이 이미지뿐이라 이미지가 약하면 페이지 전체가 약해진다. 최고의 한 장이 있을 때만 쓴다.</li>
+          <li>왼쪽 사실 칸에 숫자는 하나만. 둘 이상이면 성과 블록과 겹친다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="13-brand-mark.ko.html">← 13 로고 마크 첫 화면</a>
+          <a class="pager__list" href="../../../blocks.html#cover">목록</a>
+          <a class="pager__next" href="15-media-first-headline.ko.html">15 미디어 먼저 + 큰 헤드라인 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

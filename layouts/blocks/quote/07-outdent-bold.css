@@ -1,0 +1,68 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 인용 07 왼쪽으로 내민 인용 + 굵은 구절 — 참고: thoughtbot (HBR)
+   본문 4~10칸 · 인용 1~9칸(본문보다 세 칸 왼쪽, 여는 따옴표 행잉) · 사진 + 이름 → 다시 4~10칸 본문
+   ========================================================================== */
+.pat {
+  --hang: -0.4em;
+  --avatar: 64px;
+}
+
+.quote--07 .quote__label {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.quote--07 .quote__body {
+  margin-top: var(--space-12);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.quote--07 .quote__label--after { margin-top: var(--space-72); }
+
+.quote--07 .sec__statement {
+  margin-top: var(--space-72);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-body);
+  text-indent: var(--hang);
+}
+.quote--07 .sec__statement b { font-weight: var(--fw-bold); }
+
+.quote--07 .quote__by {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  margin-top: var(--space-24);
+}
+.quote--07 .quote__photo {
+  flex: none;
+  width: var(--avatar);
+  padding: 0;
+  border-radius: 50%;
+}
+.quote--07 .quote__name {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+.quote--07 .quote__role {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .quote--07 .quote__label,
+  .quote--07 .quote__body { grid-column: 4 / 10; }
+  .quote--07 .sec__statement,
+  .quote--07 .quote__by { grid-column: 1 / 9; }
+}
+
+@media (max-width: 1200px) {
+  .quote--07 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .quote--07 .sec__statement { margin-top: var(--space-48); }
+}

@@ -1,0 +1,68 @@
+/* ==========================================================================
+   홈페이지 섹션 · 인트로 16 들여 쓴 문단 + 주석 줄 — 참고: Rejouice
+   전체 폭 72px 문단(첫 줄만 3칸 시작선, 끝에 밑줄 링크) → 1px 선 → 라벨 1~6칸 + 작은 문단 7~10칸 → 작업 줄 + 21:9 미디어
+   ========================================================================== */
+.pat {
+  --ind: calc((100% + var(--grid-gap)) / 6);
+  --ind-m: 2em;
+}
+
+.intro--16 .sec__statement {
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+  text-indent: var(--ind);
+}
+
+.intro--16 .intro__foot {
+  margin-top: var(--space-72);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+}
+.intro--16 .intro__note,
+.intro--16 .intro__body p,
+.intro--16 .intro__more {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body-l);
+}
+.intro--16 .intro__note { font-weight: var(--fw-regular); }
+.intro--16 .intro__body p + p { margin-top: var(--space-24); }
+.intro--16 .intro__more {
+  display: inline-block;
+  margin-top: var(--space-24);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+.intro--16 .intro__more:hover { color: var(--fg-muted); }
+
+.intro--16 .intro__next {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-24);
+  margin-top: var(--space-120);
+  font-size: var(--fs-18);
+}
+.intro--16 .intro__next a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--ul-offset); }
+.intro--16 .intro__next a:hover { color: var(--fg-muted); }
+.intro--16 .sec__media { margin-top: var(--space-24); }
+
+@media (min-width: 769px) {
+  .intro--16 .intro__foot {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .intro--16 .intro__note { grid-column: 1 / 7; }
+  .intro--16 .intro__body { grid-column: 7 / 11; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .intro--16 .intro__body { grid-column: 7 / -1; }
+}
+
+@media (max-width: 768px) {
+  .intro--16 .sec__statement { text-indent: var(--ind-m); }
+  .intro--16 .intro__body { margin-top: var(--space-16); }
+}

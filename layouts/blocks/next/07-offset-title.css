@@ -1,0 +1,76 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 07 칸을 비켜 선 제목 — 참고: Koto
+   라벨 4~5칸 · 이름 6~9칸 → 한참 아래 전체 보기 9~11칸 · 개수 맨 오른쪽 (시작 칸이 모두 다름, 이미지 없음)
+   ========================================================================== */
+.pat {
+  --label-nudge: 0.6em;      /* 라벨을 이름 첫 줄 높이에 맞춤 */
+}
+
+.next--07 {
+  padding-top: var(--space-48);
+  padding-bottom: var(--space-48);
+}
+
+.next--07 .next__credit {
+  padding-bottom: var(--space-16);
+  margin-bottom: var(--space-120);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.next--07 .sec__label {
+  font-weight: var(--fw-medium);
+  margin-bottom: var(--space-16);
+}
+.next--07 .sec__label:lang(en) {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.next--07 .next__title {
+  display: block;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+
+.next--07 .next__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: var(--space-48);
+  font-size: var(--fs-14);
+}
+.next--07 .next__all { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--ul-offset); }
+.next--07 .next__all:hover { color: var(--fg-muted); }
+.next--07 .next__count { color: var(--fg-muted); }
+
+.next--07 .next__foot {
+  margin-top: var(--space-72);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+}
+
+@media (min-width: 769px) {
+  .next--07 .next__credit { grid-column: 1 / -1; grid-row: 1; }
+  .next--07 .sec__label {
+    grid-column: 4 / 6;
+    grid-row: 2;
+    align-self: start;
+    margin-bottom: 0;
+    padding-top: var(--label-nudge);
+  }
+  .next--07 .next__title { grid-column: 6 / 10; grid-row: 2; }
+  .next--07 .next__row { display: contents; }
+  .next--07 .next__all { grid-column: 9 / 12; grid-row: 3; margin-top: var(--space-120); }
+  .next--07 .next__count { grid-column: 12 / -1; grid-row: 3; justify-self: end; margin-top: var(--space-120); }
+  .next--07 .next__foot { grid-column: 1 / -1; grid-row: 4; }
+}
+
+@media (max-width: 768px) {
+  .next--07 .next__credit { margin-bottom: var(--space-72); }
+  .next--07 .next__title { font-size: var(--fs-24); }
+}

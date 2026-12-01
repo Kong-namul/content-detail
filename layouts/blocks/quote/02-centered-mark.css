@@ -1,0 +1,56 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 인용 02 큰 따옴표 + 가운데 — 참고: Red Antler (Allbirds)
+   앞 2-up 4:3 (1~6 · 7~12칸) → 큰 따옴표 하나 가운데 → 가는 산세리프 3줄 2~11칸 → 한 줄 출처 → 뒤 풀폭 21:9
+   ========================================================================== */
+.pat {
+  --mark-h: 0.5em;
+}
+
+.quote--02 .quote__mark {
+  margin-top: var(--space-120);
+  height: var(--mark-h);
+  font-family: var(--font-serif);
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  text-align: center;
+}
+
+.quote--02 .sec__statement {
+  margin-top: var(--space-24);
+  font-family: var(--font-sans);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-tight);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.quote--02 .quote__credit {
+  margin-top: var(--space-32);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  text-align: center;
+}
+
+.quote--02 .quote__media-after { margin-top: var(--space-120); }
+.quote--02 .quote__media-r { margin-top: var(--grid-gap); }
+
+@media (min-width: 769px) {
+  .quote--02 .quote__media-l { grid-column: 1 / 7; }
+  .quote--02 .quote__media-r { grid-column: 7 / 13; margin-top: 0; }
+  .quote--02 .quote__mark { grid-column: 1 / -1; }
+  .quote--02 .sec__statement { grid-column: 2 / 12; }
+  .quote--02 .quote__credit { grid-column: 2 / 12; }
+  .quote--02 .quote__media-after { grid-column: 1 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .quote--02 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .quote--02 .quote__mark { margin-top: var(--space-72); font-size: var(--fs-72); }
+  .quote--02 .sec__statement { font-size: var(--fs-32); }
+  .quote--02 .quote__media-after { margin-top: var(--space-72); }
+}

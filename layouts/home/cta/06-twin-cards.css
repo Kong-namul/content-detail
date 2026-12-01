@@ -1,0 +1,66 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 06 정사각 카드 두 장 — 참고: Huge
+   정사각 카드 1~6칸 · 7~12칸(카드 전체가 링크, 큰 글자 + 왼쪽 아래 원형 화살표) → © 줄
+   ========================================================================== */
+.pat {
+  --go-d: 56px;
+  --card-h-m: 280px;
+}
+
+.cta--06 .cta__card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  aspect-ratio: 1 / 1;
+  padding: var(--space-48);
+  background: var(--surface);
+  border-radius: var(--radius-card);
+}
+.cta--06 .cta__card:hover { background: var(--ph-bg); }
+
+.cta--06 .cta__card-title {
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  overflow-wrap: anywhere;
+}
+
+.cta--06 .cta__card-go {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--go-d);
+  height: var(--go-d);
+  border: 1px solid var(--fg);
+  border-radius: 50%;
+  font-size: var(--fs-24);
+  line-height: var(--lh-none);
+}
+
+.cta--06 .cta__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .cta--06 .cta__card:nth-child(1) { grid-column: 1 / 7; }
+  .cta--06 .cta__card:nth-child(2) { grid-column: 7 / 13; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cta--06 .cta__card { padding: var(--space-32); }
+  .cta--06 .cta__card-title { font-size: var(--fs-48); }
+}
+
+@media (max-width: 768px) {
+  .cta--06 .cta__card {
+    aspect-ratio: auto;
+    min-height: var(--card-h-m);
+    padding: var(--space-24);
+  }
+  .cta--06 .cta__card + .cta__card { margin-top: var(--space-16); }
+  .cta--06 .cta__card-title { font-size: var(--fs-48); }
+  .cta--06 .cta__next { margin-top: var(--space-72); }
+}

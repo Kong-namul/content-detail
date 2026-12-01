@@ -1,0 +1,59 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 인용 06 본문 칼럼 안 인용 — 참고: ustwo (Peloton), AREA 17 (ElevenLabs)
+   앞 본문 · 인용 32px · 사진 + 이름 · 직함 · 뒤 본문이 모두 4~9칸 한 칼럼 안 (인용은 칼럼 밖으로 나가지 않는다)
+   ========================================================================== */
+.pat {
+  --avatar: 72px;
+  --hang: -0.45em;
+}
+
+.quote--06 .quote__body {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.quote--06 .sec__statement {
+  margin-top: var(--space-48);
+  font-family: var(--font-serif);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+  text-indent: var(--hang);
+}
+
+.quote--06 .quote__by {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  margin-top: var(--space-24);
+}
+.quote--06 .quote__photo {
+  flex: none;
+  width: var(--avatar);
+  padding: 0;
+  border-radius: var(--radius-card);
+}
+.quote--06 .quote__name {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+.quote--06 .quote__role {
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+.quote--06 .quote__body--after { margin-top: var(--space-48); }
+
+@media (min-width: 769px) {
+  .quote--06 .quote__body,
+  .quote--06 .sec__statement,
+  .quote--06 .quote__by { grid-column: 4 / 10; }
+}
+
+@media (max-width: 1200px) {
+  .quote--06 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .quote--06 .sec__statement { font-size: var(--fs-24); }
+}

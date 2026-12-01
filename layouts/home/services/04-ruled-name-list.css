@@ -1,0 +1,41 @@
+/* ==========================================================================
+   홈페이지 섹션 · 서비스·역량 04 전폭 괘선 목록 — 참고: Cheil Worldwide
+   어두운 판. 제목과 항목이 같은 48px (제목만 굵게), 12칸 전체 폭 괘선 5줄 (아래 선만)
+   ========================================================================== */
+.services--04 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.services--04 .sec__statement {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  color: var(--fg-inverse);
+}
+
+.services--04 .services__list { margin-top: var(--space-72); }
+.services--04 .services__link {
+  display: block;
+  padding: var(--space-16) 0 var(--space-24);
+  border-bottom: 1px solid var(--fg-muted);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.services--04 .services__link:hover { color: var(--fg-inverse-muted); }
+
+.services--04 .services__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+}
+
+@media (min-width: 769px) {
+  .services--04 .services__link {
+    padding: var(--space-24) 0 var(--space-32);
+    font-size: var(--fs-48);
+  }
+}

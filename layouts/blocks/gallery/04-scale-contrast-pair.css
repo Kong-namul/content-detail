@@ -1,0 +1,24 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 이미지 갤러리 04 크기 대비 2단 — 참고: Mother Design (MLB)
+   작은 가로 4:3 (1~5칸, 553×415) + 큰 세로 3:4 (7~12칸, 668×891), 윗선만 맞춤. 6칸은 비움
+   ========================================================================== */
+.gallery--04 .sec__label { margin-bottom: var(--space-48); }
+.gallery--04 .sec__media { align-self: start; }
+.gallery--04 .sec__sub { margin-top: var(--space-96); }
+
+@media (min-width: 769px) {
+  .gallery--04 .sec__label { grid-column: 1 / 6; grid-row: 1; }
+  .gallery--04 .r-4x3 { grid-column: 1 / 6; grid-row: 2; }
+  .gallery--04 .r-3x4 { grid-column: 7 / -1; grid-row: 2; }
+  .gallery--04 .sec__sub { grid-column: 7 / -1; grid-row: 3; }
+}
+
+@media (max-width: 1200px) {
+  .gallery--04 .sec__sub br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .gallery--04 .sec__label { margin-bottom: var(--space-24); }
+  .gallery--04 .r-4x3 { margin-bottom: var(--space-24); }
+  .gallery--04 .sec__sub { margin-top: var(--space-48); }
+}

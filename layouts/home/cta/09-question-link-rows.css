@@ -1,0 +1,100 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 09 질문 + 큰 링크 행 + 오피스 — 참고: Sid Lee, R/GA
+   질문 + 큰 대문자 링크 행 두 줄 1~7칸 | 세로선 | 세리프 제목 + 오피스 2열 8~12칸 → 소셜 줄. 1200px 이하는 오피스가 아래로
+   ========================================================================== */
+.cta--09 .cta__row {
+  padding-block: var(--space-24);
+}
+.cta--09 .cta__row + .cta__row { border-top: 1px solid var(--fg); }
+
+.cta--09 .cta__q {
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.cta--09 .cta__row-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 var(--space-24);
+}
+.cta--09 .cta__link {
+  font-size: var(--fs-72);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+  text-transform: uppercase;
+}
+.cta--09 .cta__link:hover { color: var(--fg-muted); }
+.cta--09 .cta__count {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+.cta--09 .cta__offices-title {
+  font-family: var(--font-serif);
+  font-size: var(--fs-32);
+  font-style: italic;
+  line-height: var(--lh-tight);
+}
+.cta--09 .cta__office-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-32) var(--grid-gap);
+  margin-top: var(--space-48);
+}
+.cta--09 .cta__office-list li { display: flex; flex-direction: column; gap: var(--space-4); }
+.cta--09 .cta__city {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  text-transform: uppercase;
+}
+.cta--09 .cta__tel { font-size: var(--fs-14); }
+.cta--09 .cta__more {
+  font-size: var(--fs-14);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.cta--09 .cta__more:hover { color: var(--fg-muted); }
+
+.cta--09 .cta__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .cta--09 .cta__rows { grid-column: 1 / 8; }
+  .cta--09 .cta__offices {
+    grid-column: 8 / -1;
+    grid-row: 1;
+    align-self: start;
+    padding-left: var(--space-48);
+    border-left: 1px solid var(--line);
+  }
+}
+
+/* 7칸에 72px 대문자 영문 링크가 안 들어가는 폭부터 한 단계 내린다 */
+@media (max-width: 1300px) {
+  .cta--09 .cta__link { font-size: var(--fs-48); }
+}
+
+@media (max-width: 1200px) {
+  .cta--09 .cta__rows,
+  .cta--09 .cta__offices { grid-column: 1 / -1; }
+  .cta--09 .cta__offices {
+    grid-row: auto;
+    margin-top: var(--space-72);
+    padding-top: var(--space-32);
+    border-top: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 768px) {
+  .cta--09 .cta__link { font-size: var(--fs-32); }
+  .cta--09 .cta__offices { margin-top: var(--space-48); }
+  .cta--09 .cta__next { margin-top: var(--space-72); }
+}

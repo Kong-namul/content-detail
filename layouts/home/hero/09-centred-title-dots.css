@@ -1,0 +1,121 @@
+/* ==========================================================================
+   홈페이지 섹션 · 히어로 09 가운데 제목 + 세로 점 — 참고: d'strict, VinylC
+   영상이 첫 화면 전체 · 가운데 2~11칸에 브랜드·제목·부제·버튼이 쌓임 · 오른쪽 끝 세로 점 6개 · 아래 가운데 번호 → 첫 화면 아래 라벨 1~3칸 + 문장 4~10칸
+   ========================================================================== */
+.pat {
+  --hero-h: 100vh;
+  --hero-h-m: 80svh;
+}
+
+.hero--09 { padding-top: 0; }
+
+.hero--09 .hero__screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+  min-height: var(--hero-h-m);
+  padding-block: var(--space-24);
+}
+.hero--09 .hero__screen > .sec__media {
+  width: auto;  /* base.css .ph 의 width:100% 를 풀어야 left/right 로 화면 끝까지 늘어난다 */
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--gutter) * -1);
+  right: calc(var(--gutter) * -1);
+  z-index: 0;
+}
+.hero--09 .hero__screen > :not(.sec__media) {
+  position: relative;
+  z-index: 1;
+  color: var(--fg);
+}
+
+.hero--09 .hero__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-8) var(--space-24);
+}
+.hero--09 .hero__logo {
+  padding: var(--space-12) var(--space-16);
+  background: var(--bg);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+}
+.hero--09 .hero__menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8) var(--space-24);
+  padding-top: var(--space-12);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+}
+
+.hero--09 .hero__center {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-16);
+  padding-inline: var(--space-24);
+  text-align: center;
+}
+.hero--09 .hero__brand { font-size: var(--fs-24); }
+.hero--09 .hero__title {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-label);
+}
+.hero--09 .hero__sub { font-size: var(--fs-18); letter-spacing: var(--ls-label); }
+.hero--09 .hero__center .sec__btn { justify-self: center; margin-top: var(--space-8); }
+
+.hero--09 .hero__screen > .hero__dots {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+.hero--09 .hero__dots li {
+  width: var(--dot-size);
+  height: var(--dot-size);
+  border: 1px solid var(--fg);
+  border-radius: 50%;
+}
+.hero--09 .hero__dots li[aria-current="true"] { background: var(--fg); }
+
+.hero--09 .hero__count { align-self: center; font-size: var(--fs-18); }
+
+.hero--09 .hero__next-label,
+.hero--09 .hero__next-text { margin-top: var(--space-96); }
+.hero--09 .hero__next-text {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .hero--09 .hero__screen {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-template-rows: auto 1fr auto;
+    gap: 0;
+    min-height: var(--hero-h);
+  }
+  .hero--09 .hero__nav { grid-column: 1 / -1; }
+  .hero--09 .hero__center { grid-column: 2 / 12; justify-self: center; align-self: center; flex: none; padding-inline: 0; }
+  .hero--09 .hero__title { font-size: var(--fs-72); }
+  .hero--09 .hero__count { grid-column: 1 / -1; justify-self: center; }
+  .hero--09 .hero__next-label { grid-column: 1 / 4; }
+  .hero--09 .hero__next-text { grid-column: 4 / 11; font-size: var(--fs-32); }
+}
+
+@media (max-width: 768px) {
+  .hero--09 .hero__next-text br { display: none; }
+}

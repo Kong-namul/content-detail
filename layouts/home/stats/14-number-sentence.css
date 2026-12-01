@@ -1,0 +1,63 @@
+/* ==========================================================================
+   홈페이지 섹션 · 숫자·성과 14 숫자가 든 큰 문장 — 참고: Big Human, 제일기획
+   알약 라벨 → 큰 문장 1~10칸(숫자는 글자 그대로) → 문단 · 버튼 9~12칸 오른쪽 아래 · 뒤: 선 위 다음 연결 줄
+   ========================================================================== */
+.pat {
+  --sent-sub-w: 560px;
+}
+
+.stats--14 .sec__label {
+  justify-self: start;
+  padding: var(--space-4) var(--space-12);
+  border: 1px solid var(--fg);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-regular);
+}
+
+/* 문장 속 숫자는 따로 꾸미지 않는다 */
+.stats--14 .sec__statement {
+  margin-top: var(--space-24);
+  font-size: var(--fs-72);
+  line-height: var(--lh-tight);
+}
+/* 영문은 한 줄이 다 안 들어간다. 줄바꿈 없이 흘린다 */
+.stats--14 .sec__statement:lang(en) br { display: none; }
+
+.stats--14 .sec__sub {
+  margin-top: var(--space-48);
+  max-width: min(var(--sent-sub-w), 100%);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.stats--14 .sec__btn { margin-top: var(--space-24); }
+
+.stats--14 .stats__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-22);
+}
+
+@media (min-width: 769px) {
+  .stats--14 .sec__statement { grid-column: 1 / 11; grid-row: 2; }
+  .stats--14 .sec__sub { grid-column: 9 / -1; grid-row: 3; }
+  .stats--14 .sec__btn { grid-column: 9 / -1; grid-row: 4; }
+  .stats--14 .stats__next { grid-row: 5; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .stats--14 .sec__statement { grid-column: 1 / -1; }
+  .stats--14 .sec__sub { grid-column: 1 / -1; grid-row: auto; }
+  .stats--14 .sec__btn { grid-column: 1 / -1; grid-row: auto; }
+  .stats--14 .stats__next { grid-row: auto; }
+}
+
+@media (max-width: 1200px) {
+  .stats--14 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .stats--14 .sec__statement { font-size: var(--fs-intro-m); }
+  .stats--14 .sec__sub { margin-top: var(--space-32); }
+}

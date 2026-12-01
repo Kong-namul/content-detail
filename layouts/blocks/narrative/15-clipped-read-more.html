@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narrative 15 Clipped read more — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="15-clipped-read-more.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="15-clipped-read-more.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#narrative">← Project blocks · Narrative</a>
+    <h1 class="bar__title">Narrative 15 Clipped read more</h1>
+    <p class="lang-switch"><a href="15-clipped-read-more.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec narrative narrative--15">
+        <div class="narrative__side">
+          <p class="sec__statement">Tamo Bank</p>
+          <a class="sec__btn" href="#">Credits +</a>
+        </div>
+        <div class="narrative__main">
+          <div class="narrative__clip">
+            <div class="narrative__pair"><p class="narrative__label">Introduction</p><p>Tamo Bank is a mobile bank for people opening their first account at twenty. After its 2024 launch, sign-ups grew fast but people didn’t stay long in the app.</p></div>
+            <div class="narrative__pair"><p class="narrative__label">Challenge</p><p>Four in ten new users deleted the app before their first transfer. Sending money meant passing fourteen screens and more than thirty banking terms.</p></div>
+            <div class="narrative__pair"><p class="narrative__label">Insight</p><p>First-time users didn’t stop because features were missing. They stopped because they were afraid of getting it wrong, and went all the way once they knew they could undo.</p></div>
+            <div class="narrative__pair"><p class="narrative__label">Solution</p><p>Every step got a ‘go back’ in the same place, and the last screen before sending repeats the recipient’s name in large type. All banking terms became everyday words.</p></div>
+            <div class="narrative__pair"><p class="narrative__label">Result</p><p>Twice as many people now reach a first transfer, and sign-ups passed 500,000 within six months of launch.</p></div>
+          </div>
+          <a class="sec__btn" href="#">Read more</a>
+        </div>
+        <div class="ph r-16x9 sec__media" role="img" aria-label="Onboarding flow placeholder">ONBOARDING FLOW · 16:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when the story is long but the first screen should belong to the images. Clip the body at a fixed height and let interested readers expand it.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="The project name and a small button sit in columns 1-3. In columns 8-12, label and paragraph pairs are clipped at a fixed height, with a Read more button below. Columns 4-7 stay empty, and a 16:9 image spans columns 1-12 at the bottom.">
+          <rect class="dg-text" x="16" y="20" width="64" height="10"/>
+          <rect class="dg-sub" x="16" y="36" width="40" height="7"/>
+          <rect class="dg-label" x="184" y="20" width="30" height="4"/>
+          <rect class="dg-sub" x="184" y="29" width="120" height="5"/>
+          <rect class="dg-sub" x="184" y="38" width="116" height="5"/>
+          <rect class="dg-sub" x="184" y="47" width="90" height="5"/>
+          <rect class="dg-label" x="184" y="60" width="30" height="4"/>
+          <rect class="dg-sub" x="184" y="69" width="120" height="5"/>
+          <rect class="dg-sub" x="184" y="78" width="112" height="5"/>
+          <rect class="dg-sub" x="184" y="87" width="120" height="5"/>
+          <rect class="dg-sub" x="184" y="96" width="96" height="5"/>
+          <rect class="dg-sub" x="184" y="112" width="44" height="10"/>
+          <rect class="dg-media" x="16" y="140" width="288" height="56"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Type size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label · device</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Manual</th><td>Body default size, label h5 gray</td><td>—</td><td>Name span 3 (1280px and up), body columns 8-12 (8/13)</td><td>max-height 22rem (352px) + 8rem fade below + Read more</td><td>First image row</td><td>Source CSS</td></tr>
+              <tr><th scope="row">Collins</th><td>—</td><td>—</td><td>First paragraph beside the meta (Program · Industry · Stage)</td><td>‘Read the full story’ button → storysheet of 7 paragraphs</td><td>Explore the gallery</td><td>Source CSS</td></tr>
+              <tr><th scope="row">Studio Dumbar</th><td>Body 20px</td><td>1.25</td><td>Expanded at 1024px and up</td><td>‘Read full story’ on mobile only</td><td>Images continue</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://manual.studio/work/obama-foundation" target="_blank" rel="noopener noreferrer">Manual</a> — Top of Obama Foundation: the name in columns 1-3, the body in 8-12 clipped at 352px with a 128px fade and a Read more button.</li>
+          <li><a class="ref__link" href="https://wearecollins.com/case-studies/robinhood/" target="_blank" rel="noopener noreferrer">Collins</a> — Robinhood shows only the first paragraph; ‘Read the full story’ opens the full text in a story sheet.</li>
+          <li><a class="ref__link" href="https://studiodumbar.com/work/24-vincent-van-gogh-museum" target="_blank" rel="noopener noreferrer">Studio Dumbar</a> — On mobile only, the Strategy, Design and Results text is folded behind ‘Read full story’.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Make sure the first label and paragraph fit fully inside the clip. If the first sentence is cut, nobody knows what the text is about.</li>
+          <li>Label the button with the action, like ‘Read more’. A bare ‘+’ or arrow doesn’t say it expands.</li>
+          <li>Keep the full text in the HTML and clip only the height, so it stays searchable and translatable.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="14-text-on-image-band.html">← 14 Text on image band</a>
+          <a class="pager__list" href="../../../blocks.html#narrative">List</a>
+          <a class="pager__next" href="16-sticky-chapter-index.html">16 Sticky chapter index →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

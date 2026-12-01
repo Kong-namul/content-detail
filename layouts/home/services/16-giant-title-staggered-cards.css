@@ -1,0 +1,104 @@
+/* ==========================================================================
+   홈페이지 섹션 · 서비스·역량 16 거대 제목 + 엇갈린 2열 카드 — 참고: Outcrowd
+   거대 제목 2~12칸 → 소개 4~9칸 · 태그 · 흐린 문장 4~10칸 → 2열 카드 2~12칸(자리표시 비율로 높이가 엇갈림)
+   ========================================================================== */
+.pat {
+  --card-desc-w: 360px;
+}
+
+.services--16 .sec__statement {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+}
+.services--16 .sec__sub {
+  margin-top: var(--space-32);
+  font-size: var(--fs-22);
+  line-height: var(--lh-body-l);
+  text-align: center;
+}
+.services--16 .services__tag {
+  justify-self: center;
+  margin-top: var(--space-72);
+  padding: var(--space-8) var(--space-16);
+  border: 1px solid var(--fg);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-18);
+}
+.services--16 .services__note {
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  line-height: var(--lh-body-l);
+  color: var(--fg-muted);
+  text-align: center;
+  text-wrap: pretty;
+}
+
+.services--16 .services__cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-32);
+  align-items: start;
+  margin-top: var(--space-120);
+}
+.services--16 .services__col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+  min-width: 0;
+}
+.services--16 .services__card {
+  padding: var(--space-48) var(--space-32);
+  background: var(--surface);
+  border-radius: var(--radius-media);
+  text-align: center;
+}
+.services--16 .services__name {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  overflow-wrap: break-word;
+}
+.services--16 .services__desc {
+  max-width: min(var(--card-desc-w), 100%);
+  margin: var(--space-16) auto 0;
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.services--16 .sec__media {
+  margin-top: var(--space-48);
+  border-radius: var(--radius-card);
+}
+
+.services--16 .services__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+}
+
+@media (min-width: 769px) {
+  .services--16 .sec__statement { grid-column: 2 / -1; }
+  .services--16 .sec__sub { grid-column: 4 / 9; }
+  .services--16 .services__note { grid-column: 4 / 10; }
+  .services--16 .services__cards { grid-column: 2 / 12; }
+  .services--16 .services__next { grid-column: 2 / 12; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .services--16 .sec__sub,
+  .services--16 .services__note { grid-column: 2 / 12; }
+  .services--16 .services__name { font-size: var(--fs-32); }
+  .services--16 .services__card { padding: var(--space-32) var(--space-24); }
+}
+@media (min-width: 769px) and (max-width: 1000px) {
+  .services--16 .services__name { font-size: var(--fs-24); }
+}
+
+@media (max-width: 768px) {
+  .services--16 .sec__sub,
+  .services--16 .services__note { text-align: left; }
+  .services--16 .services__tag { justify-self: start; margin-top: var(--space-48); }
+  .services--16 .services__cards { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-32); margin-top: var(--space-72); }
+  .services--16 .services__card { padding: var(--space-24); }
+  .services--16 .services__name { font-size: var(--fs-32); }
+  .services--16 .services__next { margin-top: var(--space-72); }
+}

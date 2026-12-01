@@ -1,0 +1,51 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 인용 14 사진 2단 사이 인용 — 참고: Athletics Citrix
+   틈 없는 50:50 사진 줄 (1~6칸 16:9 + 아래 인용 / 7~12칸 세로 사진), 뒤 21:9 사진 12칸
+   ========================================================================== */
+.pat {
+  --drop: 240px;              /* 왼쪽 사진 아래 인용까지 거리 */
+  --drop-m: 48px;             /* 모바일 거리 */
+  --quote-w: 600px;           /* 인용 최대 폭 */
+  --hang: -0.45em;            /* 여는 따옴표 행잉 */
+}
+
+.quote--14 {
+  padding: 0;
+  column-gap: 0;
+}
+.quote--14 .quote__body {
+  margin-top: var(--drop);
+  padding: 0 var(--space-24) var(--space-120);
+}
+.quote--14 .sec__statement {
+  max-width: var(--quote-w);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+  text-indent: var(--hang);
+}
+.quote--14 .quote__credit {
+  margin-top: var(--space-24);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-body-l);
+}
+
+@media (min-width: 769px) {
+  .quote--14 .quote__left { grid-column: 1 / 7; grid-row: 1; }
+  .quote--14 .quote__right { grid-column: 7 / 13; grid-row: 1; align-self: start; }
+  .quote--14 .quote__after { grid-column: 1 / -1; grid-row: 2; }
+}
+
+@media (max-width: 1200px) {
+  .quote--14 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .quote--14 .quote__body {
+    margin-top: var(--drop-m);
+    padding: 0 var(--gutter) var(--space-48);
+  }
+  .quote--14 .sec__statement { font-size: var(--fs-24); }
+  .quote--14 .quote__credit { font-size: var(--fs-18); }
+}

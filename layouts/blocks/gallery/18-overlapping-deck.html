@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery 18 Overlapping deck — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="18-overlapping-deck.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="18-overlapping-deck.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← Project blocks · Gallery</a>
+    <h1 class="bar__title">Gallery 18 Overlapping deck</h1>
+    <p class="lang-switch"><a href="18-overlapping-deck.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec gallery gallery--18">
+        <p class="sec__label">Cards</p>
+        <div class="gallery__panel">
+          <p class="gallery__h">Five cards, <br>one set of rules</p>
+          <p class="gallery__p">Five colours, but the numbers and the logo sit in the same place on every card.</p>
+          <div class="gallery__deck">
+            <div class="ph r-3x2 sec__media" role="img" aria-label="Standard card placeholder">CARD · 3:2</div>
+            <div class="ph r-3x2 sec__media" role="img" aria-label="Travel card placeholder">TRAVEL · 3:2</div>
+            <div class="ph r-3x2 sec__media" role="img" aria-label="Youth card placeholder">YOUTH · 3:2</div>
+          </div>
+          <a class="sec__btn" href="#">See all cards</a>
+        </div>
+        <p class="sec__sub">The back of each card carries <br>braille instead of printed numbers.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to show a family of physical things, such as cards, tickets or packs, as one unit. Heading, three tilted overlapping cards and a button stack centred inside a rounded panel.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A label sits on top in columns 2 to 7. Below it a rounded panel in columns 2 to 11 stacks a centred two-line heading and a one-line description, three cards overlapping and sliding to the lower right, and a centred button.">
+          <rect class="dg-label" x="40" y="4" width="48" height="4"/>
+          <rect class="dg-sub" x="40" y="12" width="240" height="184"/>
+          <rect class="dg-text" x="112" y="26" width="96" height="8"/>
+          <rect class="dg-text" x="128" y="38" width="64" height="8"/>
+          <rect class="dg-sub" x="104" y="52" width="112" height="4"/>
+          <rect class="dg-media" x="106" y="66" width="84" height="56"/>
+          <rect class="dg-media" x="120" y="76" width="84" height="56"/>
+          <rect class="dg-media" x="130" y="86" width="84" height="56"/>
+          <rect class="dg-label" x="140" y="166" width="40" height="10"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Collins (Robinhood)</th><td>Panel 1244×906, cards 530×363 ×3</td><td>Card offsets 78·34 / 130·69 px, about 2° rotation</td><td>Panel x98 (6.8%–93%), 740-wide body centred</td><td>Heading 36px · paragraph 16px · button 14px</td><td>Small two-up + stacked-card carousel</td><td>Browser</td></tr>
+              <tr><th scope="row">Collins (Arcane)</th><td>Cards 530×364 ×3</td><td>Same offsets</td><td>Panel x98</td><td>Same frame</td><td>Small two-up</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://wearecollins.com/case-studies/robinhood/" target="_blank" rel="noopener noreferrer">Collins — Robinhood</a> — A rounded white panel (1244×906, 16px corners) stacks heading, paragraph, three tilted overlapping cards and a button in a centred 740px column.</li>
+          <li><a class="ref__link" href="https://wearecollins.com/case-studies/arcane/" target="_blank" rel="noopener noreferrer">Collins — Arcane</a> — Same panel frame with three 530×364 cards overlapped at the same offsets.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Three cards at most. From four on, the back cards are almost hidden: more items, no more information.</li>
+          <li>Keep rotation within ±2°. More looks playful and tilts the type on the cards.</li>
+          <li>Give each card a 1px --line border so the overlaps show. Grey placeholders on grey merge into one blob.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="17-uniform-stack.html">← 17 Uniform stack</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">List</a>
+          <a class="pager__next" href="01-full-bleed-single.html">01 Full-bleed single →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,37 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 06 대시 줄 두 반쪽 — 참고: 스튜디오 fnt
+   3:2 이미지 두 장 1~6칸 · 7~12칸 → 가운데 사진 출처 → 대시 줄 팀 1~6칸 · 클라이언트·연도 7~12칸 → 맺음 줄
+   ========================================================================== */
+.credits--06 .sec__media + .sec__media { margin-top: var(--grid-gap); }
+
+.credits--06 .credits__photo {
+  margin: var(--space-24) 0 var(--space-120);
+  text-align: center;
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+.credits--06 .credits__team,
+.credits--06 .credits__client {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body-l);
+  color: var(--fg);
+}
+.credits--06 .credits__client { margin-top: var(--space-24); }
+
+.credits--06 .credits__end {
+  margin-top: var(--space-120);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .credits--06 .sec__media:nth-of-type(1) { grid-column: 1 / 7; }
+  .credits--06 .sec__media:nth-of-type(2) { grid-column: 7 / -1; margin-top: 0; }
+  .credits--06 .credits__photo,
+  .credits--06 .credits__end { grid-column: 1 / -1; }
+  .credits--06 .credits__team { grid-column: 1 / 7; }
+  .credits--06 .credits__client { grid-column: 7 / -1; margin-top: 0; }
+}

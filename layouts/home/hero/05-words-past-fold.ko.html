@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>히어로 05 접힌 선을 넘는 거대 단어 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="05-words-past-fold.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="05-words-past-fold.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← 홈페이지 섹션 · 히어로</a>
+    <h1 class="bar__title">히어로 05 접힌 선을 넘는 거대 단어</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="05-words-past-fold.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec hero hero--05">
+        <div class="hero__screen">
+          <div class="ph ph--fill sec__media" role="img" aria-label="스튜디오 사진 자리">STUDIO PHOTO</div>
+          <div class="hero__nav">
+            <p class="hero__logo"><a href="#">Ondo Studio</a></p>
+            <ul class="hero__menu"><li><a href="#">작업</a></li><li><a href="#">스튜디오</a></li><li><a href="#">문의</a></li></ul>
+          </div>
+          <p class="hero__intro">서울과 부산에서 사람이 손으로 느끼는 <br>브랜드와 화면을 만드는 <br>디자인 스튜디오입니다.</p>
+          <p class="hero__cue">스크롤 ↓</p>
+          <p class="hero__words">따뜻한 <br>디지털 <br>브랜드</p>
+        </div>
+        <p class="sec__label hero__next-label">작업</p>
+        <p class="hero__next-text">Northmere Library · Tamo Bank · Fieldnote</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">한 단어씩 끊어 읽히는 짧은 구호가 있을 때 쓴다. 거대 단어가 화면 아래쪽에서 시작해 접힌 선을 넘어 이어지므로, 첫 화면만 봐도 아래에 무언가 더 있다는 것이 보인다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="사진이 첫 화면을 덮는다. 2~6칸 세 줄 소개 아래 1~12칸에 거대 단어가 쌓이는데, 첫 단어만 첫 화면 아래 끝에 걸리고 둘째 단어부터는 접힌 선 아래 흰 바탕으로 이어진다. 오른쪽 아래 스크롤 안내.">
+          <rect class="dg-media" x="0" y="0" width="320" height="176"/>
+          <rect class="dg-label" x="16" y="6" width="32" height="4"/>
+          <rect class="dg-label" x="248" y="6" width="56" height="4"/>
+          <rect class="dg-sub" x="40" y="92" width="110" height="4"/>
+          <rect class="dg-sub" x="40" y="99" width="110" height="4"/>
+          <rect class="dg-sub" x="40" y="106" width="80" height="4"/>
+          <rect class="dg-label" x="272" y="150" width="32" height="4"/>
+          <rect class="dg-text" x="16" y="126" width="120" height="34"/>
+          <rect class="dg-text" x="16" y="164" width="160" height="34"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Exo Ape</th><td>단어 250px / 400, 소개 24px / 400</td><td>단어 183px (0.73), 소개 32px (1.33)</td><td>소개 x 120 (8%) · y 440 · 폭 530, 단어 x 100 — 'Digital' y 652 / 'Design' y 882 / 'Experience' y 1112</td><td>오른쪽 아래 'Scroll to explore'</td><td>단어 셋이 지나가면 사진 위 작은 소개 + 메뉴 네 줄</td><td>브라우저</td></tr>
+              <tr><th scope="row">ustwo</th><td>174px / 700 콘덴스드 대문자</td><td>139px (0.8)</td><td>x 79 (5%) · y 450, 폭 1138 (79%), 셋째 줄 아래 끝 y 867</td><td>없음 (위 메뉴만)</td><td>'What we do' 라벨 + 47px 소개 (y 1059)</td><td>브라우저</td></tr>
+              <tr><th scope="row">Huge</th><td>'Hello.' 285px / 600, 인사 43px / 600</td><td>250px (0.88), 39px (0.9)</td><td>x 40 (3%) · y 586, 인사 y 810, 오른쪽 아래 'Play showreel' 카드 354×219 (x 1043 · y 976)</td><td>없음</td><td>릴 카드 → 큰 정의 문장</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.exoape.com/" target="_blank" rel="noopener noreferrer">Exo Ape</a> — 풀블리드 사진 위 왼쪽 가운데에 24px 세 줄 소개, 그 아래 250px 'Digital'이 첫 화면 아래 끝에 걸리고 'Design' · 'Experience'는 접힌 선 밑으로 이어진다.</li>
+          <li><a class="ref__link" href="https://ustwo.com/" target="_blank" rel="noopener noreferrer">ustwo</a> — WebGL 화면 왼쪽 아래에 174px 굵은 콘덴스드 대문자 세 줄(행간 0.8)을 쌓아 셋째 줄이 화면 아래 끝에 닿는다.</li>
+          <li><a class="ref__link" href="https://www.hugeinc.com/" target="_blank" rel="noopener noreferrer">Huge</a> — 3D 오브젝트 앞 왼쪽 아래에 285px 'Hello.' 한 단어와 43px 한 줄 인사, 오른쪽 아래 접힌 선 바로 밑에 릴 카드.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>토큰 행간은 1.0이 최소라 실제(0.73~0.88)보다 줄 사이가 넓다. 단어가 떠 보이면 세 단어를 두 단어로 줄인다.</li>
+          <li>첫 단어 줄만 첫 화면에 걸리게 높이를 맞춘다. 세 줄이 다 첫 화면에 들어오면 그냥 큰 문장 히어로가 된다.</li>
+          <li>실제 174~285px을 --fs-display-0(약 288px) 하나로 재현한다. 영문 단어는 7자 안쪽이어야 1440px 한 줄에 들어간다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="04-portrait-marquee.ko.html">← 04 인물 사진 + 흐르는 이름</a>
+          <a class="pager__list" href="../../../home.html#hero">목록</a>
+          <a class="pager__next" href="06-reel-corner-caption.ko.html">06 릴 + 모서리 캡션 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

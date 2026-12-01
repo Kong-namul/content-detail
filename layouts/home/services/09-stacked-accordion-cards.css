@@ -1,0 +1,131 @@
+/* ==========================================================================
+   홈페이지 섹션 · 서비스·역량 09 쌓인 카드 아코디언 — 참고: Cuberto
+   라벨 2~4칸 · 소개 5~10칸 → 2~11칸 카드 더미(첫 카드만 반전색으로 열림: 글 | 그림 · 번호) → 뒤: 다음 섹션 첫 줄
+   ========================================================================== */
+.pat {
+  --card-text-w: 504px;     /* 열린 카드 설명 최대 폭 */
+  --explore-dot: 36px;      /* 링크 앞 원 */
+  --card-visual-h-m: 220px; /* 모바일 그림 높이 */
+}
+
+.services--09 .sec__label {
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.services--09 .services__intro {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  text-wrap: pretty;
+}
+
+.services--09 .services__cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  margin-top: var(--space-96);
+}
+.services--09 .services__card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-24);
+  padding: var(--space-48);
+  background: var(--surface);
+  border-radius: var(--radius-media);
+}
+.services--09 .services__name {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.services--09 .services__num {
+  font-size: var(--fs-24);
+  color: var(--fg-muted);
+}
+
+.services--09 .services__card.is-open {
+  display: grid;
+  grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.services--09 .services__body { padding: var(--space-48); }
+.services--09 .services__text {
+  max-width: min(var(--card-text-w), 100%);
+  margin-top: var(--space-32);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body-l);
+  text-wrap: pretty;
+}
+.services--09 .services__explore {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-12);
+  margin-top: var(--space-32);
+  font-size: var(--fs-18);
+}
+.services--09 .services__dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--explore-dot);
+  height: var(--explore-dot);
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--fg);
+  font-size: var(--fs-18);
+  line-height: var(--lh-none);
+}
+.services--09 .services__explore:hover .services__dot { background: var(--fg-inverse-muted); }
+.services--09 .services__visual {
+  position: relative;
+  display: flex;
+}
+.services--09 .services__visual .ph {
+  flex: 1;
+  height: auto;
+  border-radius: 0;
+}
+.services--09 .services__visual .services__num {
+  position: absolute;
+  top: var(--space-48);
+  right: var(--space-48);
+  color: var(--fg-inverse-muted);
+}
+
+.services--09 .services__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .services--09 .sec__label { grid-column: 2 / 5; grid-row: 1; padding-top: var(--space-8); }
+  .services--09 .services__intro { grid-column: 5 / 11; grid-row: 1; }
+  .services--09 .services__cards { grid-column: 2 / 12; }
+  .services--09 .services__next { grid-column: 2 / 12; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .services--09 .sec__label { grid-column: 1 / 4; }
+  .services--09 .services__intro { grid-column: 4 / -1; }
+  .services--09 .services__cards,
+  .services--09 .services__next { grid-column: 1 / -1; }
+  .services--09 .services__card.is-open { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .services--09 .services__intro { margin-top: var(--space-16); font-size: var(--fs-18); }
+  .services--09 .services__cards { margin-top: var(--space-48); }
+  .services--09 .services__card { padding: var(--space-24); }
+  .services--09 .services__name { font-size: var(--fs-24); }
+  .services--09 .services__card.is-open { grid-template-columns: minmax(0, 1fr); padding: 0; }
+  .services--09 .services__body { padding: var(--space-24); }
+  .services--09 .services__visual { min-height: var(--card-visual-h-m); }
+  .services--09 .services__visual .services__num { top: var(--space-24); right: var(--space-24); }
+  .services--09 .services__next { margin-top: var(--space-72); }
+}

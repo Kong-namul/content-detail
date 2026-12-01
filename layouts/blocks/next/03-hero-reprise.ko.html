@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>다음 프로젝트 03 히어로 다시 쓰기 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="03-hero-reprise.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="03-hero-reprise.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#next">← 프로젝트 상세 블록 · 다음 프로젝트</a>
+    <h1 class="bar__title">다음 프로젝트 03 히어로 다시 쓰기</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="03-hero-reprise.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec next next--03">
+        <p class="next__credits">크레딧 — 디자인 리드 김하윤 · 개발 박서준</p>
+        <p class="sec__label">다음 프로젝트</p>
+        <p class="next__cue"><span class="next__cue-text">아래로 스크롤 ↓</span><span class="next__bar"><span class="next__bar-fill"></span></span></p>
+        <p class="sec__statement"><a href="#">Fieldnote</a></p>
+        <p class="next__year">©2026</p>
+        <p class="next__meta">디지털 제품 <br>서울, 한국</p>
+        <a class="next__media" href="#"><div class="ph r-3x2 sec__media" role="img" aria-label="다음 프로젝트 이미지 자리">NEXT PROJECT · 3:2</div></a>
+        <p class="next__footer">온도 스튜디오 · 서울 성수 · 부산 영도</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">다음 프로젝트 페이지의 첫 화면을 같은 그리드·같은 크기로 미리 띄워, 스크롤하면 그대로 다음 케이스로 넘어가는 느낌을 줄 때 쓴다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="위 줄에 라벨 1~6칸과 스크롤 안내·진행 막대 7~12칸, 그 아래 거대 이름 1~12칸, 맨 아래 줄에 연도 1~3칸, 분야 4~6칸, 오른쪽 7~12칸에 이미지.">
+          <rect class="dg-label" x="16" y="16" width="48" height="6"/>
+          <rect class="dg-label" x="160" y="16" width="52" height="6"/>
+          <rect class="dg-sub" x="216" y="17" width="88" height="4"/>
+          <rect class="dg-text" x="16" y="40" width="200" height="30"/>
+          <rect class="dg-label" x="16" y="96" width="24" height="5"/>
+          <rect class="dg-label" x="88" y="96" width="48" height="5"/>
+          <rect class="dg-label" x="88" y="104" width="36" height="5"/>
+          <rect class="dg-media" x="160" y="96" width="144" height="96"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Locomotive</th><td>라벨·스크롤 안내·연도·분야 모두 26px / 400. 이름은 원본 CSS `--font-size-huge`</td><td>1.2 (31.2px)</td><td>라벨 3%, 스크롤 안내 51%, 연도 3%, 분야·도시 27%(2줄), 이미지 51% / 47%, 670×423 (약 3:2)</td><td>Next Project + 같은 줄 51% 지점 Scroll Down↓ + 진행 막대(원본 CSS scaleX(var(--progress)))</td><td>원본 CSS: 블록 높이 200vh, 글 묶음이 sticky로 붙어 있다가 끝까지 내리면 다음 케이스로 넘어간다</td><td>브라우저 · 원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://locomotive.ca/en/work/scout-motors" target="_blank" rel="noopener noreferrer">Locomotive</a> — 케이스 히어로와 같은 그리드로 Next Project · 스크롤 안내 · 진행 막대, 거대 이름, 연도·분야, 오른쪽 이미지를 다시 쓰는 방식.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>현재 페이지 커버와 같은 그리드·같은 글자 크기를 쓴다. 그래야 넘어갔을 때 화면이 끊기지 않고 이어진다.</li>
+          <li>진행 막대는 스크롤로 넘어가는 장치가 있을 때만 둔다. 정적 페이지라면 `아래로 스크롤` 대신 `보러 가기 →` 링크로 바꾼다.</li>
+          <li>디스플레이 크기 이름은 한 단어(길어야 두 단어)일 때만. 긴 이름은 --fs-72로 내린다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="02-title-over-wide-image.ko.html">← 02 제목 위 넓은 이미지</a>
+          <a class="pager__list" href="../../../blocks.html#next">목록</a>
+          <a class="pager__next" href="04-dark-screen-panel.ko.html">04 한 화면 어두운 패널 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

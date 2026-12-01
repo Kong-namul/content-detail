@@ -1,0 +1,79 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 본문 02 고정 주장 — 참고: Basic/Dept (Patagonia, KFC)
+   왼쪽 1~4칸 주장·태그·버튼 고정(sticky) · 오른쪽 7~11칸 섹션 셋이 길게 흐름 → 이미지 1~12칸
+   ========================================================================== */
+.narrative--02 .sec__statement {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.narrative--02 .narrative__tags {
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.narrative--02 .narrative__tags li + li { margin-top: var(--space-4); }
+.narrative--02 .sec__btn { margin-top: var(--space-32); }
+
+.narrative--02 .narrative__main {
+  margin-top: var(--space-48);
+  font-size: var(--fs-22);
+  line-height: var(--lh-body);
+}
+.narrative--02 .narrative__section + .narrative__section { margin-top: var(--space-72); }
+.narrative--02 .narrative__section .sec__label {
+  font-size: var(--fs-22);
+  font-weight: var(--fw-semibold);
+}
+.narrative--02 .narrative__section .sec__label + p { margin-top: var(--space-16); }
+.narrative--02 .narrative__section p + p { margin-top: var(--space-24); }
+
+.narrative--02 .narrative__list {
+  margin-top: var(--space-24);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+.narrative--02 .narrative__list li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-16);
+  padding: var(--space-16) 0;
+  border-top: 1px solid var(--line);
+}
+.narrative--02 .narrative__list li span:last-child {
+  flex: none;
+  font-weight: var(--fw-regular);
+  color: var(--fg-muted);
+}
+.narrative--02 .sec__media { margin-top: var(--space-72); }
+
+@media (min-width: 769px) {
+  .narrative--02 { align-items: start; }
+  .narrative--02 .narrative__aside {
+    grid-column: 1 / 5;
+    grid-row: 1;
+    position: sticky;
+    top: var(--space-48);
+  }
+  .narrative--02 .narrative__main {
+    grid-column: 7 / 12;
+    grid-row: 1;
+    margin-top: 0;
+  }
+  .narrative--02 .sec__media {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin-top: var(--space-120);
+  }
+}
+
+@media (max-width: 768px) {
+  .narrative--02 .narrative__aside { position: static; }
+  .narrative--02 .sec__statement { font-size: var(--fs-24); }
+  .narrative--02 .sec__statement br { display: none; }
+}

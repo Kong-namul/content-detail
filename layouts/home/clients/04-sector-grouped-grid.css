@@ -1,0 +1,78 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 04 업종별 묶음 로고 그리드 — 참고: ESTsoft
+   제목 · 설명 1~7칸 → 업종 라벨마다 8열 로고 그리드 3묶음 1~12칸 → 다음 섹션 제목
+   ========================================================================== */
+.pat {
+  --logo-row-h: 62px;
+  --logo-row-h-m: 48px;
+}
+
+.clients--04 .sec__statement {
+  font-size: var(--fs-intro-m);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+}
+.clients--04 .sec__sub {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+}
+
+.clients--04 .clients__group:first-of-type { margin-top: var(--space-72); }
+.clients--04 .clients__group + .clients__group { margin-top: var(--space-48); }
+.clients--04 .clients__sector {
+  margin-bottom: var(--space-16);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-bold);
+  color: var(--fg-muted);
+}
+.clients--04 .clients__grid {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  row-gap: var(--space-24);
+}
+.clients--04 .clients__logo {
+  display: flex;
+  align-items: center;
+  min-height: var(--logo-row-h);
+}
+.clients--04 .clients__logo span {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.clients--04 .clients__logo--serif span {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-regular);
+  letter-spacing: 0;
+}
+.clients--04 .clients__logo--caps span {
+  font-size: var(--fs-14);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.clients--04 .clients__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .clients--04 .sec__statement,
+  .clients--04 .sec__sub { grid-column: 1 / 8; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .clients--04 .clients__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .clients--04 .clients__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-12); }
+  .clients--04 .clients__logo { min-height: var(--logo-row-h-m); }
+  .clients--04 .clients__logo span { font-size: var(--fs-14); }
+  .clients--04 .clients__group:first-of-type { margin-top: var(--space-48); }
+  .clients--04 .clients__next { font-size: var(--fs-24); margin-top: var(--space-72); }
+}

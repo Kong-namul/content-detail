@@ -1,0 +1,63 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 08 배경 그래픽 위 오른쪽 글 — 참고: UXIS
+   그래픽 자리가 루트 전체를 덮음 · 제목 + 설명 + 알약 7~12칸(오른쪽 반, 아래로 모음) → 인증·수상 줄
+   ========================================================================== */
+.pat {
+  --ovl-h: 640px;
+  --ovl-h-m: 520px;
+}
+
+.cta--08 {
+  position: relative;
+  min-height: var(--ovl-h);
+  align-content: end;
+}
+
+/* 그래픽은 좌우 여백까지 루트 전체를 덮고, 이름표는 왼쪽 위 모서리에 둔다 */
+.cta--08 .cta__bg {
+  position: absolute;
+  inset: 0;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: var(--space-24) var(--gutter);
+}
+.cta--08 > :not(.cta__bg) { position: relative; }
+
+.cta--08 .sec__statement {
+  font-family: var(--font-serif);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+}
+.cta--08 .sec__sub {
+  margin-top: var(--space-12);
+  color: var(--fg);
+}
+.cta--08 .sec__btn {
+  margin-top: var(--space-32);
+  padding: var(--space-16) var(--space-32);
+  font-size: var(--fs-18);
+}
+.cta--08 .cta__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-14);
+  color: var(--fg);
+}
+
+@media (min-width: 769px) {
+  .cta--08 .sec__statement,
+  .cta--08 .sec__sub,
+  .cta--08 .sec__btn { grid-column: 7 / -1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cta--08 .sec__statement,
+  .cta--08 .sec__sub,
+  .cta--08 .sec__btn { grid-column: 6 / -1; }
+}
+
+@media (max-width: 768px) {
+  .cta--08 { min-height: var(--ovl-h-m); }
+  .cta--08 .cta__bg { padding: var(--space-16) var(--gutter); }
+  .cta--08 .cta__next { margin-top: var(--space-72); }
+}

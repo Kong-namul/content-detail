@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인용 08 여백에 건 따옴표 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="08-margin-mark.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="08-margin-mark.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← 프로젝트 상세 블록 · 인용</a>
+    <h1 class="bar__title">인용 08 여백에 건 따옴표</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="08-margin-mark.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec quote quote--08">
+        <p class="quote__label">협업</p>
+        <p class="quote__text">공간 설계 Atelier Moro · 사진 서지후 · 조명 Lumière Lab</p>
+        <p class="quote__mark" aria-hidden="true">“</p>
+        <p class="sec__statement">전시가 열린 첫 주말, 아이들이 <br>화면보다 전시물 앞에 더 오래 <br>머물렀습니다. 우리가 바란 장면입니다.</p>
+        <p class="quote__by"><span class="quote__name">윤하린</span><span class="quote__role">한빛 과학관 전시기획팀장</span></p>
+        <a class="quote__next" href="#">다음 프로젝트 →</a>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">페이지 끝에서 마무리 인용을 둘 때 쓴다. 따옴표를 여백 칸에 걸어 두면 인용은 본문 칼럼에 그대로 맞으면서도 시작점이 분명해진다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="맨 위 1~3칸에 라벨, 4~9칸에 크레딧 한 줄. 아래 2~3칸 오른쪽 끝에 큰 따옴표, 4~9칸에 인용 세 줄, 그 아래 이름 | 직함 한 줄, 맨 아래 4~9칸에 다음 프로젝트 링크.">
+          <rect class="dg-label" x="16" y="12" width="30" height="4"/>
+          <rect class="dg-sub" x="88" y="12" width="144" height="4"/>
+          <rect class="dg-text" x="56" y="40" width="28" height="24"/>
+          <rect class="dg-text" x="88" y="42" width="144" height="10"/>
+          <rect class="dg-text" x="88" y="56" width="140" height="10"/>
+          <rect class="dg-text" x="88" y="70" width="120" height="10"/>
+          <rect class="dg-label" x="88" y="90" width="36" height="4"/>
+          <rect class="dg-sub" x="128" y="90" width="80" height="4"/>
+          <rect class="dg-label" x="88" y="170" width="60" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">출처 표기</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Bluecadet · MIT Museum</th><td>인용 32px / 500, 4~5줄. 출처 16px</td><td>42px (1.31)</td><td>인용 25.8% · 47.3%(4~9칸). 아이콘 84×70, 18.1%(2~3칸), 인용 첫 줄 옆</td><td>한 줄 ‘이름(600) | 직함(400)’</td><td>앞 Creative Partners 크레딧, 뒤 페이지 끝</td><td>브라우저</td></tr>
+              <tr><th scope="row">Bluecadet · Buffalo AKG</th><td>같은 blockQuote 모듈 2개</td><td>—</td><td>o-col-md-6 o-col-start-md-4, quoteIcon</td><td>같음</td><td>—</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.bluecadet.com/work/mit-museum" target="_blank" rel="noopener noreferrer">Bluecadet — MIT Museum</a> — 크레딧 뒤 페이지 끝. 큰 따옴표 아이콘을 인용 왼쪽 여백 칸에 걸어 첫 줄 옆에 두고, 출처를 ‘이름 | 직함’ 한 줄로 쓴 것을 본다.</li>
+          <li><a class="ref__link" href="https://www.bluecadet.com/work/buffalo-akg" target="_blank" rel="noopener noreferrer">Bluecadet — Buffalo AKG Art Museum</a> — 같은 blockQuote 모듈(아이콘 + 4~9칸 인용)을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>따옴표는 여백 칸 오른쪽 끝에 붙여 인용 첫 글자와 가깝게. 칸 가운데 두면 따옴표와 인용이 따로 논다.</li>
+          <li>따옴표 높이가 인용 첫 두 줄을 넘지 않게. 더 크면 여백이 그림처럼 무거워진다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="07-outdent-bold.ko.html">← 07 왼쪽으로 내민 인용 + 굵은 구절</a>
+          <a class="pager__list" href="../../../blocks.html#quote">목록</a>
+          <a class="pager__next" href="09-top-mark-wide.ko.html">09 위 따옴표 + 넓은 행간 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+/* ==========================================================================
+   홈페이지 섹션 · 인트로 05 투톤 문단 — 참고: Koto
+   문단 1~6칸(48px / 300), 마지막 문장만 흐리게 → 120px 여백 뒤 5~12칸 16:9 미디어
+   ========================================================================== */
+.intro--05 .sec__statement {
+  font-size: var(--fs-intro-m);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-tight);
+}
+.intro--05 .sec__media { margin-top: var(--space-120); }
+
+@media (min-width: 769px) {
+  .intro--05 .sec__statement { grid-column: 1 / 7; }
+  .intro--05 .sec__media { grid-column: 5 / -1; }
+}

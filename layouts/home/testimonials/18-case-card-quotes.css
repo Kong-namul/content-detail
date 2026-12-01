@@ -1,0 +1,110 @@
+/* ==========================================================================
+   홈페이지 섹션 · 후기 18 작업 카드 속 후기 + 숫자 — 참고: Flow Ninja
+   검은 바탕. 3:4 작업 영상 카드 3장(위 태그 · 가운데 로고 · 인용 · 이름 줄이 영상 위에 얹힘), 카드 아래 성과 숫자 2개 → 가운데 큰 문장
+   ========================================================================== */
+.pat {
+  --case-quote-max: 22em;
+}
+
+.testimonials--18 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.testimonials--18 .sec__label { color: var(--fg-inverse); }
+
+.testimonials--18 .testimonials__cases {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--grid-gap);
+  margin-top: var(--space-32);
+}
+.testimonials--18 .testimonials__frame { position: relative; }
+.testimonials--18 .testimonials__frame .sec__media { border-radius: var(--radius-card); }
+.testimonials--18 .testimonials__over {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-24);
+  text-align: center;
+  color: var(--fg);
+}
+.testimonials--18 .testimonials__tags {
+  position: absolute;
+  top: var(--space-16);
+  left: var(--space-16);
+  display: flex;
+  gap: var(--space-8);
+}
+.testimonials--18 .testimonials__tags li {
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius-pill);
+  background: var(--bg);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.testimonials--18 .testimonials__logo {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-label);
+}
+.testimonials--18 .testimonials__quote {
+  max-width: var(--case-quote-max);
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  text-wrap: balance;
+}
+.testimonials--18 .testimonials__by {
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+}
+.testimonials--18 .testimonials__by b { font-weight: var(--fw-semibold); }
+
+.testimonials--18 .testimonials__nums {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: var(--space-32);
+}
+.testimonials--18 .testimonials__nums div + div {
+  padding-left: var(--space-24);
+  border-left: 1px solid var(--fg-inverse-muted);
+}
+.testimonials--18 .testimonials__nums dt {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+.testimonials--18 .testimonials__nums dd {
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+.testimonials--18 .testimonials__next {
+  margin-top: var(--space-120);
+  text-align: center;
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+  text-wrap: balance;
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .testimonials--18 .testimonials__cases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .testimonials--18 .testimonials__cases > li { margin-bottom: var(--space-32); }
+}
+
+@media (max-width: 1200px) {
+  .testimonials--18 .testimonials__next br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .testimonials--18 .testimonials__cases { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-48); }
+  .testimonials--18 .testimonials__next {
+    margin-top: var(--space-96);
+    font-size: var(--fs-32);
+  }
+}

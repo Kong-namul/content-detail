@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>성과 숫자 02 큰 제목 + 높은 카드 3장 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="02-tall-card-trio.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="02-tall-card-trio.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#results">← 프로젝트 상세 블록 · 성과 숫자</a>
+    <h1 class="bar__title">성과 숫자 02 큰 제목 + 높은 카드 3장</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="02-tall-card-trio.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec results results--02">
+        <p class="sec__statement">숫자로 본 결과.</p>
+        <ul class="results__cards">
+          <li><div class="results__card"><p class="results__num">1위</p><p class="results__cap">국내 장보기 앱 다운로드 순위</p></div></li>
+          <li><div class="results__card"><p class="results__num">38만</p><p class="results__cap">리뉴얼 후 1년 동안 새로 내려받은 수</p></div></li>
+          <li><div class="results__card"><p class="results__num">27%</p><p class="results__cap">앱 첫 주문까지 이어진 비율 증가</p></div></li>
+        </ul>
+        <p class="results__next">동네 시장을 <br>손안으로 옮겼습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">숫자 세 개가 모두 강할 때, 성과를 본문 사이의 한 섹션으로 크게 세우고 싶을 때 쓴다. 제목과 숫자를 같은 디스플레이 크기로 맞춰 섹션 전체가 숫자로 읽힌다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="1~12칸 큰 제목 한 줄 아래에 높은 회색 카드 세 장이 4칸씩 놓인다. 카드마다 위쪽에 큰 숫자, 아래쪽에 캡션.">
+          <rect class="dg-text" x="16" y="14" width="200" height="26"/>
+          <rect class="dg-sub" x="16" y="52" width="92" height="140"/>
+          <rect class="dg-sub" x="114" y="52" width="92" height="140"/>
+          <rect class="dg-sub" x="212" y="52" width="92" height="140"/>
+          <rect class="dg-text" x="24" y="62" width="40" height="22"/>
+          <rect class="dg-text" x="122" y="62" width="56" height="22"/>
+          <rect class="dg-text" x="220" y="62" width="44" height="22"/>
+          <rect class="dg-sub" x="24" y="172" width="64" height="4"/>
+          <rect class="dg-sub" x="24" y="180" width="48" height="4"/>
+          <rect class="dg-sub" x="122" y="172" width="70" height="4"/>
+          <rect class="dg-sub" x="220" y="172" width="60" height="4"/>
+          <rect class="dg-sub" x="220" y="180" width="40" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Huge · McDonald's</th><td>제목·숫자 145.6px / 600(--text-display-l: 4rem + 5.67vw), 캡션 19px / 500</td><td>0.9</td><td>제목 2.8%부터 1360px, 카드 443×500 세 장(2.8% · 34.6% · 66.5%, 간격 16), 카드 안 여백 위 64 · 옆 40 · 아래 40, 모서리 16</td><td>없음 — 제목이 라벨 역할</td><td>다음 챕터 h2</td><td>브라우저 · 원본 CSS</td></tr>
+              <tr><th scope="row">Huge · Cointracker</th><td>같은 컴포넌트(+37% · +59% · 6.6x)</td><td>0.9</td><td>md 이상 3열, lg 최소 높이 125×4px</td><td>같음</td><td>—</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.hugeinc.com/case-study/mcdonalds" target="_blank" rel="noopener noreferrer">Huge — McDonald's</a> — 'The numbers.' 섹션. 화면 폭 제목 아래 회색 카드 세 장, 카드 위쪽에 거대한 숫자, 아래쪽에 한 줄 캡션이 붙는 모양을 본다.</li>
+          <li><a class="ref__link" href="https://www.hugeinc.com/case-study/cointracker" target="_blank" rel="noopener noreferrer">Huge — Cointracker</a> — 같은 카드 3장 구성에 +37% · +59% · 6.6x. 숫자 길이가 달라도 카드 높이가 같은 것을 본다.</li>
+          <li><a class="ref__link" href="https://www.hugeinc.com/case-study/lpga" target="_blank" rel="noopener noreferrer">Huge — LPGA</a> — 같은 구성의 세 번째 예. 숫자 세 개가 모두 짧다(65% · 75% · 7+).</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>숫자는 네 글자 안으로. 카드 안쪽 폭이 약 340px이라 display-1 크기에서 '1,240만'처럼 길면 넘친다.</li>
+          <li>실제 Huge 숫자는 146px로 공통 최대 크기(--fs-display-1, 약 122px)보다 크다. 토큰 안에서 재현하므로 실제보다 조금 작다.</li>
+          <li>카드는 3장 고정. 2장이면 오른쪽이 비고, 4장이면 카드가 좁아져 숫자 크기를 못 버틴다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="01-label-grid-2x2.ko.html">← 01 라벨 열 + 숫자 2×2</a>
+          <a class="pager__list" href="../../../blocks.html#results">목록</a>
+          <a class="pager__next" href="03-overflow-cards.ko.html">03 옆으로 넘치는 카드 줄 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

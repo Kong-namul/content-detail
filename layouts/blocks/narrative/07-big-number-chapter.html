@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narrative 07 Big-number chapter — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="07-big-number-chapter.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="07-big-number-chapter.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#narrative">← Project blocks · Narrative</a>
+    <h1 class="bar__title">Narrative 07 Big-number chapter</h1>
+    <p class="lang-switch"><a href="07-big-number-chapter.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec narrative narrative--07">
+        <p class="sec__label">Three takeaways</p>
+        <p class="narrative__num">01.</p>
+        <p class="sec__statement">The most common tasks, <br>made fastest</p>
+        <p class="narrative__sublabel">Three taps to transfer</p>
+        <p class="narrative__body">80% of app opens were for transfers or balance checks. From the first screen, choosing a recipient, entering an amount and sending now takes three taps.</p>
+        <p class="narrative__sublabel">Same place, every screen</p>
+        <p class="narrative__body">Buttons and numbers stay in fixed positions on every screen. On a small phone or in large-text mode, the thumb always lands in the same spot.</p>
+        <p class="narrative__num narrative__num--next">02.</p>
+        <p class="sec__statement narrative__title--next">A design system <br>where numbers come first</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to split the work into numbered big chapters such as three key takeaways. A number as large as the title shows from afar which part you are in.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A label in columns 1 to 3. Below it, a big 01. in columns 1 to 4 and a two-line title in 5 to 12. Two label-and-body pairs follow, labels in 1 to 3 and body in 5 to 12, and the next chapter head, 02. with a title only, closes the block.">
+          <rect class="dg-label" x="16" y="14" width="56" height="5"/>
+          <rect class="dg-text" x="16" y="30" width="56" height="18"/>
+          <rect class="dg-text" x="112" y="30" width="180" height="18"/>
+          <rect class="dg-text" x="112" y="52" width="136" height="18"/>
+          <rect class="dg-label" x="16" y="88" width="52" height="5"/>
+          <rect class="dg-sub" x="112" y="87" width="190" height="5"/>
+          <rect class="dg-sub" x="112" y="96" width="170" height="5"/>
+          <rect class="dg-sub" x="112" y="105" width="110" height="5"/>
+          <rect class="dg-label" x="16" y="122" width="64" height="5"/>
+          <rect class="dg-sub" x="112" y="121" width="186" height="5"/>
+          <rect class="dg-sub" x="112" y="130" width="124" height="5"/>
+          <rect class="dg-text" x="16" y="156" width="56" height="18"/>
+          <rect class="dg-text" x="112" y="156" width="176" height="18"/>
+          <rect class="dg-text" x="112" y="178" width="120" height="18"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Work &amp; Co</th><td>Number and title 56px/500, sub label 21px, serif body 24px</td><td>Number and title 56px (1.0), body 36px</td><td>Number in columns 1-4, title in 5-12 (Col--lg-4 · Col--lg-8); sub rows: label 1-3, body 5-12</td><td>'3 Big Takeaways' 21px, 100px above the chapter head</td><td>Four sub rows → next '02.'</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://work.co/clients/virgin-america/" target="_blank" rel="noopener noreferrer">Work &amp; Co</a> — Virgin America's '3 Big Takeaways': a 56px '01.' in columns 1-4, a same-size title in 5-12, then label-plus-serif-body rows.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Set number and title at the same size. A bigger number turns decorative and weakens the title.</li>
+          <li>Keep the title to two lines; three lines at --fs-48 fill the first screen.</li>
+          <li>Skip it for a single chapter; numbers only mean something when there are two or more.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="06-uniform-large-type.html">← 06 Uniform large type</a>
+          <a class="pager__list" href="../../../blocks.html#narrative">List</a>
+          <a class="pager__next" href="08-numbered-goals.html">08 Numbered goals →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

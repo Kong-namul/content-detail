@@ -1,0 +1,160 @@
+/* ==========================================================================
+   홈페이지 섹션 · 푸터 13 반 나눔 + 소셜 타일 — 참고: Red Antler
+   왼쪽 1~6칸 정보 면(선으로 쌓기) · 오른쪽 7~12칸 어두운 패널(정사각 타일 3장 계단식 겹침). 뒤: 없음
+   ========================================================================== */
+.pat {
+  --tile-w: 47%;
+  --tile-dx: 26.5%;
+  --tile-dy: 20%;
+}
+
+.footer--13 {
+  padding: 0;
+  column-gap: 0;
+  align-items: stretch;
+}
+
+/* ---- 왼쪽 정보 면 ---- */
+.footer--13 .footer__info {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-72) var(--gutter) var(--space-48);
+}
+.footer--13 .footer__intro {
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+
+.footer--13 .footer__form {
+  display: flex;
+  gap: var(--space-8);
+  margin-top: var(--space-24);
+}
+.footer--13 .footer__form input {
+  flex: 1;
+  min-width: 0;
+  padding: var(--space-12) var(--space-24);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--fg);
+  font-family: inherit;
+  font-size: var(--fs-18);
+}
+.footer--13 .footer__form input::placeholder { color: var(--fg-muted); }
+.footer--13 .footer__form .sec__btn { cursor: pointer; }
+
+.footer--13 .footer__group {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--grid-gap);
+  margin-top: var(--space-48);
+  padding-top: var(--space-32);
+  border-top: 1px solid var(--fg);
+}
+.footer--13 .footer__group-name {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.footer--13 .footer__group-text {
+  margin-top: var(--space-32);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.footer--13 .footer__co { display: block; }
+.footer--13 .footer__co + .footer__co { margin-top: var(--space-32); }
+.footer--13 .footer__co-name { font-size: var(--fs-18); }
+.footer--13 .footer__co-text {
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+
+.footer--13 .footer__cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-12) var(--grid-gap);
+  margin-top: var(--space-48);
+  margin-bottom: var(--space-72);
+  padding-top: var(--space-32);
+  border-top: 1px solid var(--fg);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+
+.footer--13 .footer__legal {
+  margin-top: auto;
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--fg);
+  font-size: var(--fs-14);
+}
+
+/* ---- 오른쪽 어두운 패널 ---- */
+.footer--13 .footer__feed {
+  padding: var(--space-48);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.footer--13 .footer__live {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.footer--13 .footer__dot {
+  flex: none;
+  width: var(--dot-size);
+  height: var(--dot-size);
+  border-radius: 50%;
+  background: var(--fg-inverse);
+}
+
+.footer--13 .footer__tiles {
+  position: relative;
+  width: 100%;
+  margin-top: var(--space-48);
+  aspect-ratio: 5 / 4;
+}
+.footer--13 .footer__tiles .ph {
+  position: absolute;
+  width: var(--tile-w);
+  height: auto;
+  padding: var(--space-8);
+}
+.footer--13 .footer__tiles .ph:nth-child(1) { top: 0; left: 0; z-index: 1; }
+.footer--13 .footer__tiles .ph:nth-child(2) { top: var(--tile-dy); left: var(--tile-dx); z-index: 2; }
+.footer--13 .footer__tiles .ph:nth-child(3) { top: calc(var(--tile-dy) * 2); left: calc(var(--tile-dx) * 2); z-index: 3; }
+
+.footer--13 .footer__feed-links {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-24);
+  margin-top: var(--space-32);
+  font-size: var(--fs-14);
+}
+.footer--13 .footer__feed-links a { text-decoration: underline; text-decoration-thickness: 1px; }
+
+@media (min-width: 769px) {
+  .footer--13 .footer__info { grid-column: 1 / 7; }
+  .footer--13 .footer__feed { grid-column: 7 / -1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .footer--13 .footer__info { grid-column: 1 / 8; }
+  .footer--13 .footer__feed { grid-column: 8 / -1; padding: var(--space-32); }
+}
+
+@media (max-width: 1200px) {
+  .footer--13 .footer__group { grid-template-columns: minmax(0, 1fr); }
+  .footer--13 .footer__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .footer--13 .footer__feed { padding: var(--space-48) var(--gutter); }
+}

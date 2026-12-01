@@ -1,0 +1,66 @@
+/* ==========================================================================
+   홈페이지 섹션 · 작업 목록 01 두 칸 3:2 그리드 — 참고: 14islands, Lusion
+   머리 줄 라벨 1~6칸 + 전체 보기 7~12칸 → 3:2 카드 2열 (6칸씩, 칸 사이 10px) → 뒤: 다음 섹션 첫 줄
+   ========================================================================== */
+.pat {
+  --work-gap: 10px;
+  --work-radius: 4px;
+}
+
+.work--01 .sec__label { align-self: end; }
+.work--01 .work__all {
+  justify-self: start;
+  margin-top: var(--space-8);
+  font-size: var(--fs-18);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+
+.work--01 .work__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--work-gap);
+  row-gap: var(--space-48);
+  margin-top: var(--space-32);
+}
+.work--01 .work__card { display: block; }
+.work--01 .sec__media { border-radius: var(--work-radius); }
+.work--01 .work__cap {
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.work--01 .work__name { color: var(--fg); }
+.work--01 .work__dash {
+  display: inline-block;
+  width: var(--space-24);
+  height: 1px;
+  margin: 0 var(--space-12);
+  background: var(--fg-muted);
+  vertical-align: middle;
+}
+.work--01 .work__field { color: var(--fg-muted); }
+
+.work--01 .work__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .work--01 .sec__label { grid-column: 1 / 7; grid-row: 1; }
+  .work--01 .work__all { grid-column: 7 / -1; grid-row: 1; justify-self: end; align-self: end; margin-top: 0; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .work--01 .work__cap { font-size: var(--fs-22); }
+}
+
+@media (max-width: 768px) {
+  .work--01 .work__grid { grid-template-columns: 1fr; row-gap: var(--space-32); }
+  .work--01 .work__cap { font-size: var(--fs-18); }
+}

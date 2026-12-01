@@ -1,0 +1,107 @@
+/* ==========================================================================
+   홈페이지 섹션 · 서비스·역량 07 거대 알약 사슬 — 참고: Big Human
+   라벨 알약 → 큰 문장 1~8칸 → 12칸 전체 폭 72px 알약 사슬(짧은 대시로 이어져 줄바꿈) → 뒤: '수상' 알약 + 문장
+   ========================================================================== */
+.pat {
+  --chain-dash: 40px;       /* 알약 사이 대시 길이 */
+  --chain-dash-m: 24px;     /* 모바일 */
+}
+
+.services--07 .services__tag {
+  justify-self: start;
+  padding: var(--space-4) var(--space-12);
+  border: 1px solid var(--fg);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-body);
+}
+
+.services--07 .sec__statement {
+  margin-top: var(--space-24);
+  font-size: var(--fs-72);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+}
+/* 영문은 1~8칸에 줄마다 안 들어간다. 줄바꿈 없이 흘린다. */
+.services--07 .sec__statement:lang(en) br { display: none; }
+
+.services--07 .services__pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: var(--space-12);
+  margin-top: var(--space-120);
+}
+.services--07 .services__pills li {
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+}
+.services--07 .services__pills li:not(:last-child)::after {
+  content: "";
+  flex: none;
+  width: var(--chain-dash);
+  height: 2px;
+  margin: 0 var(--space-4);
+  background: var(--fg-muted);
+}
+.services--07 .services__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-16);
+  min-width: 0;
+  padding: var(--space-16) var(--space-32);
+  border: 2px solid var(--fg-muted);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-72);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-heading);
+}
+.services--07 .services__pill:hover {
+  border-color: var(--fg);
+  background: var(--fg);
+  color: var(--bg);
+}
+.services--07 .services__arrow {
+  flex: none;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+}
+
+.services--07 .services__tag--next { margin-top: var(--space-120); }
+.services--07 .services__next {
+  margin-top: var(--space-24);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+
+@media (min-width: 769px) {
+  .services--07 .sec__statement { grid-column: 1 / 9; }
+  .services--07 .services__next { grid-column: 1 / 10; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .services--07 .sec__statement { grid-column: 1 / -1; }
+  .services--07 .services__pill { font-size: var(--fs-48); }
+}
+
+@media (max-width: 1200px) {
+  .services--07 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .services--07 .sec__statement { font-size: var(--fs-32); }
+  .services--07 .services__pills { margin-top: var(--space-72); }
+  .services--07 .services__pills li:not(:last-child)::after { width: var(--chain-dash-m); }
+  .services--07 .services__pill {
+    padding: var(--space-12) var(--space-24);
+    font-size: var(--fs-32);
+  }
+  .services--07 .services__arrow { font-size: var(--fs-18); }
+  .services--07 .services__tag--next { margin-top: var(--space-72); }
+  .services--07 .services__next { font-size: var(--fs-24); }
+}

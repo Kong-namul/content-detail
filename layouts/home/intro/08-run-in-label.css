@@ -1,0 +1,23 @@
+/* ==========================================================================
+   홈페이지 섹션 · 인트로 08 런인 라벨 + 밑줄 — 참고: Wolff Olins
+   문장 1~10칸(--fs-intro-l 세리프, 행간 1.0), 라벨이 첫 줄 앞에 끼어 시작, 핵심 단어 밑줄 → 풀폭 16:9 미디어
+   ========================================================================== */
+.intro--08 .sec__statement {
+  font-family: var(--font-serif);
+  font-size: var(--fs-intro-l);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-heading);
+}
+.intro--08 .sec__label {
+  display: inline-block;
+  margin-right: var(--space-16);
+  vertical-align: middle;
+  font-family: var(--font-sans);
+  letter-spacing: normal;
+}
+.intro--08 .sec__media { margin-top: var(--space-72); }
+
+@media (min-width: 769px) {
+  .intro--08 .sec__statement { grid-column: 1 / 11; }
+  .intro--08 .sec__media { grid-column: 1 / -1; }
+}

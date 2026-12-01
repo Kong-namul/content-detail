@@ -1,0 +1,42 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 16 수상 배지 격자 — 참고: Instrument, Dogstudio
+   마지막 이미지 → 작은 제목 → 정사각 배지 6개를 한 줄(2칸씩)에, 아래 두 줄 캡션 → 다음 프로젝트
+   ========================================================================== */
+.credits--16 .sec__media { margin-bottom: var(--space-120); }
+
+.credits--16 .credits__title {
+  margin-bottom: var(--space-24);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+}
+
+.credits--16 .credits__badges {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  column-gap: var(--grid-gap);
+  row-gap: var(--space-48);
+}
+.credits--16 .credits__badge { border-radius: var(--radius-card); }
+.credits--16 .credits__caption {
+  margin-top: var(--space-12);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+.credits--16 .credits__award {
+  display: block;
+  font-weight: var(--fw-semibold);
+}
+.credits--16 .credits__category {
+  display: block;
+  color: var(--fg-muted);
+}
+
+.credits--16 .credits__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+}
+
+@media (max-width: 768px) {
+  .credits--16 .credits__badges { grid-template-columns: repeat(2, 1fr); }
+  .credits--16 .credits__next { margin-top: var(--space-72); }
+}

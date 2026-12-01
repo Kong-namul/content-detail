@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>히어로 18 둥근 인셋 패널 + 안쪽 글 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="18-inset-panel.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="18-inset-panel.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← 홈페이지 섹션 · 히어로</a>
+    <h1 class="bar__title">히어로 18 둥근 인셋 패널 + 안쪽 글</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="18-inset-panel.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec hero hero--18">
+        <div class="hero__nav">
+          <p class="hero__logo"><a href="#">Ondo Studio</a></p>
+          <ul class="hero__menu"><li><a href="#">작업</a></li><li><a href="#">서비스</a></li><li><a href="#">회사</a></li><li><a href="#">소식</a></li></ul>
+          <p class="hero__lang">KOR</p>
+        </div>
+        <div class="hero__panel">
+          <div class="ph ph--fill sec__media" role="img" aria-label="제품 영상 자리">PRODUCT FILM</div>
+          <p class="hero__product">Fieldnote</p>
+          <p class="hero__tagline">기록하는 사람을 위한 <br>가장 조용한 노트</p>
+          <p class="hero__desc">온도 스튜디오가 처음부터 다시 설계한 노트 앱입니다. <br><span class="sec__muted">iOS, Android, 웹에서 씁니다.</span></p>
+          <ul class="hero__list"><li aria-current="true"><a href="#">Fieldnote</a></li><li><a href="#">Tamo Bank</a></li><li><a href="#">Meridian Rail</a></li><li><a href="#">Northmere Library</a></li><li><a href="#">오늘장</a></li></ul>
+          <span class="hero__pause">일시정지</span>
+        </div>
+        <p class="sec__label hero__next-label">소개</p>
+        <p class="hero__next-text">사람이 매일 여는 화면을 <br>오래 쓰고 싶게 만듭니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">대표 제품이나 대표 프로젝트 하나를 첫 화면 전체로 소개하되, 페이지의 틀(메뉴 · 여백)은 지키고 싶을 때 쓴다. 영상을 화면 끝에서 살짝 띄운 둥근 패널에 담고 글자를 그 안에 넣는다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="맨 위 로고 · 메뉴 · 언어. 그 아래 화면 끝에서 살짝 띄운 둥근 영상 패널이 첫 화면을 채우고, 안쪽 왼쪽에 큰 제품명 · 두 줄 태그라인 · 두 줄 설명, 오른쪽 위에 제품 목록 다섯 줄, 오른쪽 아래 일시정지 원. 패널 아래 라벨과 두 줄 문장.">
+          <rect class="dg-label" x="16" y="6" width="32" height="4"/>
+          <rect class="dg-label" x="120" y="6" width="80" height="4"/>
+          <rect class="dg-label" x="288" y="6" width="16" height="4"/>
+          <rect class="dg-media" x="4" y="16" width="312" height="160"/>
+          <rect class="dg-text" x="24" y="44" width="110" height="22"/>
+          <rect class="dg-text" x="24" y="76" width="96" height="8"/>
+          <rect class="dg-text" x="24" y="88" width="76" height="8"/>
+          <rect class="dg-sub" x="24" y="104" width="110" height="3"/>
+          <rect class="dg-sub" x="24" y="110" width="80" height="3"/>
+          <rect class="dg-text" x="256" y="40" width="40" height="3"/>
+          <rect class="dg-label" x="256" y="48" width="36" height="3"/>
+          <rect class="dg-label" x="256" y="56" width="44" height="3"/>
+          <rect class="dg-label" x="256" y="64" width="40" height="3"/>
+          <rect class="dg-label" x="256" y="72" width="30" height="3"/>
+          <rect class="dg-text" x="284" y="148" width="16" height="16"/>
+          <rect class="dg-label" x="16" y="188" width="24" height="4"/>
+          <rect class="dg-sub" x="88" y="186" width="150" height="4"/>
+          <rect class="dg-sub" x="88" y="193" width="120" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">ESTsoft</th><td>제품명 115px / 450, 태그라인 54px / 500, 목록 16px</td><td>제품명 167px (1.45), 태그라인 59px (1.1)</td><td>패널 x 6 · y 124 · 1428×770 (모서리 둥근 영상), 제품명 x 70 · y 234, 태그라인 y 453, 목록 x 1182 (82%) · y 313부터 다섯 줄 (간격 34px)</td><td>패널 위 공지 띠 한 줄 + 메뉴</td><td>인트로 01 오프셋 계단 (라벨 · 국문 큰 문장 · 숫자 카드)</td><td>브라우저</td></tr>
+              <tr><th scope="row">Cuberto</th><td>카드 안 제목 72px / 500, 설명 29px</td><td>72px (1.0), 34.6px (1.2)</td><td>가운데 제목 81px y 164~358, 카드 x 77 · y 459 · 1285×723 (16:9, 폭 89%), 카드 안 제목 x 252 · y 686</td><td>카드 위 가운데 22px 두 줄 소개</td><td>'What we do' 라벨 + 서비스 카드 목록</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://estsoft.ai/" target="_blank" rel="noopener noreferrer">ESTsoft</a> — 메뉴 아래 화면 거의 전체(1428×770)를 모서리 둥근 영상 패널로 채우고, 안쪽 왼쪽에 115px 제품명 · 54px 두 줄 태그라인 · 국문/영문 두 줄 설명, 오른쪽 위에 16px 제품 목록 다섯 줄.</li>
+          <li><a class="ref__link" href="https://cuberto.com/" target="_blank" rel="noopener noreferrer">Cuberto</a> — 가운데 81px 두 줄 제목 아래 화면 폭 89% 둥근 영상 카드가 시작하고, 카드 안 왼쪽에 72px 서비스명과 29px 설명이 들어간다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>패널 안 글자는 영상 위에 얹히니 영상 왼쪽 절반을 어둡게 하거나 비운다.</li>
+          <li>패널과 화면 끝 사이 여백(6~77px)이 이 배치의 핵심이다. 여백을 없애면 그냥 풀블리드 히어로(06)가 된다.</li>
+          <li>ESTsoft 제품명은 행간이 1.45로 넓다. 재현은 --lh-tight로 붙여 태그라인과 한 묶음으로 보이게 한다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="17-label-column-latest.ko.html">← 17 라벨 칸 + 문장 + 최신 작업</a>
+          <a class="pager__list" href="../../../home.html#hero">목록</a>
+          <a class="pager__next" href="01-wordmark-band.ko.html">01 화면 폭 워드마크 + 릴 카드 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

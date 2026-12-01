@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>작업 목록 06 흩어진 캔버스 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="06-scattered-canvas.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="06-scattered-canvas.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#work">← 홈페이지 섹션 · 작업 목록</a>
+    <h1 class="bar__title">작업 목록 06 흩어진 캔버스</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="06-scattered-canvas.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec work work--06">
+        <div class="ph r-16x9 sec__media work__img work__img--1" role="img" aria-label="작업 이미지 자리">WORK · 16:9</div>
+        <div class="work__note work__note--1">
+          <p class="work__desc">낡은 도서관을 동네의 거실로 바꾼 아이덴티티와 사인입니다.</p>
+          <a class="work__name" href="#">Northmere Library</a>
+          <p class="work__type">아이덴티티 · 공간 사인</p>
+        </div>
+        <div class="ph r-3x4 sec__media work__img work__img--2" role="img" aria-label="작업 이미지 자리">WORK · 3:4</div>
+        <div class="work__note work__note--2">
+          <p class="work__desc">밤 열 시까지 여는 미술관의 웹사이트와 야간 관람 안내입니다.</p>
+          <a class="work__name" href="#">Hanbit Museum</a>
+          <p class="work__type">웹 경험</p>
+        </div>
+        <div class="ph r-16x9 sec__media work__img work__img--3" role="img" aria-label="작업 이미지 자리">WORK · 16:9</div>
+        <div class="ph r-4x3 sec__media work__img work__img--4" role="img" aria-label="작업 이미지 자리">WORK · 4:3</div>
+        <p class="work__next">일하는 방식 — 네 단계로 일합니다</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">작업 수가 적고 한 프로젝트를 이미지 두세 장과 글 한 덩이로 천천히 보여 주고 싶을 때 쓴다. 시작 칸이 줄마다 달라 스크롤이 전시장을 걷는 것처럼 느려진다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="첫 줄은 2~7칸의 16:9 이미지와 9~11칸의 글 덩이. 둘째 줄은 8~11칸의 세로 이미지. 셋째 줄은 3~5칸의 글 덩이. 넷째 줄은 6~11칸의 16:9 이미지. 다섯째 줄은 2~5칸의 4:3 이미지. 줄마다 시작 칸이 다르다.">
+          <rect class="dg-media" x="40" y="8" width="144" height="81"/>
+          <rect class="dg-sub" x="208" y="26" width="72" height="4"/>
+          <rect class="dg-sub" x="208" y="33" width="64" height="4"/>
+          <rect class="dg-sub" x="208" y="40" width="56" height="4"/>
+          <rect class="dg-text" x="208" y="50" width="60" height="6"/>
+          <rect class="dg-label" x="208" y="59" width="40" height="3"/>
+          <rect class="dg-media" x="208" y="98" width="72" height="96"/>
+          <rect class="dg-sub" x="64" y="128" width="72" height="4"/>
+          <rect class="dg-sub" x="64" y="135" width="64" height="4"/>
+          <rect class="dg-text" x="64" y="145" width="56" height="6"/>
+          <rect class="dg-label" x="64" y="154" width="36" height="3"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Immersive Garden</th><td>글 덩이: 설명 문단 + 제목 + 유형(크기 미상)</td><td>—</td><td>projectBlock마다 mediaBlock 2~3줄: 이미지 width__6 · position__2~6(1920×1080), 글 width__3 · position__2~9(noMedia), 둘째 이미지 width__4 세로(1080×1440) 또는 width__5, offsetY center; 블록 12개 이상. 12칸 대응은 추정</td><td>없음 — WebGL 인트로 문장 뒤 바로</td><td>—</td><td>원본 CSS · 추정</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://immersive-g.com/" target="_blank" rel="noopener noreferrer">Immersive Garden</a> — 홈 프로젝트 블록. 16:9 이미지(6칸), 설명 · 이름 · 유형 글 덩이(3칸), 세로 이미지(4칸)가 줄마다 다른 칸에서 시작해 화면에 흩어지는 것을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>시작 칸을 연달아 같은 자리로 두지 않는다. 시작 칸이 겹치면 흩어진 게 아니라 정렬이 틀린 것처럼 보인다.</li>
+          <li>글 덩이는 3칸 폭을 지킨다. 넓히면 이미지와 무게가 같아져 화면에 중심이 사라진다.</li>
+          <li>모바일에서는 흩어짐을 버리고 이미지 → 글 순서로 쌓는다. 원본도 터치 화면에서는 제목 링크(text__mobileLink)를 따로 둔다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="05-edge-collage.ko.html">← 05 양끝으로 민 콜라주</a>
+          <a class="pager__list" href="../../../home.html#work">목록</a>
+          <a class="pager__next" href="07-masonry-columns.ko.html">07 세 열 메이슨리 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

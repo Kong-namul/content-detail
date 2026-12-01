@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote 06 Quote in the text column — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="06-in-column.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="06-in-column.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← Project blocks · Quote</a>
+    <h1 class="bar__title">Quote 06 Quote in the text column</h1>
+    <p class="lang-switch"><a href="06-in-column.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec quote quote--06">
+        <p class="quote__body">The Sora Museum guide app started from one idea: keep visitors off their phones. We left one screen and one button for each gallery.</p>
+        <p class="sec__statement">“When we cut the screens, visits got longer. <br>What we removed became the biggest feature.”</p>
+        <div class="quote__by">
+          <div class="ph r-1x1 quote__photo" role="img" aria-label="Team member photo placeholder"></div>
+          <div class="quote__who">
+            <p class="quote__name">Minjae Jung</p>
+            <p class="quote__role">Product Designer, Ondo Studio</p>
+          </div>
+        </div>
+        <p class="quote__body quote__body--after">In the three months after launch, visitors who opened the app stayed in the galleries longer than before.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to bring in another voice without breaking the text flow. It suits lighter quotes, such as a team member's note or a short user reaction.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A body paragraph sits in columns 4–9. In the same columns, a slightly larger two-line serif quote and a row with a small square photo, name and title follow, and the body text then continues in the same column.">
+          <rect class="dg-sub" x="88" y="12" width="144" height="4"/>
+          <rect class="dg-sub" x="88" y="20" width="144" height="4"/>
+          <rect class="dg-sub" x="88" y="28" width="110" height="4"/>
+          <rect class="dg-text" x="84" y="48" width="148" height="10"/>
+          <rect class="dg-text" x="88" y="62" width="130" height="10"/>
+          <rect class="dg-media" x="88" y="82" width="14" height="14"/>
+          <rect class="dg-label" x="106" y="84" width="40" height="4"/>
+          <rect class="dg-sub" x="106" y="91" width="70" height="3"/>
+          <rect class="dg-sub" x="88" y="116" width="144" height="4"/>
+          <rect class="dg-sub" x="88" y="124" width="144" height="4"/>
+          <rect class="dg-sub" x="88" y="132" width="100" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Type size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Credit style</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">ustwo · Peloton</th><td>Quote 28.3px italic / 400 grey. Body 20.9px. Name 18px / 600</td><td>33.9px (1.2)</td><td>28.2% · 43.7% = the same column as the body</td><td>Bold name + title on two lines, no photo</td><td>Body of the next chapter (dark section)</td><td>Browser</td></tr>
+              <tr><th scope="row">AREA 17 · ElevenLabs</th><td>Quote 36px / 500. Body 20px</td><td>41.4px (1.15)</td><td>25.8% · 48.3% = the body column (4–9); hanging via negative first-letter margin</td><td>72px square photo + name and title (team member)</td><td>Media carousel, then a two-up</td><td>Browser · Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://ustwo.com/work/peloton/" target="_blank" rel="noopener noreferrer">ustwo — Peloton</a> — A slightly larger italic quote and a bold name with title, set in exactly the same column as the body text.</li>
+          <li><a class="ref__link" href="https://area17.com/clients/elevenlabs" target="_blank" rel="noopener noreferrer">AREA 17 — ElevenLabs</a> — A team member's quote in the body column (4–9) with a 72px square photo, name and title, and a hanging opening quote mark.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Keep the quote within 1.5–2× the body size. Any larger and the column feels cramped; use 01 or 04 instead.</li>
+          <li>The hanging mark sits outside the column edge, so keep it smaller than the 20px mobile gutter.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="05-alternating-voices.html">← 05 Voices between media</a>
+          <a class="pager__list" href="../../../blocks.html#quote">List</a>
+          <a class="pager__next" href="07-outdent-bold.html">07 Outdented quote, bold phrase →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

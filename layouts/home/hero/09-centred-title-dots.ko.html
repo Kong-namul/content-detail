@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>히어로 09 가운데 제목 + 세로 점 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="09-centred-title-dots.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="09-centred-title-dots.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← 홈페이지 섹션 · 히어로</a>
+    <h1 class="bar__title">히어로 09 가운데 제목 + 세로 점</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="09-centred-title-dots.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec hero hero--09">
+        <div class="hero__screen">
+          <div class="ph ph--fill sec__media" role="img" aria-label="프로젝트 영상 자리">PROJECT FILM</div>
+          <div class="hero__nav"><p class="hero__logo"><a href="#">Ondo Studio</a></p><ul class="hero__menu"><li><a href="#">작업</a></li><li><a href="#">소개</a></li><li><a href="#">문의</a></li></ul></div>
+          <div class="hero__center">
+            <p class="hero__brand">온도 스튜디오의 작업</p>
+            <p class="hero__title">NORTHMERE LIBRARY</p>
+            <p class="hero__sub">공간 사인 · 2026</p>
+            <a class="sec__btn" href="#">프로젝트 보기</a>
+          </div>
+          <ul class="hero__dots" aria-label="슬라이드 6장 중 1번째"><li aria-current="true"></li><li></li><li></li><li></li><li></li><li></li></ul>
+          <p class="hero__count">1 — 6</p>
+        </div>
+        <p class="sec__label hero__next-label">소개</p>
+        <p class="hero__next-text">공간과 화면을 <br>같은 언어로 설계합니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">대표 프로젝트(또는 전시)를 한 장씩 넘기는 홈에서 쓴다. 제목 묶음을 화면 한가운데 세우고, 오른쪽 끝 점과 아래 번호가 지금 몇 번째인지 알려 준다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="영상이 첫 화면 전체를 덮는다. 한가운데 2~11칸에 작은 브랜드명 · 큰 제목 · 작은 부제 · 테두리 버튼이 가운데 정렬로 쌓이고, 오른쪽 끝에 세로 점 여섯 개(첫째가 현재), 아래 가운데 번호. 첫 화면 아래 라벨과 두 줄 문장.">
+          <rect class="dg-media" x="0" y="0" width="320" height="176"/>
+          <rect class="dg-label" x="16" y="4" width="36" height="10"/>
+          <rect class="dg-label" x="232" y="6" width="72" height="4"/>
+          <rect class="dg-sub" x="136" y="58" width="48" height="4"/>
+          <rect class="dg-text" x="86" y="68" width="148" height="14"/>
+          <rect class="dg-sub" x="128" y="88" width="64" height="4"/>
+          <rect class="dg-label" x="136" y="100" width="48" height="10"/>
+          <rect class="dg-text" x="306" y="64" width="4" height="4"/>
+          <rect class="dg-label" x="306" y="72" width="4" height="4"/>
+          <rect class="dg-label" x="306" y="80" width="4" height="4"/>
+          <rect class="dg-label" x="306" y="88" width="4" height="4"/>
+          <rect class="dg-label" x="306" y="96" width="4" height="4"/>
+          <rect class="dg-label" x="306" y="104" width="4" height="4"/>
+          <rect class="dg-label" x="152" y="164" width="16" height="4"/>
+          <rect class="dg-label" x="16" y="188" width="24" height="4"/>
+          <rect class="dg-sub" x="88" y="186" width="150" height="4"/>
+          <rect class="dg-sub" x="88" y="193" width="110" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">d'strict</th><td>전시명 72px / 700, 버튼 13px</td><td>79px (1.1)</td><td>영상 1440×900 전체, 전시명 가운데 x 492 · y 430 · 폭 457, 버튼 y 566, 점 오른쪽 끝 x 약 1410 · 세로 12개 (추정)</td><td>제목 위 작은 브랜드명, 아래 자간 벌린 도시명</td><td>다음 전시 슬라이드 (한 화면씩 넘김)</td><td>브라우저 · 추정</td></tr>
+              <tr><th scope="row">VinylC</th><td>프로젝트명 48px / 700, 번호 21px / 500</td><td>57px (1.19)</td><td>프로젝트명 가운데 y 408, 번호 가운데 y 841, 오른쪽 끝 세로 'Go Video' 탭 (추정)</td><td>왼쪽 아래 © 한 줄</td><td>아래로 넘기면 다음 프로젝트 (1/7 → 2/7)</td><td>브라우저 · 추정</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.dstrict.com/" target="_blank" rel="noopener noreferrer">d'strict</a> — 풀스크린 전시 영상 가운데에 작은 브랜드명, 72px 굵은 전시명, 테두리 'WHO WE ARE' 버튼을 쌓고 오른쪽 끝에 세로 점 페이지 표시.</li>
+          <li><a class="ref__link" href="https://www.vinylc.com/" target="_blank" rel="noopener noreferrer">VinylC</a> — 흰 화면 가운데 48px 굵은 프로젝트명 하나, 아래 가운데 21px '1/7' 번호, 오른쪽 끝 세로 'Go Video' 탭.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>자간을 벌린 대문자 제목은 영문에서만 효과가 크다. 국문 제목이면 자간 토큰을 빼고 굵기로 무게를 낸다.</li>
+          <li>점과 번호 중 하나만 써도 된다. 둘 다 쓰면 점은 위치, 번호는 전체 개수를 맡긴다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="08-campaign-slider.ko.html">← 08 캠페인 슬라이드 + 왼쪽 아래 제목</a>
+          <a class="pager__list" href="../../../home.html#hero">목록</a>
+          <a class="pager__next" href="10-sentence-picker.ko.html">10 고르는 문장 + 대표 작업 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

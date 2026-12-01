@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work list 06 Scattered canvas — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="06-scattered-canvas.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="06-scattered-canvas.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#work">← Homepage sections · Work list</a>
+    <h1 class="bar__title">Work list 06 Scattered canvas</h1>
+    <p class="lang-switch"><a href="06-scattered-canvas.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec work work--06">
+        <div class="ph r-16x9 sec__media work__img work__img--1" role="img" aria-label="Work image placeholder">WORK · 16:9</div>
+        <div class="work__note work__note--1">
+          <p class="work__desc">An identity and signage that turned an old library into the neighbourhood's living room.</p>
+          <a class="work__name" href="#">Northmere Library</a>
+          <p class="work__type">Identity · Wayfinding</p>
+        </div>
+        <div class="ph r-3x4 sec__media work__img work__img--2" role="img" aria-label="Work image placeholder">WORK · 3:4</div>
+        <div class="work__note work__note--2">
+          <p class="work__desc">A website and night-visit guide for a museum open until ten.</p>
+          <a class="work__name" href="#">Hanbit Museum</a>
+          <p class="work__type">Web experience</p>
+        </div>
+        <div class="ph r-16x9 sec__media work__img work__img--3" role="img" aria-label="Work image placeholder">WORK · 16:9</div>
+        <div class="ph r-4x3 sec__media work__img work__img--4" role="img" aria-label="Work image placeholder">WORK · 4:3</div>
+        <p class="work__next">How we work — four steps</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when there are only a few projects and each one gets two or three images and a short text. Every row starts at a different column, so scrolling slows down like walking through a gallery.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Row one: a 16:9 image in columns 2 to 7 and a three-column text block in columns 9 to 11. Row two: a portrait image in columns 8 to 11. Row three: a text block in columns 3 to 5. Row four: a 16:9 image in columns 6 to 11. Row five: a 4:3 image in columns 2 to 5. Every row starts at a different column.">
+          <rect class="dg-media" x="40" y="8" width="144" height="81"/>
+          <rect class="dg-sub" x="208" y="26" width="72" height="4"/>
+          <rect class="dg-sub" x="208" y="33" width="64" height="4"/>
+          <rect class="dg-sub" x="208" y="40" width="56" height="4"/>
+          <rect class="dg-text" x="208" y="50" width="60" height="6"/>
+          <rect class="dg-label" x="208" y="59" width="40" height="3"/>
+          <rect class="dg-media" x="208" y="98" width="72" height="96"/>
+          <rect class="dg-sub" x="64" y="128" width="72" height="4"/>
+          <rect class="dg-sub" x="64" y="135" width="64" height="4"/>
+          <rect class="dg-text" x="64" y="145" width="56" height="6"/>
+          <rect class="dg-label" x="64" y="154" width="36" height="3"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Immersive Garden</th><td>Text block: description paragraph + title + type (sizes unknown)</td><td>—</td><td>Per projectBlock 2 to 3 mediaBlock rows: image width__6 · position__2 to 6 (1920×1080), text width__3 · position__2 to 9 (noMedia), second image width__4 portrait (1080×1440) or width__5, offsetY center; 12+ blocks. The 12-column mapping is an estimate</td><td>None — straight after the WebGL intro sentence</td><td>—</td><td>Source CSS · Estimate</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://immersive-g.com/" target="_blank" rel="noopener noreferrer">Immersive Garden</a> — Homepage project blocks: a 16:9 image (6 columns), a text block of description, name and type (3 columns) and a portrait image (4 columns), each starting at a different column, scattered down the page.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Never start two consecutive items at the same column. Repeated starts look like broken alignment rather than a scatter.</li>
+          <li>Keep text blocks three columns wide. Wider, they weigh as much as the images and the page loses its focus.</li>
+          <li>On mobile drop the scatter and stack image then text. The original also adds a separate title link (text__mobileLink) on touch screens.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="05-edge-collage.html">← 05 Edge-pushed collage</a>
+          <a class="pager__list" href="../../../home.html#work">List</a>
+          <a class="pager__next" href="07-masonry-columns.html">07 Three-column masonry →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Numbers 18 Overlapping capsule row — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="18-overlap-capsules.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="18-overlap-capsules.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#stats">← Homepage sections · Numbers</a>
+    <h1 class="bar__title">Numbers 18 Overlapping capsule row</h1>
+    <p class="lang-switch"><a href="18-overlap-capsules.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec stats stats--18">
+        <p class="sec__label">Ondo in numbers</p>
+        <ul class="stats__capsules">
+          <li class="stats__capsule"><span class="stats__label">To date</span><p class="stats__value"><span class="stats__num">247</span><span class="stats__unit">projects</span></p></li>
+          <li class="stats__capsule"><span class="stats__label">Each year</span><p class="stats__value"><span class="stats__num">18</span><span class="stats__unit">launches</span></p></li>
+          <li class="stats__capsule"><span class="stats__label">Revenue 2025</span><p class="stats__value"><span class="stats__num">4.6</span><span class="stats__unit">bn won</span></p></li>
+          <li class="stats__capsule"><span class="stats__label">In business</span><p class="stats__value"><span class="stats__num">12</span><span class="stats__unit">years</span></p></li>
+        </ul>
+        <p class="stats__next">Clients · Northmere Library, Tamo Bank, Meridian Rail and 83 more</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to single out one headline figure among four while showing all four as one graphic. Shape widths follow the length of each figure and overlap, so it reads tighter than a row of cards.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A small label sits at the top left, with four shapes of equal height overlapping in one row beneath it in columns 2 to 12: a box rounded on the right, a circle, the longest and darkest pill, and a box rounded on the left, each with a label over a large figure. A line leading to the next section closes the block.">
+          <rect class="dg-label" x="40" y="40" width="60" height="5"/>
+          <rect class="dg-sub" x="40" y="64" width="70" height="52"/>
+          <rect class="dg-text" x="52" y="82" width="40" height="16"/>
+          <rect class="dg-label" x="56" y="74" width="32" height="3"/>
+          <rect class="dg-sub" x="98" y="64" width="52" height="52"/>
+          <rect class="dg-text" x="110" y="82" width="26" height="16"/>
+          <rect class="dg-label" x="106" y="74" width="36" height="3"/>
+          <rect class="dg-text" x="140" y="64" width="86" height="52"/>
+          <rect class="dg-label" x="166" y="74" width="32" height="3"/>
+          <rect class="dg-sub" x="220" y="64" width="60" height="52"/>
+          <rect class="dg-text" x="234" y="82" width="26" height="16"/>
+          <rect class="dg-label" x="238" y="74" width="20" height="3"/>
+          <rect class="dg-label" x="40" y="140" width="200" height="5"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">PlayD — Home</th><td>Label 14px, figure 80px / 700 (letter-spacing -2.4px), unit 16px</td><td>Figure 0.8 (64px)</td><td>8.3%–91.7% (1200px), height 208, four shapes: 356 (right side rounded) · circle 208 · pill 445 (accent colour) · 270 (left side rounded), each overlapping by 40px</td><td>Client logo grid, four columns</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.playd.com/w/index.html" target="_blank" rel="noopener noreferrer">PlayD — Home</a> — Just above the client logos: four shapes of equal height (box rounded on the right, circle, long pill, box rounded on the left) overlap by 40px in one row, each with a small label over a large figure and small unit. Only the headline figure gets the accent pill.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Emphasise one shape only. With two, the stacking order looks odd and the headline figure blurs.</li>
+          <li>The real accent colour (red) is not used; the darkest shape is --bg-inverse, and the rest are told apart by --ph-bg, --fg-muted and --surface.</li>
+          <li>Match shape widths to the length of each figure. A short value in a long pill leaves too much empty space.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="17-timeline-pins.html">← 17 Value pins on a year axis</a>
+          <a class="pager__list" href="../../../home.html#stats">List</a>
+          <a class="pager__next" href="01-bare-trio-fact.html">01 Bare three-up + word fact →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

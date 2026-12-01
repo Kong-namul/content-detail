@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>개요·메타 06 고정 사이드바 목차 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="06-sidebar-index.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="06-sidebar-index.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#overview">← 프로젝트 상세 블록 · 개요·메타</a>
+    <h1 class="bar__title">개요·메타 06 고정 사이드바 목차</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="06-sidebar-index.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec overview overview--06">
+        <aside class="overview__side" aria-label="챕터 목차">
+          <p class="sec__statement overview__title">Tamo Bank</p>
+          <p class="sec__statement overview__tagline">은행 일이 한 줄로 끝나도록</p>
+          <p class="overview__meta"><span>금융</span><span class="overview__dot" aria-hidden="true">·</span><span>2026</span></p>
+          <ol class="overview__toc">
+            <li><a href="#" aria-current="true">과제</a></li>
+            <li><a href="#">심볼과 그리드</a></li>
+            <li><a href="#">사진</a></li>
+            <li><a href="#">일러스트레이션</a></li>
+            <li><a href="#">앱 화면</a></li>
+            <li><a href="#">출시</a></li>
+          </ol>
+        </aside>
+        <div class="overview__main">
+          <p class="sec__label">과제</p>
+          <p class="overview__text">타모뱅크는 수수료 없는 계좌 하나로 시작했습니다. 가입자가 400만 명을 넘자 카드와 대출, 보험까지 상품이 열 개로 늘었습니다.</p>
+          <p class="overview__text">상품이 늘수록 앱은 복잡해졌고, 처음의 쉬운 은행이라는 약속이 흐려졌습니다.</p>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="앱 화면 영상 자리">APP SCREEN VIDEO · 16:9</div>
+          <p class="sec__label overview__next">심볼과 그리드</p>
+          <p class="overview__text-s">모든 상품을 둥근 사각형 하나로 설명하는 시스템을 만들었습니다.</p>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">챕터가 4~6개인 리브랜딩 풀패키지 케이스에 쓴다. 제목 · 메타 · 목차를 한 사이드바에 고정해 두면 개요가 스크롤 내내 지도 역할을 한다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="왼쪽 1~3칸에 제목, 태그라인, 작은 메타 줄이 있고 그 아래 점이 붙은 현재 항목과 나머지 목차 다섯 줄이 이어진다. 한 칸 띄운 5~12칸에 챕터 라벨, 문단 두 줄, 큰 이미지 자리, 다음 챕터 라벨과 한 줄이 위에서 아래로 흐른다.">
+          <rect class="dg-text" x="16" y="16" width="52" height="7"/>
+          <rect class="dg-sub" x="16" y="26" width="60" height="7"/>
+          <rect class="dg-label" x="16" y="38" width="40" height="3"/>
+          <rect class="dg-text" x="16" y="55" width="4" height="4"/>
+          <rect class="dg-label" x="24" y="54" width="30" height="5"/>
+          <rect class="dg-sub" x="24" y="63" width="44" height="4"/>
+          <rect class="dg-sub" x="24" y="71" width="50" height="4"/>
+          <rect class="dg-sub" x="24" y="79" width="40" height="4"/>
+          <rect class="dg-sub" x="24" y="87" width="46" height="4"/>
+          <rect class="dg-sub" x="24" y="95" width="30" height="4"/>
+          <rect class="dg-label" x="112" y="16" width="24" height="3"/>
+          <rect class="dg-text" x="112" y="24" width="176" height="7"/>
+          <rect class="dg-text" x="112" y="35" width="168" height="7"/>
+          <rect class="dg-text" x="112" y="46" width="180" height="7"/>
+          <rect class="dg-text" x="112" y="57" width="120" height="7"/>
+          <rect class="dg-media" x="112" y="74" width="192" height="90"/>
+          <rect class="dg-label" x="112" y="176" width="40" height="3"/>
+          <rect class="dg-sub" x="112" y="184" width="160" height="5"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Koto — Nubank</th><td>제목·태그라인 1.5rem(24px) / 300 콘덴스드, 메타 11px 모노 대문자, 목차 1rem(16px)</td><td>제목 1.2, 목차 1.25</td><td>사이드바 폭 20rem(320px), md 이상 sticky top 0 · 높이 100svh, 목차 항목 위아래 0.5rem</td><td>BANKING · 2026 — 2px 점으로 구분</td><td>오른쪽 본문(Challenge) 스크롤</td><td>원본 CSS</td></tr>
+              <tr><th scope="row">Ragged Edge — Granola</th><td>Chapters 버튼 기본 크기</td><td>—</td><td>fixed bottom 0 · left 0, 1200px 이상 30px 띄움, 누르면 버튼 위로 목록</td><td>Overview · Define · Create · Commit · The different reality</td><td>#overview 등 앵커</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://koto.com/projects/nubank" target="_blank" rel="noopener noreferrer">Koto — Nubank</a> — 320px 사이드바가 화면 높이로 고정된다. 제목과 태그라인(24px 가는 글씨), BANKING · 2026 모노 메타, 그 아래 Challenge부터 챕터 목록. 현재 챕터 앞에 작은 점.</li>
+          <li><a class="ref__link" href="https://raggededge.com/partnerships/granola" target="_blank" rel="noopener noreferrer">Ragged Edge — Granola</a> — 같은 챕터 목록을 화면 왼쪽 아래 Chapters 버튼 하나로 접어 두고, 누르면 위로 Overview · Define · Create · Commit이 펼쳐진다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>목차는 6개 안. 더 많으면 사이드바가 화면 높이를 넘어 고정이 깨진다.</li>
+          <li>현재 챕터 표시는 점이나 진하기 정도로 작게. 사이드바 안에서 크게 강조하면 본문보다 먼저 눈에 띈다.</li>
+          <li>사이드바(1~3칸)와 본문(5칸~) 사이를 한 칸 띄운다. 붙이면 목차와 본문이 한 덩어리로 보인다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="05-push-panel.ko.html">← 05 밀어 여는 패널</a>
+          <a class="pager__list" href="../../../blocks.html#overview">목록</a>
+          <a class="pager__next" href="07-numbered-contents.ko.html">07 소개 + 번호 목차 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,92 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 14 업종 목록 + 로고 미리보기 타일 — 참고: AREA 17
+   라벨 1~12칸 → 업종 목록 1~8칸 (지금 업종만 진하게) + 정사각 미리보기 타일 9~12칸 (위에 붙음) → 다음 섹션 제목 1~12칸
+   ========================================================================== */
+.pat {
+  --industry-prev-r: 8px;
+  --industry-prev-min-h: 240px;
+}
+
+.clients--14 .sec__label {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-regular);
+}
+
+.clients--14 .clients__industries {
+  margin-top: var(--space-48);
+  display: grid;
+  row-gap: var(--space-4);
+}
+.clients--14 .clients__industries a {
+  display: block;
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+  color: var(--fg-muted);
+}
+.clients--14 .clients__industries a:hover,
+.clients--14 .clients__industries a[aria-current="true"] { color: var(--fg); }
+
+.clients--14 .clients__preview {
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin-top: var(--space-48);
+  aspect-ratio: 1 / 1;
+  background: var(--surface);
+  border-radius: var(--industry-prev-r);
+}
+.clients--14 .clients__preview-mark {
+  padding: var(--space-24);
+  font-family: var(--font-serif);
+  font-size: var(--fs-32);
+  line-height: var(--lh-tight);
+  text-align: center;
+}
+.clients--14 .clients__preview-cap {
+  position: absolute;
+  left: var(--space-16);
+  bottom: var(--space-16);
+  right: var(--space-16);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.clients--14 .clients__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+
+@media (min-width: 769px) {
+  .clients--14 .sec__label { grid-row: 1; }
+  .clients--14 .clients__industries { grid-column: 1 / 9; grid-row: 2; }
+  .clients--14 .clients__preview {
+    grid-column: 9 / -1;
+    grid-row: 2;
+    align-self: start;
+    position: sticky;
+    top: var(--space-24);
+  }
+  .clients--14 .clients__next { grid-row: 3; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .clients--14 .clients__industries { grid-column: 1 / 8; }
+  .clients--14 .clients__industries a { font-size: var(--fs-32); }
+  .clients--14 .clients__preview { grid-column: 8 / -1; }
+}
+
+@media (max-width: 768px) {
+  .clients--14 .clients__industries a { font-size: var(--fs-32); }
+  .clients--14 .clients__preview {
+    margin-top: var(--space-32);
+    aspect-ratio: auto;
+    min-height: var(--industry-prev-min-h);
+  }
+  .clients--14 .clients__preview-mark { padding-bottom: var(--space-48); }
+  .clients--14 .clients__next { font-size: var(--fs-32); }
+}

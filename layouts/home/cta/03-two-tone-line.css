@@ -1,0 +1,59 @@
+/* ==========================================================================
+   홈페이지 섹션 · CTA·문의 03 투톤 짧은 문장 + 작은 버튼 — 참고: Fantasy
+   풀블리드 작업 영상 → 큰 여백 → 문장 1~8칸(진한 문장 + 흐린 문장) → 작은 버튼 → © 줄
+   ========================================================================== */
+.cta--03 .cta__media {
+  margin-inline: calc(-1 * var(--gutter));
+  width: calc(100% + 2 * var(--gutter));
+}
+
+.cta--03 .sec__statement {
+  margin-top: calc(var(--space-120) + var(--space-72));
+  font-size: var(--fs-intro-m);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+}
+
+.cta--03 .sec__btn {
+  justify-self: start;
+  margin-top: var(--space-32);
+  border-color: transparent;
+  background: var(--surface);
+  color: var(--fg);
+  font-size: var(--fs-14);
+}
+.cta--03 .sec__btn:hover {
+  background: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+
+.cta--03 .cta__next {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-8) var(--space-24);
+  margin-top: var(--space-72);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.cta--03 .cta__next a { text-decoration: underline; text-decoration-thickness: 1px; }
+.cta--03 .cta__next a:hover { color: var(--fg); }
+
+@media (min-width: 769px) {
+  /* 1~8칸: 국문 첫 줄 "먼저 인사합시다. 보내 주신"이 7칸(약 780px)에 아슬아슬해서 한 칸 더 준다 */
+  .cta--03 .sec__statement { grid-column: 1 / 8; }
+  .cta--03 .sec__btn { grid-column: 1 / 8; }
+}
+
+@media (max-width: 1200px) {
+  .cta--03 .sec__statement br { display: none; }
+}
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cta--03 .sec__statement { grid-column: 1 / 10; }
+}
+
+@media (max-width: 768px) {
+  .cta--03 .cta__media { aspect-ratio: 4 / 3; }
+  .cta--03 .sec__statement { margin-top: var(--space-72); }
+}

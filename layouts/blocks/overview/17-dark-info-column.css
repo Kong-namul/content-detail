@@ -1,0 +1,85 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 개요·메타 17 어두운 정보 칼럼 — 참고: 일상의실천 (숨 프로젝트 웹사이트)
+   머리줄 + 미디어 1~8칸 · 어두운 정보 칼럼 9~12칸(머리줄부터 끝까지, 칼럼 안에서 따로 스크롤)
+   ========================================================================== */
+.pat {
+  --panel-h: 720px;           /* 정보 칼럼 최대 높이, 넘치면 칼럼 안에서 스크롤 */
+}
+
+.overview--17 {
+  padding-top: var(--space-24);
+  padding-bottom: var(--space-24);
+}
+
+.overview--17 .overview__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-16);
+  padding-bottom: var(--space-8);
+  border-bottom: 1px solid var(--line);
+}
+.overview--17 .overview__title {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.overview--17 .overview__tags {
+  flex: none;
+  font-size: var(--fs-14);
+}
+.overview--17 .overview__tags .sec__chip { margin-left: var(--space-8); }
+
+.overview--17 .overview__panel {
+  margin-top: var(--space-24);
+  padding: var(--space-24);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.overview--17 .overview__panel p {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.overview--17 .overview__panel p + p { margin-top: var(--space-16); }
+
+.overview--17 .overview__credits {
+  margin-top: var(--space-32);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-inverse-muted);
+}
+.overview--17 .overview__panel .overview__client {
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+.overview--17 .overview__link {
+  display: inline-block;
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse);
+}
+
+.overview--17 .overview__media {
+  display: grid;
+  gap: var(--space-8);
+  margin-top: var(--space-24);
+}
+
+@media (max-width: 768px) {
+  /* 영문 제목 + 태그가 한 줄에 안 들어가면 태그를 다음 줄로 */
+  .overview--17 .overview__head { flex-wrap: wrap; }
+}
+@media (min-width: 769px) {
+  .overview--17 .overview__head { grid-column: 1 / 9; grid-row: 1; }
+  .overview--17 .overview__panel {
+    grid-column: 9 / -1;
+    grid-row: 1 / span 2;
+    align-self: start;
+    position: sticky;
+    top: 0;
+    max-height: var(--panel-h);
+    overflow-y: auto;
+    margin-top: 0;
+  }
+  .overview--17 .overview__media { grid-column: 1 / 9; grid-row: 2; margin-top: var(--space-8); }
+}

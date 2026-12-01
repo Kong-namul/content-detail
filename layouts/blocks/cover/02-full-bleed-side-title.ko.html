@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>커버 02 풀블리드 옆 제목 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="02-full-bleed-side-title.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="02-full-bleed-side-title.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#cover">← 프로젝트 상세 블록 · 커버</a>
+    <h1 class="bar__title">커버 02 풀블리드 옆 제목</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="02-full-bleed-side-title.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec cover cover--02">
+        <div class="ph ph--fill sec__media" role="img" aria-label="대표 이미지 자리">COVER IMAGE</div>
+        <p class="sec__label">작업</p>
+        <div class="cover__head">
+          <p class="sec__statement">Haneul Air</p>
+          <p class="sec__sub">하늘길을 조용히 <br>예약하는 앱을 만들었습니다</p>
+        </div>
+        <p class="cover__next">비행기 표 한 장을 사는 데 걸리던 열두 단계를 다섯 단계로 줄였습니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">미디어의 오른쪽이 주인공이고 왼쪽에 여백이 있는 장면일 때 쓴다. 이름과 짧은 설명을 왼쪽 가운데에 묶어 미디어를 가리지 않는다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="화면 전체가 미디어다. 왼쪽 위 1~3칸에 경로 라벨, 세로 가운데 1~5칸에 이름과 그 아래 좁은 두 줄 설명. 6~12칸은 비어 미디어가 보인다.">
+          <rect class="dg-media" x="0" y="0" width="320" height="200"/>
+          <rect class="dg-label" x="16" y="36" width="20" height="4"/>
+          <rect class="dg-text" x="16" y="84" width="100" height="20"/>
+          <rect class="dg-sub" x="16" y="112" width="72" height="4"/>
+          <rect class="dg-sub" x="16" y="120" width="60" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">ustwo — Peloton</th><td>이름 105px / 700, 설명 21px / 300</td><td>이름 94px (0.9), 설명 27px</td><td>이미지 1440×900. 경로 x 79 · y 168, 이름 x 79 · y 398, 설명 y 492 · 폭 322 (22%)</td><td>경로 'Work' 14px 고정폭 글꼴</td><td>다음 섹션: 28% 지점부터 38px 문장 단락</td><td>브라우저</td></tr>
+              <tr><th scope="row">Lusion — Devin AI</th><td>이름 72px / 400, 설명 12px</td><td>이름 68px (0.95), 설명 18px</td><td>캔버스 1440×900. 이름 x 72 · y 290 · 폭 38%, 설명 두 문단 y 406·490 · 폭 326 (23%)</td><td>없음</td><td>스크롤 안내 'scroll to explore' (오른쪽 위)</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://ustwo.com/work/peloton/" target="_blank" rel="noopener noreferrer">ustwo — Peloton</a> — 풀블리드 이미지 왼쪽 가운데 높이에 105px 굵은 이름과 22% 폭 두 줄 설명을 묶어 둔다. 경로는 왼쪽 위.</li>
+          <li><a class="ref__link" href="https://lusion.co/projects/devin_ai/" target="_blank" rel="noopener noreferrer">Lusion — Devin AI</a> — 3D 화면 전체 위 왼쪽에 72px 이름, 그 아래 23% 폭의 아주 작은 설명 두 문단.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>설명은 2~3줄까지만. 길어지면 미디어 위 글 상자가 돼서 이 배치의 장점이 사라진다.</li>
+          <li>모바일에서는 오른쪽 여백이 없어 글이 피사체를 덮는다. 아래쪽 정렬로 바꾸거나 세로 사진을 따로 준비한다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="01-full-bleed-title.ko.html">← 01 풀블리드 제목</a>
+          <a class="pager__list" href="../../../blocks.html#cover">목록</a>
+          <a class="pager__next" href="03-centered-name.ko.html">03 가운데 이름 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 커버 15 미디어 먼저 + 큰 헤드라인 — 참고: AREA 17 (Fondation Cartier), Mother Design (air up), Studio Dumbar (Van Gogh Museum)
+   21:9 미디어 화면 끝까지 → 메타 1~6칸 · 72px 두 줄 헤드라인 1~10칸 → 서비스 줄 1~12칸
+   ========================================================================== */
+.pat {
+  --media-ratio-m: 4 / 3;
+}
+
+.cover--15 { padding-top: 0; }
+
+.cover--15 .sec__media {
+  margin: 0 calc(-1 * var(--gutter));
+  width: auto;  /* base.css .ph 의 width:100% 를 풀어야 음수 여백만큼 화면 끝까지 늘어난다 */
+  border-radius: 0;
+}
+
+.cover--15 .cover__meta { margin-top: var(--space-24); }
+.cover--15 .cover__client {
+  font-size: var(--fs-label);
+  font-weight: var(--fw-medium);
+}
+.cover--15 .cover__period {
+  margin-left: var(--space-16);
+  font-size: var(--fs-label);
+  color: var(--fg-muted);
+}
+
+.cover--15 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  overflow-wrap: break-word;
+}
+
+.cover--15 .cover__services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8) var(--space-48);
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+}
+.cover--15 .cover__services-label { font-weight: var(--fw-semibold); }
+
+@media (min-width: 769px) {
+  .cover--15 .cover__meta { grid-column: 1 / 7; }
+  .cover--15 .sec__statement { grid-column: 1 / 11; }
+  .cover--15 .sec__statement:lang(en) { grid-column: 1 / -1; }
+  .cover--15 .cover__services { grid-column: 1 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .cover--15 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .cover--15 .sec__media { aspect-ratio: var(--media-ratio-m); }
+  .cover--15 .cover__services { gap: var(--space-8) var(--space-24); margin-top: var(--space-32); }
+}

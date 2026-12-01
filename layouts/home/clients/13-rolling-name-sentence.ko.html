@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>클라이언트 로고 13 문장 + 넘어가는 클라이언트 이름 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="13-rolling-name-sentence.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="13-rolling-name-sentence.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#clients">← 홈페이지 섹션 · 클라이언트 로고</a>
+    <h1 class="bar__title">클라이언트 로고 13 문장 + 넘어가는 클라이언트 이름</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="13-rolling-name-sentence.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec clients clients--13">
+        <div class="clients__stage">
+          <div class="ph ph--fill clients__media" role="img" aria-label="클라이언트 영상 자리">CLIENT VIDEO</div>
+          <p class="clients__lead">지금 함께하는 곳</p>
+          <ul class="clients__names">
+          <li>노스미어 도서관</li>
+          <li>아크미술관</li>
+          <li>성수문화재단</li>
+          <li aria-current="true">메리디안 레일</li>
+          </ul>
+          <a class="sec__btn" href="#">전체 클라이언트 보기</a>
+        </div>
+        <p class="clients__next">우리는 컨설턴트이자 만드는 사람입니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">대표 클라이언트 몇 곳을 영상과 함께 한 곳씩 크게 보여 주고 싶을 때 쓴다. 고정된 반쪽 문장에 이름이 갈아 끼워져 &#x27;누구와 일하는지&#x27;를 한 문장으로 말한다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="맨 위 전체 폭 어두운 영상 자리 안에서 왼쪽 1~3칸에 반쪽 문장이 있고, 4~12칸에 흐린 이름 세 줄과 진한 이름 한 줄이 문장 끝줄과 같은 기준선에 쌓인다. 왼쪽 아래 1~4칸에 버튼이 있고, 영상 밖 맨 아래에 소개 문장 한 줄이 놓인다.">
+          <rect class="dg-media" x="0" y="10" width="320" height="150"/>
+          <rect class="dg-text" x="16" y="70" width="60" height="10"/>
+          <rect class="dg-sub" x="86" y="46" width="90" height="8"/>
+          <rect class="dg-sub" x="86" y="58" width="80" height="8"/>
+          <rect class="dg-sub" x="86" y="70" width="100" height="8"/>
+          <rect class="dg-text" x="86" y="82" width="140" height="10"/>
+          <rect class="dg-label" x="16" y="140" width="48" height="8"/>
+          <rect class="dg-text" x="16" y="176" width="180" height="8"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">AREA 17</th><td>&#x27;We partner with&#x27; 55px / 500 흰색, 이름도 55px / 500</td><td>60.5px</td><td>문장 1.1%, 이름 칸 28.7%, 무대 1440×900(화면 높이) 고정</td><td>&#x27;We partner with&#x27;</td><td>&#x27;We’re consultants and craftspeople…&#x27; 문장</td><td>브라우저</td></tr>
+              <tr><th scope="row">AREA 17</th><td>지나간 이름 불투명도 0.5 → 0.2 → 0.1 → 0</td><td>—</td><td>현재 이름은 문장과 같은 기준선</td><td>&#x27;View all clients&#x27; 버튼 16px</td><td>—</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://area17.com/" target="_blank" rel="noopener noreferrer">AREA 17</a> — 화면 가득한 클라이언트 영상 위에 &#x27;We partner with&#x27;가 왼쪽에 고정되고, 그 뒤 칸(28.7%)에서 클라이언트 이름이 한 줄씩 위로 넘어간다. 지나간 이름은 위에 흐리게 쌓이고 왼쪽 아래에 &#x27;View all clients&#x27; 버튼.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제 크기 55px는 --fs-48로 재현한다.</li>
+          <li>지나간 이름의 단계별 흐림(0.5 → 0.2 → 0.1)은 opacity라 쓸 수 없다. 재현은 --fg-inverse-muted 한 단계만 쓰고, 개수를 3개 이하로 줄인다.</li>
+          <li>국문은 조사(과/와) 때문에 '우리는 ○○와 함께합니다' 꼴로 이름을 갈아 끼울 수 없다. '지금 함께하는 곳' + 이름처럼 조사가 필요 없는 문장으로 쓴다.</li>
+          <li>영상 자리는 흰 글자 대비를 보이려고 어둡게 칠했다. 진짜 영상을 넣을 때는 글자 뒤에 어두운 막을 한 겹 깔아 읽히는지 확인한다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="12-rotating-slots.ko.html">← 12 로고가 바뀌는 자리 6칸</a>
+          <a class="pager__list" href="../../../home.html#clients">목록</a>
+          <a class="pager__next" href="14-industry-list-preview.ko.html">14 업종 목록 + 로고 미리보기 타일 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

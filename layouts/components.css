@@ -1,0 +1,264 @@
+/* ==========================================================================
+   레이아웃 라이브러리 — 공통 틀 (SSOT)
+   상단 바 · 재현 영역 · 기본 데모 히어로 · 12칸 그리드 .sec 와 공통 하위 요소 .sec__* ·
+   노트 · 도식 · 측정표 · 참고 링크 · 쓸 때 주의 · 페이저.
+   값은 colors_and_type.css 토큰만 쓴다. 이 파일을 바꾸면 이 파일을 링크한 모든 페이지의 ?v= 를 올린다.
+   패턴마다 다른 것은 layouts/<유형>/<종류>/NN-slug.css 에 둔다. 작성법: docs/layout-pattern-guide.md
+
+   규칙
+   - 패턴 루트는 <div class="sec <종류> <종류>--NN"> (예: sec intro intro--01).
+     패턴 CSS 의 선택자는 모두 .<종류>--NN 으로 시작한다 (맨 위 .pat { } 크기 변수 블록만 예외).
+     패턴만의 하위 요소 이름은 .<종류>__이름 (예: .intro__stats). 여기 .sec__* 는 패턴 CSS 에서 덮어써도 된다.
+   - 여러 패턴이 같이 쓰는 기본 모양만 여기 둔다. 크기·칸·간격은 패턴 CSS 에서 정한다.
+     새 공통 클래스가 필요하면 패턴 CSS 에 만들지 말고 먼저 사용자에게 묻는다.
+   - "뒤"(다음 콘텐츠)도 .sec 그리드 안 마지막 줄로 둔다.
+   - 칸 배치(grid-column/row)는 패턴 CSS 의 @media (min-width: 769px) 안에만 쓴다.
+     그래야 768px 이하에서 아래 .sec > * { grid-column: 1 / -1 } 이 그대로 먹는다.
+   - 문장 속 <br> 은 그 폭에 의도한 줄이 다 들어갈 때만 살린다. 안 들어가는 폭(영문 · 1200px 이하)에서는
+     패턴 CSS 에서 display: none 으로 끄고 자연스럽게 흘린다. 그래서 HTML 은 "단어 <br>단어"처럼 <br> 앞에 공백을 둔다
+     (br 이 보일 때는 줄 끝 공백이라 안 보이고, 꺼지면 단어 사이 띄어쓰기가 된다).
+   ========================================================================== */
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--fg);
+  background: var(--bg);
+}
+
+/* ---- 상단 바 ---- */
+.bar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: var(--bar-h);
+  padding: 0 var(--gutter);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-label);
+}
+
+.bar__back { color: var(--fg-muted); justify-self: start; }
+.bar__back:hover { color: var(--fg); }
+.bar__title { font-size: var(--fs-h1); font-weight: var(--fw-medium); }
+.bar .lang-switch { justify-self: end; }
+
+.lang-switch { margin: 0; font-size: var(--fs-label); color: var(--fg-muted); white-space: nowrap; }
+.lang-switch b { font-weight: var(--fw-medium); color: var(--fg); }
+.lang-switch a:hover { color: var(--fg); }
+
+:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+
+/* ---- 재현 영역 ---- */
+.demo { margin: 0; padding: 0; }
+
+/* 기본 데모 히어로: 패턴 앞에 오는 "앞" 문맥. 회색 자리표시 미디어 + 왼쪽 아래 짧은 문구 한 줄 */
+.demo-hero {
+  position: relative;
+  height: var(--demo-hero-h);
+}
+
+.demo-hero__media { position: absolute; inset: 0; }
+
+.demo-hero__title {
+  position: absolute;
+  left: var(--gutter);
+  bottom: var(--space-48);
+  font-size: var(--fs-72);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+
+/* ---- 12칸 섹션 그리드 ----
+   패턴 CSS 가 .<종류>--NN 안에서 grid-column 을 지정한다.
+   - 칸을 지정하지 않은 자식은 12칸 전체 폭 (지정 안 하면 1칸에 끼어 그리드가 찌그러진다).
+   - minmax(0, 1fr): 긴 단어·nowrap 이 칸 폭을 밀어 12칸이 고르지 않게 되는 것을 막는다. */
+.sec {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  padding: var(--space-120) var(--gutter);
+}
+.sec > * { grid-column: 1 / -1; }
+
+/* ---- 공통 하위 요소 .sec__* ----
+   .sec__media 는 미디어 자리(.ph 와 같이 쓰는 이름표)라 공통 모양이 없다. 모양은 패턴 CSS 에서 정한다. */
+.sec__label {
+  font-size: var(--fs-label);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-body);
+  color: var(--fg);
+}
+
+.sec__statement {
+  color: var(--fg);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--ls-display);
+  text-wrap: pretty;
+}
+
+.sec__sub {
+  color: var(--fg-muted);
+  font-size: var(--fs-22);
+  line-height: var(--lh-body-l);
+  text-wrap: pretty;
+}
+
+/* 문장 안 흐린 부분 · 밑줄 강조 */
+.sec__muted { color: var(--fg-muted); }
+.sec__u {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: var(--ul-offset);
+}
+
+/* 슬래시로 나눈 작은 링크 줄 */
+.sec__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8) var(--space-12);
+  font-size: var(--fs-14);
+}
+.sec__links li + li::before {
+  content: "/";
+  margin-right: var(--space-12);
+  color: var(--fg-muted);
+}
+.sec__links a { text-decoration: underline; text-decoration-thickness: 1px; }
+.sec__links a:hover { color: var(--fg-muted); }
+
+/* 알약 버튼 (선 · 채움) */
+.sec__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: var(--space-8);
+  padding: var(--space-12) var(--space-24);
+  border: 1px solid currentColor;
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-label);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-body);
+}
+.sec__btn:hover { background: var(--fg); border-color: var(--fg); color: var(--bg); }
+.sec__btn--solid {
+  background: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+.sec__btn--solid:hover {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+/* 필터 칩 줄. 현재 칩은 aria-current */
+.sec__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+.sec__chip {
+  display: inline-block;
+  padding: var(--space-4) var(--space-16);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-label);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+.sec__chip:hover { color: var(--fg); border-color: var(--fg); }
+.sec__chip[aria-current] {
+  background: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+
+/* ---- 노트 ---- */
+.notes {
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  padding: var(--space-96) var(--gutter);
+}
+
+.notes__inner { max-width: var(--measure-notes); margin: 0 auto; }
+.notes__lead { font-size: var(--fs-22); line-height: var(--lh-body-l); }
+.notes__h {
+  margin-top: var(--space-72);
+  margin-bottom: var(--space-24);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-heading);
+}
+
+/* 도식: 인라인 SVG 의 rect 에 클래스만 붙인다 (색은 여기 토큰) */
+.diagram {
+  width: 100%;
+  max-width: var(--measure-notes);
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+.dg-label { fill: var(--fg-muted); }
+.dg-text { fill: var(--fg); }
+.dg-sub { fill: var(--line); }
+.dg-media { fill: var(--ph-bg); }
+
+/* 실제 사이트 측정값 표 */
+.measure-wrap { overflow-x: auto; }
+.measure {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-14);
+}
+.measure th,
+.measure td {
+  padding: var(--space-12);
+  text-align: left;
+  vertical-align: top;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.measure th,
+.measure td:first-child { font-weight: var(--fw-medium); }
+.measure thead th { color: var(--fg-muted); }
+
+/* 참고 사이트 · 쓸 때 주의 */
+.refs li { padding-bottom: var(--space-12); }
+.ref__link { text-decoration: underline; color: var(--fg); }
+.watch { list-style: disc; padding-left: var(--space-24); }
+.watch li { padding-bottom: var(--space-8); }
+
+/* 페이저: 같은 종류 안 이전 · 목록 · 다음 (끝 ↔ 처음 순환) */
+.pager {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-24);
+  margin-top: var(--space-96);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+.pager a:hover { color: var(--fg-muted); }
+
+/* ---- 모바일 ---- */
+@media (max-width: 768px) {
+  .bar {
+    grid-template-columns: 1fr auto;
+    grid-template-areas: "back lang" "title title";
+    height: auto;
+    padding-top: var(--space-12);
+    padding-bottom: var(--space-12);
+    row-gap: var(--space-4);
+  }
+  .bar__back { grid-area: back; }
+  .bar .lang-switch { grid-area: lang; }
+  .bar__title { grid-area: title; }
+
+  /* 72px 그대로면 영문 "temperature." 한 단어가 375px 화면을 넘는다 → 한 단계 내림 (72→48) */
+  .demo-hero__title { font-size: var(--fs-48); right: var(--gutter); }
+
+  .sec { grid-template-columns: minmax(0, 1fr); }
+  .sec > * { grid-column: 1 / -1; }
+
+  .pager { flex-direction: column; }
+}

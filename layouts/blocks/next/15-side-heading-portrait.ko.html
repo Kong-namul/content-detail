@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>다음 프로젝트 15 왼쪽 제목칸 + 세로 카드 — 프로젝트 상세 블록</title>
+  <link rel="alternate" hreflang="en" href="15-side-heading-portrait.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="15-side-heading-portrait.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#next">← 프로젝트 상세 블록 · 다음 프로젝트</a>
+    <h1 class="bar__title">다음 프로젝트 15 왼쪽 제목칸 + 세로 카드</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="15-side-heading-portrait.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec next next--15">
+        <p class="next__credits">크레딧 — 디자인 리드 김하윤 · 개발 박서준</p>
+        <div class="next__side">
+          <span class="next__heading">더 많은 프로젝트</span>
+          <a class="next__all" href="#">전체 작업 보기</a>
+        </div>
+        <a class="next__card" href="#">
+          <div class="ph r-3x4 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 3:4</div>
+          <p class="next__cap">영도 페리 — 공간 사인</p>
+        </a>
+        <a class="next__card" href="#">
+          <div class="ph r-3x4 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 3:4</div>
+          <p class="next__cap">Northmere Library — 비주얼 아이덴티티</p>
+        </a>
+        <a class="next__card" href="#">
+          <div class="ph r-3x4 sec__media" role="img" aria-label="작업 이미지 자리">WORK · 3:4</div>
+          <p class="next__cap">오늘장 앱 리뉴얼 — 디지털 제품</p>
+        </a>
+        <p class="next__foot">온도 스튜디오 · 서울 성수 · 부산 영도</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">관련 작업을 세로 이미지로 묵직하게 보여 주고, 제목은 옆 칸에 비켜 두고 싶을 때 쓴다. 어두운 배경과 넓은 위아래 여백이 페이지의 마지막 장처럼 끊어 준다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="화면 전체 폭의 어두운 배경. 왼쪽 1~3칸에 제목과 링크가 놓이고, 오른쪽 4~6칸, 7~9칸, 10~12칸에 세로 이미지 세 장과 캡션이 놓인다.">
+          <rect class="dg-sub" x="0" y="16" width="320" height="168"/>
+          <rect class="dg-text" x="16" y="40" width="60" height="8"/>
+          <rect class="dg-label" x="16" y="54" width="40" height="4"/>
+          <rect class="dg-media" x="88" y="40" width="68" height="92"/>
+          <rect class="dg-label" x="88" y="138" width="52" height="4"/>
+          <rect class="dg-media" x="160" y="40" width="68" height="92"/>
+          <rect class="dg-label" x="160" y="138" width="56" height="4"/>
+          <rect class="dg-media" x="232" y="40" width="72" height="92"/>
+          <rect class="dg-label" x="232" y="138" width="60" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Studio Dumbar</th><td>제목 h3 30px(1240px 이상, 480~1240px는 20→30px 비례)</td><td>—</td><td>1240px 이상 제목칸 3/12, 카드 묶음 9/12 안에서 카드마다 4/12. 영상 aspect-ratio 4/5. 64em 이상 위아래 padding 240px, 배경 #000</td><td>More projects 제목 + 회색 링크(64em 이상에서만 보임)</td><td>캡션 이름은 회색, 마우스 올리면 흰색. 모바일은 카드 9/12 폭으로 옆으로 끄는 줄</td><td>원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://studiodumbar.com/work/apple" target="_blank" rel="noopener noreferrer">Studio Dumbar</a> — 검정 배경, 왼쪽 3칸에 More projects 제목과 회색 링크, 오른쪽 9칸에 4:5 세로 카드 세 장과 회색 캡션(원본 CSS)</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>왼쪽 제목칸에 링크까지 넣어 무게를 맞춘다. 제목만 있으면 왼쪽이 허전하고 카드가 오른쪽으로 쏠려 보인다.</li>
+          <li>세로 카드(3:4)는 1440에서 한 장 높이가 약 430px다. 위아래 240px 여백까지 더하면 한 화면을 넘으니, 여백을 줄일 땐 함께 줄인다.</li>
+          <li>캡션은 --fg-inverse-muted, 마우스 올림은 --fg-inverse로 나눈다. 처음부터 흰색이면 강조할 방법이 없다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="14-four-up-row.ko.html">← 14 네 장 한 줄</a>
+          <a class="pager__list" href="../../../blocks.html#next">목록</a>
+          <a class="pager__next" href="16-overflow-row-back.ko.html">16 넘치는 카드 줄 + 목록 버튼 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

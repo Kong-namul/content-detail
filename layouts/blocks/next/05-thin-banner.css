@@ -1,0 +1,68 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 05 얇은 띠 배너 — 참고: 바이널씨 (VinylC)
+   화면 폭 270px 띠 하나(1~12칸), 같은 줄 3~10칸 가운데에 라벨 + 두 줄 제목을 얹는다. 띠 바로 아래 푸터 줄
+   ========================================================================== */
+.pat {
+  --band-h: 270px;
+  --band-h-m: 200px;
+}
+
+.next--05 { padding: var(--space-48) 0; }
+
+.next--05 .next__credits {
+  margin: 0 var(--gutter) var(--space-120);
+  padding-bottom: var(--space-24);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.next--05 .next__footer {
+  margin: 0 var(--gutter);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+}
+
+.next--05 .sec__media {
+  height: var(--band-h-m);
+  border-radius: 0;
+}
+.next--05 .next__band-text {
+  position: relative;
+  z-index: 1;
+  display: block;
+  padding: var(--space-16) var(--gutter) 0;
+}
+.next--05 .sec__label {
+  display: block;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+}
+.next--05 .next__title {
+  display: block;
+  margin-top: var(--space-8);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .next--05 .next__credits { grid-row: 1; }
+  .next--05 .sec__media { grid-column: 1 / -1; grid-row: 2; height: var(--band-h); }
+  .next--05 .next__band-text {
+    grid-column: 3 / 11;
+    grid-row: 2;
+    align-self: center;
+    padding: 0;
+  }
+  .next--05 .next__title { font-size: var(--fs-24); }
+  .next--05 .next__footer { grid-row: 3; }
+}
+
+@media (max-width: 1200px) {
+  .next--05 .next__title br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .next--05 .next__band-text { position: static; padding-bottom: var(--space-24); }
+}

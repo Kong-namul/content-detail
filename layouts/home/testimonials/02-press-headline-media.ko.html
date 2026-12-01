@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>후기 02 반 화면 언론 인용 + 영상 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="02-press-headline-media.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="02-press-headline-media.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#testimonials">← 홈페이지 섹션 · 후기</a>
+    <h1 class="bar__title">후기 02 반 화면 언론 인용 + 영상</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="02-press-headline-media.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec testimonials testimonials--02">
+        <div class="testimonials__press">
+          <p class="sec__statement">온도는 <br>브랜드에 <br>다시 <br>체온을 <br>돌려줍니다</p>
+          <p class="testimonials__source">월간 인터페이스 · <b>올해의 스튜디오</b></p>
+          <a class="sec__btn" href="#">스튜디오 소개</a>
+        </div>
+        <div class="ph r-4x3 sec__media" role="img" aria-label="스튜디오 영상 자리">STUDIO FILM · 4:3</div>
+        <p class="testimonials__next">주요 소식</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">매체가 써 준 한 줄 평이 회사 소개 문장만큼 셀 때, 그 말을 반 화면 큰 글자로 세우고 옆에 영상을 붙인다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="왼쪽 1~6칸에 큰 대문자 인용 다섯 줄, 그 아래 매체 이름과 알약 버튼이 놓이고, 오른쪽 7~12칸에 영상 자리가 있다. 아래 가는 선 밑에 소제목 한 줄이 이어진다.">
+          <rect class="dg-text" x="12" y="22" width="72" height="18"/>
+          <rect class="dg-text" x="12" y="44" width="56" height="18"/>
+          <rect class="dg-text" x="12" y="66" width="48" height="18"/>
+          <rect class="dg-text" x="12" y="88" width="64" height="18"/>
+          <rect class="dg-text" x="12" y="110" width="80" height="18"/>
+          <rect class="dg-label" x="12" y="136" width="96" height="5"/>
+          <rect class="dg-sub" x="12" y="148" width="40" height="10"/>
+          <rect class="dg-media" x="162" y="22" width="146" height="110"/>
+          <rect class="dg-sub" x="12" y="176" width="296" height="1"/>
+          <rect class="dg-label" x="12" y="184" width="50" height="6"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">BASIC/DEPT® · 홈 Spotlight</th><td>인용 90px / 700 대문자, 출처 18px / 300(부제 700), 버튼 12px / 700</td><td>인용 81px (0.9), 5줄 405px</td><td>인용 칸 5.6% · 폭 630(왼쪽 반, sticky), 영상 칸 50.7% · 폭 630(오른쪽 반), 섹션 높이 568~883</td><td>매체 이름 + 굵은 'Agency Spotlight' 한 줄, 아래 122×32 선 알약 'About Us'</td><td>'Featured News' 섹션</td><td>브라우저 · 원본 CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.basicagency.com/" target="_blank" rel="noopener noreferrer">BASIC/DEPT®</a> — 홈 중간 'Spotlight' 줄: 왼쪽 반에 매체의 한 줄 평을 90px 굵은 대문자 인용으로 세우고(스크롤 따라 sticky), 아래 매체 이름 · 굵은 부제 · 'About Us' 알약, 오른쪽 반은 영상이다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>실제 인용 90px · 행간 0.9 → --fs-display-2(약 92px) · --lh-none(1.0)로 재현해 줄 사이가 조금 성기다.</li>
+          <li>6칸 폭에서 92px 굵은 대문자는 한 줄 9자 안팎이 한계다. 영문은 짧은 단어로 5줄, 국문은 줄마다 3~5자로 끊는다.</li>
+          <li>고객 후기를 이 크기로 키우면 광고처럼 보인다. 매체의 한 줄 평 · 수상 문구일 때만 쓴다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="01-hero-press-line.ko.html">← 01 히어로 아래 언론 한 줄</a>
+          <a class="pager__list" href="../../../home.html#testimonials">목록</a>
+          <a class="pager__next" href="03-dark-band-quote.ko.html">03 어두운 띠 + 오른쪽 8칸 인용 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

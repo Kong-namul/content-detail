@@ -1,0 +1,90 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 04 한 화면 어두운 패널 — 참고: Lusion
+   어두운 100vh 패널. 이름 72px 1~8칸 가운데, 바닥 왼쪽에 라벨 · 진행 막대 · 화살표, 오른쪽 끝에 안내 문구. 미디어 없음
+   ========================================================================== */
+.pat {
+  --panel-h: 100vh;
+  --panel-h-m: 80vh;
+  --prog-w: 96px;
+  --prog-h: 3px;
+}
+
+.next--04 {
+  padding: var(--space-48) var(--gutter);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.next--04 .next__credits {
+  margin-bottom: var(--space-120);
+  padding-bottom: var(--space-24);
+  border-bottom: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+.next--04 .next__footer {
+  margin-top: var(--space-72);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+.next--04 .next__panel {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: var(--panel-h);
+  padding-block: var(--space-48);
+}
+.next--04 .sec__statement {
+  align-self: center;
+  color: var(--fg-inverse);
+  font-size: var(--fs-intro-l);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+}
+.next--04 .next__foot {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  align-self: end;
+  font-size: var(--fs-14);
+}
+.next--04 .sec__label {
+  color: var(--fg-inverse);
+  font-size: var(--fs-14);
+}
+.next--04 .sec__label:lang(en) {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.next--04 .next__bar {
+  display: block;
+  flex: none;
+  width: var(--prog-w);
+  height: var(--prog-h);
+  background: var(--fg-inverse-muted);
+}
+.next--04 .next__bar-fill {
+  display: block;
+  width: 40%;
+  height: 100%;
+  background: var(--fg-inverse);
+}
+.next--04 .next__arrow { font-size: var(--fs-14); }
+.next--04 .next__cue {
+  margin-left: auto;
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .next--04 .next__panel { grid-column: 1 / -1; }
+  .next--04 .sec__statement { max-width: 66%; }
+}
+
+@media (max-width: 768px) {
+  .next--04 .next__panel { min-height: var(--panel-h-m); }
+  .next--04 .next__foot { flex-wrap: wrap; }
+  .next--04 .next__cue { flex-basis: 100%; margin-left: 0; }
+}

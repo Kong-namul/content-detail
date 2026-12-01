@@ -1,0 +1,73 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 01 풀블리드 위 작은 글 — 참고: Mother Design
+   이미지가 화면 폭 전체(1~12칸, 16:9)를 덮고, 위쪽 왼쪽에 라벨 1~3칸 · 제목+두 줄 4~7칸을 겹쳐 얹는다. 바로 아래 푸터 줄
+   ========================================================================== */
+.next--01 { padding: var(--space-48) 0; }
+
+.next--01 .next__credits {
+  margin: 0 var(--gutter) var(--space-120);
+  padding-bottom: var(--space-24);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.next--01 .next__footer {
+  margin: var(--space-72) var(--gutter) 0;
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+}
+
+.next--01 .sec__label {
+  position: relative;
+  z-index: 1;
+  padding-left: var(--gutter);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-regular);
+}
+.next--01 .next__link {
+  position: relative;
+  z-index: 1;
+  display: block;
+  padding: 0 var(--gutter);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.next--01 .next__title {
+  display: block;
+  font-weight: var(--fw-medium);
+}
+.next--01 .next__sub {
+  display: block;
+  font-weight: var(--fw-regular);
+  color: var(--fg-muted);
+}
+.next--01 .sec__media { border-radius: 0; }
+
+@media (min-width: 769px) {
+  .next--01 .next__credits { grid-row: 1; }
+  .next--01 .sec__label {
+    grid-column: 1 / 4;
+    grid-row: 2;
+    align-self: start;
+    margin-top: var(--space-24);
+  }
+  .next--01 .next__link {
+    grid-column: 4 / 8;
+    grid-row: 2;
+    align-self: start;
+    margin-top: var(--space-24);
+    padding: 0;
+  }
+  .next--01 .sec__media { grid-column: 1 / -1; grid-row: 2; }
+  .next--01 .next__footer { grid-row: 3; }
+}
+
+@media (max-width: 1200px) {
+  .next--01 .next__sub br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .next--01 .next__link { margin-top: var(--space-8); }
+  .next--01 .sec__media { margin-top: var(--space-24); }
+}

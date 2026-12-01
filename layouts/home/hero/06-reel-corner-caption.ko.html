@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>히어로 06 릴 + 모서리 캡션 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="06-reel-corner-caption.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="06-reel-corner-caption.css?v=2">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#hero">← 홈페이지 섹션 · 히어로</a>
+    <h1 class="bar__title">히어로 06 릴 + 모서리 캡션</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="06-reel-corner-caption.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="sec hero hero--06">
+        <div class="hero__screen">
+          <div class="ph ph--fill sec__media" role="img" aria-label="쇼릴 영상 자리">SHOWREEL</div>
+          <div class="hero__nav">
+            <p class="hero__logo"><a href="#">Ondo Studio</a></p>
+            <p class="hero__menu-btn"><a href="#">메뉴</a></p>
+          </div>
+          <p class="hero__caption">우리는 온도 스튜디오입니다 <br><span class="sec__muted">브랜드와 화면을 데우는 곳</span></p>
+          <p class="hero__cue">↓</p>
+        </div>
+        <p class="sec__statement hero__next-text">온도 스튜디오는 브랜드 전략, 아이덴티티, <br>디지털 제품을 한 팀에서 설계합니다.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">릴 영상이 회사를 가장 잘 말해 줄 때 쓴다. 글자는 모서리 캡션 하나로 줄이고 첫 화면을 영상에 다 준다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="영상이 첫 화면 전체를 덮는다. 맨 위 로고와 메뉴 알약, 왼쪽 아래 1~7칸에 두 줄 캡션(둘째 줄 흐리게), 오른쪽 아래 화살표. 첫 화면 아래 1~8칸 두 줄 정의 문장.">
+          <rect class="dg-media" x="0" y="0" width="320" height="176"/>
+          <rect class="dg-label" x="16" y="6" width="32" height="4"/>
+          <rect class="dg-label" x="280" y="4" width="24" height="8"/>
+          <rect class="dg-text" x="16" y="146" width="120" height="10"/>
+          <rect class="dg-sub" x="16" y="160" width="150" height="10"/>
+          <rect class="dg-label" x="296" y="160" width="8" height="8"/>
+          <rect class="dg-text" x="16" y="186" width="180" height="5"/>
+          <rect class="dg-text" x="16" y="194" width="140" height="5"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Fantasy</th><td>17px / 400</td><td>23px (1.37)</td><td>영상 1440×900 전체, 캡션 x 50 · y 843, 화살표 오른쪽 아래</td><td>오른쪽 위 'Menu' 알약 하나</td><td>두 줄 정의 문장 + 오른쪽 아래 작은 영상 카드 209×140 (y 940)</td><td>브라우저</td></tr>
+              <tr><th scope="row">Koto</th><td>48px / 300 콘덴스드</td><td>48px (1.0)</td><td>영상 화면 전체, 캡션 x 28 (2%) · 첫 줄 y 776 · 둘째 줄 y 824</td><td>둘째 줄 흐린 회색, 오른쪽 위 시계 'UTC+9'</td><td>38px / 300 소개 문단 (y 969), 끝 문장만 흐리게</td><td>브라우저</td></tr>
+              <tr><th scope="row">Locomotive</th><td>70px / 400</td><td>77px (1.1)</td><td>영상 화면 전체, 캡션 x 40 · y 716 · 폭 94%, 두 줄</td><td>첫 줄 앞 작은 배지</td><td>가운데 세로 미디어를 단어들이 둘러싼 소개 화면</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://fantasy.co/" target="_blank" rel="noopener noreferrer">Fantasy</a> — 화면 전체가 영상이고, 글자는 왼쪽 아래 17px 'Lead by Design' 한 줄과 오른쪽 아래 화살표, 오른쪽 위 'Menu' 알약뿐.</li>
+          <li><a class="ref__link" href="https://koto.com/" target="_blank" rel="noopener noreferrer">Koto</a> — 어두운 풀스크린 영상 왼쪽 아래에 48px 가는 콘덴스드 두 줄을 두고 둘째 줄만 흐리게 한다.</li>
+          <li><a class="ref__link" href="https://locomotive.ca/en" target="_blank" rel="noopener noreferrer">Locomotive</a> — 풀스크린 영상 왼쪽 아래에 작은 배지와 70px 두 줄 회사명 · 정의를 붙인다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>글자가 작을수록 영상이 주인공이다. 자동재생이 막혀 첫 프레임만 보여도 무슨 회사인지 알 수 있는 장면으로 시작한다.</li>
+          <li>캡션 둘째 줄을 흐리게 하면 첫 줄만 이름처럼 읽힌다 (Koto). 두 줄 다 진하면 그냥 문장이 된다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="05-words-past-fold.ko.html">← 05 접힌 선을 넘는 거대 단어</a>
+          <a class="pager__list" href="../../../home.html#hero">목록</a>
+          <a class="pager__next" href="07-play-disc-reel.ko.html">07 릴 + 가운데 재생 원 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

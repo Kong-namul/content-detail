@@ -1,0 +1,64 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 개요·메타 01 괘선 장부 — 참고: Work & Co (Aesop)
+   줄 4개를 1px 선으로 나눠 쌓는다. 줄마다 라벨 1~3칸 · 내용 5~12칸(세리프 24px)
+   ========================================================================== */
+.pat {
+  --ledger-award-cols: 7fr 3fr;
+}
+
+.overview--01 .overview__row {
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+}
+.overview--01 .overview__row + .overview__row { margin-top: var(--space-72); }
+
+.overview--01 .overview__label {
+  margin-bottom: var(--space-16);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-heading);
+  line-height: var(--lh-snug);
+}
+
+.overview--01 .overview__content {
+  font-family: var(--font-serif);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.overview--01 .overview__content p + p { margin-top: var(--space-24); }
+.overview--01 .overview__list li + li { margin-top: var(--space-8); }
+
+.overview--01 .overview__awards li {
+  display: grid;
+  grid-template-columns: var(--ledger-award-cols);
+  column-gap: var(--grid-gap);
+  padding: var(--space-8) 0;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-sans);
+}
+.overview--01 .overview__awards li span:first-child { font-size: var(--fs-18); }
+.overview--01 .overview__awards li span:last-child {
+  align-self: center;
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.overview--01 .sec__media { margin-top: var(--space-120); }
+
+@media (min-width: 769px) {
+  .overview--01 .overview__row {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: var(--grid-gap);
+  }
+  .overview--01 .overview__label {
+    grid-column: 1 / 4;
+    margin-bottom: 0;
+    font-size: var(--fs-22);
+  }
+  .overview--01 .overview__content {
+    grid-column: 5 / -1;
+    font-size: var(--fs-24);
+  }
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Footer 03 Headline and email, staggered — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="03-headline-email-split.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="03-headline-email-split.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#footer">← Homepage sections · Footer</a>
+    <h1 class="bar__title">Footer 03 Headline and email, staggered</h1>
+    <p class="lang-switch"><a href="03-headline-email-split.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec footer footer--03">
+        <p class="footer__headline">Got something <br>worth warming up?</p>
+        <a class="footer__email" href="#">hello@ondo.studio</a>
+        <p class="footer__copy">© 2026 Ondo Studio</p>
+        <ul class="footer__social">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Behance</a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when the footer has one thing to say: get in touch. Set the sentence and the email at the same large size, staggered top left and lower right, and everything else fits in one line at the bottom.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="One screen tall. A two-line large sentence top left in columns 1–8, the email at the same size lower down in columns 7–12; copyright in 1–6 and social links in 7–12 along the bottom.">
+          <rect class="dg-sub" x="16" y="8" width="288" height="1"/>
+          <rect class="dg-text" x="16" y="24" width="150" height="14"/>
+          <rect class="dg-text" x="16" y="42" width="110" height="14"/>
+          <rect class="dg-text" x="160" y="92" width="144" height="14"/>
+          <rect class="dg-label" x="16" y="186" width="52" height="3"/>
+          <rect class="dg-label" x="160" y="186" width="26" height="3"/>
+          <rect class="dg-label" x="196" y="186" width="30" height="3"/>
+          <rect class="dg-label" x="236" y="186" width="26" height="3"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">14islands</th><td>Sentence and email both 75px / 400 (AftenScreen), copyright and socials 12px caps</td><td>1.0 (75px)</td><td>Footer 900 tall (one screen). Sentence from 3.8% on two lines; email from 50.3%, 627px wide, 160px below the sentence; bottom row copyright at 3.8%, socials from 50.3%</td><td>End of document (copyright and social row)</td><td>Browser</td></tr>
+              <tr><th scope="row">Manual</th><td>Sentence 60px serif (ABC Otto), newsletter 18px / 500, legal links 11px caps</td><td>60px</td><td>Sentence at 2.2%, round dial at 86.4% · 164px, newsletter at 2.2%, legal links from 69% to the right edge; footer 382 tall</td><td>End of document</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.14islands.com/" target="_blank" rel="noopener noreferrer">14islands</a> — At the end: a full-height footer with a two-line 75px sentence top left, the email in the same 75px on the right half below it, and 12px uppercase copyright and three socials at the bottom.</li>
+          <li><a class="ref__link" href="https://manual.studio/" target="_blank" rel="noopener noreferrer">Manual</a> — A 60px serif 'Let's work together.' on the left, a round dial graphic at the right edge, and a newsletter plus 11px uppercase legal links along the bottom.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The email must never wrap. Between 769 and 1200px drop it to --fs-48 and widen it to columns 5 / -1; on mobile use --fs-32 with overflow-wrap: anywhere.</li>
+          <li>The stagger — sentence top left, email lower right — is the whole pattern. Put the email right under the sentence on the left and it becomes an ordinary CTA block.</li>
+          <li>Filling a full screen leaves a large empty lower area. If it needs anything, add a single round graphic at the right edge, as Manual does.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="02-sign-off-word.html">← 02 One-word sign-off</a>
+          <a class="pager__list" href="../../../home.html#footer">List</a>
+          <a class="pager__next" href="04-newsletter-link-columns.html">04 Newsletter beside three link columns →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

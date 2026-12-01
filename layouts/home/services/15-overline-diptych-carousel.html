@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services 15 Overline with a text–media diptych — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="15-overline-diptych-carousel.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="15-overline-diptych-carousel.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#services">← Homepage sections · Services</a>
+    <h1 class="bar__title">Services 15 Overline with a text–media diptych</h1>
+    <p class="lang-switch"><a href="15-overline-diptych-carousel.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec services services--15">
+        <p class="sec__label">Services</p>
+        <div class="services__text">
+          <p class="services__head">From brand to app, <br>one story throughout.</p>
+          <p class="services__desc">Strategy, design and development work at one desk, so the first screen and the daily one speak with the same voice.</p>
+          <a class="sec__btn sec__btn--solid" href="#">Explore our services →</a>
+        </div>
+        <div class="services__media">
+          <div class="ph r-1x1 sec__media" role="img" aria-label="Services reel placeholder">SERVICES REEL · 1:1</div>
+          <span class="services__pause">❚❚</span>
+          <ul class="services__progress">
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li class="is-on"></li>
+            <li></li>
+          </ul>
+        </div>
+        <p class="sec__label services__next">Recent recognition</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to summarise services in one sentence plus a showcase reel or slideshow, leaving the detailed list to a services page.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A hairline overline spans columns 1–12. Below it the heading, text and button sit vertically centred in columns 1–4, and a square media fills columns 7–12 with a pause button at its bottom left and progress bars at its bottom right.">
+          <rect class="dg-sub" x="16" y="12" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="18" width="40" height="4"/>
+          <rect class="dg-text" x="16" y="62" width="90" height="8"/>
+          <rect class="dg-text" x="16" y="73" width="70" height="8"/>
+          <rect class="dg-sub" x="16" y="88" width="96" height="4"/>
+          <rect class="dg-sub" x="16" y="95" width="80" height="4"/>
+          <rect class="dg-sub" x="16" y="108" width="50" height="10"/>
+          <rect class="dg-media" x="160" y="34" width="144" height="144"/>
+          <rect class="dg-sub" x="168" y="166" width="10" height="10"/>
+          <rect class="dg-sub" x="240" y="170" width="9" height="1"/>
+          <rect class="dg-sub" x="252" y="170" width="9" height="1"/>
+          <rect class="dg-sub" x="264" y="170" width="9" height="1"/>
+          <rect class="dg-sub" x="276" y="170" width="9" height="1"/>
+          <rect class="dg-label" x="288" y="169" width="9" height="2"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Instrument</th><td>Overline 12px uppercase (letter-spacing 1.32px), heading 28px / 400, text 15px, button 18px (black pill)</td><td>Heading 32px (1.14), text 24px (1.6)</td><td>Overline at 3.3% (hairline above), text block from 3.3% and 443 wide, media from x 724 (50.3%) and 668 wide, radius about 24, height about 680 (estimate), six progress bars beneath, pause button at the bottom left</td><td>“Services” overline + rule above (section.diptych)</td><td>Same-style overline “Recent Recognition” + six award logos</td><td>Browser · Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.instrument.com/" target="_blank" rel="noopener noreferrer">Instrument</a> — Services on the homepage: a small uppercase overline on a hairline, then a 28px sentence, short text and a black pill button vertically centred in the left four columns, with a rounded media slideshow and progress bars on the right half.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The real text is 15px. --fs-14 is closer, but as body copy it uses --fs-body (18). Lines get longer, so do not widen the text block beyond four columns.</li>
+          <li>The progress bars and pause button sit on top of the image as decoration. Give them a separate mobile width so six bars never exceed the image at 375px.</li>
+          <li>The real page is lime green throughout. Here the background stays white; no colour is carried over.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="14-three-tall-media-columns.html">← 14 Three tall media columns</a>
+          <a class="pager__list" href="../../../home.html#services">List</a>
+          <a class="pager__next" href="16-giant-title-staggered-cards.html">16 Giant title with staggered two-column cards →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

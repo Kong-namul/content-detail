@@ -1,0 +1,96 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 이미지 갤러리 18 겹친 카드 더미 — 참고: Collins (Robinhood, Arcane)
+   라벨 2~7칸 → 둥근 회색 패널 2~11칸 (제목 · 문단 · 비스듬히 겹친 카드 3장 · 버튼, 가운데 740px 칼럼) → 문단 2~7칸
+   ========================================================================== */
+.pat {
+  --panel-body-w: 740px;
+  --card-w: 530px;
+  --deck-h: 440px;
+  --deck-x1: 78px;
+  --deck-y1: 34px;
+  --deck-x2: 130px;
+  --deck-y2: 69px;
+  --deck-rot: 2deg;
+  --card-w-m: 62%;
+  --deck-x1-m: 39px;
+  --deck-y1-m: 17px;
+  --deck-x2-m: 65px;
+  --deck-y2-m: 34px;
+  --deck-h-m: 180px;
+}
+
+.gallery--18 .sec__label { margin-bottom: var(--space-48); }
+
+.gallery--18 .gallery__panel {
+  display: grid;
+  justify-items: center;
+  padding: var(--space-96) var(--space-48);
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  text-align: center;
+}
+.gallery--18 .gallery__h {
+  max-width: var(--panel-body-w);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  color: var(--fg);
+}
+.gallery--18 .gallery__p {
+  max-width: var(--panel-body-w);
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+.gallery--18 .gallery__deck {
+  position: relative;
+  width: min(calc(var(--card-w) + var(--deck-x2)), 100%);
+  height: var(--deck-h);
+  margin-top: var(--space-48);
+}
+.gallery--18 .gallery__deck .ph {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: min(var(--card-w), calc(100% - var(--deck-x2)));
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+}
+.gallery--18 .gallery__deck .ph:nth-child(1) { transform: rotate(calc(var(--deck-rot) * -1)); }
+.gallery--18 .gallery__deck .ph:nth-child(2) { transform: translate(var(--deck-x1), var(--deck-y1)); }
+.gallery--18 .gallery__deck .ph:nth-child(3) { transform: translate(var(--deck-x2), var(--deck-y2)) rotate(var(--deck-rot)); }
+
+.gallery--18 .sec__btn {
+  justify-self: center;
+  margin-top: var(--space-48);
+}
+.gallery--18 .sec__sub { margin-top: var(--space-96); }
+
+@media (min-width: 769px) {
+  .gallery--18 .sec__label { grid-column: 2 / 8; }
+  .gallery--18 .gallery__panel { grid-column: 2 / 12; }
+  .gallery--18 .sec__sub { grid-column: 2 / 8; }
+}
+
+@media (max-width: 1200px) {
+  .gallery--18 .sec__sub br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .gallery--18 .gallery__panel { padding: var(--space-48) var(--space-16); }
+  .gallery--18 .gallery__h br { display: none; }
+  .gallery--18 .gallery__deck {
+    width: 100%;
+    height: var(--deck-h-m);
+  }
+  .gallery--18 .gallery__deck .ph {
+    width: var(--card-w-m);
+    padding: var(--space-4);
+  }
+  .gallery--18 .gallery__deck .ph:nth-child(2) { transform: translate(var(--deck-x1-m), var(--deck-y1-m)); }
+  .gallery--18 .gallery__deck .ph:nth-child(3) { transform: translate(var(--deck-x2-m), var(--deck-y2-m)) rotate(var(--deck-rot)); }
+  .gallery--18 .sec__sub { margin-top: var(--space-48); }
+}

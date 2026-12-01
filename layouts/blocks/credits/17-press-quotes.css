@@ -1,0 +1,61 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 크레딧·팀 17 매체 로고 + 인용 — 참고: Work & Co
+   마지막 이미지 → 제목 2~3칸 + 가운데 5~10칸에 로고 · 세리프 인용 · 기사 링크를 가는 선으로 끊어 쌓음
+   ========================================================================== */
+.pat {
+  --logo-w: 80px;
+}
+
+.credits--17 .sec__media { margin-bottom: var(--space-120); }
+
+.credits--17 .credits__title {
+  font-size: var(--fs-22);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+
+.credits--17 .credits__press li {
+  padding: var(--space-48) 0 var(--space-24);
+  border-top: 1px solid var(--line);
+}
+.credits--17 .credits__press li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+.credits--17 .credits__logo {
+  width: var(--logo-w);
+  margin-bottom: var(--space-16);
+  padding: 0;
+  overflow: hidden;
+}
+.credits--17 .credits__quote {
+  font-family: var(--font-serif);
+  font-size: var(--fs-24);
+  line-height: var(--lh-body-l);
+  text-wrap: pretty;
+}
+.credits--17 .credits__quote a {
+  margin-left: var(--space-8);
+  font-family: var(--font-sans);
+  font-size: var(--fs-14);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  white-space: nowrap;
+}
+.credits--17 .credits__quote a:hover { color: var(--fg-muted); }
+
+.credits--17 .credits__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+}
+
+@media (min-width: 769px) {
+  .credits--17 .credits__title { grid-column: 2 / 4; }
+  .credits--17 .credits__press { grid-column: 5 / 11; }
+}
+
+@media (max-width: 768px) {
+  .credits--17 .credits__title { margin-bottom: var(--space-24); }
+  .credits--17 .credits__quote { font-size: var(--fs-22); }
+  .credits--17 .credits__next { margin-top: var(--space-72); }
+}

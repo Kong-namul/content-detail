@@ -1,0 +1,115 @@
+/* ==========================================================================
+   홈페이지 섹션 · 클라이언트 로고 02 분류 토글 + 테두리 타일 그리드 — 참고: digitalCAMP
+   라벨 · 제목 · 설명 가운데 → 토글 스위치 → 테두리 타일 5열 × 3줄 1~12칸 → 다음 섹션 제목
+   ========================================================================== */
+.pat {
+  --switch-w: 56px;
+  --switch-h: 28px;
+  --switch-knob: 20px;
+  --switch-pad: 4px;
+  --tile-h: 72px;
+  --tile-h-m: 64px;
+  --tile-r: 10px;
+}
+
+.clients--02 .sec__label,
+.clients--02 .sec__statement,
+.clients--02 .sec__sub { text-align: center; }
+.clients--02 .sec__label {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.clients--02 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-intro-m);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+.clients--02 .sec__sub { margin-top: var(--space-16); }
+
+.clients--02 .clients__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-16);
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+}
+.clients--02 .clients__toggle a[aria-current="true"] {
+  color: var(--fg);
+  font-weight: var(--fw-semibold);
+}
+.clients--02 .clients__switch {
+  position: relative;
+  flex: none;
+  width: var(--switch-w);
+  height: var(--switch-h);
+  border-radius: var(--radius-pill);
+  background: var(--bg-inverse);
+}
+.clients--02 .clients__switch::before {
+  content: "";
+  position: absolute;
+  top: calc((var(--switch-h) - var(--switch-knob)) / 2);
+  left: var(--switch-pad);
+  width: var(--switch-knob);
+  height: var(--switch-knob);
+  border-radius: 50%;
+  background: var(--bg);
+}
+
+.clients--02 .clients__tiles {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-16);
+  margin-top: var(--space-48);
+}
+.clients--02 .clients__tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tile-h);
+  padding: 0 var(--space-12);
+  border: 1px solid var(--line);
+  border-radius: var(--tile-r);
+  text-align: center;
+}
+.clients--02 .clients__logo span {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.clients--02 .clients__logo--serif span {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-regular);
+  letter-spacing: 0;
+}
+.clients--02 .clients__logo--caps span {
+  font-size: var(--fs-14);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.clients--02 .clients__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .clients--02 .clients__tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .clients--02 .clients__tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-12);
+    margin-top: var(--space-32);
+  }
+  .clients--02 .clients__tile { min-height: var(--tile-h-m); }
+  .clients--02 .clients__logo span { font-size: var(--fs-14); }
+  .clients--02 .clients__toggle { margin-top: var(--space-32); }
+}

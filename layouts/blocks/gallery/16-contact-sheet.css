@@ -1,0 +1,38 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 이미지 갤러리 16 3열 밀착 그리드 — 참고: Order (Frank Lloyd Wright Building Conservancy), Instrument (Oura)
+   라벨 1~6칸 → 3:2 타일 9장 3열 (가로·세로 같은 간격) → 캡션 1~6칸 → 문단 7~12칸
+   ========================================================================== */
+.gallery--16 .sec__label { margin-bottom: var(--space-48); }
+
+.gallery--16 .gallery__sheet {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--grid-gap);
+}
+
+.gallery--16 .gallery__cap {
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+
+.gallery--16 .sec__sub { margin-top: var(--space-96); }
+
+@media (min-width: 769px) {
+  .gallery--16 .sec__label { grid-column: 1 / 7; }
+  .gallery--16 .gallery__sheet { grid-column: 1 / -1; }
+  .gallery--16 .gallery__cap { grid-column: 1 / 7; }
+  .gallery--16 .sec__sub { grid-column: 7 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .gallery--16 .sec__sub br { display: none; }
+}
+
+/* 3열 유지 (밀도가 이 패턴의 핵심). 간격만 좁힌다 */
+@media (max-width: 768px) {
+  .gallery--16 .gallery__sheet { gap: var(--space-8); }
+  .gallery--16 .gallery__sheet .ph { padding: var(--space-4); }
+  .gallery--16 .sec__sub { margin-top: var(--space-48); }
+}

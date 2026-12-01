@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clients 08 Ruled label + one row of large logos — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="08-ruled-label-wide-row.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="08-ruled-label-wide-row.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#clients">← Homepage sections · Clients</a>
+    <h1 class="bar__title">Clients 08 Ruled label + one row of large logos</h1>
+    <p class="lang-switch"><a href="08-ruled-label-wide-row.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec clients clients--08">
+        <p class="clients__title">Clients</p>
+        <ul class="clients__row">
+          <li class="clients__logo clients__logo--serif clients__cut--start"><span>Tamo Bank</span></li>
+          <li class="clients__logo"><span>Northmere Library</span></li>
+          <li class="clients__logo clients__logo--caps"><span>Meridian Rail</span></li>
+          <li class="clients__logo"><span>Onuljang</span></li>
+          <li class="clients__logo clients__logo--serif"><span>Lumen Energy</span></li>
+          <li class="clients__logo clients__cut--end"><span>Arc Museum</span></li>
+        </ul>
+        <p class="clients__next">Have a project in mind? Tell us about it →</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when there are few logos but each should be seen large. The rule and the wide empty gap make it read as a display, not a list.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A small label sits at the left under a full-width hairline. Far below, six large logos run in one row, the two at the ends clipped by the screen edges. A rounded card line closes the section.">
+          <rect class="dg-sub" x="16" y="24" width="288" height="1"/>
+          <rect class="dg-text" x="16" y="32" width="40" height="8"/>
+          <rect class="dg-text" x="0" y="110" width="20" height="14"/>
+          <rect class="dg-text" x="40" y="110" width="52" height="14"/>
+          <rect class="dg-text" x="108" y="110" width="52" height="14"/>
+          <rect class="dg-text" x="176" y="110" width="52" height="14"/>
+          <rect class="dg-text" x="244" y="110" width="52" height="14"/>
+          <rect class="dg-text" x="306" y="110" width="14" height="14"/>
+          <rect class="dg-sub" x="16" y="160" width="288" height="28"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Big Human</th><td>Label 32px / 400, logo cell 200×100</td><td>Logos 100px apart</td><td>Label at 3.1%, hairline full width, logo row runs past both screen edges (about five at a time)</td><td>'Clients'</td><td>Grey rounded footer card (one enquiry line)</td><td>Browser</td></tr>
+              <tr><th scope="row">Big Human</th><td>—</td><td>—</td><td>About 120px between label and logo row, 48-second animation loop</td><td>—</td><td>—</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.bighuman.com/" target="_blank" rel="noopener noreferrer">Big Human</a> — 'Clients' just above the footer: a 32px label under a full-width hairline, a wide gap, then 200×100 logos 100px apart in one row running past both screen edges.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The 375px overflow check looks at element boxes. For the cut end logos keep the cell box on screen and clip only the text with overflow (do not push the span outside the cell).</li>
+          <li>The real row scrolls on a 48-second loop. The demo is static and the half cells at both ends show that it is moving.</li>
+          <li>The logos are big, so only four to six fit on screen. Do not cram twenty logos into this pattern.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="07-label-cell-bar.html">← 07 Label cell + logo band bar</a>
+          <a class="pager__list" href="../../../home.html#clients">List</a>
+          <a class="pager__next" href="09-labelled-rows.html">09 Logo rows, each with its own heading →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

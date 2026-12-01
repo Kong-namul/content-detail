@@ -1,0 +1,53 @@
+/* ==========================================================================
+   홈페이지 섹션 · 인트로 13 슬롯 문장 — 참고: AREA 17, Pentagram
+   고정 문구 + 후보 5줄(같은 크기, 가운데 줄만 진하고 위아래로 흐림) → 버튼 → 위 1px 선 '선택한 작업' 줄
+   ========================================================================== */
+.intro--13 .intro__row {
+  display: flex;
+  align-items: center;
+  column-gap: var(--space-16);
+}
+.intro--13 .intro__lead,
+.intro--13 .intro__slot li {
+  font-size: var(--fs-intro-m);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+  white-space: nowrap;
+}
+.intro--13 .intro__lead { flex: none; }
+
+.intro--13 .intro__slot {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+/* 흐림은 opacity가 아니라 색 토큰 세 단계 */
+.intro--13 .intro__slot li { color: var(--fg-muted); }
+.intro--13 .intro__slot li:nth-child(1),
+.intro--13 .intro__slot li:nth-child(5) { color: var(--line); }
+.intro--13 .intro__slot li[aria-current="true"] { color: var(--fg); }
+
+.intro--13 .sec__btn { margin-top: var(--space-48); }
+
+.intro--13 .intro__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .intro--13 .intro__lead,
+  .intro--13 .intro__slot li { font-size: var(--fs-32); }
+}
+
+@media (max-width: 768px) {
+  .intro--13 .intro__row {
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: var(--space-16);
+  }
+  .intro--13 .intro__slot li { white-space: normal; }
+}

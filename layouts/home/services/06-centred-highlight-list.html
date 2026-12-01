@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services 06 Centred highlight list — Homepage sections</title>
+  <link rel="alternate" hreflang="ko" href="06-centred-highlight-list.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="06-centred-highlight-list.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#services">← Homepage sections · Services</a>
+    <h1 class="bar__title">Services 06 Centred highlight list</h1>
+    <p class="lang-switch"><a href="06-centred-highlight-list.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec services services--06">
+        <ul class="services__list"><li>UX &amp; CX consulting</li><li>Brand strategy</li><li>Data visualisation</li><li>Digital campaigns</li><li aria-current="true">Experience design</li><li>UI design</li><li>Interaction design</li><li>Motion graphics</li><li>Ongoing operations</li></ul>
+        <a class="sec__btn" href="#">See more work</a>
+        <p class="services__next">Magazine — 3 new articles</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when the service list is long but should be read one line at a time. Centred alignment makes the uneven line lengths part of the graphic.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="On a full-width dark panel, nine large centred lines are stacked and only the fifth is bright. A pill button sits centred below the list.">
+          <rect class="dg-sub" x="100" y="16" width="120" height="10"/>
+          <rect class="dg-sub" x="90" y="34" width="140" height="10"/>
+          <rect class="dg-sub" x="80" y="52" width="160" height="10"/>
+          <rect class="dg-sub" x="75" y="70" width="170" height="10"/>
+          <rect class="dg-text" x="85" y="88" width="150" height="10"/>
+          <rect class="dg-sub" x="105" y="106" width="110" height="10"/>
+          <rect class="dg-sub" x="95" y="124" width="130" height="10"/>
+          <rect class="dg-sub" x="85" y="142" width="150" height="10"/>
+          <rect class="dg-sub" x="100" y="160" width="120" height="10"/>
+          <rect class="dg-label" x="136" y="182" width="48" height="8"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Emotion</th><td>Items 66.24px / 500 × 12</td><td>66.24px (1.0), row pitch 116px</td><td>Centred (longest line 9.6% to 90.4%), on a full-width dark rounded panel (x 68 to 1357)</td><td>None, the list starts straight away</td><td>A centred 'See More Work' pill button below, then the magazine list</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.emotion.co.kr/" target="_blank" rel="noopener noreferrer">Emotion</a> — Twelve services below the work list: 66px lines stacked centred, only the line at the scroll position bright and the rest almost invisible.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The real dim lines use opacity 0.1 and almost vanish. Here --fg-inverse-muted stays much brighter; do not widen the gap with weight (both stay --fw-medium).</li>
+          <li>A centred list longer than nine lines runs past one screen. If you need all twelve like the real site, reduce the row padding to --space-16.</li>
+          <li>The real panel has a video behind it. This version keeps a flat panel and adds no video placeholder.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="05-muted-list-lit-item.html">← 05 Muted list with one lit item and media</a>
+          <a class="pager__list" href="../../../home.html#services">List</a>
+          <a class="pager__next" href="07-giant-pill-chain.html">07 Giant pill chain →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

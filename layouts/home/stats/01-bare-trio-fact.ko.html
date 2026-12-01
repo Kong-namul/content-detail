@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>숫자·성과 01 맨바닥 숫자 3열 + 단어 사실 — 홈페이지 섹션</title>
+  <link rel="alternate" hreflang="en" href="01-bare-trio-fact.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="01-bare-trio-fact.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../home.html#stats">← 홈페이지 섹션 · 숫자·성과</a>
+    <h1 class="bar__title">숫자·성과 01 맨바닥 숫자 3열 + 단어 사실</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="01-bare-trio-fact.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec stats stats--01">
+        <ul class="stats__list">
+          <li><span class="stats__num">38</span><span class="stats__label">함께 일하는 사람</span></li>
+          <li><span class="stats__num">12</span><span class="stats__label">년째 만드는 중</span></li>
+          <li><span class="stats__num">240+</span><span class="stats__label">끝낸 프로젝트</span></li>
+        </ul>
+        <p class="stats__fact"><span class="stats__num">성수 · 영도</span><span class="stats__label">두 개의 스튜디오</span></p>
+        <p class="stats__next">사람들 · 디자이너 21명, 엔지니어 11명, 전략가 6명</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">회사 규모를 숫자 셋으로 담백하게 보여 주고, 숫자로 말할 수 없는 사실(본사 도시, 스튜디오 위치) 하나를 같은 크기로 덧붙이고 싶을 때 쓴다. 카드도 선도 없어 가장 조용한 숫자 섹션이다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="숫자 셋이 4칸씩 세 열(1~4, 5~8, 9~12칸)로 서고 아래 단어 사실이 1~8칸쯤에서 같은 크기로 이어지며, 맨 아래 가는 선 위에 다음 섹션 한 줄이 놓인다.">
+          <rect class="dg-text" x="16" y="30" width="58" height="28"/>
+          <rect class="dg-label" x="16" y="64" width="72" height="5"/>
+          <rect class="dg-text" x="112" y="30" width="40" height="28"/>
+          <rect class="dg-label" x="112" y="64" width="64" height="5"/>
+          <rect class="dg-text" x="208" y="30" width="64" height="28"/>
+          <rect class="dg-label" x="208" y="64" width="70" height="5"/>
+          <rect class="dg-text" x="16" y="96" width="190" height="28"/>
+          <rect class="dg-label" x="16" y="130" width="64" height="5"/>
+          <rect class="dg-sub" x="16" y="170" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="180" width="140" height="5"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Clay — About</th><td>숫자 120px / 740(자간 -6px), 라벨 22px / 500, 사실 단어 120px</td><td>숫자 1.0, 라벨 29.7px</td><td>3열 각 430px(29.9%): 5.1% · 35.1% · 64.9%, 라벨은 숫자 아래 12px, 둘째 줄(단어) 5.2%부터 1290px, 두 줄 간격 284px</td><td>없음(섹션 제목 없이 숫자로 시작)</td><td>가로로 흐르는 팀 사진 줄</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://clay.global/about" target="_blank" rel="noopener noreferrer">Clay — About</a> — 사진 아래 첫 섹션. 카드도 선도 없이 120px 숫자 셋이 3열로 서고, 다음 줄에 숫자 대신 도시 이름(본사)을 같은 크기로 세운 모양을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>숫자 셋은 같은 굵기 · 같은 크기로 둔다. 하나만 키우면 '세 개의 사실'이 아니라 '하나의 강조'가 된다.</li>
+          <li>단어 사실은 숫자보다 길어서 줄이 넘친다. 375px에서 '성수 · 영도'처럼 띄어쓰기에서 자연스럽게 접히는지 확인한다.</li>
+          <li>실제 숫자 굵기 740은 스케일에 없어서 --fw-semibold로 바꿨다. 더 굵게 하려면 --fw-bold를 쓴다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="18-overlap-capsules.ko.html">← 18 겹친 캡슐 숫자 줄</a>
+          <a class="pager__list" href="../../../home.html#stats">목록</a>
+          <a class="pager__next" href="02-rule-titled-trio.ko.html">02 선 위 제목 + 가운데 숫자 3열 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

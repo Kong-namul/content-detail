@@ -1,0 +1,48 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 다음 프로젝트 02 제목 위 넓은 이미지 — 참고: Pentagram
+   라벨 1~12칸 → 이름 48px 1~8칸 → 한 줄 설명 1~6칸 → 태그 알약 → 16:9 이미지 1~12칸 (모서리 0) → 푸터 줄
+   ========================================================================== */
+.next--02 { padding: var(--space-48) var(--gutter); }
+
+.next--02 .next__credits {
+  margin-bottom: var(--space-120);
+  padding-bottom: var(--space-24);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.next--02 .next__footer {
+  margin-top: var(--space-72);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+}
+
+.next--02 .sec__statement {
+  margin-top: var(--space-72);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+}
+.next--02 .next__desc {
+  margin-top: var(--space-32);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  text-wrap: pretty;
+}
+.next--02 .sec__chips { margin-top: var(--space-16); }
+.next--02 .next__media { display: block; margin-top: var(--space-48); }
+.next--02 .sec__media { border-radius: 0; }
+
+@media (min-width: 769px) {
+  .next--02 .sec__label { grid-column: 1 / -1; }
+  .next--02 .sec__statement { grid-column: 1 / 9; }
+  .next--02 .next__desc { grid-column: 1 / 7; }
+  .next--02 .sec__chips { grid-column: 1 / 7; }
+  .next--02 .next__media { grid-column: 1 / -1; }
+}
+
+@media (max-width: 768px) {
+  .next--02 .sec__statement { margin-top: var(--space-32); font-size: var(--fs-32); }
+  .next--02 .next__media { margin-top: var(--space-32); }
+}

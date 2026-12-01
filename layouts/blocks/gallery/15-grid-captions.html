@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery 15 Grid with captions — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="15-grid-captions.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="15-grid-captions.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#gallery">← Project blocks · Gallery</a>
+    <h1 class="bar__title">Gallery 15 Grid with captions</h1>
+    <p class="lang-switch"><a href="15-grid-captions.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec gallery gallery--15">
+        <div class="gallery__fig">
+          <div class="ph r-3x2 sec__media" role="img" aria-label="Main entrance photo placeholder">PHOTO · 3:2</div>
+          <p class="gallery__cap">Main entrance. Photo by Seojin Han.</p>
+        </div>
+        <div class="gallery__fig">
+          <div class="ph r-3x2 sec__media" role="img" aria-label="Ground-floor reading room photo placeholder">PHOTO · 3:2</div>
+          <p class="gallery__cap">Ground-floor reading room. Photo by Seojin Han.</p>
+        </div>
+        <div class="gallery__fig">
+          <div class="ph r-3x4 sec__media" role="img" aria-label="Brass shelf number placeholder">SIGNAGE · 3:4</div>
+          <p class="gallery__cap">Shelf numbers, brass.</p>
+        </div>
+        <div class="gallery__fig">
+          <div class="ph r-1x1 sec__media" role="img" aria-label="New library card placeholder">CARD · 1:1</div>
+          <p class="gallery__cap">The new library card.</p>
+        </div>
+        <div class="gallery__fig">
+          <div class="ph r-16x9 sec__media" role="img" aria-label="Children's shelves photo placeholder">PHOTO · 16:9</div>
+          <p class="gallery__cap">Children's shelves. Photo by Jihu Oh.</p>
+        </div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for documentary, architecture or exhibition work where photographers and places need crediting. Images of different sizes snap to 12-column lines, each with a two-column caption beneath.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Row one is a large image in columns 5 to 12 with its caption at lower left. Row two is an image in columns 1 to 8 and a portrait in columns 10 to 12, each with a caption. Row three is a square in columns 1 to 3 and a wide image in columns 5 to 12.">
+          <rect class="dg-media" x="112" y="8" width="192" height="60"/>
+          <rect class="dg-label" x="112" y="72" width="44" height="3"/>
+          <rect class="dg-media" x="16" y="88" width="188" height="62"/>
+          <rect class="dg-label" x="16" y="154" width="44" height="3"/>
+          <rect class="dg-media" x="232" y="88" width="72" height="96"/>
+          <rect class="dg-label" x="232" y="188" width="44" height="3"/>
+          <rect class="dg-media" x="16" y="164" width="68" height="30"/>
+          <rect class="dg-media" x="112" y="164" width="100" height="30"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Order</th><td>Image widths 284 · 387 · 491 · 594 · 801 · 905 · 1215 (3–12 columns), 3:2 · 16:9 · 1:1 · 3:4</td><td>Caption 40px below the image, rows about 200–400 apart</td><td>Content x112–1328, column 76.7, gap 27, right-aligned via floatRight</td><td>Caption 10px, 207 wide (2 columns)</td><td>Three-column tile grid</td><td>Browser · Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://order.design/project/frank-lloyd-wright-building-conservancy" target="_blank" rel="noopener noreferrer">Order — Frank Lloyd Wright Building Conservancy</a> — Images of 3, 4, 5, 6, 8, 9 and 12 columns placed on 12-column lines, each with a two-column caption 40px below.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Never let an image start off a column line. The scattered layout only looks ordered because every edge snaps to the grid.</li>
+          <li>Keep captions two columns wide so they fold onto two or three lines. Stretch them to the image width and they read as body copy.</li>
+          <li>Two images in a row should clearly differ in size (8 + 3 columns). Two equal ones are just a two-up.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="14-statement-stream.html">← 14 Statement stream</a>
+          <a class="pager__list" href="../../../blocks.html#gallery">List</a>
+          <a class="pager__next" href="16-contact-sheet.html">16 Contact sheet →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

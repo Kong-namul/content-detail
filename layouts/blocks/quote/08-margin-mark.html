@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote 08 Mark in the margin — Project blocks</title>
+  <link rel="alternate" hreflang="ko" href="08-margin-mark.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="08-margin-mark.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../blocks.html#quote">← Project blocks · Quote</a>
+    <h1 class="bar__title">Quote 08 Mark in the margin</h1>
+    <p class="lang-switch"><a href="08-margin-mark.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec quote quote--08">
+        <p class="quote__label">Collaborators</p>
+        <p class="quote__text">Spatial design Atelier Moro · Photography Jihu Seo · Lighting Lumière Lab</p>
+        <p class="quote__mark" aria-hidden="true">“</p>
+        <p class="sec__statement">On the opening weekend, children <br>stayed longer at the objects than <br>at the screens. That was our goal.</p>
+        <p class="quote__by"><span class="quote__name">Harin Yoon</span><span class="quote__role">Head of Exhibitions, Hanbit Science Center</span></p>
+        <a class="quote__next" href="#">Next project →</a>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it for a closing quote at the end of a page. Hanging the mark in the margin keeps the quote aligned to the text column while making its start unmistakable.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A label in columns 1 to 3 and one credit line in columns 4 to 9 at the top. Below, a large mark at the right edge of columns 2 to 3 beside a three-line quote in columns 4 to 9, then a one-line name and title, and a next-project link in columns 4 to 9 at the bottom.">
+          <rect class="dg-label" x="16" y="12" width="30" height="4"/>
+          <rect class="dg-sub" x="88" y="12" width="144" height="4"/>
+          <rect class="dg-text" x="56" y="40" width="28" height="24"/>
+          <rect class="dg-text" x="88" y="42" width="144" height="10"/>
+          <rect class="dg-text" x="88" y="56" width="140" height="10"/>
+          <rect class="dg-text" x="88" y="70" width="120" height="10"/>
+          <rect class="dg-label" x="88" y="90" width="36" height="4"/>
+          <rect class="dg-sub" x="128" y="90" width="80" height="4"/>
+          <rect class="dg-label" x="88" y="170" width="60" height="4"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Credit</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Bluecadet · MIT Museum</th><td>Quote 32px / 500, 4–5 lines. Credit 16px</td><td>42px (1.31)</td><td>Quote 25.8% · 47.3% (cols 4–9). Icon 84×70 at 18.1% (cols 2–3), beside the first line</td><td>One line: name (600) | title (400)</td><td>Creative Partners credit before, end of page after</td><td>Browser</td></tr>
+              <tr><th scope="row">Bluecadet · Buffalo AKG</th><td>Same blockQuote module, two instances</td><td>—</td><td>o-col-md-6 o-col-start-md-4, quoteIcon</td><td>Same</td><td>—</td><td>Source CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.bluecadet.com/work/mit-museum" target="_blank" rel="noopener noreferrer">Bluecadet — MIT Museum</a> — At the end of the page after the credits: a large quote mark hung in the margin column beside the first line, and a one-line ‘name | title’ credit.</li>
+          <li><a class="ref__link" href="https://www.bluecadet.com/work/buffalo-akg" target="_blank" rel="noopener noreferrer">Bluecadet — Buffalo AKG Art Museum</a> — The same blockQuote module (icon plus a quote in columns 4–9).</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Push the mark to the right edge of its margin column, close to the first letter. Centered in the column, it floats away from the quote.</li>
+          <li>Keep the mark no taller than the first two lines of the quote, or the margin starts to feel heavy.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="07-outdent-bold.html">← 07 Outdented quote, bold phrase</a>
+          <a class="pager__list" href="../../../blocks.html#quote">List</a>
+          <a class="pager__next" href="09-top-mark-wide.html">09 Mark above, open leading →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

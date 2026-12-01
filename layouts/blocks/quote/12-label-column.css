@@ -1,0 +1,58 @@
+/* ==========================================================================
+   프로젝트 상세 블록 · 인용 12 라벨 칼럼 + 반쪽 인용 — 참고: 14islands (Antler)
+   괘선 줄마다 라벨 1~6칸 · 값 7~12칸. 인용 줄은 24px 인용 + 같은 크기 흐린 출처
+   ========================================================================== */
+.quote--12 .quote__row {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  column-gap: var(--grid-gap);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+}
+.quote--12 .quote__row + .quote__row { margin-top: var(--space-72); }
+
+.quote--12 .quote__label {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-body);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.quote--12 .quote__text {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+
+.quote--12 .sec__statement {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-body-l);
+}
+.quote--12 .quote__credit {
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  line-height: var(--lh-body-l);
+  letter-spacing: var(--ls-display);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .quote--12 .quote__row > .quote__label { grid-column: 1 / 7; }
+  .quote--12 .quote__row > .quote__text,
+  .quote--12 .quote__row > .sec__statement,
+  .quote--12 .quote__row > .quote__credit { grid-column: 7 / 13; }
+  .quote--12 .quote__row > .quote__text,
+  .quote--12 .quote__row > .sec__statement { grid-row: 1; }
+  .quote--12 .quote__row > .quote__credit { grid-row: 2; }
+  .quote--12 .quote__row > .quote__label { grid-row: 1; }
+}
+
+@media (max-width: 1200px) {
+  .quote--12 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .quote--12 .quote__row { grid-template-columns: 1fr; row-gap: var(--space-12); }
+  .quote--12 .sec__statement { font-size: var(--fs-22); }
+  .quote--12 .quote__credit { margin-top: 0; font-size: var(--fs-22); }
+}
