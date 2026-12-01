@@ -41,7 +41,7 @@ tools/catalog.py               목록 페이지 세 개를 패턴 파일에서 �
 ```
 <p class="lang-switch lang-switch--float">  KOR | ENG  (오른쪽 위에 떠 있음 — 2026-12-01 상단 바 대신)
 <main>
-  <h1 class="page-title sr-only">커버 01 풀블리드 제목</h1>   화면에는 안 보임
+  <h1 class="page-title">커버 01 풀블리드 제목</h1>   뒤로 가기(↖)에 마우스를 대면 그 옆에 작은 검은 글자로 나타남
   <section class="demo" aria-label="재현">   실제 크기 재현. 앞뒤 문맥 조금 (예: 커버 → 개요 첫 줄)
   <section class="notes">
     lead(언제 쓰나) · 도식(SVG rect) · 실제 사이트 측정값(표, 측정 방법 열 포함) · 참고 사이트(1~3개, 새 탭) · 쓸 때 주의 · 페이저(같은 종류 안 이전·목록·다음, 끝↔처음 순환)

@@ -2,7 +2,7 @@
 """레이아웃 라이브러리 목록(blocks.html · home.html · about.html)을 패턴 파일에서 다시 만든다.
 
 실행: python3 tools/catalog.py
-- layouts/<유형>/<종류>/NN-slug.ko.html 을 훑어 패턴 이름(<h1 class="page-title sr-only">종류 NN 이름</h1> 의 "NN 이름")과
+- layouts/<유형>/<종류>/NN-slug.ko.html 을 훑어 패턴 이름(<h1 class="page-title">종류 NN 이름</h1> 의 "NN 이름")과
   참고 사이트 이름(a.ref__link 글자)을 읽는다.
 - 각 목록 페이지의 <!-- catalog:start --> 와 <!-- catalog:end --> 사이만 다시 쓴다. 그 밖(제목·탭·메모)은 손으로 고친다.
 - 종류 순서와 국·영문 이름은 tools/check.py 맨 위 CATEGORIES 표를 그대로 쓴다 (표는 한 곳에만 둔다).

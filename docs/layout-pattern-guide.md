@@ -48,13 +48,13 @@ layouts/<유형>/<종류>/NN-slug.css       이 패턴 전용 CSS
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="../../../shared/base.css?v=6">
   <link rel="stylesheet" href="../../colors_and_type.css?v=4">
-  <link rel="stylesheet" href="../../components.css?v=6">
+  <link rel="stylesheet" href="../../components.css?v=7">
   <link rel="stylesheet" href="01-full-bleed-title.css?v=1">
 </head>
 <body>
   <p class="lang-switch lang-switch--float"><b aria-current="true">KOR</b> | <a href="01-full-bleed-title.html" hreflang="en" lang="en">ENG</a></p>
   <main>
-    <h1 class="page-title sr-only">커버 01 풀블리드 제목</h1>
+    <h1 class="page-title">커버 01 풀블리드 제목</h1>
     <section class="demo pat" aria-label="재현">
       <div class="sec cover cover--01">
         <p class="sec__statement">Northmere Library <br>새 도서관의 얼굴</p>
@@ -118,7 +118,7 @@ layouts/<유형>/<종류>/NN-slug.css       이 패턴 전용 CSS
 | `rel="alternate"` | `hreflang="en" href="01-full-bleed-title.html"` | `hreflang="ko" href="01-full-bleed-title.ko.html"` |
 | Pretendard `<link>` | 있음 | **없음** (구글 폰트 한 줄만) |
 | 뒤로 가기 (`.edge-back` aria-label) | `목록으로: 프로젝트 상세 블록 · 커버` | `Back to list: Project blocks · Cover` |
-| h1 (`page-title sr-only`, 화면에는 안 보임) | `커버 01 풀블리드 제목` | `Cover 01 Full-bleed title` |
+| h1 (`page-title`, 뒤로 가기에 마우스를 대면 그 옆에 나타남) | `커버 01 풀블리드 제목` | `Cover 01 Full-bleed title` |
 | 언어 전환 | `<b aria-current="true">KOR</b> \| <a href="….html" hreflang="en" lang="en">ENG</a>` | `<a href="….ko.html" hreflang="ko" lang="ko">KOR</a> \| <b aria-current="true">ENG</b>` |
 | `aria-label` | `재현` · `노트` · `패턴 이동` | `Demo` · `Notes` · `Pattern navigation` |
 | 노트 소제목 | `도식` · `실제 사이트 측정값` · `참고 사이트` · `쓸 때 주의` | `Diagram` · `Measured on the real sites` · `References` · `Watch out` |
@@ -138,7 +138,7 @@ h1 형식은 `<종류 이름> NN <패턴 이름>` 그대로. 목록 페이지(`t
 - `<section class="demo pat">` 하나. `pat` 클래스가 있어야 패턴 CSS의 `.pat { }` 크기 변수가 안에 먹는다.
 - 그 안에 패턴 루트 **하나**: `<div class="sec <종류> <종류>--NN">` (예: `sec cover cover--01`). 다른 패턴 번호 클래스(`cover--02` 등)를 남기지 않는다.
 - 실제 크기 그대로(1440px 화면 기준) 재현한다. 줄이지 않는다.
-- 데모 안 문구는 `<p>`·`<span>`·`<li>`. **헤딩(h1~h6) 금지** (페이지 h1은 `<main>` 맨 앞 화면에 안 보이는 `page-title` 하나뿐, 노트는 h2).
+- 데모 안 문구는 `<p>`·`<span>`·`<li>`. **헤딩(h1~h6) 금지** (페이지 h1은 `<main>` 맨 앞 `page-title` 하나뿐, 노트는 h2).
 - 데모 안 링크·버튼은 전부 `href="#"`. 폼이 필요하면 `action` 없이.
 - 이미지·영상은 `.ph` 자리표시만: `<div class="ph r-16x9 sec__media" role="img" aria-label="…">LABEL · 16:9</div>`. 비율 클래스 `r-21x9` `r-16x9` `r-3x2` `r-4x3` `r-1x1` `r-3x4` `r-9x16`, 부모를 꽉 채울 때 `ph--fill`. `<img>` `<video>` `<iframe>` `<style>` `<script>`, `style=""` 속성은 금지.
 - 앞뒤 문맥을 조금 둔다. 앞: 홈페이지 섹션처럼 히어로 아래 오는 섹션이면 **기본 데모 히어로**를 루트 앞에 둔다 (섹션이 실제처럼 화면 아래쪽에서 시작해 보인다). 커버·히어로·헤더처럼 패턴 자체가 첫 화면이면 두지 않는다. 뒤: 실제 사이트에서 바로 이어지는 콘텐츠 첫 부분을 루트 `.sec` 안 마지막 줄로 짧게 (예: 커버 → 개요 첫 줄).
@@ -184,7 +184,7 @@ h1 형식은 `<종류 이름> NN <패턴 이름>` 그대로. 목록 페이지(`t
 - **쓸 때 주의** `<ul class="watch">`: 2~3개.
 - **페이저** `<nav class="pager">`: `pager__prev` · `pager__list` · `pager__next`. 같은 종류·같은 언어 안에서 번호 순, 끝↔처음 순환 (01의 이전 = 마지막, 마지막의 다음 = 01). 링크 글자는 상대 페이지 h1의 `NN 이름` 그대로, 앞에 `← ` 또는 뒤에 ` →`. 목록 링크는 `../../../<유형>.html#<종류>`, 글자 `목록` / `List`.
 - **뒤로 가기** `<a class="edge-back">` (`edge-nav` 바로 앞): 왼쪽 위 모서리에 고정, 마우스가 근처에 오면 은은하게 나타나는 `↖`. href 는 목록 `../../../<유형>.html#<종류>`, aria-label 은 `목록으로: <유형> · <종류>` / `Back to list: <Category> · <Kind>`.
-- **상단 바 없음** (2026-12-01): 재현 화면 위에 라이브러리 안내 줄을 두지 않는다. 언어 전환은 `<body>` 맨 앞 `<p class="lang-switch lang-switch--float">` — 오른쪽 위에 늘 떠 있는 어두운 알약. 패턴 이름은 `<title>` 과 화면에 안 보이는 `<h1 class="page-title sr-only">` 에만 둔다.
+- **상단 바 없음** (2026-12-01): 재현 화면 위에 라이브러리 안내 줄을 두지 않는다. 언어 전환은 `<body>` 맨 앞 `<p class="lang-switch lang-switch--float">` — 오른쪽 위에 늘 떠 있는 어두운 알약. 패턴 이름은 `<title>` 과 `<main>` 맨 앞 `<h1 class="page-title">` — 평소엔 안 보이고, 왼쪽 위 뒤로 가기에 마우스를 대면 ↖ 와 함께 그 옆에 작은 검은 글자로 나타난다(2026-12-01 사용자 요청).
 - **좌우 이동 화살표** `<nav class="edge-nav">` (`</main>` 바로 앞): `edge-nav__prev` · `edge-nav__next` 의 href 는 페이저 이전 · 다음과 같다. aria-label 은 `이전 패턴: NN 이름` · `다음 패턴: NN 이름` / `Previous pattern: …` · `Next pattern: …`, 안은 `<span aria-hidden="true">←</span>` · `→`. 화면 양옆 가운데에 고정되고, 마우스가 근처에 오면 은은하게 나타난다(모양은 `shared/base.css` — 상세 페이지 템플릿 5종도 같은 화살표를 쓴다). 마우스가 없는 터치 기기에서만 숨는다 (창 폭과는 상관없음).
 
 ---

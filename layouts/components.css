@@ -4,7 +4,7 @@
    노트 · 도식 · 측정표 · 참고 링크 · 쓸 때 주의 · 페이저.
    왼쪽 위 뒤로 가기 .edge-back · 좌우 이동 화살표 .edge-nav 는 모든 상세 페이지가 같이 쓰므로 shared/base.css 에 있다.
    상단 바는 없다 (2026-12-01 사용자 결정: 재현 화면 위에 라이브러리 안내 줄을 두지 않는다).
-   패턴 이름은 화면에 보이지 않는 <h1 class="page-title sr-only"> 와 <title> 에만 있다.
+   패턴 이름은 <title> 과 <h1 class="page-title"> — 왼쪽 위 뒤로 가기에 마우스를 대면 그 옆에 검은 글자로 나타난다.
    값은 colors_and_type.css 토큰만 쓴다. 이 파일을 바꾸면 이 파일을 링크한 모든 페이지의 ?v= 를 올린다.
    패턴마다 다른 것은 layouts/<유형>/<종류>/NN-slug.css 에 둔다. 작성법: docs/layout-pattern-guide.md
 
@@ -54,6 +54,32 @@ body {
 .lang-switch--float a:hover { color: var(--on-shade); }
 
 :lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+
+/* ---- 패턴 이름 (2026-12-01 사용자 요청) ----
+   평소에는 안 보이고, 왼쪽 위 뒤로 가기(.edge-back ↖, shared/base.css)에 마우스가 오면
+   ↖ 와 함께 그 옆에 검은 글자로 은은하게 나타난다 (키보드로 뒤로 가기에 닿아도 나타남).
+   페이지 맨 위에 붙어 있고 스크롤하면 같이 올라간다. 오른쪽 위 언어 전환 알약과 높이를 맞춘다.
+   마우스는 통과시켜 아래 뒤로 가기가 그대로 반응한다. 마우스가 없는 기기에서는 뒤로 가기처럼 안 보인다. */
+.page-title {
+  position: absolute;
+  top: calc(var(--space-16) + var(--space-4));
+  left: calc(var(--space-48) + var(--space-16));
+  right: calc(var(--space-120) + var(--space-16));
+  z-index: 16;
+  margin: 0;
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-body);
+  color: var(--fg);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--dur-fade) ease;
+}
+body:has(.edge-back:hover) .page-title,
+body:has(.edge-back:focus-visible) .page-title { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .page-title { transition: none; }
+}
 
 /* ---- 재현 영역 ---- */
 .demo { margin: 0; padding: 0; }

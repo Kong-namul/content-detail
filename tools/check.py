@@ -352,7 +352,10 @@ def check_raw_sizes(path, css, library=False):
 
 
 def check_component_css(path, strict_sizes=True, library=False):
-    css = strip_comments(path.read_text(encoding="utf-8"))
+    raw = path.read_text(encoding="utf-8")
+    if raw.count("/*") != raw.count("*/"):
+        err(path, f"unclosed CSS comment ({raw.count('/*')} '/*' vs {raw.count('*/')} '*/') — the rules after it are silently ignored")
+    css = strip_comments(raw)
     for m in COLOR_LITERAL.finditer(css):
         err(path, f"raw color literal '{m.group(0)}' — use a token from colors_and_type.css")
     for m in NAMED_COLOR.finditer(css):
@@ -744,7 +747,7 @@ def discover_patterns(cat, kind):
 
 
 def h1_name(path, kind, lang):
-    """<h1 class="page-title sr-only">종류 NN 이름</h1> 에서 (NN, 이름). 형식이 다르면 None."""
+    """<h1 class="page-title">종류 NN 이름</h1> 에서 (NN, 이름). 형식이 다르면 None."""
     if not path.exists():
         return None
     h1 = parse_tree(path).find("h1", "page-title")
@@ -820,15 +823,15 @@ def check_pattern_page(cat, kind, nn, slug, lang, patterns, draft):
         err(path, f"missing required link to ../../../{cat}.html (#{kind})")
     check_switch(path, tags, lang, switch)
 
-    # 상단 바는 없다 (2026-12-01): 언어 전환은 오른쪽 위에 떠 있고, 패턴 이름은 화면에 안 보이는 h1
+    # 상단 바는 없다 (2026-12-01): 언어 전환은 오른쪽 위에 떠 있고, 패턴 이름은 왼쪽 위 뒤로 가기 옆 h1
     if root.find("header", "bar") is not None:
-        err(path, "the top bar <header class=\"bar\"> was removed — use <p class=\"lang-switch lang-switch--float\"> and a hidden h1")
+        err(path, "the top bar <header class=\"bar\"> was removed — use <p class=\"lang-switch lang-switch--float\"> and <h1 class=\"page-title\">")
     if root.find("p", "lang-switch--float") is None:
         err(path, "needs <p class=\"lang-switch lang-switch--float\"> (top-right language switch)")
     h1s = root.find_all("h1")
     name = h1_name(path, kind, lang)
-    if len(h1s) != 1 or not {"page-title", "sr-only"} <= set(h1s[0].classes):
-        err(path, "exactly one <h1 class=\"page-title sr-only\"> (first in <main>, not shown on screen)")
+    if len(h1s) != 1 or set(h1s[0].classes) != {"page-title"}:
+        err(path, "exactly one <h1 class=\"page-title\"> (first in <main>, shown next to the top-left back corner)")
     elif name is None or name[0] != nn:
         err(path, f"h1 must read '{kind_name} {nn} <pattern name>', got '{h1s[0].text()}'")
     else:
