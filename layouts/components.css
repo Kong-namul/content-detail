@@ -1,7 +1,7 @@
 /* ==========================================================================
    레이아웃 라이브러리 — 공통 틀 (SSOT)
    상단 바 · 재현 영역 · 기본 데모 히어로 · 12칸 그리드 .sec 와 공통 하위 요소 .sec__* ·
-   노트 · 도식 · 측정표 · 참고 링크 · 쓸 때 주의 · 페이저.
+   노트 · 도식 · 측정표 · 참고 링크 · 쓸 때 주의 · 페이저 · 좌우 이동 화살표.
    값은 colors_and_type.css 토큰만 쓴다. 이 파일을 바꾸면 이 파일을 링크한 모든 페이지의 ?v= 를 올린다.
    패턴마다 다른 것은 layouts/<유형>/<종류>/NN-slug.css 에 둔다. 작성법: docs/layout-pattern-guide.md
 
@@ -239,6 +239,56 @@ body {
   font-size: var(--fs-18);
 }
 .pager a:hover { color: var(--fg-muted); }
+
+/* ---- 좌우 이동 화살표 (2026-12-01 사용자 요청) ----
+   페이저와 같은 이전 · 다음 패턴으로 간다. 화면 왼쪽 · 오른쪽 가운데에 고정.
+   평소에는 안 보이고, 마우스가 그 근처(그림자 둘레 48px까지)에 오면 --dur-fade 동안 은은하게 나타난다.
+   버튼 없이 화살표만, 뒤에 가장자리가 흐린(블러) 동그란 어두운 그림자 --shade.
+   그림자는 지름 240px(--space-120 × 2), 중심이 화면 가장자리에 걸려 반쯤 화면 밖으로 숨는다.
+   마우스가 없는 기기와 768px 이하에서는 숨기고 아래 페이저를 쓴다. */
+.edge-nav__prev,
+.edge-nav__next {
+  position: fixed;
+  top: 50%;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  width: calc(var(--space-120) * 2);
+  height: calc(var(--space-120) * 2);
+  border-radius: 50%;
+  background: radial-gradient(closest-side, var(--shade) 50%, transparent); /* 화살표 자리까지 진하고 바깥 절반은 흐려짐 */
+  color: var(--fg-inverse);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-none);
+  opacity: 0;
+  transform: translateY(-50%);
+  transition: opacity var(--dur-fade) ease;
+}
+.edge-nav__prev { left: calc(var(--space-120) * -1); }
+.edge-nav__next { right: calc(var(--space-120) * -1); }
+/* 화살표는 화면 가장자리에서 48px — 그림자의 진한 부분(가장자리에서 60px까지) 안 */
+.edge-nav__prev span { transform: translateX(var(--space-48)); }
+.edge-nav__next span { transform: translateX(calc(var(--space-48) * -1)); }
+/* 마우스가 다가오는 범위를 그림자 둘레로 넓힌다 (보이지 않는 영역) */
+.edge-nav__prev::before,
+.edge-nav__next::before {
+  content: "";
+  position: absolute;
+  inset: calc(var(--space-48) * -1);
+}
+.edge-nav__prev:hover,
+.edge-nav__next:hover,
+.edge-nav__prev:focus-visible,
+.edge-nav__next:focus-visible { opacity: 1; }
+
+@media (hover: none), (max-width: 768px) {
+  .edge-nav { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .edge-nav__prev,
+  .edge-nav__next { transition: none; }
+}
 
 /* ---- 모바일 ---- */
 @media (max-width: 768px) {

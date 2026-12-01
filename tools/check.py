@@ -92,6 +92,9 @@ MEASURE_METHOD = {"ko": "측정 방법", "en": "Method"}
 METHOD_VALUES = {"ko": {"브라우저", "원본 CSS", "추정"}, "en": {"Browser", "Source CSS", "Estimate"}}
 DEMO_LABEL = {"ko": "재현", "en": "Demo"}
 LIST_TEXT = {"ko": "목록", "en": "List"}
+# 좌우 이동 화살표 <nav class="edge-nav"> 의 aria-label (2026-12-01)
+EDGE_TEXT = {"ko": ("패턴 앞뒤 이동", "이전 패턴", "다음 패턴"),
+             "en": ("Previous and next pattern", "Previous pattern", "Next pattern")}
 
 # ==========================================================================
 # 상세 페이지 5종 (A–E)
@@ -899,6 +902,27 @@ def check_pattern_page(cat, kind, nn, slug, lang, patterns, draft):
         nxt = order[(idx + 1) % len(order)]
         if f"{nxt}{suffix}" not in hrefs:
             err(path, f"missing required link to the next pattern {nxt}{suffix}")
+
+    # 좌우 이동 화살표: 페이저 이전 · 다음과 같은 곳으로
+    edge = root.find("nav", "edge-nav")
+    if edge is None:
+        err(path, "missing <nav class=\"edge-nav\"> (left/right arrows, see the guide)")
+        return
+    if edge.attrs.get("aria-label") != EDGE_TEXT[lang][0]:
+        err(path, f"edge-nav aria-label must be '{EDGE_TEXT[lang][0]}'")
+    for cls, label, arrow in (("prev", EDGE_TEXT[lang][1], "←"), ("next", EDGE_TEXT[lang][2], "→")):
+        a, pa = edge.find("a", f"edge-nav__{cls}"), pager.find("a", f"pager__{cls}")
+        if a is None:
+            err(path, f"edge-nav needs <a class=\"edge-nav__{cls}\">")
+            continue
+        if pa is not None:
+            if a.attrs.get("href") != pa.attrs.get("href"):
+                err(path, f"edge-nav__{cls} href must equal the pager's ('{pa.attrs.get('href')}')")
+            name = pa.text().removeprefix("← ").removesuffix(" →")
+            if a.attrs.get("aria-label") != f"{label}: {name}":
+                err(path, f"edge-nav__{cls} aria-label must be '{label}: {name}'")
+        if a.text() != arrow:
+            err(path, f"edge-nav__{cls} must contain only <span aria-hidden=\"true\">{arrow}</span>")
 
 
 def check_kind(cat, kind, numbers=None):
