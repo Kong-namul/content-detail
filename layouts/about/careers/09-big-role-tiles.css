@@ -1,0 +1,95 @@
+/* ==========================================================================
+   회사 소개 · 채용 09 큰 직무 타일 2열 — 참고: Big Human, Superside
+   라벨 1~8칸 + 전체 공고 버튼 9~12칸 → 큰 둥근 타일 두 장이 화면을 반씩 (부서 · 직무 · 알약 화살표)
+   ========================================================================== */
+.pat {
+  --tile-h: 368px;
+  --tile-h-m: 240px;
+  --tile-r: 20px;
+  --go-w: 68px;
+  --go-h: 42px;
+}
+
+.careers--09 .sec__label {
+  align-self: end;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.careers--09 .sec__btn { justify-self: start; align-self: end; margin-top: var(--space-16); }
+
+.careers--09 .careers__tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-48);
+  margin-top: var(--space-32);
+}
+.careers--09 .careers__tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+  min-height: var(--tile-h);
+  padding: var(--space-32) var(--space-48);
+  background: var(--surface);
+  border-radius: var(--tile-r);
+}
+.careers--09 .careers__dept {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.careers--09 .careers__role {
+  margin-top: var(--space-12);
+  font-size: var(--fs-72);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  text-wrap: balance;
+}
+.careers--09 .careers__go {
+  display: grid;
+  place-items: center;
+  align-self: flex-start;
+  width: var(--go-w);
+  height: var(--go-h);
+  margin-top: auto;
+  border-radius: var(--radius-pill);
+  background: var(--bg);
+  font-size: var(--fs-18);
+  line-height: var(--lh-none);
+}
+.careers--09 .careers__tile:hover .careers__go { background: var(--fg); color: var(--bg); }
+/* 타일 안 글과 화살표 사이 최소 간격 */
+.careers--09 .careers__role { margin-bottom: var(--space-32); }
+
+.careers--09 .careers__next {
+  margin-top: var(--space-96);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+
+@media (min-width: 769px) {
+  .careers--09 .sec__label { grid-column: 1 / 9; grid-row: 1; }
+  .careers--09 .sec__btn { grid-column: 9 / 13; grid-row: 1; justify-self: end; margin-top: 0; }
+  .careers--09 .careers__tiles { grid-row: 2; }
+  .careers--09 .careers__next { grid-row: 3; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .careers--09 .careers__tile { padding: var(--space-32); }
+  .careers--09 .careers__role { font-size: var(--fs-48); }
+}
+
+@media (max-width: 768px) {
+  .careers--09 .careers__tiles {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-16);
+  }
+  .careers--09 .careers__tile { min-height: var(--tile-h-m); padding: var(--space-24); }
+  .careers--09 .careers__role { font-size: var(--fs-48); overflow-wrap: anywhere; }
+  .careers--09 .careers__next { margin-top: var(--space-72); }
+}

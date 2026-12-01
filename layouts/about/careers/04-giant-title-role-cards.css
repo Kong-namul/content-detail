@@ -1,0 +1,86 @@
+/* ==========================================================================
+   회사 소개 · 채용 04 거대 제목 + 칩 + 큰 직무 카드 — 참고: Huge (Careers), Instrument (Careers)
+   제목 1~9칸 + 개수 10~12칸 → 칩 줄 → 12칸 전체 폭 카드 다섯 (직무 · 부서 / 지역) → 뒤: 다음 글 링크 한 줄
+   ========================================================================== */
+.pat {
+  --card-h: 166px;
+  --card-r: 20px;
+}
+
+.careers--04 .careers__title {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.careers--04 .careers__count {
+  margin-bottom: var(--space-12);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+}
+
+.careers--04 .sec__chips { margin-top: var(--space-32); }
+.careers--04 .sec__chip { padding: var(--space-8) var(--space-16); }
+
+.careers--04 .careers__cards {
+  display: grid;
+  row-gap: var(--space-16);
+  margin-top: var(--space-48);
+}
+.careers--04 .careers__card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: var(--space-24);
+  min-height: var(--card-h);
+  padding: var(--space-24) var(--space-32);
+  border-radius: var(--card-r);
+  background: var(--surface);
+}
+.careers--04 .careers__card:hover { background: var(--ph-bg); }
+.careers--04 .careers__role {
+  display: block;
+  font-size: var(--fs-48);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.careers--04 .careers__dept,
+.careers--04 .careers__place {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+}
+.careers--04 .careers__dept { display: block; margin-top: var(--space-8); }
+
+.careers--04 .careers__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .careers--04 .careers__title { grid-column: 1 / 10; grid-row: 1; }
+  .careers--04 .careers__count { grid-column: 10 / 13; grid-row: 1; justify-self: end; align-self: end; }
+  .careers--04 .sec__chips { grid-row: 2; }
+  .careers--04 .careers__cards { grid-row: 3; }
+  .careers--04 .careers__next { grid-row: 4; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .careers--04 .careers__title { grid-column: 1 / 13; }
+  .careers--04 .careers__count { grid-column: 1 / 13; grid-row: 2; justify-self: start; margin-top: var(--space-16); margin-bottom: 0; }
+  .careers--04 .sec__chips { grid-row: 3; }
+  .careers--04 .careers__cards { grid-row: 4; }
+  .careers--04 .careers__next { grid-row: 5; }
+  .careers--04 .careers__role { font-size: var(--fs-32); }
+}
+
+@media (max-width: 768px) {
+  .careers--04 .careers__count { margin-top: var(--space-16); margin-bottom: 0; }
+  .careers--04 .careers__card {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-8);
+    min-height: auto;
+    padding: var(--space-24);
+  }
+  .careers--04 .careers__role { font-size: var(--fs-32); overflow-wrap: anywhere; }
+}

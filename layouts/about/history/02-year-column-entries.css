@@ -1,0 +1,86 @@
+/* ==========================================================================
+   회사 소개 · 연혁 02 연도 기둥 + 그해 기록 — 참고: Innocean (Our Story)
+   검정 면 · 리드 한 줄 전체 폭 → 연도 기둥 6~7칸 + 그해 기록 8~12칸 (월 · 항목 + 사진) → 뒤: 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --entry-month-w: 56px;
+}
+
+.history--02 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.history--02 .history__lead {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  color: var(--fg-inverse);
+}
+
+.history--02 .history__years { margin-top: var(--space-72); }
+.history--02 .history__years li {
+  margin-top: var(--space-8);
+  font-size: var(--fs-72);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  color: var(--fg-inverse-muted);
+}
+.history--02 .history__years li:first-child { margin-top: 0; }
+.history--02 .history__years li.is-current { color: var(--fg-inverse); }
+
+.history--02 .history__entries { margin-top: var(--space-72); }
+.history--02 .history__log > div {
+  display: grid;
+  grid-template-columns: var(--entry-month-w) minmax(0, 1fr);
+  column-gap: var(--space-16);
+  margin-top: var(--space-12);
+}
+.history--02 .history__log > div:first-child { margin-top: 0; }
+.history--02 .history__log dt {
+  grid-column: 1;
+  font-size: var(--fs-24);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+.history--02 .history__log dd {
+  grid-column: 2;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.history--02 .sec__media { margin-top: var(--space-32); }
+
+.history--02 .history__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .history--02 .history__years { grid-column: 6 / 8; grid-row: 2; }
+  .history--02 .history__entries { grid-column: 8 / 13; grid-row: 2; align-self: start; }
+  .history--02 .history__next { grid-row: 3; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .history--02 .history__years { grid-column: 3 / 7; }
+  .history--02 .history__years li { font-size: var(--fs-48); }
+  .history--02 .history__entries { grid-column: 7 / 13; }
+}
+
+@media (max-width: 768px) {
+  .history--02 .history__years {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: var(--space-16);
+    row-gap: var(--space-4);
+    margin-top: var(--space-48);
+  }
+  .history--02 .history__years li { margin-top: 0; font-size: var(--fs-32); }
+  .history--02 .history__entries { margin-top: var(--space-32); }
+  .history--02 .history__next { margin-top: var(--space-72); }
+}

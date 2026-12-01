@@ -1,0 +1,113 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 15 기사 썸네일 줄 + 보도 목록 표 — 참고: Innocean (Press)
+   제목 1~12칸 → 4:3 썸네일 4장 (3칸씩, 거의 붙음) → 거르개 → 검은 머리 띠 표 (제목 1~10 · 날짜 11~12칸) → 더 보기 줄
+   ========================================================================== */
+.pat {
+  --press-gap: 2px;
+}
+
+.awards--15 .awards__title {
+  font-size: var(--fs-72);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  text-transform: uppercase;
+}
+
+.awards--15 .awards__thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--press-gap);
+  margin-top: var(--space-48);
+}
+.awards--15 .awards__thumbs li { position: relative; }
+.awards--15 .awards__over {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: var(--space-16);
+  color: var(--fg-inverse);
+  background: linear-gradient(transparent, var(--bg-inverse));
+}
+.awards--15 .awards__over-date { display: block; font-size: var(--fs-14); }
+.awards--15 .awards__over-title {
+  display: block;
+  margin-top: var(--space-4);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+
+.awards--15 .awards__filters {
+  display: flex;
+  gap: var(--space-32);
+  margin-top: var(--space-72);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+}
+
+.awards--15 .awards__thead {
+  margin-top: var(--space-16);
+  padding: var(--space-12);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+.awards--15 .awards__rows li {
+  padding: var(--space-16) var(--space-12);
+  border-bottom: 1px solid var(--line);
+}
+.awards--15 .awards__row-title {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+.awards--15 .awards__row-date {
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.awards--15 .awards__next {
+  margin-top: var(--space-48);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .awards--15 .awards__thead,
+  .awards--15 .awards__rows li {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .awards--15 .awards__thead span:first-child,
+  .awards--15 .awards__row-title { grid-column: 1 / 11; }
+  .awards--15 .awards__thead span:last-child,
+  .awards--15 .awards__row-date { grid-column: 11 / 13; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .awards--15 .awards__thead span:first-child,
+  .awards--15 .awards__row-title { grid-column: 1 / 10; }
+  .awards--15 .awards__thead span:last-child,
+  .awards--15 .awards__row-date { grid-column: 10 / 13; }
+  .awards--15 .awards__title { font-size: var(--fs-48); }
+}
+
+@media (max-width: 768px) {
+  .awards--15 .awards__thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--space-32); }
+  .awards--15 .awards__over { padding: var(--space-12); }
+  .awards--15 .awards__over-title { font-size: var(--fs-14); }
+  .awards--15 .awards__filters { margin-top: var(--space-48); }
+  .awards--15 .awards__thead { display: none; }
+  .awards--15 .awards__rows { margin-top: var(--space-16); }
+  .awards--15 .awards__row-title,
+  .awards--15 .awards__row-date { display: block; }
+  .awards--15 .awards__row-date { margin-top: var(--space-4); }
+}

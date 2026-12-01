@@ -1,0 +1,91 @@
+/* ==========================================================================
+   회사 소개 · 채용 11 검색창 + 직군 이미지 타일 — 참고: AKQA
+   가운데 4~9칸 한 단: 대문자 제목 · 밑줄 검색창 · 소개 → 3:2 직군 타일 2열 여섯 장 → 채용 사칭 주의 줄 (769~1200px는 3~10칸)
+   ========================================================================== */
+.pat {
+  --search-h: 56px;
+}
+
+.careers--11 .careers__title {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  text-transform: uppercase;
+}
+
+.careers--11 .careers__search { margin-top: var(--space-48); }
+.careers--11 .careers__search-label {
+  display: block;
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.careers--11 .careers__search-field { position: relative; }
+.careers--11 .careers__search-icon {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: var(--fs-18);
+}
+.careers--11 .careers__search-input {
+  width: 100%;
+  height: var(--search-h);
+  padding: 0 0 0 var(--space-32);
+  border: 0;
+  border-bottom: 1px solid var(--fg);
+  border-radius: 0;
+  background: transparent;
+  color: var(--fg);
+  font: inherit;
+  font-size: var(--fs-18);
+  outline: 0;
+}
+.careers--11 .careers__search-input::placeholder { color: var(--fg-muted); }
+
+.careers--11 .careers__intro {
+  margin-top: var(--space-48);
+  font-size: var(--fs-22);
+  line-height: var(--lh-body-l);
+  text-wrap: pretty;
+}
+.careers--11 .careers__body {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+.careers--11 .careers__doors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-48) var(--space-8);
+  margin-top: var(--space-72);
+}
+.careers--11 .careers__door-link { display: block; }
+.careers--11 .careers__door-name {
+  display: block;
+  margin-bottom: var(--space-16);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.careers--11 .careers__door-link:hover .careers__door-name { color: var(--fg-muted); }
+
+.careers--11 .careers__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .careers--11 > * { grid-column: 4 / 10; }
+}
+@media (min-width: 769px) and (max-width: 1200px) {
+  .careers--11 > * { grid-column: 3 / 11; }
+}
+
+@media (max-width: 768px) {
+  .careers--11 .careers__title { font-size: var(--fs-32); }
+  .careers--11 .careers__doors { gap: var(--space-24) var(--space-8); margin-top: var(--space-48); }
+  .careers--11 .careers__door-name { font-size: var(--fs-18); margin-bottom: var(--space-8); }
+}

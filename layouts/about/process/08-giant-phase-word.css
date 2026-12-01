@@ -1,0 +1,83 @@
+/* ==========================================================================
+   회사 소개 · 일하는 방식 08 거대 단계 단어 + 방법 목록 — 참고: VinylC
+   소개 문단 2~6칸 → 단계 블록 둘: 거대 단어(sticky, 둘째는 오른쪽 정렬) 위로 방법 목록이 22% 들여써 겹침 → 뒤: 나머지 단계 줄
+   ========================================================================== */
+.pat {
+  --word-top: 30vh;
+  --word-overlap: 120px;
+  --methods-x: 22%;
+  --methods-x-t: 18%;
+}
+
+.process--08 .sec__sub {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-body);
+  color: var(--fg);
+}
+
+.process--08 .process__giant {
+  margin-top: var(--space-120);
+  list-style: none;
+}
+.process--08 .process__phase-block {
+  position: relative;
+  padding-bottom: var(--space-120);
+}
+.process--08 .process__word {
+  position: sticky;
+  top: var(--word-top);
+  z-index: 0;
+  margin: 0;
+  font-size: var(--fs-display-0);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.process--08 .process__phase-block + .process__phase-block .process__word { text-align: right; }
+
+.process--08 .process__methods {
+  position: relative;
+  z-index: 1;
+  margin-top: calc(var(--word-overlap) * -1);
+  padding-left: var(--methods-x);
+  list-style: none;
+}
+.process--08 .process__methods li {
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-body-l);
+  letter-spacing: var(--ls-heading);
+}
+
+.process--08 .process__next {
+  margin-top: var(--space-72);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+/* 영문은 2~6칸에 한 줄씩 안 들어간다 → 줄바꿈 없이 흘림 */
+.process--08 .sec__sub:lang(en) br { display: none; }
+
+@media (min-width: 769px) {
+  .process--08 .sec__sub { grid-column: 2 / 7; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .process--08 .sec__sub { grid-column: 1 / 9; }
+  .process--08 .process__methods { padding-left: var(--methods-x-t); }
+}
+
+@media (max-width: 768px) {
+  .process--08 .sec__sub br { display: none; }
+  .process--08 .process__giant { margin-top: var(--space-72); }
+  .process--08 .process__phase-block { padding-bottom: var(--space-72); }
+  .process--08 .process__word { position: static; }
+  .process--08 .process__phase-block + .process__phase-block .process__word { text-align: left; }
+  .process--08 .process__methods {
+    margin-top: var(--space-16);
+    padding-left: 0;
+  }
+  .process--08 .process__methods li { line-height: var(--lh-snug); }
+}

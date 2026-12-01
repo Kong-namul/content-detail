@@ -1,0 +1,104 @@
+/* ==========================================================================
+   회사 소개 · 채용 14 번호 혜택 목록 + 스튜디오 탭 — 참고: Koto
+   두 톤 문장 1~5칸 + 오른쪽 6~12칸 탭 줄 · 01~12 번호 혜택 줄 · 왼쪽 아래 1~3칸 스튜디오 사진 카드 → 스튜디오 줄 (769~1200px는 한 칸 차례로)
+   ========================================================================== */
+.pat {
+  --num-col: 88px;
+  --num-col-m: 48px;
+  --benefit-row: 52px;
+}
+
+.careers--14 .sec__statement {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-tight);
+}
+
+.careers--14 .careers__tabs {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+  padding-top: var(--space-12);
+  border-top: 1px solid var(--line);
+}
+.careers--14 .careers__tabs .sec__label {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.careers--14 .careers__tabbar { display: flex; gap: var(--space-4); }
+.careers--14 .careers__tab {
+  display: block;
+  padding: var(--space-4) var(--space-12);
+  font-size: var(--fs-14);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+  color: var(--fg-muted);
+}
+.careers--14 .careers__tab:hover { color: var(--fg); }
+.careers--14 .careers__tab[aria-current] { background: var(--surface); color: var(--fg); }
+
+.careers--14 .careers__benefits { margin-top: var(--space-48); }
+.careers--14 .careers__benefit {
+  display: grid;
+  grid-template-columns: var(--num-col) minmax(0, 1fr) auto;
+  align-items: center;
+  min-height: var(--benefit-row);
+  border-top: 1px solid var(--line);
+}
+.careers--14 .careers__benefit--last { border-bottom: 1px solid var(--line); }
+.careers--14 .careers__n {
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+  font-variant-numeric: tabular-nums;
+}
+.careers--14 .careers__benefit-name {
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  padding-block: var(--space-8);
+}
+.careers--14 .careers__benefit-plus {
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+}
+
+.careers--14 .careers__studio-cap {
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.careers--14 .careers__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .careers--14 .sec__statement { grid-column: 1 / 6; grid-row: 1; }
+  .careers--14 .careers__tabs { grid-column: 6 / 13; grid-row: 1; align-self: end; }
+  .careers--14 .careers__benefits { grid-column: 6 / 13; grid-row: 2; margin-top: var(--space-12); }
+  .careers--14 .careers__studio { grid-column: 1 / 4; grid-row: 2; align-self: end; }
+  .careers--14 .careers__next { grid-column: 1 / 13; grid-row: 3; }
+}
+@media (min-width: 769px) and (max-width: 1200px) {
+  .careers--14 .sec__statement { grid-column: 1 / 13; grid-row: 1; }
+  .careers--14 .careers__tabs { grid-column: 1 / 13; grid-row: 2; margin-top: var(--space-48); }
+  .careers--14 .careers__benefits { grid-column: 1 / 13; grid-row: 3; margin-top: var(--space-12); }
+  .careers--14 .careers__studio { grid-column: 1 / 6; grid-row: 4; margin-top: var(--space-48); }
+  .careers--14 .careers__next { grid-row: 5; }
+}
+
+@media (max-width: 1200px) {
+  .careers--14 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .careers--14 .sec__statement { font-size: var(--fs-24); }
+  .careers--14 .careers__tabs { margin-top: var(--space-32); }
+  .careers--14 .careers__benefits { margin-top: var(--space-12); }
+  .careers--14 .careers__benefit { grid-template-columns: var(--num-col-m) minmax(0, 1fr) auto; }
+  .careers--14 .careers__studio { margin-top: var(--space-48); }
+}

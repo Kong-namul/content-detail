@@ -1,0 +1,65 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 03 기관별 횟수 장부 + 괄호 합계 — 참고: Locomotive
+   제목 1~8칸 · 괄호 합계 9~12칸(오른쪽) → 기관 이름 1~6칸 + 줄 7~12칸(횟수 : 상 = 1 : 2), 2px 선
+   ========================================================================== */
+.awards--03 ul { margin: 0; padding: 0; list-style: none; }
+.awards--03 p { margin: 0; }
+
+.awards--03 .awards__title,
+.awards--03 .awards__total {
+  font-size: var(--fs-72);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.awards--03 .awards__total { font-variant-numeric: tabular-nums; }
+
+.awards--03 .awards__bodies { margin-top: var(--space-32); }
+
+.awards--03 .awards__group {
+  padding-top: var(--space-8);
+  border-top: 2px solid var(--fg);
+}
+.awards--03 .awards__body { font-size: var(--fs-24); line-height: var(--lh-snug); }
+
+.awards--03 .awards__lines li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  column-gap: var(--grid-gap);
+  padding-block: var(--space-8);
+  border-bottom: 2px solid var(--fg);
+}
+.awards--03 .awards__count,
+.awards--03 .awards__prize { font-size: var(--fs-24); line-height: var(--lh-snug); }
+.awards--03 .awards__count { font-variant-numeric: tabular-nums; }
+
+.awards--03 .awards__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .awards--03 .awards__title { grid-column: 1 / 9; grid-row: 1; }
+  .awards--03 .awards__total { grid-column: 9 / 13; grid-row: 1; text-align: right; }
+  .awards--03 .awards__group {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .awards--03 .awards__body { grid-column: 1 / 7; }
+  .awards--03 .awards__lines { grid-column: 7 / 13; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .awards--03 .awards__body { grid-column: 1 / 6; }
+  .awards--03 .awards__lines { grid-column: 6 / 13; }
+}
+
+@media (max-width: 768px) {
+  .awards--03 .awards__title,
+  .awards--03 .awards__total { font-size: var(--fs-48); text-align: left; }
+  .awards--03 .awards__body { display: block; margin-bottom: var(--space-8); font-size: var(--fs-22); }
+  .awards--03 .awards__count,
+  .awards--03 .awards__prize { font-size: var(--fs-18); }
+  .awards--03 .awards__lines li { grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); }
+}

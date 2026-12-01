@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team 11 Side title + edge-cut portrait rail — About</title>
+  <link rel="alternate" hreflang="ko" href="11-side-title-rail.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="11-side-title-rail.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../about.html#team">← About · Team</a>
+    <h1 class="bar__title">Team 11 Side title + edge-cut portrait rail</h1>
+    <p class="lang-switch"><a href="11-side-title-rail.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec team team--11">
+        <p class="team__title">The people <br>who make it</p>
+        <div class="team__track">
+          <ul class="team__rail">
+            <li class="team__person"><div class="ph r-3x4" role="img" aria-label="Portrait placeholder">PORTRAIT · 3:4</div><p class="team__name">Harin Kim</p><p class="team__role">Founder, Creative Director</p></li>
+            <li class="team__person"><div class="ph r-3x4" role="img" aria-label="Portrait placeholder">PORTRAIT · 3:4</div><p class="team__name">Doyun Park</p><p class="team__role">Partner, Design Director</p></li>
+            <li class="team__person"><div class="ph r-3x4" role="img" aria-label="Portrait placeholder">PORTRAIT · 3:4</div><p class="team__name">Yuna Choi</p><p class="team__role">Brand Designer</p></li>
+            <li class="team__person"><div class="ph r-3x4" role="img" aria-label="Portrait placeholder">PORTRAIT · 3:4</div><p class="team__name">Jiwoo Han</p><p class="team__role">Interaction Designer</p></li>
+            <li class="team__person"><div class="ph r-3x4" role="img" aria-label="Portrait placeholder">PORTRAIT · 3:4</div><p class="team__name">Taeo Yoon</p><p class="team__role">Front-end Developer</p></li>
+            <li class="team__person"><div class="ph r-3x4" role="img" aria-label="Portrait placeholder">PORTRAIT · 3:4</div><p class="team__name">Boram Kang</p><p class="team__role">Motion Designer</p></li>
+          </ul>
+          <span class="team__arrow" aria-hidden="true">→</span>
+        </div>
+        <p class="team__note">We are looking for a designer to join us. <br><a href="#">See open roles</a></p>
+        <p class="team__next">Our story · Seongsu, 2014</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to keep the team inside one screen's height and let people move through it sideways. It works as the last chapter of an about page built in chapters.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A two-line title in columns 1 to 3 at the left, centred in height, with a small note at its bottom. From column 4 to the right screen edge a row of portrait cards with names and roles runs off the edge: three and a half cards show, and a round arrow sits over the right end.">
+          <rect class="dg-text" x="16" y="70" width="56" height="12"/>
+          <rect class="dg-text" x="16" y="85" width="44" height="12"/>
+          <rect class="dg-sub" x="16" y="168" width="56" height="4"/>
+          <rect class="dg-label" x="16" y="176" width="40" height="4"/>
+          <rect class="dg-media" x="88" y="40" width="62" height="83"/>
+          <rect class="dg-media" x="158" y="40" width="62" height="83"/>
+          <rect class="dg-media" x="228" y="40" width="62" height="83"/>
+          <rect class="dg-media" x="298" y="40" width="22" height="83"/>
+          <rect class="dg-label" x="88" y="128" width="40" height="4"/>
+          <rect class="dg-sub" x="88" y="135" width="52" height="3"/>
+          <rect class="dg-label" x="158" y="128" width="42" height="4"/>
+          <rect class="dg-sub" x="158" y="135" width="50" height="3"/>
+          <rect class="dg-label" x="228" y="128" width="38" height="4"/>
+          <rect class="dg-sub" x="228" y="135" width="44" height="3"/>
+          <rect class="dg-sub" x="282" y="74" width="14" height="14"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start & width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Manual — About</th><td>Title 60px serif / 400, name 18px / 500, role 14px grey</td><td>Title 60px (1.0), name 21.6px, role 20px</td><td>Cards 280×373 with 32 gaps, title centred on the card height. A pinned (sticky) track that moves sideways as you scroll; at the moment measured the track sat at -202%</td><td>"The team"</td><td>End of page (chapter button row)</td><td>Browser · Source CSS</td></tr>
+              <tr><th scope="row">Upstatement — About</th><td>Name 20px / 700, role 20px / 380 grey, hiring line 20px</td><td>Name 28px, role 26px</td><td>Pinned left column from 2.8%, 280px (hiring line + 280×403 photo); right-hand cards 263×395 (2:3) from 34.3% with 10 gaps, cut at the right edge + round arrow</td><td>"People" (heading hidden on screen)</td><td>Bold "Our Story" subheading + paragraph (same 34.3% column)</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://manual.studio/about" target="_blank" rel="noopener noreferrer">Manual — About</a> — A 60px serif 'The team' title stands at the left while illustrated portraits (280×373, 3:4) with names and grey roles line up to the right. It is a pinned section that moves sideways as you scroll, so the row is always cut at the right edge.</li>
+          <li><a class="ref__link" href="https://upstatement.com/about" target="_blank" rel="noopener noreferrer">Upstatement — About</a> — A pinned left column holds a hiring line and a portrait photo; from 34% to the right, 2:3 photo cards run off the right edge with a round arrow button over them.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>Extend only the track to the right gutter (negative margin-right) and clip inside it. The page itself must not overflow sideways.</li>
+          <li>Size the cards so three and a half show. Ending exactly on three loses the cue that there is more to the side.</li>
+          <li>On the real site the row moves sideways as you scroll. The demo shows the first state, left-aligned and cut at the right edge.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="10-spotlight-carousel.html">← 10 Giant title + spotlight carousel</a>
+          <a class="pager__list" href="../../../about.html#team">List</a>
+          <a class="pager__next" href="12-text-bio-columns.html">12 Photo-free bio columns →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

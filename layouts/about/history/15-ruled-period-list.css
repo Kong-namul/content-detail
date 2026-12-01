@@ -1,0 +1,83 @@
+/* ==========================================================================
+   회사 소개 · 연혁 15 괘선 시기 목록 — 참고: Brittany Chiang, Fantasy
+   라벨 전체 폭 → 괘선 행 넷(중첩 12칸): 기간 1~3칸 · 역할 · 설명 · 알약 7~11칸(1200px 이하 5~12칸) · 뒤: 더 보기 링크
+   ========================================================================== */
+.pat {
+  --rows-gap: 48px;
+}
+
+.history--15 .sec__label {
+  color: var(--fg-muted);
+}
+.history--15 .history__rows {
+  margin-top: var(--rows-gap);
+  border-bottom: 1px solid var(--line);
+  list-style: none;
+  padding: 0;
+}
+.history--15 .history__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding-block: var(--space-24);
+  border-top: 1px solid var(--line);
+}
+.history--15 .history__date {
+  margin-bottom: var(--space-8);
+  color: var(--fg-muted);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.history--15 .history__role {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.history--15 .history__desc {
+  margin-top: var(--space-12);
+  color: var(--fg-muted);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  text-wrap: pretty;
+}
+.history--15 .history__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+  margin-top: var(--space-16);
+  list-style: none;
+  padding: 0;
+}
+.history--15 .history__tags li {
+  padding: var(--space-4) var(--space-12);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-14);
+}
+.history--15 .history__more {
+  justify-self: start;
+  margin-top: var(--space-48);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--fg);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .history--15 .history__row {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+    padding-block: var(--space-24) var(--space-48);
+  }
+  .history--15 .history__date { grid-column: 1 / 4; grid-row: 1; margin-bottom: 0; }
+  .history--15 .history__role { grid-column: 7 / 12; grid-row: 1; }
+  .history--15 .history__desc { grid-column: 7 / 12; grid-row: 2; }
+  .history--15 .history__tags { grid-column: 7 / 12; grid-row: 3; }
+  .history--15 .history__more { grid-column: 1 / 4; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .history--15 .history__role,
+  .history--15 .history__desc,
+  .history--15 .history__tags { grid-column: 5 / 13; }
+}

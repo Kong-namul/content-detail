@@ -1,0 +1,70 @@
+/* ==========================================================================
+   회사 소개 · 오피스 16 엇갈린 공간 사진 + 작은 캡션 — 참고: Mother Design
+   화면 폭 문구 띠 → 사진 1~5칸 · 7~12칸이 같은 높이, 셋째 4~9칸은 한 줄 아래로 엇갈림 → 다음 줄
+   ========================================================================== */
+.pat {
+  --shot-b-ratio: 4 / 5;
+}
+
+.office--16 .office__marquee {
+  margin-inline: calc(var(--gutter) * -1);
+  padding-block: var(--space-24);
+  overflow: hidden;
+  white-space: nowrap;
+  border-block: 1px solid var(--line);
+}
+.office--16 .office__marquee p {
+  display: inline-block;
+  font-size: var(--fs-display-2);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+
+.office--16 .office__shot { margin: var(--space-72) 0 0; }
+.office--16 .office__shot--b .ph { aspect-ratio: var(--shot-b-ratio); }
+.office--16 figcaption { margin-top: var(--space-12); }
+.office--16 .office__cap,
+.office--16 .office__addr,
+.office--16 .office__mail {
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+.office--16 .office__city { font-weight: var(--fw-semibold); }
+.office--16 .office__time {
+  margin-left: var(--space-8);
+  font-variant-numeric: tabular-nums;
+  color: var(--fg-muted);
+}
+.office--16 .office__addr { margin-top: var(--space-4); }
+.office--16 .office__mail {
+  display: inline-block;
+  margin-top: var(--space-4);
+  color: var(--fg-muted);
+}
+.office--16 .office__mail:hover { color: var(--fg); }
+
+.office--16 .office__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .office--16 .office__shot--a { grid-column: 1 / 6; margin-top: var(--space-96); align-self: start; }
+  .office--16 .office__shot--b { grid-column: 7 / 13; margin-top: var(--space-96); align-self: start; }
+  .office--16 .office__shot--c { grid-column: 4 / 10; margin-top: var(--space-120); }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .office--16 .office__shot--a { grid-column: 1 / 7; }
+  .office--16 .office__shot--c { grid-column: 3 / 10; }
+}
+
+@media (max-width: 1200px) {
+  .office--16 .office__addr br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .office--16 .office__next { margin-top: var(--space-96); }
+}

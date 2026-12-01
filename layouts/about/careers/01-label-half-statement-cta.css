@@ -1,0 +1,74 @@
+/* ==========================================================================
+   회사 소개 · 채용 01 라벨 + 반 폭 채용 문장 + 버튼 — 참고: Koto (About), Pentagram (About)
+   라벨 1~3칸 · 문장 6~12칸 (세 줄) · 버튼 6~12칸 문장 아래 → 뒤: 푸터 첫 줄
+   ========================================================================== */
+.pat {
+  --eyebrow-nudge: 10px;
+  --statement-w: 640px;
+  --btn-r: 4px;
+}
+
+.careers--01 .careers__eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+  margin-top: var(--eyebrow-nudge);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.careers--01 .sec__statement {
+  max-width: var(--statement-w);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-tight);
+}
+
+.careers--01 .careers__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: var(--space-8);
+  margin-top: var(--space-24);
+  padding: var(--space-12) var(--space-16);
+  border-radius: var(--btn-r);
+  background: var(--surface);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.careers--01 .careers__btn:hover { background: var(--fg); color: var(--bg); }
+
+.careers--01 .careers__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .careers--01 .careers__eyebrow { grid-column: 1 / 4; grid-row: 1; align-self: start; }
+  .careers--01 .sec__statement { grid-column: 6 / 13; grid-row: 1; }
+  .careers--01 .careers__btn { grid-column: 6 / 13; grid-row: 2; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .careers--01 .sec__statement { grid-column: 5 / 13; }
+  .careers--01 .careers__btn { grid-column: 5 / 13; }
+}
+
+/* 영문은 한 줄이 길어 (3줄째 약 40자) 줄바꿈을 끄고 자연스럽게 흘린다 */
+.careers--01 .sec__statement:lang(en) br { display: none; }
+@media (max-width: 1200px) {
+  .careers--01 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .careers--01 .careers__eyebrow { margin-top: 0; margin-bottom: var(--space-16); }
+  .careers--01 .sec__statement { font-size: var(--fs-24); }
+  .careers--01 .careers__btn { margin-top: var(--space-24); }
+}

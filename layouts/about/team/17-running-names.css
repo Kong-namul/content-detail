@@ -1,0 +1,65 @@
+/* ==========================================================================
+   회사 소개 · 팀 17 문단처럼 흐르는 이름 + 부서 필터 — 참고: Wolff Olins
+   두 줄 큰 문장 1~10칸 → 제목 · 필터 칩 · 선 1~12칸 → 점 + "이름, 직함" 24명이 한 문단으로 흐름. 뒤: 가는 선 + 사무소 한 줄
+   ========================================================================== */
+.pat {
+  --run-gap: 0.4em;
+  --run-dot: 0.6em;
+  --run-dot-gap: 0.2em;
+}
+
+.team--17 .sec__statement {
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+}
+.team--17 .team__h {
+  margin-top: var(--space-120);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+}
+.team--17 .sec__chips {
+  margin-top: var(--space-24);
+  padding-bottom: var(--space-32);
+  border-bottom: 1px solid var(--fg);
+}
+
+.team--17 .team__run {
+  margin-top: var(--space-48);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-body);
+}
+.team--17 .team__p { margin-right: var(--run-gap); }
+.team--17 .team__dot {
+  display: inline-block;
+  width: var(--run-dot);
+  height: var(--run-dot);
+  margin-right: var(--run-dot-gap);
+  border-radius: 50%;
+  vertical-align: middle;
+}
+.team--17 .team__dot--a { background: var(--fg); }
+.team--17 .team__dot--b { background: var(--ph-fg); }
+.team--17 .team__dot--c { background: var(--ph-bg); border: 1px solid var(--ph-fg); }
+
+.team--17 .team__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .team--17 .sec__statement { grid-column: 1 / 11; }
+}
+
+@media (max-width: 1200px) {
+  .team--17 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .team--17 .sec__statement { font-size: var(--fs-32); }
+  .team--17 .team__h { font-size: var(--fs-24); }
+  .team--17 .team__run { font-size: var(--fs-22); }
+}

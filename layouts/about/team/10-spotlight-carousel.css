@@ -1,0 +1,120 @@
+/* ==========================================================================
+   회사 소개 · 팀 10 거대 제목 + 스포트라이트 회전목마 — 참고: Kota
+   제목 1~7칸(둘째 줄 들여 씀) + 문단 8~11칸 → 양옆이 잘리는 카드 줄(지금 사람만 크게) → 다음 섹션 큰 문장
+   ========================================================================== */
+.pat {
+  --title-indent: 11.5%;
+  --rail-gap: 10px;
+  --rail-shift: -40px;
+  --card-w: 230px;
+  --card-on-w: 492px;
+  --card-drop: 154px;
+  --arch: 50%;
+}
+
+.team--10 .team__title {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  text-transform: uppercase;
+}
+.team--10 .team__l1,
+.team--10 .team__l2 { display: block; }
+.team--10 .team__l2 { padding-left: var(--title-indent); }
+
+.team--10 .sec__sub {
+  align-self: start;
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  color: var(--fg);
+}
+
+.team--10 .team__track {
+  position: relative;
+  overflow: hidden;
+  margin-top: var(--space-48);
+  margin-inline: calc(var(--gutter) * -1);
+}
+.team--10 .team__rail {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--rail-gap);
+  margin-left: var(--rail-shift);
+}
+.team--10 .team__card {
+  position: relative;
+  flex: none;
+  width: min(var(--card-w), 22vw);
+  margin-top: var(--card-drop);
+}
+.team--10 .team__card .ph {
+  padding: 0;
+  border-radius: 0;
+  border-top-right-radius: var(--arch);
+  background: var(--surface);
+}
+.team--10 .team__card--on {
+  width: min(var(--card-on-w), 48vw);
+  margin-top: 0;
+}
+.team--10 .team__card--on .ph { padding: var(--space-16); background: var(--ph-bg); }
+
+.team--10 .team__big {
+  position: absolute;
+  left: var(--space-32);
+  bottom: var(--space-72);
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.team--10 .team__job {
+  position: absolute;
+  left: var(--space-32);
+  bottom: var(--space-32);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.team--10 .team__arrow {
+  position: absolute;
+  top: 30%;
+  font-size: var(--fs-72);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-none);
+}
+.team--10 .team__arrow--prev { left: calc(var(--space-96) * -1); }
+.team--10 .team__arrow--next { right: calc(var(--space-96) * -1); }
+.team--10 .team__arrow:hover { color: var(--fg-muted); }
+
+.team--10 .team__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+
+@media (min-width: 769px) {
+  .team--10 .team__title { grid-column: 1 / 8; grid-row: 1; }
+  .team--10 .sec__sub { grid-column: 8 / 12; grid-row: 1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .team--10 .team__title { grid-column: 1 / 7; }
+  .team--10 .sec__sub { grid-column: 7 / -1; }
+  .team--10 .team__arrow--prev { left: calc(var(--space-48) * -1); }
+  .team--10 .team__arrow--next { right: calc(var(--space-48) * -1); }
+}
+
+@media (max-width: 768px) {
+  .team--10 .team__l2 { padding-left: var(--space-48); }
+  .team--10 .sec__sub { margin-top: var(--space-24); }
+  .team--10 .team__rail { margin-left: 0; }
+  .team--10 .team__card { width: 40vw; margin-top: var(--space-48); }
+  .team--10 .team__card--on { width: 78vw; margin-top: 0; }
+  .team--10 .team__card--l { display: none; }
+  .team--10 .team__big { font-size: var(--fs-48); left: var(--space-24); bottom: var(--space-72); }
+  .team--10 .team__job { left: var(--space-24); }
+  .team--10 .team__arrow { display: none; }
+  .team--10 .team__next { margin-top: var(--space-72); font-size: var(--fs-32); }
+}

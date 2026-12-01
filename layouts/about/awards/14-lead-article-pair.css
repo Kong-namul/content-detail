@@ -1,0 +1,89 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 14 큰 기사 하나 + 작은 기사 둘 — 참고: Koto (About)
+   검은 바탕 · 위 1px 선 라벨 줄 → 큰 16:9 카드(1.57fr) + 작은 16:9 카드 둘 → 뒤: 채용 섹션 첫 줄
+   ========================================================================== */
+.pat {
+  --news-r: 6px;
+}
+
+.awards--14 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.awards--14 .awards__bar {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-16);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+}
+.awards--14 .awards__label:lang(en),
+.awards--14 .awards__sub:lang(en),
+.awards--14 .awards__all:lang(en),
+.awards--14 .awards__tag:lang(en) { text-transform: uppercase; }
+.awards--14 .awards__sub {
+  margin-left: var(--space-8);
+  color: var(--fg-inverse-muted);
+}
+
+.awards--14 .awards__news {
+  display: grid;
+  grid-template-columns: minmax(0, 1.57fr) repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-12);
+  align-items: start;
+  margin-top: var(--space-48);
+}
+.awards--14 .awards__news .ph { border-radius: var(--news-r); }
+.awards--14 .awards__headline {
+  margin-top: var(--space-12);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.awards--14 .awards__excerpt {
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-inverse-muted);
+}
+.awards--14 .awards__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  margin-top: var(--space-16);
+}
+.awards--14 .awards__tag {
+  padding: 2px var(--space-8);
+  border: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+}
+.awards--14 .awards__date {
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+.awards--14 .awards__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-heading);
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .awards--14 .awards__news {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: var(--space-48);
+  }
+  .awards--14 .awards__news > li:first-child { grid-column: 1 / -1; }
+}
+
+@media (max-width: 768px) {
+  .awards--14 .awards__news {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-48);
+  }
+  .awards--14 .awards__sub { display: none; }
+}

@@ -1,0 +1,91 @@
+/* ==========================================================================
+   회사 소개 · 오피스 14 가운데 제목 + 화면 폭 지도 + 우편 주소 — 참고: SNASK (Contact)
+   가운데 3~10칸 제목 · 문장 → 화면 폭 지도(핀) → 3~10칸 우편 제목 · 주소 · 지도 링크 → 뒤: 사업자 정보
+   ========================================================================== */
+.pat {
+  --pin-size: 24px;
+  --pin-ring: 4px;
+}
+
+.office--14 { text-align: center; }
+.office--14 .sec__statement {
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+}
+.office--14 .office__lede {
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.office--14 .office__lede b { font-weight: var(--fw-bold); }
+
+.office--14 .office__map {
+  position: relative;
+  margin-inline: calc(var(--gutter) * -1);
+  margin-top: var(--space-96);
+}
+.office--14 .office__pin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: var(--pin-size);
+  height: var(--pin-size);
+  border-radius: 50%;
+  background: var(--bg-inverse);
+  border: var(--pin-ring) solid var(--bg);
+}
+
+.office--14 .office__post-title {
+  margin-top: var(--space-96);
+  font-size: var(--fs-72);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+.office--14 .office__post {
+  margin-top: var(--space-32);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.office--14 .office__maplink {
+  justify-self: center;
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+  text-decoration: underline;
+  text-underline-offset: var(--space-4);
+}
+.office--14 .office__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .office--14 .sec__statement,
+  .office--14 .office__lede,
+  .office--14 .office__post-title,
+  .office--14 .office__post { grid-column: 3 / 11; }
+}
+@media (min-width: 769px) and (max-width: 1200px) {
+  .office--14 .sec__statement,
+  .office--14 .office__lede,
+  .office--14 .office__post-title,
+  .office--14 .office__post { grid-column: 2 / 12; }
+}
+
+@media (max-width: 1200px) {
+  .office--14 .sec__statement br { display: none; }
+}
+.office--14 .office__post-title:lang(en) br { display: none; }
+
+@media (max-width: 768px) {
+  .office--14 .office__lede { font-size: var(--fs-18); }
+  .office--14 .office__map .ph { aspect-ratio: 4 / 3; }
+  .office--14 .office__post-title { font-size: var(--fs-32); }
+  .office--14 .office__post { font-size: var(--fs-18); }
+}

@@ -1,0 +1,55 @@
+/* ==========================================================================
+   회사 소개 · 오피스 04 넓은 영상 하나 + 오피스 캡션 2열 — 참고: Instrument (Contact)
+   라벨 · 문장 1~8칸 → 16:9 영상 1~12칸 → 캡션 둘 1~6 · 7~12칸 (도시 + 시각 · 주소 · 길 찾기) · 뒤: 소식지 한 줄
+   ========================================================================== */
+.office--04 .sec__label { color: var(--fg-muted); }
+.office--04 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+}
+.office--04 .sec__media {
+  margin-top: var(--space-72);
+  border-radius: var(--radius-media);
+}
+
+.office--04 .office__cap { margin-top: var(--space-24); }
+.office--04 .office__head {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.office--04 .office__time { margin-left: var(--space-12); color: var(--fg-muted); }
+.office--04 .office__addr {
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.office--04 .office__link {
+  font-size: var(--fs-14);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+.office--04 .office__link:hover { color: var(--fg-muted); }
+
+.office--04 .office__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .office--04 .sec__statement { grid-column: 1 / 9; }
+  .office--04 .office__cap { grid-column: 1 / 7; }
+  .office--04 .office__cap + .office__cap { grid-column: 7 / 13; }
+}
+
+@media (max-width: 1200px) {
+  .office--04 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .office--04 .sec__media { border-radius: var(--radius-card); }
+  .office--04 .office__cap + .office__cap { margin-top: var(--space-32); }
+}

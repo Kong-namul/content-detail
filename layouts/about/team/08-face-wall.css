@@ -1,0 +1,55 @@
+/* ==========================================================================
+   회사 소개 · 팀 08 얼굴 벽 9열 — 참고: Eleken
+   라벨 · 가운데 문장(3~10칸) → 정사각 얼굴 9열 벽(2~11칸, 간격 5px, 빈칸 4개) → 캡션 → 다음 섹션 줄. 모바일 6열
+   ========================================================================== */
+.pat {
+  --wall-gap: 5px;
+  --wall-r: 4px;
+}
+
+.team--08 .sec__label,
+.team--08 .sec__statement,
+.team--08 .team__caption { text-align: center; }
+
+.team--08 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+}
+
+.team--08 .team__wall {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: var(--wall-gap);
+  margin-top: var(--space-72);
+}
+.team--08 .team__wall .ph {
+  padding: 0;
+  border-radius: var(--wall-r);
+}
+.team--08 .team__blank { aspect-ratio: 1 / 1; }
+
+.team--08 .team__caption {
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.team--08 .team__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .team--08 .sec__statement { grid-column: 3 / 11; }
+  .team--08 .team__wall { grid-column: 2 / 12; }
+  .team--08 .team__caption { grid-column: 2 / 12; }
+}
+
+@media (max-width: 768px) {
+  .team--08 .sec__statement { font-size: var(--fs-32); }
+  .team--08 .sec__statement br { display: none; }
+  .team--08 .team__wall { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-4); margin-top: var(--space-48); }
+}

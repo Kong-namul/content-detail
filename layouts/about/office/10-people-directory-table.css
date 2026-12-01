@@ -1,0 +1,94 @@
+/* ==========================================================================
+   회사 소개 · 오피스 10 도시 · 담당자 · 연락처 표 — 참고: Koto · Lippincott
+   어두운 면. 왼쪽 1~4칸 고정 제목 + 사진 카드 / 오른쪽 6~12칸 표: 도시 · 담당자(얼굴 32px) · 연락처
+   ========================================================================== */
+.pat {
+  --peek-w: 260px;
+  --face-size: 32px;
+}
+
+.office--10 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.office--10 .sec__statement {
+  color: var(--fg-inverse);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-tight);
+}
+.office--10 .office__dim { color: var(--fg-inverse-muted); }
+
+.office--10 .office__peek {
+  width: min(var(--peek-w), 100%);
+  margin-top: var(--space-96);
+}
+.office--10 .office__peek-cap {
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+
+.office--10 .office__table { margin-top: var(--space-48); }
+.office--10 .office__row {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  padding-block: var(--space-24);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+.office--10 .office__note { color: var(--fg-inverse-muted); }
+
+.office--10 .office__person {
+  display: grid;
+  grid-template-columns: var(--face-size) minmax(0, 1fr);
+  column-gap: var(--space-8);
+}
+.office--10 .office__person + .office__person { margin-top: var(--space-16); }
+.office--10 .office__face {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  width: var(--face-size);
+  height: var(--face-size);
+  border-radius: 50%;
+  background: var(--ph-bg);
+}
+.office--10 .office__name { grid-column: 2; grid-row: 1; }
+.office--10 .office__role { grid-column: 2; grid-row: 2; color: var(--fg-inverse-muted); }
+
+.office--10 .office__reach {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.office--10 .office__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .office--10 .office__aside { grid-column: 1 / 5; align-self: start; position: sticky; top: var(--space-24); }
+  .office--10 .office__table { grid-column: 6 / -1; margin-top: 0; }
+  .office--10 .office__place { grid-column: 1 / 4; }
+  .office--10 .office__people { grid-column: 4 / 6; }
+  .office--10 .office__reach { grid-column: 6 / 8; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .office--10 .office__aside { grid-column: 1 / -1; position: static; }
+  .office--10 .office__peek { display: none; }
+  .office--10 .office__table { grid-column: 1 / -1; margin-top: var(--space-72); }
+}
+
+@media (max-width: 768px) {
+  .office--10 .office__peek { display: none; }
+  .office--10 .office__row { grid-template-columns: minmax(0, 1fr); }
+  .office--10 .office__place,
+  .office--10 .office__people,
+  .office--10 .office__reach { grid-column: 1 / -1; }
+  .office--10 .office__people,
+  .office--10 .office__reach { margin-top: var(--space-12); }
+}

@@ -1,0 +1,54 @@
+/* ==========================================================================
+   일하는 방식 · 18 거대 가치 단어 줄 — 참고: ustwo Our story, Plus X About
+   작은 라벨 → 가치 다섯 줄(단어 1~8칸 92px 대문자, 한 줄 설명 9~12칸, 괘선 사이) → 팀 사진 21:9 → 다음 섹션 첫 줄
+   ========================================================================== */
+.process--18 .sec__label {
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.process--18 .process__giant-rows {
+  margin-top: var(--space-48);
+  list-style: none;
+  padding: 0;
+  border-bottom: 1px solid var(--line);
+}
+.process--18 .process__giant-row {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  align-items: center;
+  padding-block: var(--space-8);
+  border-top: 1px solid var(--line);
+}
+.process--18 .process__word {
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  text-transform: uppercase;
+}
+.process--18 .process__word-line {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.process--18 .sec__media { margin-top: var(--space-72); }
+.process--18 .process__next {
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .process--18 .process__word { grid-column: 1 / 9; }
+  .process--18 .process__word-line { grid-column: 9 / -1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .process--18 .process__word { grid-column: 1 / 8; }
+  .process--18 .process__word-line { grid-column: 8 / -1; font-size: var(--fs-14); }
+}
+
+@media (max-width: 768px) {
+  .process--18 .process__giant-row { grid-template-columns: minmax(0, 1fr); padding-block: var(--space-16); }
+  .process--18 .process__word-line { margin-top: var(--space-8); }
+}

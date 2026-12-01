@@ -1,0 +1,56 @@
+/* ==========================================================================
+   회사 소개 · 연혁 14 창업 이야기 사진 세 장 — 참고: ustwo
+   라벨 1~12칸 → 사진 카드 셋 1~4 · 5~8 · 9~12칸(사진 4:3 + 소제목 + 문단, 셋째만 링크) · 뒤: 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --more-w: 100%;
+}
+
+.history--14 .sec__label {
+  color: var(--fg-muted);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.history--14 .history__card { margin-top: var(--space-24); }
+.history--14 .history__card .sec__media { border-radius: var(--radius-card); }
+.history--14 .history__h {
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.history--14 .history__p {
+  margin-top: var(--space-12);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-body-l);
+  text-wrap: pretty;
+}
+.history--14 .history__more {
+  display: inline-block;
+  max-width: var(--more-w);
+  margin-top: var(--space-16);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--fg);
+  font-size: var(--fs-18);
+}
+
+.history--14 .history__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .history--14 .history__card { grid-row: 2; }
+  .history--14 .sec__label + .history__card { grid-column: 1 / 5; }
+  .history--14 .history__card + .history__card { grid-column: 5 / 9; }
+  .history--14 .history__card + .history__card + .history__card { grid-column: 9 / 13; }
+}
+
+@media (max-width: 768px) {
+  .history--14 .history__card + .history__card { margin-top: var(--space-48); }
+}

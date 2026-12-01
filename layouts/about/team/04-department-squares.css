@@ -1,0 +1,42 @@
+/* ==========================================================================
+   회사 소개 · 팀 04 부서 제목 + 3열 정사각 사진 — 참고: AREA 17
+   제목 1~12칸 → 정사각 사진 3열(4칸씩) 6명 2줄, 이름·직함은 사진 아래 붙임 → 다음 부서 제목이 같은 모양으로 이어짐
+   ========================================================================== */
+.pat {
+  --sq-r: 8px;
+}
+
+.team--04 .team__dept {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.team--04 .team__dept--next { margin-top: var(--space-120); }
+
+.team--04 .team__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--space-16);
+  row-gap: var(--space-48);
+  margin-top: var(--space-48);
+}
+.team--04 .team__grid .ph { border-radius: var(--sq-r); }
+.team--04 .team__name {
+  margin-top: var(--space-12);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+}
+.team--04 .team__role {
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+
+@media (max-width: 768px) {
+  .team--04 .team__dept { font-size: var(--fs-24); }
+  .team--04 .team__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-12); row-gap: var(--space-32); margin-top: var(--space-24); }
+  .team--04 .team__name,
+  .team--04 .team__role { font-size: var(--fs-14); }
+}

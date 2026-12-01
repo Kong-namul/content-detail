@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>History 13 Giant counter rows — About</title>
+  <link rel="alternate" hreflang="ko" href="13-giant-counter-rows.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="13-giant-counter-rows.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../about.html#history">← About · History</a>
+    <h1 class="bar__title">History 13 Giant counter rows</h1>
+    <p class="lang-switch"><a href="13-giant-counter-rows.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="sec history history--13">
+        <div class="history__row">
+          <p class="history__word">Years</p>
+          <p class="history__num">12</p>
+          <p class="history__cap">A studio that started in a Seongsu rooftop room in 2014.</p>
+        </div>
+        <div class="history__row">
+          <p class="history__word">Projects</p>
+          <p class="history__num">240</p>
+          <p class="history__cap">Brands, apps and signage: 240 of them, shipped.</p>
+          <div class="ph r-16x9 sec__media" role="img" aria-label="First project shop-sign photo placeholder">FIRST SIGN · 16:9</div>
+        </div>
+        <div class="history__row">
+          <p class="history__word">Cities</p>
+          <p class="history__num">2</p>
+          <p class="history__cap">We work from Seongsu in Seoul and Yeongdo in Busan.</p>
+        </div>
+        <p class="history__next">What we do · Brands, interfaces, design systems</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it to state years in business as one huge number instead of a timeline, followed by one or two more. A word on the left and a giant figure on the right pair up row by row.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="Three rows stack. In each, a small word is right-aligned at the end of the left half (columns 1 to 6), and a giant figure with a one-line caption sits in the right half (columns 7 to 12). The second row also has a landscape photo in the left half (columns 2 to 4). A thin rule and the next section's first line close the block.">
+          <rect class="dg-label" x="120" y="16" width="36" height="7"/>
+          <rect class="dg-text" x="164" y="10" width="110" height="44"/>
+          <rect class="dg-sub" x="164" y="56" width="110" height="4"/>
+          <rect class="dg-label" x="108" y="72" width="48" height="7"/>
+          <rect class="dg-text" x="164" y="66" width="140" height="44"/>
+          <rect class="dg-sub" x="164" y="112" width="110" height="4"/>
+          <rect class="dg-media" x="40" y="112" width="72" height="40"/>
+          <rect class="dg-label" x="132" y="128" width="24" height="7"/>
+          <rect class="dg-text" x="164" y="122" width="60" height="44"/>
+          <rect class="dg-sub" x="164" y="168" width="100" height="4"/>
+          <rect class="dg-sub" x="16" y="184" width="288" height="1"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Size</th><th scope="col">Leading</th><th scope="col">Start / width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Designfever — About</th><td>Word 30px / 700, figure 300px / 700 (accent colour), caption 18px / 500</td><td>Figure box 450px (1.5), word 45px</td><td>Word's right edge at about 46% (end of the left half), figure and caption from 50%, row pitch 366px, left-half photo tile 332×189 (12.8%)</td><td>One word per figure: 'Years · Trophies · Experts'</td><td>The business intro after three rows (25 · 184 · 104)</td><td>Browser</td></tr>
+              <tr><th scope="row">Plus X — About</th><td>Number word 130px / 700, figure inside the pill 65px / 700</td><td>normal</td><td>From 3.5%; the second figure sits in a pill at 47.6% (fully rounded ends)</td><td>English number words such as 'sixteen'</td><td>The awards list (by year)</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.designfever.com/about/" target="_blank" rel="noopener noreferrer">Designfever — About</a> — The first screen of About: a bold word such as 'Years' right-aligned at the end of the left half, a 300px figure (25) in the right half with a one-line caption, repeated three times (25 · 184 · 104).</li>
+          <li><a class="ref__link" href="https://www.plus-ex.com/about" target="_blank" rel="noopener noreferrer">Plus X — About</a> — Counter rows that set a figure as an English word (sixteen) next to a 130px numeral and put another figure in a round pill: another way of making the years-in-business number huge.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The real figures are 300px, so use --fs-display-0 (288px at 1440px). Stop at three rows; each one is half a screen tall.</li>
+          <li>Right-align the word near the top of the figure. Dropped to the middle, word and figure drift apart.</li>
+          <li>Keep it black and white with no accent colour. The figures are large enough to be read first without it.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="12-since-statement-bleed.html">← 12 'Since' statement + full-bleed photo</a>
+          <a class="pager__list" href="../../../about.html#history">List</a>
+          <a class="pager__next" href="14-founding-story-trio.html">14 Founding story in three photo cards →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

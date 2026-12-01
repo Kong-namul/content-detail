@@ -1,0 +1,124 @@
+/* ==========================================================================
+   회사 소개 · 연혁 16 자라는 막대 + 시기 띠 — 참고: Fantasy, Designfever 계열 성장 차트
+   어두운 면. 가운데 문장 → 범례 3~6칸 → 막대 차트 2~11칸(핀 넷, 연도 축) → 시기 띠 4:5:6 → 뒤: 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --chart-h: 360px;
+  --chart-h-m: 220px;
+  --pin-d: 40px;
+  --pin-l: 88px;
+  --pin-l-m: 64px;
+  --stem-1: 8%;
+  --stem-2: 28%;
+  --stem-3: 48%;
+  --stem-4: 62%;
+}
+
+.history--16 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.history--16 .history__lead {
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+  text-align: center;
+}
+.history--16 .history__legend {
+  margin-top: var(--space-48);
+  color: var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+}
+.history--16 .history__chart {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: var(--chart-h) auto;
+  column-gap: 0;
+  margin-top: var(--space-24);
+}
+.history--16 .history__pin {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+}
+.history--16 .history__val {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--pin-d);
+  height: var(--pin-d);
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--fg);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-bold);
+}
+.history--16 .history__pin--last .history__val {
+  width: var(--pin-l);
+  height: var(--pin-l);
+  font-size: var(--fs-24);
+}
+.history--16 .history__stem {
+  flex: none;
+  width: 1px;
+  background: var(--fg-inverse-muted);
+}
+.history--16 .history__stem--1 { height: var(--stem-1); }
+.history--16 .history__stem--2 { height: var(--stem-2); }
+.history--16 .history__stem--3 { height: var(--stem-3); }
+.history--16 .history__stem--4 { height: var(--stem-4); }
+.history--16 .history__year {
+  padding-top: var(--space-12);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-18);
+  text-align: center;
+}
+
+.history--16 .history__phases {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--space-24);
+  margin-top: var(--space-72);
+  list-style: none;
+  padding: 0;
+}
+.history--16 .history__phases li {
+  padding-top: var(--space-16);
+  border-top: 2px solid var(--fg-inverse);
+  text-align: center;
+}
+.history--16 .history__phase {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-label);
+}
+.history--16 .history__phase-sub {
+  margin-top: var(--space-4);
+  color: var(--fg-inverse-muted);
+  font-size: var(--fs-14);
+}
+.history--16 .history__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .history--16 .history__legend { grid-column: 3 / 7; }
+  .history--16 .history__chart { grid-column: 2 / 12; }
+  .history--16 .history__phases {
+    grid-template-columns: 4fr 5fr 6fr;
+    column-gap: var(--space-8);
+  }
+}
+
+@media (max-width: 768px) {
+  .history--16 .history__legend { margin-top: var(--space-32); }
+  .history--16 .history__chart { grid-template-rows: var(--chart-h-m) auto; }
+  .history--16 .history__pin--last .history__val {
+    width: var(--pin-l-m);
+    height: var(--pin-l-m);
+  }
+}

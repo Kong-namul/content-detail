@@ -1,0 +1,76 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 06 라벨 · 대표 수상 셋 · 기관별 횟수 — 참고: Exo Ape (Studio)
+   라벨 1~3칸 + 큰 제목 4~12칸 → 대표 셋 4~6칸 · 횟수 목록 8~10칸 → 뒤: 스튜디오 한 줄
+   ========================================================================== */
+.pat {
+  --award-tally-gap: var(--space-16);
+}
+
+.awards--06 .awards__label {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+}
+.awards--06 .awards__title {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+
+.awards--06 .awards__featured { margin-top: var(--space-96); }
+.awards--06 .awards__featured li + li { margin-top: var(--space-24); }
+.awards--06 .awards__work,
+.awards--06 .awards__prize,
+.awards--06 .awards__body {
+  display: block;
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+.awards--06 .awards__body {
+  width: fit-content;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+
+.awards--06 .awards__tally { margin-top: var(--space-96); }
+.awards--06 .awards__tally li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--award-tally-gap);
+}
+.awards--06 .awards__name {
+  font-size: var(--fs-24);
+  line-height: var(--lh-body-l);
+}
+.awards--06 .awards__count {
+  font-size: var(--fs-14);
+  font-variant-numeric: tabular-nums;
+}
+
+.awards--06 .awards__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .awards--06 .awards__label { grid-column: 1 / 4; grid-row: 1; align-self: end; }
+  .awards--06 .awards__title { grid-column: 4 / 13; grid-row: 1; }
+  .awards--06 .awards__featured { grid-column: 4 / 7; grid-row: 2; }
+  .awards--06 .awards__tally { grid-column: 8 / 11; grid-row: 2; }
+  .awards--06 .awards__next { grid-column: 1 / 13; grid-row: 3; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .awards--06 .awards__featured { grid-column: 1 / 7; }
+  .awards--06 .awards__tally { grid-column: 7 / 13; }
+}
+
+@media (max-width: 768px) {
+  .awards--06 .awards__title { margin-top: var(--space-16); }
+  .awards--06 .awards__featured,
+  .awards--06 .awards__tally { margin-top: var(--space-48); }
+  .awards--06 .awards__next { margin-top: var(--space-96); }
+}

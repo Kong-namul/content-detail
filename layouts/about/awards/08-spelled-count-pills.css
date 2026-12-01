@@ -1,0 +1,45 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 08 글자로 쓴 숫자 줄 + 숫자 알약 — 참고: Plus X (About)
+   12칸 왼쪽에서 큰 굵은 글자 다섯 줄, 숫자 단어 끝에 검은 알약이 겹침 → 뒤: 연도별 수상 한 줄
+   ========================================================================== */
+.pat {
+  --pill-pad-y: 0.12em;
+  --pill-pad-x: 0.4em;
+  --pill-shift: -0.35em;
+  --pill-shift-m: var(--space-4);
+}
+
+.awards--08 .awards__lines li {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+  white-space: normal;
+}
+.awards--08 .awards__pill {
+  display: inline-block;
+  vertical-align: top;
+  position: relative;
+  margin-left: var(--pill-shift);
+  padding: var(--pill-pad-y) var(--pill-pad-x);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.awards--08 .awards__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-22);
+}
+
+@media (max-width: 768px) {
+  .awards--08 .awards__pill {
+    margin-left: var(--pill-shift-m);
+    font-size: var(--fs-18);
+  }
+}

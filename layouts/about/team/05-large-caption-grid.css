@@ -1,0 +1,55 @@
+/* ==========================================================================
+   회사 소개 · 팀 05 굵은 제목 + 큰 캡션 4열 — 참고: R/GA
+   굵은 두 줄 제목 1~5칸 → 정사각 사진 4열(3칸씩) 8명 2줄, 24px 굵은 이름 + 직함 → 다음 줄
+   ========================================================================== */
+.team--05 .sec__statement {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+}
+
+.team--05 .team__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: var(--space-12);
+  row-gap: var(--space-72);
+  margin-top: var(--space-48);
+}
+.team--05 .team__name,
+.team--05 .team__role {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.team--05 .team__name {
+  margin-top: var(--space-24);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+}
+.team--05 .team__role { font-weight: var(--fw-regular); }
+
+.team--05 .team__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .team--05 .sec__statement { grid-column: 1 / 6; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .team--05 .sec__statement { grid-column: 1 / -1; }
+  .team--05 .team__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .team--05 .team__name,
+  .team--05 .team__role { font-size: var(--fs-22); }
+}
+
+@media (max-width: 768px) {
+  .team--05 .sec__statement { font-size: var(--fs-32); }
+  .team--05 .team__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-48); }
+  .team--05 .team__name,
+  .team--05 .team__role { font-size: var(--fs-18); }
+  .team--05 .team__name { margin-top: var(--space-12); }
+  .team--05 .team__next { margin-top: var(--space-72); }
+}

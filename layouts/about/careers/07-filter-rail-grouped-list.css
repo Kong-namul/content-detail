@@ -1,0 +1,115 @@
+/* ==========================================================================
+   회사 소개 · 채용 07 왼쪽 필터 레일 + 직군별 목록 — 참고: ustwo, d'strict, ESTfamily
+   제목 1~12칸 → 왼쪽 레일 1~3칸 (지역 상자 · 분류 · 도움 링크) + 오른쪽 5~11칸 직군별 둥근 상자 목록
+   ========================================================================== */
+.pat {
+  --select-w: 180px;
+  --box-r: 10px;
+  --row-h: 64px;
+}
+
+.careers--07 .careers__title {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+
+.careers--07 .careers__rail { margin-top: var(--space-48); }
+.careers--07 .careers__select {
+  width: min(var(--select-w), 100%);
+  padding: var(--space-12) var(--space-16);
+  border: 1px solid var(--line);
+  border-radius: var(--box-r);
+  background: transparent;
+  color: var(--fg);
+  font: inherit;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-body);
+  text-align: left;
+  cursor: pointer;
+}
+.careers--07 .careers__cats {
+  display: grid;
+  row-gap: var(--space-8);
+  margin-top: var(--space-24);
+}
+.careers--07 .careers__cats a {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-body);
+}
+.careers--07 .careers__cats a:hover { color: var(--fg-muted); }
+.careers--07 .careers__rail .sec__label { margin-top: var(--space-48); }
+.careers--07 .careers__links { margin-top: var(--space-12); }
+.careers--07 .careers__links a {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-8);
+  padding-block: var(--space-12);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.careers--07 .careers__links a:hover { color: var(--fg-muted); }
+
+.careers--07 .careers__groups { margin-top: var(--space-48); }
+.careers--07 .careers__dept {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-body);
+}
+.careers--07 .careers__box + .careers__dept { margin-top: var(--space-48); }
+.careers--07 .careers__box {
+  margin-top: var(--space-16);
+  border: 1px solid var(--line);
+  border-radius: var(--box-r);
+  overflow: hidden;
+}
+.careers--07 .careers__box li + li { border-top: 1px solid var(--line); }
+.careers--07 .careers__row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4) var(--space-16);
+  min-height: var(--row-h);
+  padding-inline: var(--space-32);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.careers--07 .careers__row:hover { background: var(--surface); }
+
+.careers--07 .careers__next {
+  margin-top: var(--space-72);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-body-l);
+}
+
+@media (min-width: 769px) {
+  .careers--07 .careers__title { grid-column: 1 / 13; grid-row: 1; }
+  .careers--07 .careers__rail { grid-column: 1 / 4; grid-row: 2; }
+  .careers--07 .careers__groups { grid-column: 5 / 12; grid-row: 2; }
+  .careers--07 .careers__next { grid-column: 5 / 12; grid-row: 3; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .careers--07 .careers__rail { grid-column: 1 / 5; }
+  .careers--07 .careers__groups,
+  .careers--07 .careers__next { grid-column: 5 / 13; }
+}
+
+@media (max-width: 768px) {
+  .careers--07 .careers__cats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-8) var(--space-16);
+  }
+  .careers--07 .careers__rail .sec__label,
+  .careers--07 .careers__links { display: none; }
+  .careers--07 .careers__row { padding-inline: var(--space-16); }
+}

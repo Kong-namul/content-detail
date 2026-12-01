@@ -1,0 +1,68 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 05 거대 단어 + 합계 + 횟수 목록 — 참고: Rejouice
+   거대 단어(display-0) 가운데 + 오른쪽 위 합계 → 가는 선 아래 메모 1~4칸 · 횟수 목록 7~12칸
+   ========================================================================== */
+.awards--05 ul { margin: 0; padding: 0; list-style: none; }
+.awards--05 p { margin: 0; }
+
+.awards--05 .awards__word {
+  position: relative;
+  text-align: center;
+  font-size: var(--fs-display-0);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.awards--05 .awards__sup {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: var(--fs-48);
+  font-weight: var(--fw-light);
+  letter-spacing: var(--ls-heading);
+  font-variant-numeric: tabular-nums;
+}
+
+.awards--05 .awards__foot {
+  margin-top: var(--space-32);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+}
+.awards--05 .awards__note,
+.awards--05 .awards__tally {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.awards--05 .awards__tally { font-variant-numeric: tabular-nums; }
+
+.awards--05 .awards__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-22);
+}
+
+@media (min-width: 769px) {
+  .awards--05 .awards__foot {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .awards--05 .awards__note { grid-column: 1 / 5; }
+  .awards--05 .awards__tally { grid-column: 7 / 13; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .awards--05 .awards__note { grid-column: 1 / 6; }
+  .awards--05 .awards__tally { grid-column: 6 / 13; }
+}
+
+@media (max-width: 768px) {
+  .awards--05 .awards__sup {
+    position: static;
+    display: block;
+    margin-top: var(--space-8);
+    font-size: var(--fs-24);
+    text-align: center;
+  }
+  .awards--05 .awards__tally { margin-top: var(--space-16); }
+}

@@ -1,0 +1,97 @@
+/* ==========================================================================
+   회사 소개 · 연혁 11 부채꼴 사진 카드 — 참고: Huge
+   어두운 면 · 거대 제목 → 부제 1~6칸 → 카드 다섯 장이 화면 아래 먼 점을 중심으로 14°씩 펼침(양 끝 잘림)
+   ========================================================================== */
+.pat {
+  --fan-h: 640px;
+  --fan-h-t: 480px;
+  --fan-card-w: min(296px, 22vw);
+  --fan-r: calc(var(--fan-card-w) * 6);
+  --fan-a1: -28deg;
+  --fan-a2: -14deg;
+  --fan-a3: 0deg;
+  --fan-a4: 14deg;
+  --fan-a5: 28deg;
+}
+
+.history--11 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  overflow: hidden;
+}
+
+.history--11 .sec__statement {
+  color: var(--fg-inverse);
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+}
+.history--11 .history__sub {
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+
+.history--11 .history__fan {
+  position: relative;
+  height: var(--fan-h);
+  margin-top: var(--space-72);
+}
+.history--11 .history__card {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: var(--fan-card-w);
+  margin-left: calc(var(--fan-card-w) / -2);
+  transform-origin: 50% var(--fan-r);
+}
+.history--11 .history__card--1 { transform: rotate(var(--fan-a1)); }
+.history--11 .history__card--2 { transform: rotate(var(--fan-a2)); }
+.history--11 .history__card--3 { transform: rotate(var(--fan-a3)); }
+.history--11 .history__card--4 { transform: rotate(var(--fan-a4)); }
+.history--11 .history__card--5 { transform: rotate(var(--fan-a5)); }
+.history--11 .history__card .ph { border-radius: var(--radius-card); }
+
+.history--11 .history__cap {
+  margin-top: var(--space-12);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+  text-align: left;
+}
+.history--11 .history__cap-year { color: var(--fg-inverse-muted); }
+
+.history--11 .history__next {
+  margin-top: var(--space-72);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+
+@media (min-width: 769px) {
+  .history--11 .history__sub { grid-column: 1 / 7; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .history--11 .history__fan { height: var(--fan-h-t); }
+}
+
+@media (max-width: 768px) {
+  .history--11 .history__fan {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-24);
+    height: auto;
+  }
+  .history--11 .history__card {
+    position: static;
+    width: auto;
+    margin-left: 0;
+    transform: none;
+  }
+  .history--11 .history__cap { font-size: var(--fs-14); }
+  .history--11 .history__next { margin-top: var(--space-48); }
+}

@@ -1,0 +1,97 @@
+/* ==========================================================================
+   회사 소개 · 연혁 18 시기 글 + 흩어진 사진 스크랩북 — 참고: 연혁 한 페이지형 스크랩북
+   제목 1~7칸 · 소개 1~5칸 · 시기 글 3~9칸(1200px 이하 2~10칸) · 사진 묶음 왼쪽 1~6칸 / 오른쪽 7~12칸(오른쪽이 내려앉음) · 뒤: 다음 시기
+   ========================================================================== */
+.pat {
+  --scrap-drop: 144px;
+}
+
+.history--18 .history__title {
+  font-size: var(--fs-72);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.history--18 .history__intro {
+  margin-top: var(--space-32);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+.history--18 .history__range {
+  margin-top: var(--space-120);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.history--18 .history__h {
+  margin-top: var(--space-12);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.history--18 .history__h + .history__p { margin-top: var(--space-24); }
+.history--18 .history__p {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-body);
+  text-wrap: pretty;
+}
+.history--18 .history__scrap-l,
+.history--18 .history__scrap-r {
+  margin-top: var(--space-96);
+  align-self: start;
+}
+.history--18 .history__fig { margin: 0; }
+.history--18 .history__fig .sec__media { border-radius: var(--radius-media); }
+.history--18 .history__cap {
+  margin-top: var(--space-12);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.history--18 .history__fig--a { width: 75%; margin-left: 5%; }
+.history--18 .history__fig--b { width: 75%; margin-left: 20%; margin-top: var(--space-48); }
+.history--18 .history__fig--c { width: 75%; margin-left: 15%; }
+.history--18 .history__fig--d { width: 60%; margin-left: 30%; margin-top: var(--space-48); }
+.history--18 .history__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+}
+
+@media (min-width: 769px) {
+  .history--18 .history__title { grid-column: 1 / 8; }
+  .history--18 .history__intro { grid-column: 1 / 6; }
+  .history--18 .history__range,
+  .history--18 .history__h,
+  .history--18 .history__p { grid-column: 3 / 10; }
+  .history--18 .history__scrap-l { grid-column: 1 / 7; grid-row: 7; }
+  .history--18 .history__scrap-r { grid-column: 7 / 13; grid-row: 7; padding-top: var(--scrap-drop); }
+  .history--18 .history__next { grid-column: 3 / 10; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .history--18 .history__range,
+  .history--18 .history__h,
+  .history--18 .history__p,
+  .history--18 .history__next { grid-column: 2 / 11; }
+}
+
+@media (max-width: 768px) {
+  .history--18 .history__title { font-size: var(--fs-48); }
+  .history--18 .history__title br { display: none; }
+  .history--18 .history__range { margin-top: var(--space-72); }
+  .history--18 .history__h { font-size: var(--fs-32); }
+  .history--18 .history__scrap-l { margin-top: var(--space-72); }
+  .history--18 .history__scrap-r { margin-top: var(--space-32); padding-top: 0; }
+  .history--18 .history__fig--a,
+  .history--18 .history__fig--b,
+  .history--18 .history__fig--c,
+  .history--18 .history__fig--d { width: 100%; margin-left: 0; }
+  .history--18 .history__fig--b,
+  .history--18 .history__fig--d { margin-top: var(--space-32); }
+}

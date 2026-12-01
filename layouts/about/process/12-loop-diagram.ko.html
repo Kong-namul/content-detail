@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>일하는 방식 12 두 고리 순환 도식 — 회사 소개</title>
+  <link rel="alternate" hreflang="en" href="12-loop-diagram.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="12-loop-diagram.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../about.html#process">← 회사 소개 · 일하는 방식</a>
+    <h1 class="bar__title">일하는 방식 12 두 고리 순환 도식</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="12-loop-diagram.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec process process--12">
+        <p class="sec__statement">정하고, 만듭니다.</p>
+        <p class="sec__sub">조사와 합의로 풀 문제를 정하고, <br>만들고 고치기를 되풀이해 결과를 냅니다.</p>
+        <div class="process__loops">
+          <div class="process__loop-head">
+            <p class="process__loop-title">정의</p>
+            <p class="process__loop-sub">근거 있는 전략 세우기</p>
+            <p class="process__loop-note">다듬기</p>
+          </div>
+          <ol class="process__ring">
+            <li class="process__node"><p class="process__node-name">조사</p><p class="process__node-sub">사람, 콘텐츠, 시스템</p></li>
+            <li class="process__node"><p class="process__node-name">평가</p><p class="process__node-sub">목표와 조건</p></li>
+            <li class="process__node"><p class="process__node-name">합의</p><p class="process__node-sub">앞으로의 모습</p></li>
+          </ol>
+          <span class="process__arrow" aria-hidden="true"></span>
+          <div class="process__loop-head">
+            <p class="process__loop-title">전달</p>
+            <p class="process__loop-sub">사용자가 확인한 제품 만들기</p>
+            <p class="process__loop-note">반복</p>
+          </div>
+          <ol class="process__ring">
+            <li class="process__node"><p class="process__node-name">검증</p><p class="process__node-sub">사용자 테스트</p></li>
+            <li class="process__node"><p class="process__node-name">제작</p><p class="process__node-sub">사람 중심 경험</p></li>
+            <li class="process__node"><p class="process__node-name">출시</p><p class="process__node-sub">배포와 측정</p></li>
+          </ol>
+        </div>
+        <p class="process__next">주로 하는 일 · 평가, 조사, 합의, 제작, 검증, 출시</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">방법론이 '두 큰 단계 + 그 안의 되풀이'로 되어 있을 때, 큰 단계는 화살표로 잇고 작은 단계는 고리 안 원으로 돌린다. 줄 선 목록보다 '되풀이한다'는 뜻이 잘 보인다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="위에 큰 제목과 1~7칸 문단. 그 아래 두 고리 도식: 왼쪽 2~5칸에 첫째 고리 제목, 가운데 6~7칸에 가로 화살표, 오른쪽 8~11칸에 둘째 고리 제목. 제목 아래 1~6칸과 7~12칸에 점선 고리가 하나씩 있고 고리마다 원 세 개가 오른쪽 위, 왼쪽 가운데, 오른쪽 아래 순서로 돈다. 맨 아래 구분선과 다음 섹션 첫 줄.">
+          <rect class="dg-text" x="16" y="10" width="100" height="12"/>
+          <rect class="dg-label" x="16" y="28" width="150" height="5"/>
+          <rect class="dg-label" x="16" y="36" width="130" height="5"/>
+          <rect class="dg-text" x="52" y="56" width="56" height="8"/>
+          <rect class="dg-label" x="46" y="68" width="68" height="4"/>
+          <rect class="dg-sub" x="136" y="60" width="48" height="2"/>
+          <rect class="dg-text" x="212" y="56" width="56" height="8"/>
+          <rect class="dg-label" x="206" y="68" width="68" height="4"/>
+          <ellipse class="dg-sub" cx="92" cy="128" rx="62" ry="48"/>
+          <ellipse class="dg-sub" cx="228" cy="128" rx="62" ry="48"/>
+          <circle class="dg-sub" cx="112" cy="108" r="20"/>
+          <circle class="dg-sub" cx="72" cy="128" r="20"/>
+          <circle class="dg-sub" cx="112" cy="152" r="20"/>
+          <circle class="dg-sub" cx="248" cy="108" r="20"/>
+          <circle class="dg-sub" cx="208" cy="128" r="20"/>
+          <circle class="dg-text" cx="248" cy="152" r="20"/>
+          <rect class="dg-label" x="16" y="190" width="140" height="4"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Blenderbox — Our Process</th><td>페이지 제목 100.8px / 500, 섹션 제목 60px / 500, 문단 28px, 도식 속 'Define' · 'Deliver' 약 28px, 원 이름 약 13px 굵게</td><td>문단 42px(1.5)</td><td>제목 · 문단 4.4%(문단 755px), 도식 이미지 4.4%부터 1312×758. 도식 안 두 고리가 약 28% · 72% 중심, 원 지름 약 200px</td><td>'Our Process' 페이지 제목</td><td>'Activities + Methods' 3×2 목록(아이콘 40px + 28px 소제목 + 18px 네 줄, 4.4% · 36.3% · 68.1%)</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://blenderbox.com/about/our-process/" target="_blank" rel="noopener noreferrer">Blenderbox — Our Process</a> — 'Define + Deliver'. 60px 제목과 28px 문단 아래 도식 한 장(1312×758). 'Define → Deliver' 두 제목 사이에 가로 화살표, 각 제목 아래 색 원 세 개(Research · Evaluate · Align / Design·Build · Validate · Deliver)가 고리처럼 돌고 원 사이에 Iterate · Refine 화살표가 붙은 모양을 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>고리 순서(오른쪽 위 → 왼쪽 → 오른쪽 아래)는 grid-row · grid-column으로만 정한다. DOM 순서는 읽는 순서 그대로 둔다.</li>
+          <li>실제 도식은 원마다 색이 다르다. 재현은 --surface · --ph-bg · --bg-inverse 명도 셋으로 나누고, 마지막 원(결과)만 반전한다.</li>
+          <li>800px에서 6칸 폭은 약 340px라 원 두 개(160px)와 간격이 빠듯하다. 원 지름을 minmax(0, 160px)로 줄어들게 둔다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="11-overlap-circles.ko.html">← 11 겹친 원 세 개</a>
+          <a class="pager__list" href="../../../about.html#process">목록</a>
+          <a class="pager__next" href="13-process-variant-boards.ko.html">13 프로세스 변형 3판 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

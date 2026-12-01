@@ -1,0 +1,93 @@
+/* ==========================================================================
+   회사 소개 · 팀 02 화면 폭 대표 사진 + 인사말 — 참고: 바이널씨(VinylC)
+   작은 라벨 → 화면 폭 사진(높이 880) 위 2~5칸 인사말 + 서명 → 2~10칸 굵은 문장 · 문단 → 다음 줄
+   ========================================================================== */
+.pat {
+  --stage-h: 880px;
+}
+
+.team--02 { padding-top: var(--space-48); }
+.team--02 .sec__label { margin-bottom: var(--space-24); }
+
+.team--02 .team__stage {
+  position: relative;
+  height: var(--stage-h);
+  margin-inline: calc(var(--gutter) * -1);
+}
+.team--02 .team__photo {
+  position: absolute;
+  inset: 0;
+  width: auto;
+}
+.team--02 .team__msg {
+  position: relative;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  padding-inline: var(--gutter);
+  align-content: center;
+}
+.team--02 .team__text {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-body);
+  color: var(--fg);
+}
+.team--02 .team__sign {
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  color: var(--fg);
+}
+
+.team--02 .sec__statement {
+  margin-top: var(--space-120);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+.team--02 .sec__sub {
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg);
+}
+.team--02 .team__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+.team--02 .team__text:lang(en) br { display: none; }
+
+@media (min-width: 769px) {
+  .team--02 .team__text,
+  .team--02 .team__sign { grid-column: 2 / 6; }
+  .team--02 .sec__statement { grid-column: 2 / 11; }
+  .team--02 .sec__sub { grid-column: 2 / 10; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .team--02 .team__text,
+  .team--02 .team__sign { grid-column: 2 / 9; }
+}
+
+@media (max-width: 1200px) {
+  .team--02 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .team--02 .team__stage { height: auto; }
+  /* .ph--fill 의 height: 100% 와 .team__msg 의 height: 100% 가 높이 auto 무대 안에서 서로 물려
+     인사말이 무대 밖으로 밀려 아래 문단과 겹쳤다 → 모바일에서는 둘 다 내용 높이로 */
+  .team--02 .team__photo { position: static; width: 100%; height: auto; aspect-ratio: 3 / 4; }
+  .team--02 .team__msg { height: auto; align-content: start; grid-template-columns: minmax(0, 1fr); padding-top: var(--space-24); }
+  .team--02 .team__text,
+  .team--02 .team__sign { grid-column: 1 / -1; }
+  .team--02 .team__text br { display: none; }
+  .team--02 .sec__statement { margin-top: var(--space-72); font-size: var(--fs-32); }
+  .team--02 .sec__sub { margin-top: var(--space-24); }
+  .team--02 .team__next { margin-top: var(--space-72); }
+}

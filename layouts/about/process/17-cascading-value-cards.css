@@ -1,0 +1,117 @@
+/* ==========================================================================
+   일하는 방식 · 17 펼쳐 겹친 가치 카드 — 참고: Huge Company
+   거대 제목(1~9칸) → 두 줄 문장(1~7칸) → 세로 카드 넷이 오른쪽으로 펼쳐 겹침(끝 상태 정지 화면) → 다음 섹션 첫 줄
+   ========================================================================== */
+.pat {
+  --vcard-w: 378px;
+  --vcard-h: 522px;
+  --vcard-overlap: 133px;
+  --vcard-overlap-t: 40px;
+  --vcard-h-t: 420px;
+}
+
+.process--17 .sec__statement {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.process--17 .process__deck-sub {
+  margin-top: var(--space-32);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+}
+.process--17 .process__deck {
+  margin-top: var(--space-96);
+  list-style: none;
+  padding: 0;
+  display: flex;
+  align-items: flex-start;
+}
+.process--17 .process__vcard {
+  flex: 0 1 var(--vcard-w);
+  min-width: 0;
+  min-height: var(--vcard-h);
+  border-radius: var(--radius-card);
+  padding: var(--space-32);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.process--17 .process__vcard + .process__vcard { margin-left: calc(var(--vcard-overlap) * -1); }
+.process--17 .process__vcard--1,
+.process--17 .process__vcard--2,
+.process--17 .process__vcard--3 { padding-right: calc(var(--vcard-overlap) + var(--space-24)); }
+.process--17 .process__vcard--1 { background: var(--ph-bg); }
+.process--17 .process__vcard--2 { background: var(--surface); }
+.process--17 .process__vcard--3 { background: var(--bg); border: 1px solid var(--line); margin-top: var(--space-24); }
+.process--17 .process__vcard--4 { background: var(--bg-inverse); color: var(--fg-inverse); margin-top: var(--space-48); }
+.process--17 .process__vcard-title {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.process--17 .process__vcard-lead {
+  margin-top: auto;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+.process--17 .process__vcard-text {
+  margin-top: var(--space-12);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+.process--17 .process__vcard--4 .process__vcard-text { color: var(--fg-inverse-muted); }
+.process--17 .process__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .process--17 .sec__statement { grid-column: 1 / 10; }
+  .process--17 .process__deck-sub { grid-column: 1 / 8; }
+}
+
+@media (max-width: 1200px) {
+  .process--17 .sec__statement br,
+  .process--17 .process__deck-sub br { display: none; }
+}
+.process--17 .process__deck-sub:lang(en) br { display: none; }
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .process--17 .process__vcard {
+    flex: 1 1 0;
+    min-height: var(--vcard-h-t);
+    padding: var(--space-24);
+  }
+  .process--17 .process__vcard + .process__vcard { margin-left: calc(var(--vcard-overlap-t) * -1); }
+  .process--17 .process__vcard--1,
+  .process--17 .process__vcard--2,
+  .process--17 .process__vcard--3 { padding-right: calc(var(--vcard-overlap-t) + var(--space-16)); }
+  .process--17 .process__vcard-title { font-size: var(--fs-32); }
+}
+
+@media (max-width: 768px) {
+  .process--17 .process__deck { flex-direction: column; }
+  .process--17 .process__vcard,
+  .process--17 .process__vcard--1,
+  .process--17 .process__vcard--2,
+  .process--17 .process__vcard--3,
+  .process--17 .process__vcard--4 {
+    flex: 0 0 auto;
+    width: 100%;
+    min-height: auto;
+    padding: var(--space-24);
+    margin-left: 0;
+    margin-top: 0;
+  }
+  .process--17 .process__vcard + .process__vcard { margin-top: var(--space-16); margin-left: 0; }
+  .process--17 .process__vcard-title { font-size: var(--fs-32); }
+  .process--17 .process__vcard-lead { margin-top: var(--space-48); }
+}

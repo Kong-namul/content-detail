@@ -1,0 +1,81 @@
+/* ==========================================================================
+   회사 소개 · 팀 16 머리글자 아바타 명부 4열 — 참고: 안그라픽스 (Ahn Graphics)
+   검은 섹션 · 라벨 + 한 줄 설명 1~12칸 → 4열 명부 16명 (원형 아바타 + 이름 · 부서 · 합류 연도). 뒤: 가는 선 + 오시는 길 한 줄
+   ========================================================================== */
+.pat {
+  --avatar-d: 64px;
+  --avatar-d-m: 48px;
+}
+
+.team--16 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.team--16 .sec__label {
+  color: var(--fg-inverse);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+}
+.team--16 .team__desc {
+  margin-top: var(--space-12);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body-l);
+}
+
+.team--16 .team__people {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  row-gap: var(--space-32);
+  margin-top: var(--space-48);
+}
+.team--16 .team__person {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+}
+.team--16 .team__avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: var(--avatar-d);
+  height: var(--avatar-d);
+  border-radius: 50%;
+  background: linear-gradient(var(--fg-inverse), var(--fg-inverse-muted));
+  color: var(--bg-inverse);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+}
+.team--16 .team__info { min-width: 0; }
+.team--16 .team__name {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.team--16 .team__unit {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.team--16 .team__since {
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  color: var(--fg-inverse-muted);
+}
+
+.team--16 .team__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .team--16 .team__people { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .team--16 .team__people { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-16); }
+  .team--16 .team__avatar { width: var(--avatar-d-m); height: var(--avatar-d-m); font-size: var(--fs-18); }
+}

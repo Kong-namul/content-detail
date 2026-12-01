@@ -1,0 +1,81 @@
+/* ==========================================================================
+   회사 소개 · 연혁 04 줄어드는 연도 레일 — 참고: AKQA (About)
+   리드 1~7칸 → 다섯 칸 레일 5fr 4fr 3fr 2fr 1fr (연도 + 가는 선 위, 이름 + 사진 아래 끝 맞춤) → 뒤: 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --rail-h: 560px;
+}
+
+.history--04 .history__lead {
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+
+.history--04 .history__rail {
+  display: grid;
+  grid-template-columns: 5fr 4fr 3fr 2fr 1fr;
+  column-gap: var(--space-8);
+  align-items: stretch;
+  min-height: var(--rail-h);
+  margin-top: var(--space-72);
+}
+.history--04 .history__stop {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.history--04 .history__yr {
+  display: flex;
+  align-items: center;
+  column-gap: var(--space-12);
+}
+.history--04 .history__year {
+  flex: none;
+  font-family: var(--font-serif);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  text-transform: uppercase;
+}
+.history--04 .history__rule {
+  flex: 1;
+  min-width: 0;
+  border-top: 1px solid var(--fg);
+}
+.history--04 .history__name {
+  margin-top: auto;
+  margin-bottom: var(--space-8);
+  padding-top: var(--space-24);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+
+.history--04 .history__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .history--04 .history__lead { grid-column: 1 / 8; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .history--04 .history__rail { grid-template-columns: 4fr 3fr 3fr 2fr; }
+  .history--04 .history__stop--5 { display: none; }
+}
+
+@media (max-width: 768px) {
+  .history--04 .history__rail {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-48);
+    min-height: 0;
+    margin-top: var(--space-48);
+  }
+  .history--04 .history__stop--5 { display: none; }
+  .history--04 .history__stop--3 .ph,
+  .history--04 .history__stop--4 .ph { aspect-ratio: 4 / 3; }
+  .history--04 .history__name { margin-top: 0; padding-top: var(--space-16); }
+  .history--04 .history__next { margin-top: var(--space-72); }
+}

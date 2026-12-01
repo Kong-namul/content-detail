@@ -1,0 +1,67 @@
+/* ==========================================================================
+   회사 소개 · 일하는 방식 04 번호 열 + 큰 단계 이름 쌓기 — 참고: Ragged Edge
+   위 가는 선 + 두 줄 라벨 → 단계마다 번호 1~2칸 · 이름 3~10칸 · 문단 3~9칸 → 뒤: 다음 섹션 줄
+   ========================================================================== */
+.process--04 .sec__label {
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+}
+
+.process--04 .process__stack {
+  margin-top: var(--space-72);
+  list-style: none;
+}
+.process--04 .process__step {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+}
+.process--04 .process__step + .process__step { margin-top: var(--space-120); }
+.process--04 .process__num {
+  padding-top: var(--space-12);
+  font-family: var(--font-serif);
+  font-size: var(--fs-18);
+}
+.process--04 .process__phase {
+  font-size: var(--fs-72);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+.process--04 .process__desc {
+  margin-top: var(--space-24);
+  font-family: var(--font-serif);
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+}
+
+.process--04 .process__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .process--04 .process__num { grid-column: 1 / 3; grid-row: 1; }
+  .process--04 .process__phase { grid-column: 3 / 11; grid-row: 1; }
+  .process--04 .process__desc { grid-column: 3 / 10; grid-row: 2; }
+}
+
+@media (max-width: 1200px) {
+  .process--04 .process__phase { font-size: var(--fs-48); }
+  .process--04 .process__desc { font-size: var(--fs-24); }
+}
+@media (min-width: 769px) and (max-width: 1200px) {
+  .process--04 .process__desc { grid-column: 3 / -1; }
+}
+
+@media (max-width: 768px) {
+  .process--04 .process__step { grid-template-columns: minmax(0, 1fr); }
+  .process--04 .process__step + .process__step { margin-top: var(--space-72); }
+  .process--04 .process__num { padding-top: 0; margin-bottom: var(--space-12); }
+  .process--04 .process__desc { font-size: var(--fs-22); }
+}

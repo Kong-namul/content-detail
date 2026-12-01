@@ -1,0 +1,69 @@
+/* ==========================================================================
+   회사 소개 · 팀 06 초상 + 마우스 올린 사진 짝 — 참고: BASIC/DEPT®
+   대문자 제목 1~4칸 + 큰 문장 5~9칸 → 세로 사진 짝(초상 + 올린 사진) 2쌍씩 2줄, 이름·직함은 첫 사진 아래 → 다음 줄
+   ========================================================================== */
+.team--06 .team__title {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-heading);
+}
+.team--06 .sec__statement {
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+}
+
+.team--06 .team__pairs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  row-gap: var(--space-72);
+  margin-top: var(--space-96);
+}
+.team--06 .team__pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+}
+.team--06 .team__alt { background: var(--surface); }
+.team--06 .team__name,
+.team--06 .team__role {
+  font-size: var(--fs-18);
+  text-transform: uppercase;
+}
+.team--06 .team__name { margin-top: var(--space-32); font-weight: var(--fw-regular); }
+.team--06 .team__role { font-weight: var(--fw-bold); line-height: var(--lh-snug); }
+
+.team--06 .team__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .team--06 .team__title { grid-column: 1 / 5; }
+  .team--06 .sec__statement { grid-column: 5 / 10; }
+  .team--06 .team__shot { grid-column: 1 / 2; }
+  .team--06 .team__alt { grid-column: 2 / 3; }
+  .team--06 .team__name,
+  .team--06 .team__role { grid-column: 1 / -1; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .team--06 .team__title { grid-column: 1 / 6; font-size: var(--fs-32); }
+  .team--06 .sec__statement { grid-column: 6 / -1; font-size: var(--fs-24); }
+}
+
+@media (max-width: 768px) {
+  .team--06 .team__title { font-size: var(--fs-32); }
+  .team--06 .sec__statement { margin-top: var(--space-24); }
+  .team--06 .team__pairs { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-48); margin-top: var(--space-48); }
+  .team--06 .team__pair { column-gap: var(--space-12); }
+  .team--06 .team__shot { grid-column: 1 / 2; }
+  .team--06 .team__alt { grid-column: 2 / 3; }
+  .team--06 .team__name,
+  .team--06 .team__role { grid-column: 1 / -1; }
+  .team--06 .team__next { margin-top: var(--space-72); }
+}

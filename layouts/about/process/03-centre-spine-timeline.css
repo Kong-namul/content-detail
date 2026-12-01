@@ -1,0 +1,119 @@
+/* ==========================================================================
+   회사 소개 · 일하는 방식 03 가운데 축 타임라인 — 참고: Differential
+   가운데 문장 3~10칸 → 세로 축 (왼쪽 1~5칸 기간·이름 오른쪽 정렬 · 점 6~7칸 · 오른쪽 8~12칸 설명 + 그림) → 뒤: 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --spine-dot: 16px;
+  --spine-stick: 450px;
+  --spine-text: 544px;
+  --spine-ph: 272px;
+}
+
+.process--03 .sec__statement {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  text-align: center;
+}
+
+.process--03 .process__spine {
+  position: relative;
+  margin-top: var(--space-96);
+  list-style: none;
+}
+.process--03 .process__spine::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--line);
+}
+.process--03 .process__row {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  padding-bottom: var(--space-96);
+}
+.process--03 .process__time {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+.process--03 .process__phase {
+  margin-top: var(--space-4);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+.process--03 .process__dot {
+  position: relative;
+  z-index: 1;
+  width: var(--spine-dot);
+  height: var(--spine-dot);
+  border-radius: var(--radius-pill);
+  background: var(--fg);
+}
+.process--03 .process__desc {
+  max-width: min(var(--spine-text), 100%);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.process--03 .process__body .ph {
+  width: min(var(--spine-ph), 100%);
+  margin-top: var(--space-32);
+}
+.process--03 .process__row--later .process__time,
+.process--03 .process__row--later .process__phase,
+.process--03 .process__row--later .process__desc { color: var(--fg-muted); }
+.process--03 .process__row--later .process__dot { background: var(--line); }
+
+.process--03 .process__next {
+  margin-top: var(--space-48);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .process--03 .sec__statement { grid-column: 3 / 11; }
+  .process--03 .process__when { grid-column: 1 / 6; text-align: right; }
+  .process--03 .process__dot {
+    grid-column: 6 / 8;
+    justify-self: center;
+    align-self: start;
+    margin-top: var(--space-24);
+  }
+  .process--03 .process__row:first-child .process__dot {
+    position: sticky;
+    top: var(--spine-stick);
+  }
+  .process--03 .process__body { grid-column: 8 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .process--03 .sec__statement br { display: none; }
+  .process--03 .process__phase { font-size: var(--fs-32); }
+}
+
+@media (max-width: 768px) {
+  .process--03 .sec__statement { font-size: var(--fs-32); text-align: left; }
+  .process--03 .process__spine::before { left: var(--space-8); }
+  .process--03 .process__row {
+    position: relative;
+    grid-template-columns: minmax(0, 1fr);
+    padding-bottom: var(--space-72);
+    padding-left: var(--space-32);
+  }
+  .process--03 .process__when { text-align: left; }
+  .process--03 .process__dot {
+    position: absolute;
+    top: var(--space-4);
+    left: 1px;
+  }
+  .process--03 .process__body { margin-top: var(--space-16); }
+}

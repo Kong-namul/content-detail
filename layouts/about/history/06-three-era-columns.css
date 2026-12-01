@@ -1,0 +1,73 @@
+/* ==========================================================================
+   회사 소개 · 연혁 06 시대 3단 — 참고: Mezzo Media (About us)
+   검정 면 · 라벨 → 큰 문장 1~9칸 → 시대 3단 1~4 · 5~8 · 9~12칸 (기간 · 부제 · 연도별 한 줄) → 뒤: 소개서 버튼
+   ========================================================================== */
+.pat {
+  --era-year-w: 48px;
+}
+
+.history--06 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.history--06 .sec__label { color: var(--fg-inverse); }
+.history--06 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-intro-m);
+  line-height: var(--lh-tight);
+  color: var(--fg-inverse);
+}
+
+.history--06 .history__era {
+  margin-top: var(--space-72);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--fg-inverse-muted);
+}
+.history--06 .history__range {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+  color: var(--fg-inverse);
+}
+.history--06 .history__theme {
+  margin-top: var(--space-4);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  color: var(--fg-inverse-muted);
+}
+.history--06 .history__list { margin-top: var(--space-24); }
+.history--06 .history__list li {
+  display: grid;
+  grid-template-columns: var(--era-year-w) minmax(0, 1fr);
+  column-gap: var(--space-8);
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.history--06 .history__list li:first-child { margin-top: 0; }
+.history--06 .history__y { font-weight: var(--fw-bold); }
+
+.history--06 .sec__btn {
+  justify-self: start;
+  margin-top: var(--space-72);
+  color: var(--fg-inverse);
+}
+.history--06 .sec__btn:hover { background: var(--fg-inverse); border-color: var(--fg-inverse); color: var(--bg-inverse); }
+
+@media (min-width: 769px) {
+  .history--06 .sec__statement { grid-column: 1 / 10; }
+  .history--06 .history__era { grid-row: 3; }
+  .history--06 .history__era { grid-column: 1 / 5; }
+  .history--06 .history__era + .history__era { grid-column: 5 / 9; }
+  .history--06 .history__era + .history__era + .history__era { grid-column: 9 / 13; }
+}
+
+@media (max-width: 1200px) {
+  .history--06 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .history--06 .history__era { margin-top: var(--space-48); }
+  .history--06 .history__range { font-size: var(--fs-24); }
+}

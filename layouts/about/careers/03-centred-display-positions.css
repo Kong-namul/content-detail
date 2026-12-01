@@ -1,0 +1,64 @@
+/* ==========================================================================
+   회사 소개 · 채용 03 가운데 거대 직무명 + 마감 흐림 — 참고: Locomotive (Careers)
+   12칸 전체 폭 · 가운데 제목 → 2px 선 직무 줄 다섯 (마감 둘은 흐림) → 화면 폭 팀 사진 (뒤)
+   ========================================================================== */
+.pat {
+  --pos-row-h: 152px;
+  --pos-row-h-m: 112px;
+}
+
+.careers--03 { padding-bottom: 0; }
+
+.careers--03 .careers__title {
+  margin-bottom: var(--space-48);
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  text-align: center;
+}
+
+.careers--03 .careers__positions { list-style: none; }
+.careers--03 .careers__position {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: var(--pos-row-h);
+  padding-block: var(--space-16);
+  border-top: 2px solid var(--fg);
+}
+.careers--03 .careers__num {
+  position: absolute;
+  top: var(--space-8);
+  left: 0;
+  font-size: var(--fs-24);
+}
+.careers--03 .careers__role {
+  font-size: var(--fs-display-1);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  text-align: center;
+  text-wrap: balance;
+}
+.careers--03 a.careers__role:hover { color: var(--fg-muted); }
+
+.careers--03 .careers__position--closed .careers__num,
+.careers--03 .careers__position--closed .careers__role { color: var(--ph-fg); }
+
+.careers--03 .careers__team {
+  margin-inline: calc(var(--gutter) * -1);
+  width: auto;
+}
+
+@media (max-width: 768px) {
+  .careers--03 .careers__position {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-8);
+    min-height: var(--pos-row-h-m);
+  }
+  .careers--03 .careers__num { position: static; }
+  .careers--03 .careers__role { overflow-wrap: anywhere; }
+}

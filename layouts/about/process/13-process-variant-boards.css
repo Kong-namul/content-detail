@@ -1,0 +1,121 @@
+/* ==========================================================================
+   회사 소개 · 일하는 방식 13 프로세스 변형 3판 — 참고: Emotion
+   라벨 + 1~8칸 문장 → 4칸씩 세 판(마름모 사슬 · 이름 · 설명 · 해시태그) → 괘선 아래 한 줄 안내 → 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --shape-h: 140px;
+  --diamond: 72px;
+  --diamond-gap: 28px;
+  --diamond-s: 32px;
+  --diamond-t: 36px;
+  --diamond-m: 48px;
+}
+
+.process--13 .sec__label {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+}
+.process--13 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+/* 영문은 1~8칸에 한 줄이 안 들어간다 */
+.process--13 .sec__statement:lang(en) br { display: none; }
+
+.process--13 .process__boards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--grid-gap);
+  margin-top: var(--space-72);
+  list-style: none;
+}
+.process--13 .process__board {
+  padding-top: var(--space-32);
+  border-top: 1px solid var(--line);
+}
+.process--13 .process__shape {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--diamond-gap);
+  height: var(--shape-h);
+}
+.process--13 .process__diamond {
+  flex: 0 0 auto;
+  width: var(--diamond);
+  aspect-ratio: 1 / 1;
+  border: 1px solid var(--fg);
+  transform: rotate(45deg);
+}
+.process--13 .process__diamond--dim { border-color: var(--fg-muted); }
+.process--13 .process__diamond--fill { background: var(--surface); }
+
+.process--13 .process__board-name {
+  margin-top: var(--space-24);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+.process--13 .process__board-desc {
+  margin-top: var(--space-8);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+.process--13 .process__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8) var(--space-12);
+  margin-top: var(--space-16);
+  list-style: none;
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.process--13 .process__note {
+  display: flex;
+  align-items: center;
+  gap: var(--space-48);
+  margin-top: var(--space-72);
+  padding-top: var(--space-32);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+}
+.process--13 .process__mini {
+  flex: 0 0 auto;
+  width: var(--diamond-s);
+  aspect-ratio: 1 / 1;
+  border: 1px solid var(--fg-muted);
+  transform: rotate(45deg);
+}
+.process--13 .process__mini:first-child { margin-left: var(--space-8); }
+.process--13 .process__mini + .process__mini { margin-left: calc(var(--space-12) * -1); }
+
+.process--13 .process__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .process--13 .sec__statement { grid-column: 1 / 9; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .process--13 .process__diamond { width: var(--diamond-t); }
+  .process--13 .process__shape { gap: var(--space-12); }
+  .process--13 .process__board-name { font-size: var(--fs-18); }
+  .process--13 .process__board-desc { font-size: var(--fs-14); }
+  .process--13 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .process--13 .process__boards { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-48); }
+  .process--13 .process__diamond { width: var(--diamond-m); }
+  .process--13 .process__shape { gap: var(--space-16); }
+  .process--13 .process__note { flex-direction: column; align-items: flex-start; gap: var(--space-16); }
+  .process--13 .sec__statement br { display: none; }
+  .process--13 .sec__label { font-size: var(--fs-18); }
+}

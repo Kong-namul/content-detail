@@ -1,0 +1,125 @@
+/* ==========================================================================
+   회사 소개 · 채용 08 가운데 단 + 둥근 줄 카드 + 고용 형태 알약 — 참고: Fueled, Edenspiekermann
+   머리말 · 제목 · 설명은 가운데 정렬, 목록은 2~11칸 가운데 단. 카드는 4칸 중첩 그리드 (알약 · 직무 · 지역 · 화살표)
+   ========================================================================== */
+.pat {
+  --row-h: 120px;
+  --go-d: 32px;
+  --type-w: 96px;
+}
+
+.careers--08 .sec__label {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  text-align: center;
+}
+.careers--08 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+  text-align: center;
+}
+.careers--08 .sec__sub {
+  margin-top: var(--space-24);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  color: var(--fg);
+  text-align: center;
+}
+
+.careers--08 .careers__list { margin-top: var(--space-72); }
+.careers--08 .careers__dept {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+.careers--08 .careers__rows + .careers__dept { margin-top: var(--space-48); }
+.careers--08 .careers__rows {
+  display: grid;
+  row-gap: var(--space-32);
+  margin-top: var(--space-24);
+}
+.careers--08 .careers__row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  column-gap: var(--space-24);
+  min-height: var(--row-h);
+  padding-inline: var(--space-48);
+  background: var(--surface);
+  border-radius: var(--radius-media);
+}
+.careers--08 .careers__row:hover .careers__go { background: var(--fg); color: var(--bg); }
+.careers--08 .careers__type {
+  min-width: var(--type-w);
+  padding: var(--space-8) var(--space-16);
+  border: 1px solid var(--fg);
+  border-radius: var(--radius-pill);
+  text-align: center;
+  background: var(--bg);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  white-space: nowrap;
+}
+.careers--08 .careers__role {
+  font-size: var(--fs-22);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+}
+.careers--08 .careers__place {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  white-space: nowrap;
+}
+.careers--08 .careers__go {
+  display: grid;
+  place-items: center;
+  width: var(--go-d);
+  height: var(--go-d);
+  border-radius: 50%;
+  background: var(--bg);
+  font-size: var(--fs-14);
+  line-height: var(--lh-none);
+}
+
+.careers--08 .careers__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+  text-align: center;
+}
+
+@media (min-width: 769px) {
+  .careers--08 .sec__statement { grid-column: 2 / 12; }
+  .careers--08 .sec__sub { grid-column: 3 / 11; }
+  .careers--08 .careers__list { grid-column: 2 / 12; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .careers--08 .sec__statement,
+  .careers--08 .careers__list { grid-column: 1 / 13; }
+  .careers--08 .careers__row { padding-inline: var(--space-32); }
+}
+
+@media (max-width: 768px) {
+  .careers--08 .sec__statement { font-size: var(--fs-32); }
+  .careers--08 .sec__statement br { display: none; }
+  .careers--08 .sec__sub { font-size: var(--fs-22); }
+  .careers--08 .careers__row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: var(--space-8);
+    min-height: 0;
+    padding: var(--space-24);
+  }
+  .careers--08 .careers__type { min-width: 0; grid-column: 1 / -1; grid-row: 1; justify-self: start; }
+  .careers--08 .careers__role { grid-column: 1 / 2; grid-row: 2; }
+  .careers--08 .careers__place { grid-column: 1 / 2; grid-row: 3; white-space: normal; }
+  .careers--08 .careers__go { grid-column: 2 / 3; grid-row: 2 / 4; align-self: center; }
+}

@@ -1,0 +1,81 @@
+/* ==========================================================================
+   회사 소개 · 오피스 11 도시 · 시각 행 + 오른쪽 정사각 사진 — 참고: Edenspiekermann (Get in touch)
+   제목 1~11칸 · 소개 1~5칸 → 행(중첩 12칸): 도시·시각 1~4칸 · 정보 5~8칸 · 정사각 사진 9~12칸 · 뒤: 채용 한 줄
+   ========================================================================== */
+.pat {
+  --row-gap-1: var(--space-96);
+  --row-gap-2: var(--space-72);
+}
+
+.office--11 .sec__statement {
+  font-family: var(--font-serif);
+  font-size: var(--fs-display-2);
+  line-height: var(--lh-none);
+}
+.office--11 .office__sans {
+  font-family: var(--font-sans);
+  font-weight: var(--fw-medium);
+}
+.office--11 .office__lede {
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-body);
+}
+
+.office--11 .office__row {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  align-items: start;
+  margin-top: var(--row-gap-2);
+}
+.office--11 .office__lede + .office__row { margin-top: var(--row-gap-1); }
+
+.office--11 .office__when { grid-column: 1 / 5; }
+.office--11 .office__info { grid-column: 5 / 9; }
+.office--11 .office__row .sec__media {
+  grid-column: 9 / 13;
+  border-radius: var(--radius-media);
+}
+.office--11 .office__city,
+.office--11 .office__time {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-tight);
+}
+.office--11 .office__info {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-body);
+  overflow-wrap: anywhere;
+}
+.office--11 .office__addr a { text-decoration: underline; text-underline-offset: var(--space-4); }
+.office--11 .office__reach,
+.office--11 .office__person { margin-top: var(--space-24); }
+
+.office--11 .office__next {
+  margin-top: var(--space-96);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .office--11 .sec__statement { grid-column: 1 / 12; }
+  .office--11 .office__lede { grid-column: 1 / 6; }
+}
+
+@media (max-width: 1200px) {
+  .office--11 .sec__statement br { display: none; }
+}
+.office--11 .sec__statement:lang(en) br { display: none; }
+
+@media (max-width: 768px) {
+  .office--11 .office__row { grid-template-columns: minmax(0, 1fr); }
+  .office--11 .office__when,
+  .office--11 .office__info,
+  .office--11 .office__row .sec__media { grid-column: 1 / -1; }
+  .office--11 .office__info { margin-top: var(--space-24); }
+  .office--11 .office__row .sec__media { margin-top: var(--space-24); }
+}

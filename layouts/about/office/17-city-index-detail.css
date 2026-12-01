@@ -1,0 +1,123 @@
+/* ==========================================================================
+   회사 소개 · 오피스 17 도시 목록 + 고른 오피스 상세 — 참고: Design Bridge and Partners, Koto
+   어두운 면 · 도시 목록 1~3칸(영도 선택) · 상세 4~12칸: 인사 → 소개 → 잘하는 일 2×2 → 담당자 2 → 주소 · 연락처
+   ========================================================================== */
+.pat {
+  --face-w: 211px;
+}
+
+.office--17 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.office--17 .office__index { align-self: start; }
+.office--17 .office__index li + li { margin-top: var(--space-8); }
+.office--17 .office__index a {
+  display: inline-block;
+  font-size: var(--fs-32);
+  line-height: var(--lh-tight);
+  color: var(--fg-inverse-muted);
+}
+.office--17 .office__index a:hover,
+.office--17 .office__index a[aria-current] { color: var(--fg-inverse); }
+.office--17 .office__dot {
+  display: inline-block;
+  width: var(--dot-size);
+  height: var(--dot-size);
+  margin-right: var(--space-8);
+  border-radius: 50%;
+  background: currentColor;
+  vertical-align: middle;
+}
+
+.office--17 .office__hello {
+  font-size: var(--fs-72);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.office--17 .office__intro {
+  margin-top: var(--space-48);
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+.office--17 .office__dim { color: var(--fg-inverse-muted); }
+
+.office--17 .office__h {
+  margin-top: var(--space-72);
+  font-size: var(--fs-32);
+  letter-spacing: var(--ls-heading);
+}
+.office--17 .office__skills,
+.office--17 .office__people,
+.office--17 .office__find {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-32) var(--grid-gap);
+}
+.office--17 .office__skills,
+.office--17 .office__people { margin-top: var(--space-24); }
+.office--17 .office__t,
+.office--17 .office__d,
+.office--17 .office__role,
+.office--17 .office__name {
+  display: block;
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.office--17 .office__d,
+.office--17 .office__role {
+  font-weight: var(--fw-light);
+  color: var(--fg-inverse-muted);
+}
+.office--17 .office__people .ph { width: min(var(--face-w), 100%); }
+.office--17 .office__role { margin-top: var(--space-16); }
+
+.office--17 .office__find { margin-top: var(--space-72); }
+.office--17 .office__find .office__h { margin-top: 0; }
+.office--17 .office__p {
+  margin-top: var(--space-12);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.office--17 .office__a {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.office--17 .office__a:hover { color: var(--fg-inverse-muted); }
+
+.office--17 .office__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-14);
+  color: var(--fg-inverse-muted);
+}
+
+@media (min-width: 769px) {
+  .office--17 .office__index { grid-column: 1 / 4; }
+  .office--17 .office__detail { grid-column: 4 / 13; }
+}
+
+@media (max-width: 1200px) {
+  .office--17 .office__hello { font-size: var(--fs-48); }
+  .office--17 .office__intro { font-size: var(--fs-32); }
+  .office--17 .office__intro br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .office--17 .office__index {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-8) var(--space-16);
+  }
+  .office--17 .office__index li + li { margin-top: 0; }
+  .office--17 .office__index a { font-size: var(--fs-18); }
+  .office--17 .office__detail { margin-top: var(--space-48); }
+  .office--17 .office__skills,
+  .office--17 .office__people,
+  .office--17 .office__find { grid-template-columns: minmax(0, 1fr); }
+  .office--17 .office__h { margin-top: var(--space-48); }
+  .office--17 .office__find { margin-top: var(--space-48); }
+}

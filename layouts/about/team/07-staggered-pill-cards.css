@@ -1,0 +1,92 @@
+/* ==========================================================================
+   회사 소개 · 팀 07 엇갈린 4열 카드 + 이름 알약 — 참고: Humaan
+   문장 1~8칸 → 카드 4열(1~12칸, 1 · 3열이 120px 아래) → 다음 섹션 줄. 769~1200px 알약 모서리 카드형, 모바일 2열
+   ========================================================================== */
+.pat {
+  --pill-gap: var(--space-8);
+}
+
+.team--07 .sec__statement {
+  font-size: var(--fs-72);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+}
+
+.team--07 .team__cols {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  align-items: start;
+  margin-top: var(--space-96);
+}
+.team--07 .team__stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+.team--07 .team__col--drop { margin-top: var(--space-120); }
+
+.team--07 .team__card { position: relative; }
+.team--07 .team__card .ph { border-radius: var(--radius-media); }
+
+.team--07 .team__pill {
+  position: absolute;
+  left: var(--space-24);
+  bottom: var(--space-24);
+  max-width: calc(100% - var(--space-48));
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--pill-gap);
+  padding: var(--space-4) var(--space-16) var(--space-4) var(--space-4);
+  background: var(--bg);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.team--07 .team__chip {
+  padding: var(--space-4) var(--space-12);
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+  border-radius: var(--radius-pill);
+}
+
+.team--07 .team__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .team--07 .sec__statement { grid-column: 1 / 9; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .team--07 .sec__statement { grid-column: 1 / -1; }
+  .team--07 .team__pill {
+    left: var(--space-12);
+    bottom: var(--space-12);
+    max-width: calc(100% - var(--space-24));
+    border-radius: var(--radius-card);
+  }
+}
+
+@media (max-width: 1200px) {
+  .team--07 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .team--07 .sec__statement { font-size: var(--fs-48); }
+  .team--07 .team__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-12); margin-top: var(--space-72); }
+  .team--07 .team__stack { gap: var(--space-12); }
+  .team--07 .team__col--drop { margin-top: var(--space-48); }
+  .team--07 .team__card .ph { border-radius: var(--radius-card); }
+  .team--07 .team__pill {
+    left: var(--space-8);
+    bottom: var(--space-8);
+    max-width: calc(100% - var(--space-16));
+    border-radius: var(--radius-card);
+  }
+}

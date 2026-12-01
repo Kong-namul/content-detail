@@ -1,0 +1,63 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 09 큰 문장 + 정사각 로고 타일 — 참고: Humaan (About)
+   세 줄 문장 1~9칸 → 정사각 타일 다섯(12칸을 나눔) → 알약 버튼 → 뒤: 마무리 한 줄
+   ========================================================================== */
+.pat {
+  --tile-min-m: 104px;
+}
+
+.awards--09 .sec__statement {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+}
+
+.awards--09 .awards__tiles {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-8);
+  margin-top: var(--space-96);
+}
+.awards--09 .awards__tiles li {
+  display: grid;
+  place-content: center;
+  place-items: center;
+  gap: var(--space-8);
+  aspect-ratio: 1 / 1;
+  padding: var(--space-16);
+  background: var(--surface);
+  border-radius: var(--radius-media);
+  text-align: center;
+}
+.awards--09 .awards__mark {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-display);
+}
+.awards--09 .awards__mark-sub {
+  display: block;
+  text-align: center;
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.awards--09 .sec__btn { margin-top: var(--space-32); }
+.awards--09 .awards__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-22);
+}
+
+@media (min-width: 769px) {
+  .awards--09 .sec__statement { grid-column: 1 / 10; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .awards--09 .awards__mark { font-size: var(--fs-24); }
+}
+
+@media (max-width: 768px) {
+  .awards--09 .sec__statement br { display: none; }
+  .awards--09 .awards__tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: var(--space-48); }
+  .awards--09 .awards__tiles li { aspect-ratio: auto; min-height: var(--tile-min-m); }
+  .awards--09 .awards__mark { font-size: var(--fs-22); }
+}

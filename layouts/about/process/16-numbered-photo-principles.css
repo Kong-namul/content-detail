@@ -1,0 +1,73 @@
+/* ==========================================================================
+   일하는 방식 · 16 번호 원칙 + 세로 사진 — 참고: Clay About
+   제목 → 원칙 셋(번호·제목·문단 왼쪽 1~6칸, 3:4 사진 오른쪽 8~12칸, 사진이 번호보다 위에서 시작) → 다음 섹션 첫 줄
+   ========================================================================== */
+.pat {
+  --why-num-top: var(--space-120);     /* 번호를 사진보다 아래로 내리는 만큼 */
+  --why-num-top-t: var(--space-48);
+}
+
+.process--16 .sec__statement {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+.process--16 .process__why {
+  margin-top: var(--space-48);
+  list-style: none;
+  padding: 0;
+}
+.process--16 .process__why-item {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+}
+.process--16 .process__why-item + .process__why-item { margin-top: var(--space-48); }
+.process--16 .process__num {
+  margin-top: var(--why-num-top);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  color: var(--fg-muted);
+}
+.process--16 .process__why-title {
+  margin-top: var(--space-24);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+.process--16 .process__why-text { margin-top: var(--space-32); }
+.process--16 .process__why-text p {
+  font-size: var(--fs-22);
+  line-height: var(--lh-body-l);
+}
+.process--16 .process__why-text p + p { margin-top: var(--space-24); }
+.process--16 .process__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .process--16 .process__num { grid-column: 1 / 7; grid-row: 1; }
+  .process--16 .process__why-title { grid-column: 1 / 7; grid-row: 2; }
+  .process--16 .process__why-text { grid-column: 1 / 6; grid-row: 3; }
+  .process--16 .process__why-item .ph { grid-column: 8 / -1; grid-row: 1 / 5; align-self: start; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .process--16 .process__num { margin-top: var(--why-num-top-t); }
+  .process--16 .process__why-title { font-size: var(--fs-32); }
+  .process--16 .process__why-text { grid-column: 1 / 7; }
+  .process--16 .process__why-text p { font-size: var(--fs-18); }
+}
+
+@media (max-width: 768px) {
+  .process--16 .process__why-item { grid-template-columns: minmax(0, 1fr); }
+  .process--16 .process__num { margin-top: 0; }
+  .process--16 .process__why-title { font-size: var(--fs-32); }
+  .process--16 .process__why-item .ph { margin-top: var(--space-32); aspect-ratio: 4 / 3; }
+  .process--16 .process__why-item + .process__why-item { margin-top: var(--space-72); }
+}

@@ -17,7 +17,7 @@ python3 -m http.server 8000
 첫 화면은 탭 네 개로 나뉩니다.
 
 - **상세 페이지** (`index.html`) — 프로젝트 상세 페이지 템플릿 5종
-- **프로젝트 상세 블록** (`blocks.html`) · **홈페이지 섹션** (`home.html`) · **회사 소개** (`about.html`) — 레이아웃 라이브러리. 섹션 종류마다 실제 사이트에서 관찰한 배치를 패턴 한 페이지씩 실제 크기로 재현하고, 도식·실제 사이트 측정값·참고 사이트 링크를 붙였습니다. 지금은 프로젝트 상세 블록 8종(패턴 142개)과 홈페이지 섹션 9종(패턴 161개)이 있습니다. 회사 소개 섹션은 준비 중입니다.
+- **프로젝트 상세 블록** (`blocks.html`) · **홈페이지 섹션** (`home.html`) · **회사 소개** (`about.html`) — 레이아웃 라이브러리. 섹션 종류마다 실제 사이트에서 관찰한 배치를 패턴 한 페이지씩 실제 크기로 재현하고, 도식·실제 사이트 측정값·참고 사이트 링크를 붙였습니다. 지금은 프로젝트 상세 블록 8종(패턴 142개), 홈페이지 섹션 9종(패턴 161개), 회사 소개 섹션 6종(패턴 109개)이 있습니다.
 
 모든 페이지 안에서 상단 `KOR | ENG`로 언어를 바꿀 수 있습니다.
 
@@ -49,7 +49,7 @@ docs/                       리서치, 설계, 구현 계획, 패턴 작성 가�
 
 ## 홈페이지 섹션 · 인트로 처음 12종 (`layouts/home/intro/`)
 
-인트로는 13~17번이 더 있습니다. 다른 종류의 패턴 목록은 각 목록 페이지(`blocks.html`, `home.html`)에서 봅니다.
+인트로는 13~17번이 더 있습니다. 다른 종류의 패턴 목록은 각 목록 페이지(`blocks.html`, `home.html`, `about.html`)에서 봅니다.
 
 | # | 배치 | 참고 |
 |---|---|---|
@@ -91,3 +91,4 @@ python3 tools/catalog.py        # 패턴을 더하거나 이름을 바꾼 뒤 �
 - [레이아웃 패턴 작성 가이드](docs/layout-pattern-guide.md)
 - 리서치: 프로젝트 상세 블록 종류별 배치 — [커버](docs/research/layouts/cover.md) · [개요·메타](docs/research/layouts/overview.md) · [본문](docs/research/layouts/narrative.md) · [이미지 갤러리](docs/research/layouts/gallery.md) · [성과 숫자](docs/research/layouts/results.md) · [인용](docs/research/layouts/quote.md) · [크레딧·팀](docs/research/layouts/credits.md) · [다음 프로젝트](docs/research/layouts/next.md)
 - 리서치: 홈페이지 섹션 종류별 배치 — [히어로](docs/research/layouts/hero.md) · [인트로 13~17](docs/research/layouts/intro.md) · [서비스·역량](docs/research/layouts/services.md) · [작업 목록](docs/research/layouts/work.md) · [숫자·성과](docs/research/layouts/stats.md) · [클라이언트 로고](docs/research/layouts/clients.md) · [후기](docs/research/layouts/testimonials.md) · [CTA·문의](docs/research/layouts/cta.md) · [푸터](docs/research/layouts/footer.md)
+- 리서치: 회사 소개 섹션 종류별 배치 — [팀](docs/research/layouts/team.md) · [일하는 방식](docs/research/layouts/process.md) · [연혁](docs/research/layouts/history.md) · [수상·언론](docs/research/layouts/awards.md) · [채용](docs/research/layouts/careers.md) · [오피스](docs/research/layouts/office.md)

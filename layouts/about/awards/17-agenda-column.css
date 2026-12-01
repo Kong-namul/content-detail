@@ -1,0 +1,86 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 17 소개 그리드 속 행사 일정 열 — 참고: Porto Rocha (About)
+   회색 벤토 세 단: 스튜디오 · 시계 · 소개 1~3칸 / 하는 일 + 대표 둘 4~9칸 / 행사 일정 10~12칸 (모두 14px) → 링크 한 줄
+   ========================================================================== */
+.pat {
+  --bento-r: 6px;
+}
+
+.awards--17 .awards__cell {
+  padding: var(--space-16);
+  border-radius: var(--bento-r);
+  background: var(--surface);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+
+.awards--17 .awards__studio {
+  margin-block: var(--space-24);
+  font-weight: var(--fw-semibold);
+  text-align: center;
+}
+.awards--17 .awards__clock { text-align: center; }
+.awards--17 .awards__about-label { margin-top: var(--space-48); color: var(--fg-muted); }
+.awards--17 .awards__about { margin-top: var(--space-4); }
+
+.awards--17 .awards__offer-label,
+.awards--17 .awards__events-label { color: var(--fg-muted); }
+.awards--17 .awards__offer {
+  margin-top: var(--space-8);
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.awards--17 .awards__people {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-8);
+  margin-top: var(--space-24);
+}
+.awards--17 .awards__name { margin-top: var(--space-8); }
+.awards--17 .awards__role { color: var(--fg-muted); }
+
+.awards--17 .awards__agenda { margin-top: var(--space-12); }
+.awards--17 .awards__agenda a {
+  display: block;
+  padding-block: var(--space-12);
+  border-top: 1px solid var(--line);
+}
+.awards--17 .awards__top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-8);
+}
+.awards--17 .awards__date,
+.awards--17 .awards__speakers,
+.awards--17 .awards__place { color: var(--fg-muted); }
+.awards--17 .awards__speakers,
+.awards--17 .awards__place { display: block; }
+.awards--17 .awards__place { padding-left: var(--space-16); }
+
+.awards--17 .awards__next {
+  margin-top: var(--space-48);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .awards--17 .awards__cell--left { grid-column: 1 / 4; }
+  .awards--17 .awards__cell--mid { grid-column: 4 / 10; }
+  .awards--17 .awards__cell--events { grid-column: 10 / 13; align-self: start; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .awards--17 .awards__cell--left { grid-column: 1 / 5; }
+  .awards--17 .awards__cell--mid { grid-column: 5 / 13; }
+  .awards--17 .awards__cell--events { grid-column: 1 / 13; margin-top: var(--space-8); }
+  .awards--17 .awards__agenda {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+}
+
+@media (max-width: 768px) {
+  .awards--17 .awards__cell + .awards__cell { margin-top: var(--space-8); }
+}

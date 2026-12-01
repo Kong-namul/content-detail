@@ -1,0 +1,88 @@
+/* ==========================================================================
+   회사 소개 · 팀 18 가운데 이름 구름 + 마우스 올린 사진 — 참고: Koto
+   가운데 두 줄 문장 3~10칸 → 이름 38개 가운데 정렬 흐름 3~10칸 (한 명 올린 상태: 사진 + 도시 라벨이 이름 위에 뜸) → 가운데 필터 칩 → 가는 선 + 다음 섹션 문장
+   ========================================================================== */
+.pat {
+  --peek-x: 44%;
+  --peek-x-t: 40%;
+  --peek-y: 96px;
+  --peek-w: 170px;
+  --cloud-room: 220px;
+}
+
+.team--18 .sec__statement {
+  text-align: center;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-tight);
+}
+
+.team--18 .team__cloud {
+  position: relative;
+  margin-top: var(--space-120);
+  padding-bottom: var(--cloud-room);
+}
+.team--18 .team__names {
+  text-align: center;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+.team--18 .team__n {
+  margin-inline: var(--space-8);
+  white-space: nowrap;
+}
+.team--18 .team__n--on { color: var(--fg); }
+
+.team--18 .team__peek {
+  position: absolute;
+  left: var(--peek-x);
+  top: var(--peek-y);
+  width: var(--peek-w);
+}
+.team--18 .team__where {
+  margin-top: var(--space-8);
+  text-align: center;
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+.team--18 .sec__chips {
+  justify-content: center;
+  margin-top: var(--space-72);
+}
+
+.team--18 .team__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-32);
+  line-height: var(--lh-tight);
+}
+
+@media (min-width: 769px) {
+  .team--18 .sec__statement,
+  .team--18 .team__cloud { grid-column: 3 / 11; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .team--18 .sec__statement,
+  .team--18 .team__cloud { grid-column: 2 / 12; }
+  .team--18 .team__peek { left: var(--peek-x-t); }
+}
+
+@media (max-width: 1200px) {
+  .team--18 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .team--18 .sec__statement { font-size: var(--fs-24); }
+  .team--18 .team__names { font-size: var(--fs-14); }
+  .team--18 .team__cloud { padding-bottom: 0; }
+  .team--18 .team__peek {
+    position: static;
+    width: min(var(--peek-w), 50%);
+    margin: var(--space-24) auto 0;
+  }
+}

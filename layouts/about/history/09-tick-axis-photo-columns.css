@@ -1,0 +1,111 @@
+/* ==========================================================================
+   회사 소개 · 연혁 09 눈금 축 + 사진 기둥 가로 흐름 — 참고: Pentabreed
+   검정 면 · 대문자 제목 + 1px 선 → 눈금 축이 기둥 사이를 건너 이어지고 기둥 셋이 옆으로 흐름(셋째 잘림)
+   ========================================================================== */
+.pat {
+  --tl-col-w: min(527px, 40%);
+  --tl-tick-h: 12px;
+  --tl-tick-gap: 40px;
+}
+
+.history--09 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.history--09 .history__heading {
+  padding-bottom: var(--space-24);
+  border-bottom: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-heading);
+  text-transform: uppercase;
+}
+
+.history--09 .history__track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: var(--tl-col-w);
+  column-gap: var(--space-48);
+  align-items: start;
+  margin-top: var(--space-48);
+  margin-right: calc(var(--gutter) * -1);
+  overflow: hidden;
+}
+
+.history--09 .history__axis {
+  display: flex;
+  align-items: flex-end;
+  height: var(--space-72);
+}
+.history--09 .history__mark {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+}
+.history--09 .history__tri {
+  margin-top: var(--space-8);
+  font-size: var(--fs-14);
+}
+.history--09 .history__tick {
+  height: var(--tl-tick-h);
+  margin-right: calc(var(--space-48) * -1);
+  background: repeating-linear-gradient(90deg, var(--fg-inverse-muted) 0 1px, transparent 1px var(--tl-tick-gap));
+}
+
+.history--09 .history__photo {
+  margin-top: var(--space-32);
+  border-radius: var(--radius-card);
+}
+.history--09 .history__year {
+  margin-top: var(--space-32);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.history--09 .history__items { margin-top: var(--space-12); }
+.history--09 .history__items li {
+  position: relative;
+  padding-left: var(--space-24);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.history--09 .history__items li::before {
+  content: "·";
+  position: absolute;
+  left: 0;
+}
+.history--09 .history__photo + .history__year { margin-top: var(--space-32); }
+.history--09 .history__items + .history__photo { margin-top: var(--space-48); }
+
+.history--09 .history__next {
+  margin-top: var(--space-96);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--fg-inverse-muted);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .history--09 .history__items li { font-size: var(--fs-18); }
+}
+
+@media (max-width: 768px) {
+  .history--09 .history__heading { font-size: var(--fs-24); }
+  .history--09 .history__track {
+    grid-auto-flow: row;
+    grid-auto-columns: auto;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-48);
+    margin-right: 0;
+    overflow: visible;
+  }
+  .history--09 .history__tick { margin-right: 0; }
+  .history--09 .history__year { font-size: var(--fs-32); }
+  .history--09 .history__items li { font-size: var(--fs-18); }
+}

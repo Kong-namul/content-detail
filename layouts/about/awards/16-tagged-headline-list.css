@@ -1,0 +1,74 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 16 분류 태그 헤드라인 목록 + 매체 로고 — 참고: DNCO (News) · Pentagram (News)
+   제목 1~6칸 + 거르개 7~12칸 → 줄마다 위 선 · 분류 + 제목 1~7칸, 매체 로고 10~12칸 → 더 보기
+   ========================================================================== */
+.awards--16 .awards__title {
+  font-size: var(--fs-48);
+  line-height: var(--lh-none);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-display);
+}
+
+.awards--16 .awards__filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-flow: column;
+  grid-template-rows: repeat(3, auto);
+  column-gap: var(--grid-gap);
+  row-gap: var(--space-8);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.awards--16 .awards__filters a[aria-current="true"] { color: var(--fg); }
+
+.awards--16 .awards__list { margin-top: var(--space-96); }
+.awards--16 .awards__list li {
+  align-items: center;
+  padding-block: var(--space-24);
+  border-top: 1px solid var(--line);
+}
+.awards--16 .awards__tag {
+  display: block;
+  font-size: var(--fs-18);
+  color: var(--fg-muted);
+}
+.awards--16 .awards__headline {
+  display: block;
+  margin-top: var(--space-4);
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+
+.awards--16 .awards__more {
+  display: inline-block;
+  justify-self: start;
+  margin-top: var(--space-48);
+  font-size: var(--fs-18);
+  text-decoration: underline;
+}
+
+@media (min-width: 769px) {
+  .awards--16 .awards__title { grid-column: 1 / 7; grid-row: 1; }
+  .awards--16 .awards__filters { grid-column: 7 / 13; grid-row: 1; align-self: start; }
+  .awards--16 .awards__list li {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .awards--16 .awards__text { grid-column: 1 / 8; }
+  .awards--16 .awards__list .ph { grid-column: 10 / 13; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .awards--16 .awards__text { grid-column: 1 / 9; }
+  .awards--16 .awards__list .ph { grid-column: 9 / 13; }
+  .awards--16 .awards__headline { font-size: var(--fs-24); }
+}
+
+@media (max-width: 768px) {
+  .awards--16 .awards__filters { margin-top: var(--space-24); }
+  .awards--16 .awards__list { margin-top: var(--space-48); }
+  .awards--16 .awards__headline { font-size: var(--fs-22); }
+  .awards--16 .awards__list .ph { width: 50%; margin-top: var(--space-16); }
+}

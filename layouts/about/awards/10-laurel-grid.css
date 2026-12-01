@@ -1,0 +1,54 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 10 월계관 로고 그리드 — 참고: AKQA (About), Halo Lab (About)
+   가운데 정렬 세 줄 제목 → 4열 × 2줄 월계관 그리드(12칸을 3칸씩) → 뒤: 마무리 질문 한 줄
+   ========================================================================== */
+.pat {
+  --laurel-w: 240px;
+}
+
+.awards--10 { text-align: center; }
+
+.awards--10 .awards__title {
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+  color: var(--fg);
+}
+.awards--10 .awards__title span { display: block; }
+.awards--10 .awards__title:lang(en) { text-transform: uppercase; }
+.awards--10 .awards__title .awards__title-a { font-family: var(--font-serif); }
+
+.awards--10 .awards__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  row-gap: var(--space-96);
+  align-items: start;
+  margin-top: var(--space-120);
+}
+.awards--10 .awards__laurel {
+  width: min(var(--laurel-w), 100%);
+  margin-inline: auto;
+}
+.awards--10 .awards__name {
+  margin-top: var(--space-24);
+  font-family: var(--font-serif);
+  font-size: var(--fs-22);
+}
+.awards--10 .awards__works { margin-top: var(--space-12); }
+.awards--10 .awards__works li {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+.awards--10 .awards__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-18);
+}
+
+@media (max-width: 768px) {
+  .awards--10 .awards__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-48); margin-top: var(--space-72); }
+  .awards--10 .awards__name { font-size: var(--fs-18); }
+}

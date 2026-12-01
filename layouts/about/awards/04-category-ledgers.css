@@ -1,0 +1,79 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 04 분류 제목 + 횟수 장부 (수상 · 기사 · 강연) — 참고: Lusion
+   분류 이름 1~6칸 · 합계 7~12칸 위 · 장부 7~12칸 아래(5 : 2 : 6) · 분류 사이 120px · 어두운 바탕
+   ========================================================================== */
+.awards--04 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+.awards--04 ul { margin: 0; padding: 0; list-style: none; }
+.awards--04 p { margin: 0; }
+
+.awards--04 .awards__cat + .awards__cat { margin-top: var(--space-120); }
+
+.awards--04 .awards__cat-title {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.awards--04 .awards__cat-title:lang(en) { text-transform: uppercase; }
+
+.awards--04 .awards__cat-total {
+  font-size: var(--fs-32);
+  line-height: var(--lh-none);
+  font-variant-numeric: tabular-nums;
+}
+.awards--04 .awards__mark {
+  margin-right: var(--space-16);
+  font-size: var(--fs-24);
+  color: var(--fg-inverse-muted);
+}
+
+.awards--04 .awards__ledger li {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 2fr) minmax(0, 6fr);
+  column-gap: var(--space-16);
+  padding-block: var(--space-4);
+}
+.awards--04 .awards__ledger .awards__first { margin-top: var(--space-16); }
+.awards--04 .awards__a,
+.awards--04 .awards__b,
+.awards--04 .awards__c {
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.awards--04 .awards__b { font-variant-numeric: tabular-nums; }
+
+.awards--04 .awards__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .awards--04 .awards__cat {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .awards--04 .awards__cat-title { grid-column: 1 / 7; grid-row: 1 / span 2; }
+  .awards--04 .awards__cat-total { grid-column: 7 / 13; grid-row: 1; }
+  .awards--04 .awards__ledger { grid-column: 7 / 13; grid-row: 2; margin-top: var(--space-48); }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .awards--04 .awards__cat-title { grid-column: 1 / 5; }
+  .awards--04 .awards__cat-total,
+  .awards--04 .awards__ledger { grid-column: 5 / 13; }
+}
+
+@media (max-width: 768px) {
+  .awards--04 .awards__cat-title { font-size: var(--fs-32); }
+  .awards--04 .awards__cat-total { margin-top: var(--space-8); }
+  .awards--04 .awards__ledger { margin-top: var(--space-24); }
+  .awards--04 .awards__ledger li {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding-block: var(--space-8);
+  }
+  .awards--04 .awards__c { grid-column: 1 / -1; color: var(--fg-inverse-muted); }
+}

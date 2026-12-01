@@ -1,0 +1,53 @@
+/* ==========================================================================
+   회사 소개 · 일하는 방식 15 왼쪽 제목 + 오른쪽 가치 목록 — 참고: Significa, 14islands, Planetary
+   두 줄 제목 1~5칸 · 가치 다섯 개 8~12칸이 같은 줄에 서고(위 괘선으로 나뉨) → 다음 섹션 줄
+   ========================================================================== */
+.process--15 .process__title {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+
+.process--15 .process__values {
+  margin-top: var(--space-48);
+  list-style: none;
+}
+.process--15 .process__value {
+  padding-block: var(--space-32);
+  border-top: 1px solid var(--line);
+}
+.process--15 .process__value:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+.process--15 .process__value-name,
+.process--15 .process__value-text {
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.process--15 .process__value-name { font-weight: var(--fw-semibold); }
+.process--15 .process__value-text { font-weight: var(--fw-regular); }
+
+.process--15 .process__next {
+  margin-top: var(--space-120);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .process--15 .process__title { grid-column: 1 / 6; grid-row: 1; align-self: start; }
+  .process--15 .process__values { grid-column: 8 / -1; grid-row: 1; margin-top: 0; }
+  .process--15 .process__value { padding-block: var(--space-48); }
+  .process--15 .process__value:first-child { padding-block: 0 var(--space-48); }
+  .process--15 .process__value-name,
+  .process--15 .process__value-text { font-size: var(--fs-24); }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .process--15 .process__title { font-size: var(--fs-32); }
+  .process--15 .process__values { grid-column: 7 / -1; }
+  .process--15 .process__value-name,
+  .process--15 .process__value-text { font-size: var(--fs-22); }
+}

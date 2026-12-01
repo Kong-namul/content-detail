@@ -1,0 +1,87 @@
+/* ==========================================================================
+   회사 소개 · 채용 15 괘선 2열 복지 목록 — 참고: Big Human (Careers), ustwo (Join us)
+   위 가는 선 → 라벨 1~6칸 + 문단 7~12칸(같은 32px) → 복지 2열 목록(칸마다 윗선 + 아이콘 자리 + 이름) → 가운데 알약 버튼
+   ========================================================================== */
+.pat {
+  --perk-icon: 64px;
+  --perk-icon-m: 48px;
+  --perk-icon-col: 136px;
+  --perk-icon-col-t: 88px;
+  --perk-icon-col-m: 72px;
+}
+
+.careers--15 .careers__rule {
+  height: 0;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid var(--fg);
+}
+
+.careers--15 .sec__label,
+.careers--15 .careers__lead {
+  margin-top: var(--space-24);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+
+.careers--15 .careers__perks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-32);
+  row-gap: var(--space-72);
+  margin-top: var(--space-120);
+}
+.careers--15 .careers__perks li {
+  display: grid;
+  grid-template-columns: var(--perk-icon-col) minmax(0, 1fr);
+  align-items: start;
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+}
+.careers--15 .careers__icon {
+  width: var(--perk-icon);
+  padding: 0;
+}
+.careers--15 .careers__perk {
+  font-size: var(--fs-32);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+
+.careers--15 .careers__next {
+  justify-self: center;
+  margin-top: var(--space-96);
+}
+
+@media (min-width: 769px) {
+  .careers--15 .sec__label { grid-column: 1 / 7; }
+  .careers--15 .careers__lead { grid-column: 7 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .careers--15 .careers__lead br { display: none; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .careers--15 .careers__perks { margin-top: var(--space-96); }
+  .careers--15 .careers__perks li { grid-template-columns: var(--perk-icon-col-t) minmax(0, 1fr); }
+  .careers--15 .careers__icon { width: var(--perk-icon-m); }
+  .careers--15 .careers__perk { font-size: var(--fs-24); }
+}
+
+@media (max-width: 768px) {
+  .careers--15 .sec__label,
+  .careers--15 .careers__lead { font-size: var(--fs-24); }
+  .careers--15 .careers__lead { margin-top: var(--space-8); }
+  .careers--15 .careers__perks {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-32);
+    margin-top: var(--space-72);
+  }
+  .careers--15 .careers__perks li { grid-template-columns: var(--perk-icon-col-m) minmax(0, 1fr); }
+  .careers--15 .careers__icon { width: var(--perk-icon-m); }
+  .careers--15 .careers__perk { font-size: var(--fs-22); }
+  .careers--15 .careers__next { justify-self: start; margin-top: var(--space-72); }
+}

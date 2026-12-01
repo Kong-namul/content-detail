@@ -1,0 +1,139 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 11 횟수 로고 카드 + 펼친 아코디언 — 참고: Lazarev. (About us)
+   회색 바탕 위 흰 둥근 패널(제목 1~4칸 · 문단과 버튼 7~12칸 · 로고 카드 4열) → 시상식별 아코디언 줄(첫 줄 펼침) → 뒤: 후기 구간 첫 줄
+   ========================================================================== */
+.pat {
+  --panel-r: 8px;
+}
+
+.awards--11 { background: var(--surface); }
+
+.awards--11 .awards__panel {
+  background: var(--bg);
+  border-radius: var(--panel-r);
+  padding: var(--space-24);
+}
+.awards--11 .awards__title {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-display);
+}
+.awards--11 .awards__intro {
+  font-size: var(--fs-18);
+  line-height: var(--lh-body-l);
+}
+.awards--11 .awards__panel .sec__btn { margin-top: var(--space-16); }
+
+.awards--11 .awards__cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-16);
+  margin-top: var(--space-72);
+}
+.awards--11 .awards__cards li {
+  border: 1px solid var(--line);
+  border-radius: var(--panel-r);
+  padding: var(--space-16);
+}
+.awards--11 .awards__cards .ph { width: 50%; }
+.awards--11 .awards__card-cap {
+  display: block;
+  margin-top: var(--space-32);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+
+.awards--11 .awards__acc { margin-top: var(--space-8); }
+.awards--11 .awards__acc > li {
+  background: var(--bg);
+  border-radius: var(--panel-r);
+  padding: var(--space-24);
+}
+.awards--11 .awards__acc > li + li { margin-top: var(--space-8); }
+.awards--11 .awards__acc-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-16);
+}
+.awards--11 .awards__acc-title {
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.awards--11 .awards__acc-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: var(--space-32);
+  height: var(--space-32);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-18);
+  line-height: var(--lh-none);
+}
+
+.awards--11 .awards__acc-body {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-48);
+  row-gap: var(--space-32);
+  margin-top: var(--space-24);
+}
+.awards--11 .awards__item-name {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+.awards--11 .awards__item-meta {
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+.awards--11 .awards__thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-16);
+  margin-top: var(--space-12);
+}
+
+.awards--11 .awards__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-heading);
+}
+
+@media (min-width: 769px) {
+  .awards--11 .awards__panel {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .awards--11 .awards__title { grid-column: 1 / 5; }
+  .awards--11 .awards__intro { grid-column: 7 / 13; }
+  .awards--11 .awards__panel .sec__btn { grid-column: 7 / 13; justify-self: start; }
+  .awards--11 .awards__cards { grid-column: 1 / 13; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .awards--11 .awards__title { grid-column: 1 / 6; }
+  .awards--11 .awards__intro,
+  .awards--11 .awards__panel .sec__btn { grid-column: 6 / 13; }
+  .awards--11 .awards__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 1200px) {
+  .awards--11 .awards__title br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .awards--11 .awards__title { font-size: var(--fs-32); }
+  .awards--11 .awards__intro { margin-top: var(--space-16); }
+  .awards--11 .awards__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--space-48); }
+  .awards--11 .awards__cards .ph { width: 70%; }
+  .awards--11 .awards__acc-body { grid-template-columns: minmax(0, 1fr); }
+  .awards--11 .awards__acc-title { font-size: var(--fs-22); }
+}

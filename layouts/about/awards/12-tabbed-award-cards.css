@@ -1,0 +1,106 @@
+/* ==========================================================================
+   회사 소개 · 수상·언론 12 탭 속 수상 작업 카드 — 참고: Emotion Global (About)
+   오른쪽 위 탭 줄(수상 선택, 7~12칸) → 두 줄 문장 1~9칸 → 수상 작업 카드 3열 × 2줄 → 뒤: 연락 줄
+   ========================================================================== */
+.pat {
+  --tab-gap: var(--space-32);
+  --card-gap-m: var(--space-24);
+}
+
+.awards--12 .awards__tabs {
+  display: flex;
+  gap: var(--tab-gap);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+.awards--12 .awards__tabs a {
+  display: inline-block;
+  padding-bottom: var(--space-4);
+  border-bottom: 2px solid transparent;
+  color: var(--fg-muted);
+}
+.awards--12 .awards__tabs a:hover { color: var(--fg); }
+.awards--12 .awards__tabs a[aria-current="true"] {
+  color: var(--fg);
+  border-bottom-color: var(--fg);
+}
+
+.awards--12 .sec__statement {
+  margin-top: var(--space-72);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-body-l);
+}
+
+.awards--12 .awards__cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--space-48);
+  row-gap: var(--space-72);
+  margin-top: var(--space-96);
+}
+.awards--12 .awards__dot {
+  display: block;
+  width: var(--dot-size);
+  height: var(--dot-size);
+  margin-top: var(--space-24);
+  border-radius: var(--radius-pill);
+  background: var(--fg);
+}
+.awards--12 .awards__work {
+  margin-top: var(--space-12);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+}
+.awards--12 .awards__prizes { margin-top: var(--space-8); }
+.awards--12 .awards__prizes li {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+.awards--12 .awards__more {
+  display: inline-block;
+  margin-top: var(--space-16);
+  font-size: var(--fs-14);
+  text-decoration: underline;
+}
+
+.awards--12 .awards__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-22);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-heading);
+}
+
+@media (min-width: 769px) {
+  .awards--12 .awards__tabs { grid-column: 7 / 13; justify-self: end; }
+  .awards--12 .sec__statement { grid-column: 1 / 10; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .awards--12 .awards__cards { column-gap: var(--space-24); }
+}
+
+.awards--12 .sec__statement:lang(en) br { display: none; }
+
+@media (max-width: 1200px) {
+  .awards--12 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .awards--12 .awards__tabs {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: var(--card-gap-m);
+    font-size: var(--fs-18);
+  }
+  .awards--12 .sec__statement { margin-top: var(--space-48); font-size: var(--fs-32); }
+  .awards--12 .awards__cards {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-48);
+    margin-top: var(--space-72);
+  }
+}

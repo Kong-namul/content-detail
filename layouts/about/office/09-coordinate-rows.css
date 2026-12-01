@@ -1,0 +1,110 @@
+/* ==========================================================================
+   회사 소개 · 오피스 09 도시 행 + 연락 2×2 + 큰 좌표 — 참고: Wolff Olins
+   세리프 문장 1~10칸 → 16:9 사진(번호) → 도시 행: 도시 1~4칸 · 연락 2×2 5~12칸 · 그 아래 큰 좌표
+   ========================================================================== */
+.pat {
+  --pin-w: 0.45em;
+  --pin-gap: 0.3em;
+  --pin-rot: -45deg;
+}
+
+.office--09 .sec__statement {
+  font-family: var(--font-serif);
+  font-size: var(--fs-72);
+  line-height: var(--lh-tight);
+}
+
+.office--09 .office__slide {
+  position: relative;
+  margin-top: var(--space-96);
+}
+.office--09 .office__count {
+  position: absolute;
+  right: var(--space-24);
+  bottom: var(--space-24);
+  font-size: var(--fs-32);
+  font-variant-numeric: tabular-nums;
+  color: var(--ph-fg);
+}
+
+.office--09 .office__row {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  margin-top: var(--space-72);
+  padding-top: var(--space-48);
+  border-top: 1px solid var(--line);
+}
+.office--09 .office__slide + .office__row { margin-top: var(--space-96); }
+
+.office--09 .office__city {
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+.office--09 .office__matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-32) var(--grid-gap);
+}
+.office--09 .office__k {
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.office--09 .office__v {
+  margin-top: var(--space-12);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  overflow-wrap: anywhere;
+}
+.office--09 .office__coord {
+  margin-top: var(--space-48);
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+  font-variant-numeric: tabular-nums;
+}
+.office--09 .office__pin {
+  display: inline-block;
+  width: var(--pin-w);
+  height: var(--pin-w);
+  margin-right: var(--pin-gap);
+  border: 2px solid currentColor;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(var(--pin-rot));
+}
+
+.office--09 .office__next {
+  margin-top: var(--space-120);
+  font-family: var(--font-serif);
+  font-size: var(--fs-32);
+  text-align: center;
+}
+
+@media (min-width: 769px) {
+  .office--09 .sec__statement { grid-column: 1 / 11; }
+  .office--09 .office__city { grid-column: 1 / 5; }
+  .office--09 .office__matrix { grid-column: 5 / 13; }
+  .office--09 .office__coord { grid-column: 5 / 13; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .office--09 .office__city { grid-column: 1 / 13; margin-bottom: var(--space-32); }
+  .office--09 .office__matrix { grid-column: 1 / 13; }
+  .office--09 .office__coord { grid-column: 1 / 13; }
+}
+
+@media (max-width: 1200px) {
+  .office--09 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .office--09 .sec__statement { font-size: var(--fs-48); }
+  .office--09 .office__row { grid-template-columns: minmax(0, 1fr); }
+  .office--09 .office__city,
+  .office--09 .office__matrix,
+  .office--09 .office__coord { grid-column: 1 / -1; }
+  .office--09 .office__city { margin-bottom: var(--space-24); }
+  .office--09 .office__matrix { grid-template-columns: minmax(0, 1fr); }
+  .office--09 .office__coord { font-size: var(--fs-32); }
+}

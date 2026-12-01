@@ -1,0 +1,41 @@
+/* ==========================================================================
+   회사 소개 · 연혁 12 '~부터' 선언 + 풀블리드 사진 — 참고: North Kingdom · Fantasy
+   검정 면 · 두 줄 선언(둘째 줄 끝에 같은 크기 연도 구절) → 화면 폭 사진 → 소개 한 줄 1~7칸
+   ========================================================================== */
+.pat {
+  --since-photo-ratio-m: 4 / 3;
+}
+
+.history--12 {
+  background: var(--bg-inverse);
+  color: var(--fg-inverse);
+}
+
+.history--12 .sec__statement {
+  color: var(--fg-inverse);
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-none);
+}
+.history--12 .history__since { color: inherit; }
+
+.history--12 .sec__media {
+  width: auto;
+  margin-top: var(--space-48);
+  margin-inline: calc(var(--gutter) * -1);
+}
+
+.history--12 .history__next {
+  margin-top: var(--space-72);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+
+@media (min-width: 769px) {
+  .history--12 .history__next { grid-column: 1 / 8; }
+}
+
+@media (max-width: 768px) {
+  .history--12 .sec__media { aspect-ratio: var(--since-photo-ratio-m); }
+  .history--12 .history__next { margin-top: var(--space-48); }
+}

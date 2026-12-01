@@ -1,0 +1,93 @@
+/* ==========================================================================
+   회사 소개 · 팀 03 창립자 둘 + 소개 카드 + 팀 표 — 참고: Porto Rocha
+   3구역 대시보드: 프로젝트 카드 1~3칸 · 소개 · 창립자 둘 · 팀 표 4~9칸 · 행사 목록 10~12칸. 글자는 14px 한 크기, 위계는 흐림으로
+   ========================================================================== */
+.pat {
+  --card-r: 8px;
+  --mini-thumb: 64px;
+}
+
+.team--03 { font-size: var(--fs-14); line-height: var(--lh-snug); }
+
+.team--03 .team__intro,
+.team--03 .team__card,
+.team--03 .team__table,
+.team--03 .team__mini {
+  padding: var(--space-16);
+  border-radius: var(--card-r);
+  background: var(--surface);
+}
+
+.team--03 .team__side,
+.team--03 .team__founders,
+.team--03 .team__events { margin: 0; }
+.team--03 .team__side { display: flex; flex-direction: column; gap: var(--space-8); }
+.team--03 .team__mini {
+  display: grid;
+  grid-template-columns: var(--mini-thumb) minmax(0, 1fr);
+  column-gap: var(--space-16);
+  align-items: center;
+}
+.team--03 .team__mini .ph { grid-column: 1 / 2; padding: 0; }
+.team--03 .team__mini p { grid-column: 2 / 3; }
+.team--03 .team__mini-name,
+.team--03 .team__mini-desc { display: block; }
+.team--03 .team__mini-desc { color: var(--fg-muted); }
+
+.team--03 .team__intro-text { font-size: var(--fs-24); line-height: var(--lh-snug); letter-spacing: var(--ls-heading); }
+.team--03 .team__services { margin-top: var(--space-48); color: var(--fg-muted); }
+
+.team--03 .team__founders {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-8);
+}
+.team--03 .team__founders li { display: flex; flex-direction: column; gap: var(--space-8); }
+.team--03 .team__card { flex-grow: 1; }
+.team--03 .team__role,
+.team--03 .team__bio { color: var(--fg-muted); }
+.team--03 .team__bio { margin-top: var(--space-24); }
+
+.team--03 .team__table-h { color: var(--fg-muted); }
+.team--03 .team__row {
+  display: grid;
+  grid-template-columns: 2fr 3fr 2fr;
+  column-gap: var(--space-8);
+  padding: var(--space-12) 0;
+  border-bottom: 1px solid var(--line);
+}
+.team--03 .team__row span + span { color: var(--fg-muted); }
+
+.team--03 .team__events li { padding: var(--space-12) 0; border-top: 1px solid var(--line); }
+.team--03 .team__ev-top { display: flex; justify-content: space-between; gap: var(--space-8); }
+.team--03 .team__ev-top span + span,
+.team--03 .team__events li > p + p { color: var(--fg-muted); }
+
+.team--03 .team__next { margin-top: var(--space-48); font-size: var(--fs-18); }
+
+@media (min-width: 769px) {
+  .team--03 .team__side { grid-column: 1 / 4; grid-row: 1 / 4; }
+  .team--03 .team__intro { grid-column: 4 / 10; grid-row: 1; }
+  .team--03 .team__founders { grid-column: 4 / 10; grid-row: 2; margin-top: var(--space-8); }
+  .team--03 .team__table { grid-column: 4 / 10; grid-row: 3; margin-top: var(--space-8); }
+  .team--03 .team__events { grid-column: 10 / -1; grid-row: 1 / 4; }
+  .team--03 .team__next { grid-column: 4 / 10; grid-row: 4; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .team--03 .team__intro,
+  .team--03 .team__founders,
+  .team--03 .team__table,
+  .team--03 .team__next { grid-column: 1 / -1; }
+  .team--03 .team__side { grid-column: 1 / 7; grid-row: 5; margin-top: var(--space-48); }
+  .team--03 .team__events { grid-column: 7 / -1; grid-row: 5; margin-top: var(--space-48); }
+}
+
+@media (max-width: 768px) {
+  .team--03 .team__founders { grid-template-columns: minmax(0, 1fr); margin-top: var(--space-8); }
+  .team--03 .team__table { margin-top: var(--space-8); }
+  .team--03 .team__row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .team--03 .team__row-name { grid-column: 1 / -1; }
+  .team--03 .team__side { margin-top: var(--space-48); }
+  .team--03 .team__events { margin-top: var(--space-48); }
+}

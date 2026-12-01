@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Careers 03 Centred display roles + faded closed — About</title>
+  <link rel="alternate" hreflang="ko" href="03-centred-display-positions.ko.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="03-centred-display-positions.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../about.html#careers">← About · Careers</a>
+    <h1 class="bar__title">Careers 03 Centred display roles + faded closed</h1>
+    <p class="lang-switch"><a href="03-centred-display-positions.ko.html" hreflang="ko" lang="ko">KOR</a> | <b aria-current="true">ENG</b></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="Demo">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="Hero video placeholder">HERO VIDEO</div>
+        <p class="demo-hero__title">Raise the temperature.</p>
+      </div>
+      <div class="sec careers careers--03">
+        <p class="careers__title">Open roles(5)</p>
+        <ol class="careers__positions">
+          <li class="careers__position"><span class="careers__num">01</span><a class="careers__role" href="#">Brand Designer</a></li>
+          <li class="careers__position"><span class="careers__num">02</span><a class="careers__role" href="#">Product Designer</a></li>
+          <li class="careers__position"><span class="careers__num">03</span><a class="careers__role" href="#">Front-end Developer</a></li>
+          <li class="careers__position careers__position--closed"><span class="careers__num">Closed</span><span class="careers__role">Art Director</span></li>
+          <li class="careers__position careers__position--closed"><span class="careers__num">Closed</span><span class="careers__role">Motion Designer</span></li>
+        </ol>
+        <div class="ph r-21x9 sec__media careers__team" role="img" aria-label="Team photo placeholder">TEAM PHOTO · 21:9</div>
+      </div>
+    </section>
+    <section class="notes" aria-label="Notes">
+      <div class="notes__inner">
+        <p class="notes__lead">Use it when there are around five openings with short titles and the list itself should be the big visual of the page. Closed roles stay, faded, so the studio reads as one that keeps hiring.</p>
+        <h2 class="notes__h">Diagram</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="A centred big title spans all 12 columns, followed by centred role names split by 2px rules, each with a small number at its top left. Closed rows are faded. A full-width team photo is attached at the bottom.">
+          <rect class="dg-text" x="100" y="10" width="120" height="16"/>
+          <rect class="dg-sub" x="16" y="34" width="288" height="2"/>
+          <rect class="dg-label" x="16" y="38" width="8" height="4"/>
+          <rect class="dg-text" x="76" y="42" width="168" height="16"/>
+          <rect class="dg-sub" x="16" y="66" width="288" height="2"/>
+          <rect class="dg-label" x="16" y="70" width="8" height="4"/>
+          <rect class="dg-text" x="84" y="74" width="152" height="16"/>
+          <rect class="dg-sub" x="16" y="98" width="288" height="2"/>
+          <rect class="dg-label" x="16" y="102" width="8" height="4"/>
+          <rect class="dg-text" x="62" y="106" width="196" height="16"/>
+          <rect class="dg-sub" x="16" y="130" width="288" height="2"/>
+          <rect class="dg-label" x="16" y="134" width="14" height="4"/>
+          <rect class="dg-sub" x="96" y="138" width="128" height="16"/>
+          <rect class="dg-media" x="0" y="164" width="320" height="36"/>
+        </svg>
+        <h2 class="notes__h">Measured on the real sites</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">Site</th><th scope="col">Font size</th><th scope="col">Leading</th><th scope="col">Start · width</th><th scope="col">Label</th><th scope="col">Leads into</th><th scope="col">Method</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Locomotive — Careers</th><td>Title 110px / 400, role 110px / 400, number · ‘Closed’ 26px</td><td>Role 110px (1.0)</td><td>Title from 2.8%, 1360px centred, rows 152px · 2px top rule, roles centred (start 22–33%), number at 2.8%, two closed rows faded (opacity 0.3)</td><td>‘Positions(5)’ — count attached to the title in parentheses</td><td>Full-width team photo 1440×720</td><td>Browser</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">References</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://locomotive.ca/en/careers" target="_blank" rel="noopener noreferrer">Locomotive — Careers</a> — ‘Positions(5)’ after the values section: 110px role names centred one per line, each row with a 2px top rule and a small number at top left; the two closed roles keep their place, faded, with ‘Closed’ instead of a number, then a full-width team photo follows.</li>
+        </ul>
+        <h2 class="notes__h">Watch out</h2>
+        <ul class="watch">
+          <li>The real 110px is reproduced with --fs-display-1 (about 122px). Keep titles to about two words; if one wraps, text-wrap: balance splits it evenly.</li>
+          <li>Closed roles stay, faded. Use the --ph-fg colour instead of opacity (shared rule) and drop the link so they cannot be clicked.</li>
+          <li>When the photo bleeds to the screen edges, put width: auto in the same rule, or a gutter-wide empty strip stays on the right.</li>
+        </ul>
+        <nav class="pager" aria-label="Pattern navigation">
+          <a class="pager__prev" href="02-label-rail-department-accordion.html">← 02 Label rail + oversized department accordion</a>
+          <a class="pager__list" href="../../../about.html#careers">List</a>
+          <a class="pager__next" href="04-giant-title-role-cards.html">04 Giant title + chips + big role cards →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

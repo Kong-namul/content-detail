@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>오피스 18 소개 카드 + 옆으로 넘치는 오피스 카드 줄 — 회사 소개</title>
+  <link rel="alternate" hreflang="en" href="18-intro-card-rail.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="18-intro-card-rail.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../about.html#office">← 회사 소개 · 오피스</a>
+    <h1 class="bar__title">오피스 18 소개 카드 + 옆으로 넘치는 오피스 카드 줄</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="18-intro-card-rail.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec office office--18">
+        <p class="sec__label">오피스</p>
+        <div class="office__rail">
+          <div class="office__intro">
+            <p>온도는 스튜디오 두 곳과 <br>데스크 두 곳에서 일합니다.</p>
+            <span class="office__arrow">→</span>
+          </div>
+          <article class="office__card">
+            <div class="ph r-3x4 sec__media" role="img" aria-label="성수 스튜디오 사진 자리">SEONGSU · 3:4</div>
+            <p class="office__city">성수, 서울</p>
+            <p class="office__addr">성동구 연무장7길 10, 3층 <br>02-000-0140</p>
+            <a class="office__map" href="#">지도 보기 ↗</a>
+          </article>
+          <article class="office__card">
+            <div class="ph r-3x4 sec__media" role="img" aria-label="영도 스튜디오 사진 자리">YEONGDO · 3:4</div>
+            <p class="office__city">영도, 부산</p>
+            <p class="office__addr">영도구 봉래나루로 33, 2층 <br>051-000-0170</p>
+            <a class="office__map" href="#">지도 보기 ↗</a>
+          </article>
+          <article class="office__card">
+            <div class="ph r-3x4 sec__media" role="img" aria-label="리스본 데스크 사진 자리">LISBON DESK · 3:4</div>
+            <p class="office__city">리스본, 포르투갈</p>
+            <p class="office__addr">Rua das Flores 28 <br>+351 21 000 0120</p>
+            <a class="office__map" href="#">지도 보기 ↗</a>
+          </article>
+          <article class="office__card">
+            <div class="ph r-3x4 sec__media" role="img" aria-label="뉴욕 데스크 사진 자리">NEW YORK DESK · 3:4</div>
+            <p class="office__city">뉴욕, 미국</p>
+            <p class="office__addr">88 Walker St, 4F <br>+1 212 000 0150</p>
+            <a class="office__map" href="#">지도 보기 ↗</a>
+          </article>
+        </div>
+        <div class="office__nav">
+          <a href="#" aria-label="이전 오피스">←</a>
+          <a href="#" aria-label="다음 오피스">→</a>
+        </div>
+        <p class="office__next">방문은 하루 전까지 hello@ondo.studio 로 알려 주세요</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">오피스가 서너 곳 이상이고 한 줄로 넘겨 보게 하고 싶을 때 쓴다. 첫 칸의 소개 카드가 제목 역할을 하고, 오피스 카드들이 화면 밖까지 이어진다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="맨 위에 작은 라벨. 그 아래 왼쪽 1~3칸의 소개 카드와 같은 크기의 사진 카드 셋이 가로로 이어지고 마지막 카드는 오른쪽 화면 끝에서 잘린다. 카드마다 아래에 도시 · 주소 · 지도 링크가 붙고, 줄 아래 양 끝에 화살표 둘, 맨 아래에 방문 안내 한 줄이 온다.">
+          <rect class="dg-label" x="16" y="10" width="30" height="4"/>
+          <rect class="dg-sub" x="16" y="24" width="64" height="88"/>
+          <rect class="dg-text" x="22" y="32" width="50" height="6"/>
+          <rect class="dg-text" x="22" y="41" width="44" height="6"/>
+          <rect class="dg-label" x="22" y="100" width="12" height="6"/>
+          <rect class="dg-media" x="92" y="24" width="64" height="88"/>
+          <rect class="dg-text" x="92" y="118" width="44" height="6"/>
+          <rect class="dg-sub" x="92" y="128" width="60" height="3"/>
+          <rect class="dg-sub" x="92" y="133" width="44" height="3"/>
+          <rect class="dg-label" x="92" y="140" width="36" height="3"/>
+          <rect class="dg-media" x="168" y="24" width="64" height="88"/>
+          <rect class="dg-text" x="168" y="118" width="44" height="6"/>
+          <rect class="dg-sub" x="168" y="128" width="60" height="3"/>
+          <rect class="dg-sub" x="168" y="133" width="44" height="3"/>
+          <rect class="dg-label" x="168" y="140" width="36" height="3"/>
+          <rect class="dg-media" x="244" y="24" width="64" height="88"/>
+          <rect class="dg-text" x="244" y="118" width="44" height="6"/>
+          <rect class="dg-sub" x="244" y="128" width="60" height="3"/>
+          <rect class="dg-sub" x="244" y="133" width="44" height="3"/>
+          <rect class="dg-label" x="244" y="140" width="36" height="3"/>
+          <rect class="dg-media" x="316" y="24" width="4" height="88"/>
+          <rect class="dg-label" x="16" y="156" width="10" height="10"/>
+          <rect class="dg-label" x="294" y="156" width="10" height="10"/>
+          <rect class="dg-sub" x="16" y="178" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="186" width="140" height="3"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작·폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">IDEO — Contact</th><td>소개 카드 글 28px / 300, 도시 28px / 300, 주소 20px / 500, 링크 20px / 500</td><td>31.5px, 주소 20px</td><td>소개 카드 5.3%부터 약 303px(노란 면, 화살표 아이콘 29px), 사진 카드 303×420(약 3:4) 29%부터 361px 간격(간격 58px) — 다섯째 카드는 화면 밖(1862px), 캡션은 사진 아래 20px</td><td>없음(소개 카드가 제목)</td><td>좌우 화살표 → 푸터</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://www.ideo.com/contact" target="_blank" rel="noopener noreferrer">IDEO — Contact</a> — 문의 양식 아래, 노란 소개 카드(물리적 거점 수 + 화살표)를 맨 앞에 두고 같은 크기(303×420) 오피스 사진 카드가 오른쪽으로 이어져 화면 밖까지 넘친다. 카드 아래 도시 28px 가늘게 · 주소 20px · 'Google Maps' 링크, 줄 아래 좌우 화살표.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>넘치는 줄은 스크롤 상자(overflow-x auto)의 잘림이어야 한다. 페이지 전체가 옆으로 밀리면 안 되므로 오른쪽 음수 여백은 거터만큼만 준다.</li>
+          <li>소개 카드는 사진 카드와 같은 폭 · 같은 높이로 맞춘다. 크기가 다르면 첫 칸이 카드가 아니라 따로 떨어진 제목처럼 보인다.</li>
+          <li>실제 노란 면은 흑백 토큰이라 --bg-inverse로 바꾼다.</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="17-city-index-detail.ko.html">← 17 도시 목록 + 고른 오피스 상세</a>
+          <a class="pager__list" href="../../../about.html#office">목록</a>
+          <a class="pager__next" href="01-two-up-office-cards.ko.html">01 2열 오피스 카드 + 현지 시각 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

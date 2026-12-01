@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>채용 01 라벨 + 반 폭 채용 문장 + 버튼 — 회사 소개</title>
+  <link rel="alternate" hreflang="en" href="01-label-half-statement-cta.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../../shared/base.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=2">
+  <link rel="stylesheet" href="../../components.css?v=2">
+  <link rel="stylesheet" href="01-label-half-statement-cta.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <a class="bar__back" href="../../../about.html#careers">← 회사 소개 · 채용</a>
+    <h1 class="bar__title">채용 01 라벨 + 반 폭 채용 문장 + 버튼</h1>
+    <p class="lang-switch"><b aria-current="true">KOR</b> | <a href="01-label-half-statement-cta.html" hreflang="en" lang="en">ENG</a></p>
+  </header>
+  <main>
+    <section class="demo pat" aria-label="재현">
+      <div class="demo-hero">
+        <div class="ph ph--fill demo-hero__media" role="img" aria-label="히어로 영상 자리">HERO VIDEO</div>
+        <p class="demo-hero__title">온도를 올리세요.</p>
+      </div>
+      <div class="sec careers careers--01">
+        <p class="careers__eyebrow"><span>채용</span><span class="sec__muted">함께 일해요</span></p>
+        <p class="sec__statement">Tamo Bank와 Northmere Library를 만든 팀이 <br>같은 온도로 일할 동료를 <br>찾고 있습니다.</p>
+        <a class="careers__btn" href="#">채용 중인 자리 보기 →</a>
+        <p class="careers__next">온도 스튜디오 · 서울 성수동 · 부산 영도</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="노트">
+      <div class="notes__inner">
+        <p class="notes__lead">회사 소개 페이지 끝에서 채용을 문장 하나와 버튼 하나로 알리고, 실제 공고는 따로 둔 채용 페이지로 보낼 때 쓴다. 섹션 제목 없이 작은 라벨과 문장만으로 끝난다.</p>
+        <h2 class="notes__h">도식</h2>
+        <svg class="diagram" viewBox="0 0 320 200" role="img" aria-label="12칸에서 왼쪽 1~2칸에 작은 라벨 두 개가 있고, 6~12칸에 가는 문장 세 줄이 놓이며 그 아래에 작은 버튼 하나가 같은 칸에서 시작한다. 맨 아래에 가는 선과 푸터 첫 줄 라벨이 이어진다.">
+          <rect class="dg-label" x="16" y="40" width="22" height="5"/>
+          <rect class="dg-label" x="42" y="40" width="34" height="5"/>
+          <rect class="dg-text" x="136" y="36" width="150" height="11"/>
+          <rect class="dg-text" x="136" y="51" width="140" height="11"/>
+          <rect class="dg-text" x="136" y="66" width="96" height="11"/>
+          <rect class="dg-sub" x="136" y="88" width="56" height="13"/>
+          <rect class="dg-sub" x="16" y="170" width="288" height="1"/>
+          <rect class="dg-label" x="16" y="180" width="110" height="5"/>
+        </svg>
+        <h2 class="notes__h">실제 사이트 측정값</h2>
+        <div class="measure-wrap">
+          <table class="measure">
+            <thead>
+              <tr><th scope="col">사이트</th><th scope="col">글자 크기</th><th scope="col">행간</th><th scope="col">시작 · 폭</th><th scope="col">라벨</th><th scope="col">다음 연결</th><th scope="col">측정 방법</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Koto — About</th><td>라벨 11px 대문자 두 개(흰색 + 회색), 문장 38px / 300, 버튼 147×45 · 글자 11px 대문자</td><td>41.8px(1.1)</td><td>라벨 1.9% · 5.9%, 문장 44.2%부터 612px · 세 줄, 버튼은 문장 아래 25px · 같은 44.2%</td><td>'Careers' + 'Join us'(흐림)</td><td>푸터(어두운 면 그대로)</td><td>브라우저</td></tr>
+              <tr><th scope="row">Pentagram — About</th><td>라벨 16px / 500, 링크 16px / 400</td><td>20px</td><td>라벨 1.7%부터 690px(왼쪽 반), 링크 50.4%부터. 바로 위 줄에 'New Business Inquiries' 도시 · 이메일 4줄이 같은 짜임으로 놓임</td><td>'Open Positions'</td><td>거대 워드마크 푸터</td><td>브라우저</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="notes__h">참고 사이트</h2>
+        <ul class="refs">
+          <li><a class="ref__link" href="https://koto.com/about" target="_blank" rel="noopener noreferrer">Koto — About</a> — 페이지 끝 'Careers · Join us' 줄. 왼쪽 끝에 작은 대문자 라벨 두 개(흰색 + 회색), 화면 44% 지점부터 38px 가는 문장 세 줄, 그 아래 작은 사각 버튼 하나만 두고 바로 푸터로 넘어가는 모양을 본다.</li>
+          <li><a class="ref__link" href="https://www.pentagram.com/about" target="_blank" rel="noopener noreferrer">Pentagram — About</a> — 검은 푸터 위 'Open Positions' 줄. 'New Business Inquiries'와 같은 '왼쪽 반 라벨 · 오른쪽 반 내용' 줄에 문장 없이 링크 한 줄만 둔, 같은 짜임의 가장 짧은 형태를 본다.</li>
+        </ul>
+        <h2 class="notes__h">쓸 때 주의</h2>
+        <ul class="watch">
+          <li>문장은 화면 왼쪽 반을 비우고 6칸부터 시작한다. 라벨을 문장 바로 위로 올리면 '빈 반쪽'이 만드는 여유가 사라진다.</li>
+          <li>버튼은 하나만 둔다. 문의 · 채용 버튼을 나란히 두면 채용 안내가 아니라 CTA 섹션이 된다.</li>
+          <li>Pentagram처럼 더 짧게 쓰려면 문장을 빼고 버튼 자리에 '전체 공고 보기' 링크 한 줄만 남긴다(같은 2단 줄).</li>
+        </ul>
+        <nav class="pager" aria-label="패턴 이동">
+          <a class="pager__prev" href="18-split-title-staggered-mosaic.ko.html">← 18 큰 제목 + 엇갈린 사진 모자이크</a>
+          <a class="pager__list" href="../../../about.html#careers">목록</a>
+          <a class="pager__next" href="02-label-rail-department-accordion.ko.html">02 라벨 열 + 큰 직군 아코디언 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

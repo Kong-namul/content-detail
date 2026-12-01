@@ -64,6 +64,8 @@ ACTIVE_KINDS = (
     ("blocks", "results"), ("blocks", "quote"), ("blocks", "credits"), ("blocks", "next"),
     ("home", "hero"), ("home", "intro"), ("home", "services"), ("home", "work"), ("home", "stats"),
     ("home", "clients"), ("home", "testimonials"), ("home", "cta"), ("home", "footer"),
+    ("about", "team"), ("about", "process"), ("about", "history"), ("about", "awards"),
+    ("about", "careers"), ("about", "office"),
 )
 MIN_PATTERNS = {}             # 종류별 최소 패턴 수. 없으면 DEFAULT_MIN
 DEFAULT_MIN = 15

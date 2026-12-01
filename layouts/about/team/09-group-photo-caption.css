@@ -1,0 +1,50 @@
+/* ==========================================================================
+   회사 소개 · 팀 09 화면 폭 단체 사진 + 이름 캡션 — 참고: SomeOne, Humaan
+   소개 문장 1~8칸 → 라벨 → 화면 폭 16:9 사진 → 캡션 1~8칸 → 다음 섹션 라벨 + 문단
+   ========================================================================== */
+.team--09 .team__intro {
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  text-wrap: pretty;
+}
+.team--09 .sec__label { margin-top: var(--space-96); }
+
+.team--09 .team__photo {
+  margin-top: var(--space-24);
+  margin-inline: calc(var(--gutter) * -1);
+  width: auto;
+}
+
+.team--09 .team__caption {
+  margin-top: var(--space-16);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+
+.team--09 .team__label--next { margin-top: var(--space-120); }
+.team--09 .team__next {
+  margin-top: var(--space-16);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+}
+
+@media (min-width: 769px) {
+  .team--09 .team__intro { grid-column: 1 / 9; }
+  .team--09 .team__caption { grid-column: 1 / 9; }
+  .team--09 .team__next { grid-column: 1 / 9; }
+}
+
+@media (max-width: 1200px) {
+  .team--09 .team__intro br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .team--09 .team__intro { font-size: var(--fs-24); }
+  .team--09 .sec__label { margin-top: var(--space-72); }
+  .team--09 .team__photo { aspect-ratio: 4 / 3; }
+  .team--09 .team__caption { font-size: var(--fs-14); }
+  .team--09 .team__label--next { margin-top: var(--space-72); }
+}

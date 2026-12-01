@@ -1,0 +1,51 @@
+/* ==========================================================================
+   회사 소개 · 팀 14 괘선 명부: 이름 · 직함 · 도시 — 참고: Base Design, Porto Rocha
+   대문자 가는 두 줄 제목 1~8칸 → 검은 괘선 명부 12줄 (이름 1~4 · 직함 5~9 · 도시 10~12칸 오른쪽 끝). 뒤: 스튜디오 한 줄
+   ========================================================================== */
+.pat {
+  --dir-gap: 120px;
+}
+
+.team--14 .sec__statement {
+  font-size: var(--fs-72);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-none);
+  text-transform: uppercase;
+}
+
+.team--14 .team__rows {
+  margin-top: var(--space-72);
+  border-top: 1px solid var(--fg);
+}
+.team--14 .team__row {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  padding: var(--space-16) 0;
+  border-bottom: 1px solid var(--fg);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.team--14 .team__who { text-transform: uppercase; }
+.team--14 .team__next {
+  margin-top: var(--dir-gap);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .team--14 .sec__statement { grid-column: 1 / 9; }
+  .team--14 .team__rows { grid-column: 1 / -1; }
+  .team--14 .team__who { grid-column: 1 / 5; }
+  .team--14 .team__job { grid-column: 5 / 10; }
+  .team--14 .team__city { grid-column: 10 / -1; text-align: end; }
+}
+
+@media (max-width: 768px) {
+  .team--14 .sec__statement { font-size: var(--fs-48); }
+  .team--14 .team__rows { margin-top: var(--space-48); }
+  .team--14 .team__row { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-4); }
+  .team--14 .team__who { grid-column: 1 / -1; }
+  .team--14 .team__job { grid-column: 1 / 2; color: var(--fg-muted); }
+  .team--14 .team__city { grid-column: 2 / -1; text-align: end; }
+}

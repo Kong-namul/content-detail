@@ -1,0 +1,92 @@
+/* ==========================================================================
+   회사 소개 · 연혁 05 기간 선택 + 연 · 월 · 내용 표 — 참고: Estsoft (History)
+   하위 탭 5~12칸 → 기간 상자 1~3칸(붙박이) + 표 5~12칸 (연 · 월 · 내용 세 줄기) → 뒤: 이전 기간 링크
+   ========================================================================== */
+.pat {
+  --ledger-year-w: 80px;
+  --ledger-month-w: 48px;
+}
+
+.history--05 .history__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--space-24);
+  font-size: var(--fs-18);
+}
+.history--05 .history__tabs a { color: var(--fg-muted); }
+.history--05 .history__tabs a:hover { color: var(--fg); }
+.history--05 .history__tabs a[aria-current="page"] { color: var(--fg); font-weight: var(--fw-bold); }
+
+.history--05 .history__picker {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-8);
+  margin-top: var(--space-72);
+  padding: var(--space-12) var(--space-16);
+  border: 1px solid var(--fg);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+}
+
+.history--05 .history__ledger { margin-top: var(--space-72); }
+.history--05 .history__yearblock { display: grid; row-gap: var(--space-16); }
+.history--05 .history__yearblock + .history__yearblock { margin-top: var(--space-72); }
+.history--05 .history__yearblock p,
+.history--05 .history__yearblock li {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+.history--05 .history__year,
+.history--05 .history__month { font-weight: var(--fw-bold); }
+.history--05 .history__items { font-weight: var(--fw-medium); }
+
+.history--05 .history__more {
+  margin-top: var(--space-72);
+  font-size: var(--fs-18);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--ul-offset);
+}
+.history--05 .history__more:hover { color: var(--fg-muted); }
+
+@media (min-width: 769px) {
+  .history--05 .history__tabs { grid-column: 5 / 13; grid-row: 1; }
+  .history--05 .history__picker {
+    grid-column: 1 / 4;
+    grid-row: 2;
+    align-self: start;
+    position: sticky;
+    top: var(--space-24);
+  }
+  .history--05 .history__ledger { grid-column: 5 / 13; grid-row: 2; }
+  .history--05 .history__more { grid-column: 5 / 13; grid-row: 3; justify-self: start; }
+
+  .history--05 .history__yearblock {
+    grid-template-columns: var(--ledger-year-w) var(--ledger-month-w) minmax(0, 1fr);
+    column-gap: 0;
+  }
+  .history--05 .history__yearblock .history__year { grid-column: 1; }
+  .history--05 .history__yearblock .history__month { grid-column: 2; }
+  .history--05 .history__yearblock .history__items { grid-column: 3; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .history--05 .history__tabs { grid-column: 4 / 13; }
+  .history--05 .history__ledger { grid-column: 4 / 13; }
+  .history--05 .history__more { grid-column: 4 / 13; }
+}
+
+@media (max-width: 768px) {
+  .history--05 .history__picker { position: static; margin-top: var(--space-32); }
+  .history--05 .history__ledger { margin-top: var(--space-32); }
+  .history--05 .history__yearblock { grid-template-columns: var(--ledger-month-w) minmax(0, 1fr); }
+  .history--05 .history__yearblock .history__year {
+    grid-column: 1 / -1;
+    font-size: var(--fs-24);
+    line-height: var(--lh-snug);
+  }
+  .history--05 .history__yearblock .history__month { grid-column: 1; }
+  .history--05 .history__yearblock .history__items { grid-column: 2; }
+  .history--05 .history__more { margin-top: var(--space-48); }
+}

@@ -1,0 +1,65 @@
+/* ==========================================================================
+   회사 소개 · 오피스 02 사진 위 지역 이름 + 아래 연락처 — 참고: AREA 17 (Contact)
+   문장 1~8칸 → 패널 둘 1~6 · 7~12칸 (정사각 사진 + 가운데 지역 이름 → 도시 · 역할 · 전화 · 주소) · 뒤: 문의 한 줄
+   ========================================================================== */
+.office--02 .sec__statement {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+}
+
+.office--02 .office__panel { margin-top: var(--space-72); }
+.office--02 .office__frame { position: relative; }
+/* 어두운 사진을 흉내 낸다: 자리표시 글자는 왼쪽 아래로 비킨다 */
+.office--02 .office__frame .sec__media {
+  align-items: flex-end;
+  justify-content: flex-start;
+  background: var(--bg-inverse);
+  color: var(--fg-inverse-muted);
+}
+.office--02 .office__region {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-24);
+  text-align: center;
+  font-size: var(--fs-48);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+  color: var(--fg-inverse);
+}
+
+.office--02 .office__city,
+.office--02 .office__role,
+.office--02 .office__tel,
+.office--02 .office__addr {
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+}
+.office--02 .office__city { margin-top: var(--space-16); }
+.office--02 .office__role { color: var(--fg-muted); }
+.office--02 .office__tel,
+.office--02 .office__addr { margin-top: var(--space-12); }
+
+.office--02 .office__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .office--02 .sec__statement { grid-column: 1 / 9; }
+  .office--02 .office__panel { grid-column: 1 / 7; }
+  .office--02 .office__panel + .office__panel { grid-column: 7 / 13; }
+}
+
+@media (max-width: 1200px) {
+  .office--02 .sec__statement br { display: none; }
+  .office--02 .office__region { font-size: var(--fs-32); }
+}
+
+@media (max-width: 768px) {
+  .office--02 .office__panel + .office__panel { margin-top: var(--space-48); }
+}

@@ -1,0 +1,105 @@
+/* ==========================================================================
+   회사 소개 · 일하는 방식 05 단계 설명서 블록 — 참고: ustwo
+   제목 → 단계 블록 (라벨 · 제목 · 이름 줄 1~4칸 + 문단 · 목록 6~11칸) → 사진 21:9 → 둘째 블록 → 뒤: 다음 단계 줄
+   ========================================================================== */
+.process--05 .sec__statement {
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+
+.process--05 .process__phase {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+}
+.process--05 .sec__statement + .process__phase { margin-top: var(--space-72); }
+.process--05 .sec__media { margin-block: var(--space-96); }
+
+.process--05 .process__tag {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+.process--05 .process__tag-time { color: var(--fg-muted); }
+.process--05 .process__phase-title {
+  margin-top: var(--space-16);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-snug);
+}
+.process--05 .process__clients {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8) var(--space-24);
+  margin-top: var(--space-32);
+  list-style: none;
+  font-size: var(--fs-14);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+.process--05 .process__detail { margin-top: var(--space-16); }
+.process--05 .process__detail > p {
+  font-size: var(--fs-22);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-body-l);
+}
+.process--05 .process__detail > p + p { margin-top: var(--space-16); }
+.process--05 .process__lists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--grid-gap);
+  margin-top: var(--space-32);
+}
+.process--05 .process__list-h {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-bold);
+}
+.process--05 .process__list ul {
+  margin-top: var(--space-12);
+  padding-left: var(--space-16);
+  list-style: disc;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-snug);
+}
+.process--05 .process__list li + li { margin-top: var(--space-4); }
+
+.process--05 .process__next {
+  margin-top: var(--space-96);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .process--05 .process__tag { grid-column: 1 / -1; grid-row: 1; }
+  .process--05 .process__phase-title { grid-column: 1 / 5; grid-row: 2; }
+  .process--05 .process__clients { grid-column: 1 / 5; grid-row: 3; align-self: start; }
+  .process--05 .process__detail { grid-column: 6 / 12; grid-row: 2 / span 2; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .process--05 .process__phase-title { grid-column: 1 / 6; }
+  .process--05 .process__clients { grid-column: 1 / 6; }
+  .process--05 .process__detail { grid-column: 6 / -1; }
+}
+
+@media (max-width: 1200px) {
+  .process--05 .process__phase-title br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .process--05 .sec__statement { font-size: var(--fs-32); }
+  .process--05 .process__phase { grid-template-columns: minmax(0, 1fr); }
+  .process--05 .process__detail { margin-top: var(--space-24); }
+  .process--05 .process__lists {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-24);
+  }
+  .process--05 .sec__media { margin-block: var(--space-48); }
+}

@@ -1,0 +1,100 @@
+/* ==========================================================================
+   회사 소개 · 일하는 방식 02 선 위 단계 레일 — 참고: Differential, Digital Scientists
+   가운데 라벨 · 문장 3~10칸 → 가로선 위 점 5개 (칸 사이 gap 0, 셋째 점만 채움) → 뒤: 다음 섹션 줄
+   ========================================================================== */
+.pat {
+  --rail-dot: 16px;
+}
+
+.process--02 .sec__label { text-align: center; }
+.process--02 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+  text-align: center;
+}
+
+.process--02 .process__rail {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: 0;
+  margin-top: var(--space-96);
+  list-style: none;
+}
+.process--02 .process__stop {
+  position: relative;
+  padding: var(--space-32) var(--space-24) 0 0;
+  border-top: 2px solid var(--fg);
+}
+.process--02 .process__stop:last-child { border-top-style: dashed; }
+.process--02 .process__dot {
+  position: absolute;
+  top: calc(var(--rail-dot) / -2 - 1px);
+  left: 0;
+  width: var(--rail-dot);
+  height: var(--rail-dot);
+  border: 2px solid var(--fg);
+  border-radius: var(--radius-pill);
+  background: var(--bg);
+}
+.process--02 .process__stop--now .process__dot { background: var(--fg); }
+.process--02 .process__time {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+.process--02 .process__stop-name {
+  margin-top: var(--space-8);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+}
+.process--02 .process__stop-q {
+  margin-top: var(--space-8);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+
+.process--02 .process__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .process--02 .sec__label { grid-column: 1 / -1; }
+  .process--02 .sec__statement { grid-column: 3 / 11; }
+}
+
+@media (max-width: 1200px) {
+  .process--02 .sec__statement br { display: none; }
+  .process--02 .process__stop { padding-right: var(--space-16); }
+  .process--02 .process__stop-name { font-size: var(--fs-22); }
+  .process--02 .process__stop-q { font-size: var(--fs-14); }
+}
+
+@media (max-width: 768px) {
+  .process--02 .sec__label,
+  .process--02 .sec__statement { text-align: left; }
+  .process--02 .sec__statement { font-size: var(--fs-32); }
+  .process--02 .process__rail {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: var(--space-48);
+  }
+  .process--02 .process__stop {
+    padding: 0 0 var(--space-32) var(--space-24);
+    border-top: none;
+    border-left: 2px solid var(--fg);
+  }
+  .process--02 .process__stop:last-child { border-left-style: dashed; }
+  .process--02 .process__dot {
+    top: 0;
+    left: calc(var(--rail-dot) / -2 - 1px);
+  }
+  .process--02 .process__stop-name { font-size: var(--fs-24); }
+  .process--02 .process__stop-q { font-size: var(--fs-18); }
+}

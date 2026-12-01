@@ -1,0 +1,81 @@
+/* ==========================================================================
+   회사 소개 · 오피스 06 도시 약자 카드 — 참고: Further
+   가운데 라벨 + 두 줄 문장(4~10칸) → 카드 2장(1~6 · 7~12칸): 16:9 사진 · 큰 약자 · 버튼 · 주소 / 연락처 2열
+   ========================================================================== */
+.pat {
+  --office-info-gap: 24px;
+}
+
+.office--06 { padding-bottom: var(--space-96); }
+
+.office--06 .sec__label { text-align: center; }
+.office--06 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.office--06 .office__card { margin-top: var(--space-72); }
+.office--06 .office__card + .office__card { margin-top: var(--space-72); }
+
+.office--06 .office__code {
+  margin-top: var(--space-24);
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-label);
+}
+.office--06 .sec__btn {
+  display: flex;
+  width: fit-content;
+  margin-top: var(--space-24);
+}
+
+.office--06 .office__info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  margin-top: var(--space-72);
+}
+.office--06 .office__k {
+  font-size: var(--fs-14);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+  color: var(--fg-muted);
+}
+.office--06 .office__v {
+  margin-top: var(--space-8);
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.office--06 .office__v + .office__k { margin-top: var(--space-24); }
+.office--06 .office__chip {
+  display: inline-block;
+  margin-top: var(--space-12);
+  padding: var(--space-4) var(--space-8);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  font-size: var(--fs-14);
+}
+.office--06 .office__chip:hover { background: var(--fg); color: var(--bg); }
+
+.office--06 .office__next {
+  margin-top: var(--space-96);
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+  text-align: center;
+}
+
+@media (min-width: 769px) {
+  .office--06 .sec__statement { grid-column: 4 / 10; }
+  .office--06 .office__card { grid-column: 1 / 7; }
+  .office--06 .office__card + .office__card { grid-column: 7 / -1; margin-top: var(--space-72); }
+}
+
+@media (max-width: 1200px) {
+  .office--06 .office__info { grid-template-columns: minmax(0, 1fr); row-gap: var(--office-info-gap); }
+}

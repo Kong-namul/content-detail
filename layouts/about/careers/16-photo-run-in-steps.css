@@ -1,0 +1,61 @@
+/* ==========================================================================
+   회사 소개 · 채용 16 사진 + 굵은 머리말 지원 단계 — 참고: Instrument (Careers)
+   사진 1~6칸(4:3) · 제목 8~11칸 · 굵은 머리말로 시작하는 단계 문단 4개 8~11칸 · 메모 → 다음 줄(전체 폭, 가운데)
+   ========================================================================== */
+.pat {
+  --steps-photo-mt-m: 0px;
+}
+
+.careers--16 .careers__photo { align-self: start; }
+
+.careers--16 .careers__h {
+  margin-top: var(--space-48);
+  font-size: var(--fs-32);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading);
+}
+
+.careers--16 .careers__steps {
+  display: grid;
+  row-gap: var(--space-24);
+  margin-top: var(--space-24);
+  font-size: var(--fs-18);
+  line-height: var(--lh-body);
+}
+.careers--16 .careers__steps b { font-weight: var(--fw-bold); }
+
+.careers--16 .careers__note {
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+.careers--16 .careers__next {
+  margin-top: var(--space-120);
+  font-size: var(--fs-24);
+  text-align: center;
+}
+
+@media (min-width: 769px) {
+  .careers--16 .careers__photo { grid-column: 1 / 7; grid-row: 1 / 4; }
+  .careers--16 .careers__h { grid-column: 8 / 12; grid-row: 1; margin-top: 0; }
+  .careers--16 .careers__steps { grid-column: 8 / 12; grid-row: 2; }
+  .careers--16 .careers__note { grid-column: 8 / 12; grid-row: 3; }
+  .careers--16 .careers__next { grid-column: 1 / -1; grid-row: 4; }
+}
+
+@media (max-width: 1200px) {
+  .careers--16 .careers__h br { display: none; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .careers--16 .careers__h { grid-column: 7 / -1; }
+  .careers--16 .careers__steps { grid-column: 7 / -1; }
+  .careers--16 .careers__note { grid-column: 7 / -1; }
+}
+
+@media (max-width: 768px) {
+  .careers--16 .careers__next { margin-top: var(--space-72); text-align: left; }
+}

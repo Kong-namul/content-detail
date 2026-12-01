@@ -1,0 +1,117 @@
+/* ==========================================================================
+   회사 소개 · 일하는 방식 10 원 사슬 도식 + 내려 그은 목록 — 참고: pxd
+   라벨 · 문장 1~7칸 → 맞물린 원 다섯 개 한 줄(가운데) + 원마다 세로선 · 묶음 이름 + 항목 목록 → 뒤: 대표 서비스 줄
+   모바일: 원 왼쪽, 목록 오른쪽 한 줄씩
+   ========================================================================== */
+.pat {
+  --chain-step: 234px;
+  --chain-overlap: 14px;
+  --drop-h: 48px;
+  --chain-m: 96px;
+}
+
+.process--10 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+}
+
+.process--10 .process__chain {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-72);
+  list-style: none;
+}
+.process--10 .process__node {
+  flex: 0 0 min(var(--chain-step), 20%);
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.process--10 .process__circle {
+  display: grid;
+  place-items: center;
+  width: calc(100% + var(--chain-overlap));
+  margin-inline: calc(var(--chain-overlap) / -2);
+  aspect-ratio: 1 / 1;
+  border: 2px solid var(--fg);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  font-size: var(--fs-24);
+  font-weight: var(--fw-semibold);
+  text-align: center;
+}
+.process--10 .process__node:nth-child(even) .process__circle { border-color: var(--fg-muted); }
+
+.process--10 .process__drop {
+  display: block;
+  width: 1px;
+  height: var(--drop-h);
+  background: var(--fg);
+}
+
+.process--10 .process__subs {
+  align-self: stretch;
+  margin-top: var(--space-16);
+  padding-inline: var(--space-16);
+  list-style: none;
+}
+.process--10 .process__subs li:first-child {
+  margin-bottom: var(--space-4);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+}
+.process--10 .process__subs li + li {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+  color: var(--fg-muted);
+}
+
+.process--10 .process__next {
+  margin-top: var(--space-96);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-18);
+}
+
+@media (min-width: 769px) {
+  .process--10 .sec__statement { grid-column: 1 / 8; }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .process--10 .sec__statement { grid-column: 1 / -1; }
+  .process--10 .process__circle { font-size: var(--fs-18); }
+  .process--10 .process__subs { padding-inline: var(--space-8); }
+}
+
+@media (max-width: 1200px) {
+  .process--10 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .process--10 .process__chain {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .process--10 .process__node {
+    flex: 0 0 auto;
+    display: grid;
+    grid-template-columns: var(--chain-m) minmax(0, 1fr);
+    column-gap: var(--space-16);
+    align-items: center;
+  }
+  .process--10 .process__node + .process__node { margin-top: var(--space-24); }
+  .process--10 .process__circle {
+    width: var(--chain-m);
+    margin-inline: 0;
+    font-size: var(--fs-14);
+  }
+  .process--10 .process__drop { display: none; }
+  .process--10 .process__subs {
+    margin-top: 0;
+    padding-inline: 0;
+  }
+}

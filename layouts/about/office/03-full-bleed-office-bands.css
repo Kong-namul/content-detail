@@ -1,0 +1,80 @@
+/* ==========================================================================
+   회사 소개 · 오피스 03 화면 폭 사진 띠 + 가운데 주소 — 참고: d'strict (Contact)
+   가운데 라벨 · 문장 3~10칸 · 버튼 → 화면 폭 띠 셋 (가운데 이름 + 주소 줄, 셋째는 사진만) · 뒤: 푸터 첫 줄
+   ========================================================================== */
+.pat {
+  --band-h: 280px;
+}
+
+.office--03 .sec__label,
+.office--03 .sec__statement { text-align: center; }
+.office--03 .sec__label { color: var(--fg-muted); }
+.office--03 .sec__statement {
+  margin-top: var(--space-16);
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+}
+.office--03 .sec__btn { justify-self: center; margin-top: var(--space-24); }
+
+.office--03 .office__band {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: var(--band-h);
+  margin-inline: calc(var(--gutter) * -1);
+  margin-top: var(--space-12);
+  padding: var(--space-48) var(--gutter);
+  text-align: center;
+}
+.office--03 .sec__btn + .office__band { margin-top: var(--space-72); }
+
+/* 어두운 막을 깐 사진을 흉내 낸다: 자리표시 글자는 오른쪽 아래로 비킨다 */
+.office--03 .office__band .sec__media {
+  position: absolute;
+  inset: 0;
+  width: auto;
+  height: auto;
+  align-items: flex-end;
+  justify-content: flex-end;
+  background: var(--bg-inverse);
+  color: var(--fg-inverse-muted);
+}
+.office--03 .office__text { position: relative; color: var(--fg-inverse); }
+.office--03 .office__name {
+  font-size: var(--fs-32);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+.office--03 .office__name:lang(en) {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+.office--03 .office__line {
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+}
+.office--03 .office__name + .office__line { margin-top: var(--space-16); }
+
+.office--03 .office__next {
+  margin-top: var(--space-72);
+  text-align: center;
+  font-size: var(--fs-14);
+  color: var(--fg-muted);
+}
+
+@media (min-width: 769px) {
+  .office--03 .sec__label { grid-column: 1 / -1; }
+  .office--03 .sec__statement { grid-column: 3 / 11; }
+}
+
+@media (max-width: 1200px) {
+  .office--03 .sec__statement br { display: none; }
+}
+
+@media (max-width: 768px) {
+  .office--03 .office__band { min-height: 0; padding: var(--space-48) var(--gutter); }
+  .office--03 .office__name { font-size: var(--fs-24); }
+  .office--03 .office__line { font-size: var(--fs-14); }
+  /* 글 없는 띠는 자리표시 없이는 높이가 0이 된다 */
+  .office--03 .office__band:last-of-type { min-height: var(--band-h); }
+}
