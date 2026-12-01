@@ -39,11 +39,13 @@ tools/catalog.py               목록 페이지 세 개를 패턴 파일에서 �
 ## 3. 패턴 페이지 틀 (인트로와 같음)
 
 ```
-<header class="bar">  ← 프로젝트 상세 블록 · 커버 | <h1>커버 01 풀블리드 제목</h1> | KOR | ENG
+<p class="lang-switch lang-switch--float">  KOR | ENG  (오른쪽 위에 떠 있음 — 2026-12-01 상단 바 대신)
 <main>
+  <h1 class="page-title sr-only">커버 01 풀블리드 제목</h1>   화면에는 안 보임
   <section class="demo" aria-label="재현">   실제 크기 재현. 앞뒤 문맥 조금 (예: 커버 → 개요 첫 줄)
   <section class="notes">
     lead(언제 쓰나) · 도식(SVG rect) · 실제 사이트 측정값(표, 측정 방법 열 포함) · 참고 사이트(1~3개, 새 탭) · 쓸 때 주의 · 페이저(같은 종류 안 이전·목록·다음, 끝↔처음 순환)
+  <a class="edge-back"> ↖ 목록 · <nav class="edge-nav"> ← → 이전·다음 (shared/base.css, 마우스가 가까이 가면 나타남)
 ```
 - 데모 문구는 가상 회사 온도 스튜디오(Ondo Studio). 프로젝트 이름은 기존 상세 페이지의 가상 프로젝트(Northmere Library, Tamo Bank, Fieldnote, Meridian Rail, 오늘장)와 새 가상 이름만.
 - 측정값 열 `측정 방법`: `브라우저`(직접 렌더링해서 잼) / `원본 CSS`(HTML·CSS 값) / `추정`.

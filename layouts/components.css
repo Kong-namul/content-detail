@@ -1,8 +1,10 @@
 /* ==========================================================================
    레이아웃 라이브러리 — 공통 틀 (SSOT)
-   상단 바(가운데 제목 · 오른쪽 언어 — 뒤로 가기는 shared/base.css .edge-back) · 재현 영역 · 기본 데모 히어로 · 12칸 그리드 .sec 와 공통 하위 요소 .sec__* ·
+   오른쪽 위 언어 전환 · 재현 영역 · 기본 데모 히어로 · 12칸 그리드 .sec 와 공통 하위 요소 .sec__* ·
    노트 · 도식 · 측정표 · 참고 링크 · 쓸 때 주의 · 페이저.
-   좌우 이동 화살표 .edge-nav 는 모든 상세 페이지가 같이 쓰므로 shared/base.css 에 있다.
+   왼쪽 위 뒤로 가기 .edge-back · 좌우 이동 화살표 .edge-nav 는 모든 상세 페이지가 같이 쓰므로 shared/base.css 에 있다.
+   상단 바는 없다 (2026-12-01 사용자 결정: 재현 화면 위에 라이브러리 안내 줄을 두지 않는다).
+   패턴 이름은 화면에 보이지 않는 <h1 class="page-title sr-only"> 와 <title> 에만 있다.
    값은 colors_and_type.css 토큰만 쓴다. 이 파일을 바꾸면 이 파일을 링크한 모든 페이지의 ?v= 를 올린다.
    패턴마다 다른 것은 layouts/<유형>/<종류>/NN-slug.css 에 둔다. 작성법: docs/layout-pattern-guide.md
 
@@ -28,24 +30,28 @@ body {
   background: var(--bg);
 }
 
-/* ---- 상단 바 ---- */
-.bar {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  height: var(--bar-h);
-  padding: 0 var(--gutter);
-  border-bottom: 1px solid var(--line);
-  font-size: var(--fs-label);
-}
-
-/* 뒤로 가기는 모든 상세 페이지 공통 .edge-back (shared/base.css, 왼쪽 위 모서리) — 바 왼쪽 칸은 비워 둔다 */
-.bar__title { grid-column: 2; font-size: var(--fs-h1); font-weight: var(--fw-medium); }
-.bar .lang-switch { grid-column: 3; justify-self: end; }
-
+/* ---- 언어 전환 ----
+   패턴 페이지에서는 오른쪽 위에 늘 떠 있다 (.lang-switch--float, 2026-12-01 사용자 결정).
+   재현 화면이 밝든 어둡든 보이게, 은은한 어두운 바탕 --shade 위 흰 글자. 바탕 뒤는 흐리게(블러). */
 .lang-switch { margin: 0; font-size: var(--fs-label); color: var(--fg-muted); white-space: nowrap; }
 .lang-switch b { font-weight: var(--fw-medium); color: var(--fg); }
 .lang-switch a:hover { color: var(--fg); }
+
+.lang-switch--float {
+  position: fixed;
+  top: var(--space-16);
+  right: var(--space-16);
+  z-index: 15;
+  padding: var(--space-8) var(--space-16);
+  border-radius: var(--radius-pill);
+  background: var(--shade);
+  -webkit-backdrop-filter: blur(var(--space-8));
+  backdrop-filter: blur(var(--space-8));
+  color: var(--fg-inverse-muted);
+  line-height: var(--lh-none);
+}
+.lang-switch--float b { color: var(--on-shade); }
+.lang-switch--float a:hover { color: var(--on-shade); }
 
 :lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
 
@@ -242,18 +248,6 @@ body {
 
 /* ---- 모바일 ---- */
 @media (max-width: 768px) {
-  .bar {
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas: "title lang";
-    align-items: start;
-    column-gap: var(--space-16);
-    height: auto;
-    padding-top: var(--space-12);
-    padding-bottom: var(--space-12);
-  }
-  .bar .lang-switch { grid-area: lang; }
-  .bar__title { grid-area: title; }
-
   /* 72px 그대로면 영문 "temperature." 한 단어가 375px 화면을 넘는다 → 한 단계 내림 (72→48) */
   .demo-hero__title { font-size: var(--fs-48); right: var(--gutter); }
 

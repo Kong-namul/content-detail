@@ -744,10 +744,10 @@ def discover_patterns(cat, kind):
 
 
 def h1_name(path, kind, lang):
-    """<h1 class="bar__title">종류 NN 이름</h1> 에서 (NN, 이름). 형식이 다르면 None."""
+    """<h1 class="page-title sr-only">종류 NN 이름</h1> 에서 (NN, 이름). 형식이 다르면 None."""
     if not path.exists():
         return None
-    h1 = parse_tree(path).find("h1", "bar__title")
+    h1 = parse_tree(path).find("h1", "page-title")
     if h1 is None:
         return None
     m = re.fullmatch(re.escape(KIND_NAMES[kind][0 if lang == "ko" else 1]) + r" (\d{2}) (.+)", h1.text())
@@ -820,19 +820,15 @@ def check_pattern_page(cat, kind, nn, slug, lang, patterns, draft):
         err(path, f"missing required link to ../../../{cat}.html (#{kind})")
     check_switch(path, tags, lang, switch)
 
-    # 상단 바
-    bar = root.find("header", "bar")
-    if bar is None:
-        err(path, "missing <header class=\"bar\">")
-    else:
-        if bar.find("a", "bar__back") is not None:
-            err(path, "bar__back was replaced by the shared <a class=\"edge-back\"> (top-left corner) — remove it")
-        if bar.find("p", "lang-switch") is None:
-            err(path, "bar needs <p class=\"lang-switch\">")
+    # 상단 바는 없다 (2026-12-01): 언어 전환은 오른쪽 위에 떠 있고, 패턴 이름은 화면에 안 보이는 h1
+    if root.find("header", "bar") is not None:
+        err(path, "the top bar <header class=\"bar\"> was removed — use <p class=\"lang-switch lang-switch--float\"> and a hidden h1")
+    if root.find("p", "lang-switch--float") is None:
+        err(path, "needs <p class=\"lang-switch lang-switch--float\"> (top-right language switch)")
     h1s = root.find_all("h1")
     name = h1_name(path, kind, lang)
-    if len(h1s) != 1 or "bar__title" not in h1s[0].classes:
-        err(path, "exactly one <h1 class=\"bar__title\"> (in the bar)")
+    if len(h1s) != 1 or not {"page-title", "sr-only"} <= set(h1s[0].classes):
+        err(path, "exactly one <h1 class=\"page-title sr-only\"> (first in <main>, not shown on screen)")
     elif name is None or name[0] != nn:
         err(path, f"h1 must read '{kind_name} {nn} <pattern name>', got '{h1s[0].text()}'")
     else:
