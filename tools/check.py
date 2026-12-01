@@ -95,6 +95,8 @@ LIST_TEXT = {"ko": "목록", "en": "List"}
 # 좌우 이동 화살표 <nav class="edge-nav"> 의 aria-label (2026-12-01)
 EDGE_TEXT = {"ko": ("패턴 앞뒤 이동", "이전 패턴", "다음 패턴"),
              "en": ("Previous and next pattern", "Previous pattern", "Next pattern")}
+EDGE_DETAIL_TEXT = {"ko": ("상세 페이지 앞뒤 이동", "이전 상세 페이지", "다음 상세 페이지"),
+                    "en": ("Previous and next detail page", "Previous detail page", "Next detail page")}
 
 # ==========================================================================
 # 상세 페이지 5종 (A–E)
@@ -104,6 +106,7 @@ REQUIRED_TOKENS = [
     "--fs-72", "--fs-48", "--fs-32", "--fs-24", "--fs-22", "--fs-18", "--fs-14",
     "--fs-body", "--fs-label", "--font-body", "--lh-body",
     "--bg", "--fg", "--fg-muted", "--line", "--ph-bg", "--ph-fg",
+    "--shade", "--on-shade", "--dur-fade",   # 좌우 이동 화살표 .edge-nav (shared/base.css)
 ]
 ALLOWED_EXTERNAL = ("https://fonts.googleapis.com", "https://fonts.gstatic.com", "https://cdn.jsdelivr.net")
 
@@ -580,6 +583,29 @@ def check_page(style, cfg):
         if link not in hrefs:
             err(path, f"missing required link to {link}")
     check_switch(path, tags, cfg["lang"], cfg["switch"])
+
+    # 좌우 이동 화살표: 상세 페이지 템플릿 A→E 순서, 같은 언어 안에서 끝 ↔ 처음 순환
+    order = [(st, c["page"]) for st, cfgs in STYLES.items() for c in cfgs if c["lang"] == cfg["lang"]]
+    idx = order.index((style, cfg["page"]))
+    edge = parse_tree(path).find("nav", "edge-nav")
+    texts = EDGE_DETAIL_TEXT[cfg["lang"]]
+    if edge is None:
+        err(path, "missing <nav class=\"edge-nav\"> (left/right arrows, see shared/base.css)")
+    else:
+        if edge.attrs.get("aria-label") != texts[0]:
+            err(path, f"edge-nav aria-label must be '{texts[0]}'")
+        for cls, step, label, arrow in (("prev", -1, texts[1], "←"), ("next", 1, texts[2], "→")):
+            st, pg = order[(idx + step) % len(order)]
+            a = edge.find("a", f"edge-nav__{cls}")
+            if a is None:
+                err(path, f"edge-nav needs <a class=\"edge-nav__{cls}\">")
+                continue
+            if a.attrs.get("href") != f"../{st}/{pg}":
+                err(path, f"edge-nav__{cls} must point at ../{st}/{pg}, got '{a.attrs.get('href')}'")
+            if not a.attrs.get("aria-label", "").startswith(f"{label}: "):
+                err(path, f"edge-nav__{cls} aria-label must start with '{label}: '")
+            if a.text() != arrow:
+                err(path, f"edge-nav__{cls} must contain only <span aria-hidden=\"true\">{arrow}</span>")
 
     if style == "b-chapter":
         chapters = [a for t, a in tags if t == "section" and "data-chapter" in a]

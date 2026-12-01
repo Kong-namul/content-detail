@@ -46,9 +46,9 @@ layouts/<유형>/<종류>/NN-slug.css       이 패턴 전용 CSS
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="../../../shared/base.css?v=4">
-  <link rel="stylesheet" href="../../colors_and_type.css?v=3">
-  <link rel="stylesheet" href="../../components.css?v=3">
+  <link rel="stylesheet" href="../../../shared/base.css?v=5">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=4">
+  <link rel="stylesheet" href="../../components.css?v=4">
   <link rel="stylesheet" href="01-full-bleed-title.css?v=1">
 </head>
 <body>
@@ -185,7 +185,7 @@ h1 형식은 `<종류 이름> NN <패턴 이름>` 그대로. 목록 페이지(`t
 - **참고 사이트** `<ul class="refs">`: 1~3개. `<a class="ref__link" href="https://…" target="_blank" rel="noopener noreferrer">이름</a> — 무엇을 보면 되는지 한 줄.` 실제 도메인 링크는 이것만 허용된다.
 - **쓸 때 주의** `<ul class="watch">`: 2~3개.
 - **페이저** `<nav class="pager">`: `pager__prev` · `pager__list` · `pager__next`. 같은 종류·같은 언어 안에서 번호 순, 끝↔처음 순환 (01의 이전 = 마지막, 마지막의 다음 = 01). 링크 글자는 상대 페이지 h1의 `NN 이름` 그대로, 앞에 `← ` 또는 뒤에 ` →`. 목록 링크는 `../../../<유형>.html#<종류>`, 글자 `목록` / `List`.
-- **좌우 이동 화살표** `<nav class="edge-nav">` (`</main>` 바로 앞): `edge-nav__prev` · `edge-nav__next` 의 href 는 페이저 이전 · 다음과 같다. aria-label 은 `이전 패턴: NN 이름` · `다음 패턴: NN 이름` / `Previous pattern: …` · `Next pattern: …`, 안은 `<span aria-hidden="true">←</span>` · `→`. 화면 양옆 가운데에 고정되고, 마우스가 근처에 오면 은은하게 나타난다(모양은 components.css). 768px 이하 · 터치 기기에서는 숨는다.
+- **좌우 이동 화살표** `<nav class="edge-nav">` (`</main>` 바로 앞): `edge-nav__prev` · `edge-nav__next` 의 href 는 페이저 이전 · 다음과 같다. aria-label 은 `이전 패턴: NN 이름` · `다음 패턴: NN 이름` / `Previous pattern: …` · `Next pattern: …`, 안은 `<span aria-hidden="true">←</span>` · `→`. 화면 양옆 가운데에 고정되고, 마우스가 근처에 오면 은은하게 나타난다(모양은 `shared/base.css` — 상세 페이지 템플릿 5종도 같은 화살표를 쓴다). 마우스가 없는 터치 기기에서만 숨는다 (창 폭과는 상관없음).
 
 ---
 

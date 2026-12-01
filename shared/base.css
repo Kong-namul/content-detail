@@ -1,7 +1,8 @@
 /* ==========================================================================
    shared/base.css — 스타일과 무관한 공통 (리셋, 본문 기본값, 자리표시 박스)
    색·폰트·크기 값은 여기서 정하지 않는다. 각 스타일의 colors_and_type.css 토큰을 쓴다.
-   필요한 토큰: --bg --fg --fg-muted --ph-bg --ph-fg --font-body --fs-body --fs-14 --lh-body
+   필요한 토큰: --bg --fg --fg-muted --ph-bg --ph-fg --font-body --fs-body --fs-14 --fs-32 --lh-body
+               --shade --on-shade --dur-fade (좌우 이동 화살표)
    ========================================================================== */
 
 *,
@@ -110,6 +111,70 @@ button {
 .r-1x1  { aspect-ratio: 1 / 1; }
 .r-3x4  { aspect-ratio: 3 / 4; }
 .r-9x16 { aspect-ratio: 9 / 16; }
+
+/* --------------------------------------------------------------------------
+   좌우 이동 화살표 .edge-nav (2026-12-01 사용자 요청)
+   상세 페이지 템플릿 5종과 레이아웃 라이브러리 패턴 페이지 모두 </main> 바로 앞에 둔다.
+   <nav class="edge-nav" aria-label="…">
+     <a class="edge-nav__prev" href="…" aria-label="이전 …: …"><span aria-hidden="true">←</span></a>
+     <a class="edge-nav__next" href="…" aria-label="다음 …: …"><span aria-hidden="true">→</span></a>
+   </nav>
+   - 화면 왼쪽 · 오른쪽 가운데에 고정. 평소에는 안 보이고, 마우스가 근처(그림자 둘레 48px까지)에
+     오면 --dur-fade 동안 은은하게 나타난다.
+   - 버튼 없이 화살표만. 뒤에 가장자리가 흐린(블러) 동그란 어두운 그림자 --shade.
+     그림자는 지름 240px, 중심이 화면 가장자리에 걸려 반쯤 화면 밖으로 숨는다.
+     화살표는 가장자리에서 48px — 그림자의 진한 부분(가장자리에서 60px까지) 안.
+   - 마우스가 없는 기기(터치)에서만 숨긴다. 창 폭과는 상관없다.
+   - 크기는 스타일과 무관하게 같으므로 여기서 정한다 (스타일마다 --space-* 이름이 달라 쓸 수 없다).
+   -------------------------------------------------------------------------- */
+.edge-nav__prev,
+.edge-nav__next {
+  position: fixed;
+  top: 50%;
+  z-index: 15;
+  display: grid;
+  place-items: center;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, var(--shade) 50%, transparent);
+  color: var(--on-shade);
+  font-size: var(--fs-32);
+  font-weight: 300;
+  line-height: 1;
+  opacity: 0;
+  transform: translateY(-50%);
+  transition: opacity var(--dur-fade) ease;
+}
+
+.edge-nav__prev { left: -120px; }
+.edge-nav__next { right: -120px; }
+.edge-nav__prev span { transform: translateX(48px); }
+.edge-nav__next span { transform: translateX(-48px); }
+
+/* 마우스가 다가오는 범위를 그림자 둘레로 넓힌다 (보이지 않는 영역) */
+.edge-nav__prev::before,
+.edge-nav__next::before {
+  content: "";
+  position: absolute;
+  inset: -48px;
+}
+
+.edge-nav__prev:hover,
+.edge-nav__next:hover,
+.edge-nav__prev:focus-visible,
+.edge-nav__next:focus-visible {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .edge-nav { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .edge-nav__prev,
+  .edge-nav__next { transition: none; }
+}
 
 /* --------------------------------------------------------------------------
    확인용 목록 index.html · blocks.html · home.html · about.html (상세 페이지에서는 쓰지 않음)

@@ -63,6 +63,11 @@
   --lh-tight: 1.25;
   --lh-snug: 1.4;
   --radius-pill: 999px;   /* 태그 알약 모양 */
+
+  /* 좌우 이동 화살표 shared/base.css .edge-nav (2026-12-01 사용자 요청) */
+  --shade: rgba(17, 17, 17, 0.5); /* 좌우 이동 화살표 뒤 은은한 어두운 그림자 (2026-12-01 사용자 요청) */
+  --on-shade: #ffffff;       /* 그림자 위 화살표 색 */
+  --dur-fade: 300ms;         /* 은은하게 나타나고 사라지는 시간 */
 }
 
 @media (max-width: 768px) {

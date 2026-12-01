@@ -71,6 +71,11 @@
   --surface: #18181b;     /* Outcome 숫자 타일 배경 (챕터 바 색과 분리) */
   --hero-min-h: 480px;    /* 풀블리드 히어로 최소 높이 */
   --stat-min-h: 280px;    /* Outcome 숫자 타일 최소 높이 */
+
+  /* 좌우 이동 화살표 shared/base.css .edge-nav (2026-12-01 사용자 요청) */
+  --shade: rgba(17, 17, 17, 0.5); /* 좌우 이동 화살표 뒤 은은한 어두운 그림자 (2026-12-01 사용자 요청) */
+  --on-shade: #ffffff;       /* 그림자 위 화살표 색 */
+  --dur-fade: 300ms;         /* 은은하게 나타나고 사라지는 시간 */
 }
 
 @media (max-width: 768px) {
