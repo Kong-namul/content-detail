@@ -25,6 +25,7 @@ layouts/<유형>/<종류>/NN-slug.css       이 패턴 전용 CSS
 | `blocks` (`blocks.html`) | 프로젝트 상세 블록 / Project blocks | `cover` 커버 / Cover · `overview` 개요·메타 / Overview & meta · `narrative` 본문 / Narrative · `gallery` 이미지 갤러리 / Gallery · `results` 성과 숫자 / Results · `quote` 인용 / Quote · `credits` 크레딧·팀 / Credits · `next` 다음 프로젝트 / Next project |
 | `home` (`home.html`) | 홈페이지 섹션 / Homepage sections | `hero` 히어로 / Hero · `intro` 인트로 / Intro · `services` 서비스·역량 / Services · `work` 작업 목록 / Work list · `stats` 숫자·성과 / Numbers · `clients` 클라이언트 로고 / Clients · `testimonials` 후기 / Testimonials · `cta` CTA·문의 / Contact CTA · `footer` 푸터 / Footer |
 | `about` (`about.html`) | 회사 소개 / About | `team` 팀 / Team · `process` 일하는 방식 / Process · `history` 연혁 / History · `awards` 수상·언론 / Awards & press · `careers` 채용 / Careers · `office` 오피스 / Offices |
+| `book` (`book.html`) | 책 / Books | `shelf` 책장 / Bookshelf (참고 사이트 하나 — time&space Book Corner — 에서 8개, 마우스를 대면 움직이는 CSS 포함) |
 
 이 표의 원본은 `tools/check.py` 맨 위 `CATEGORIES` / `CATEGORY_NAMES`. 이름은 글자 하나까지 그대로 쓴다.
 
@@ -47,7 +48,7 @@ layouts/<유형>/<종류>/NN-slug.css       이 패턴 전용 CSS
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="../../../shared/base.css?v=6">
-  <link rel="stylesheet" href="../../colors_and_type.css?v=4">
+  <link rel="stylesheet" href="../../colors_and_type.css?v=5">
   <link rel="stylesheet" href="../../components.css?v=7">
   <link rel="stylesheet" href="01-full-bleed-title.css?v=1">
 </head>

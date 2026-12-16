@@ -26,6 +26,7 @@ CATEGORY_NAMES = {                       # 유형(탭) 폴더 -> (국문, 영문
     "blocks": ("프로젝트 상세 블록", "Project blocks"),
     "home": ("홈페이지 섹션", "Homepage sections"),
     "about": ("회사 소개", "About"),
+    "book": ("책", "Books"),
 }
 CATEGORIES = {                           # 유형 -> [(종류 폴더, 국문, 영문)] 목록에 나오는 순서
     "blocks": [
@@ -57,6 +58,9 @@ CATEGORIES = {                           # 유형 -> [(종류 폴더, 국문, �
         ("careers", "채용", "Careers"),
         ("office", "오피스", "Offices"),
     ],
+    "book": [
+        ("shelf", "책장", "Bookshelf"),
+    ],
 }
 # 지금 반드시 있어야 하는 종류. 웨이브가 끝나면 여기에 (유형, 종류)를 더한다.
 ACTIVE_KINDS = (
@@ -66,15 +70,16 @@ ACTIVE_KINDS = (
     ("home", "clients"), ("home", "testimonials"), ("home", "cta"), ("home", "footer"),
     ("about", "team"), ("about", "process"), ("about", "history"), ("about", "awards"),
     ("about", "careers"), ("about", "office"),
+    ("book", "shelf"),
 )
-MIN_PATTERNS = {}             # 종류별 최소 패턴 수. 없으면 DEFAULT_MIN
+MIN_PATTERNS = {"shelf": 8}   # 책장은 참고 사이트 하나(time&space Book Corner)를 뜯어 8개 (2026-12-16 사용자 결정)             # 종류별 최소 패턴 수. 없으면 DEFAULT_MIN
 DEFAULT_MIN = 15
 # 측정표 "측정 방법" 열이 생기기 전에 만든 페이지 (값 출처를 모르므로 지어내지 않고 열 없이 둔다)
 METHOD_COLUMN_EXEMPT = {("home", "intro", f"{n:02d}") for n in range(1, 13)}
 
 KIND_INDEX = {kind: cat for cat, kinds in CATEGORIES.items() for kind, _, _ in kinds}
 KIND_NAMES = {kind: (ko, en) for kinds in CATEGORIES.values() for kind, ko, en in kinds}
-TAB_PAGES = ["index.html", "blocks.html", "home.html", "about.html"]
+TAB_PAGES = ["index.html", "blocks.html", "home.html", "about.html", "book.html"]
 LIB = ROOT / "layouts"
 PATTERN_FILE = re.compile(r"^(\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)(\.ko\.html|\.html|\.css)$")
 
@@ -256,7 +261,8 @@ def strip_comments(css):
 COLOR_LITERAL = re.compile(r"#[0-9a-fA-F]{3,8}\b|\b(?:rgba?|hsla?|oklch|oklab|lab|lch|color-mix)\(")
 NAMED_COLOR = re.compile(
     r"(?:^|[;{\s])(?:color|background(?:-color)?|border(?:-[a-z-]+)?|outline(?:-color)?|fill|stroke|"
-    r"text-decoration-color|box-shadow)\s*:[^;}]*\b(white|black|gray|grey|red|green|blue|purple|silver)\b")
+    r"text-decoration-color|box-shadow)\s*:[^;}]*(?<![\w-])(white|black|gray|grey|red|green|blue|purple|silver)(?![\w-])")
+# (?<![\w-]) : var(--book-green) 같은 토큰 이름 속 단어는 색 이름이 아니다 (2026-12-16)
 CSS_NAMED_COLORS = set("""
 aliceblue antiquewhite aqua aquamarine azure beige bisque black blanchedalmond blue blueviolet brown burlywood
 cadetblue chartreuse chocolate coral cornflowerblue cornsilk crimson cyan darkblue darkcyan darkgoldenrod darkgray

@@ -1,0 +1,124 @@
+/* ==========================================================================
+   책 · 책장 02 책등 선반 — 참고: time&space Book Corner
+   선반 세 줄: 폭 · 높이가 제각각인 책등이 3px 간격으로 바닥을 맞춰 서고 아래 가는 선 · 넘치면 옆으로 스크롤
+   ========================================================================== */
+.pat {
+  --book-gap: 3px;
+  --w-1: 19px;
+  --w-2: 24px;
+  --w-3: 34px;
+  --w-4: 46px;
+  --w-5: 54px;
+  --w-6: 64px;
+  --h-1: 315px;
+  --h-2: 360px;
+  --h-3: 400px;
+  --h-4: 430px;
+  --h-5: 470px;
+  --h-6: 505px;
+  --h-1m: 230px;
+  --h-2m: 250px;
+  --h-3m: 270px;
+  --h-4m: 290px;
+  --h-5m: 310px;
+  --h-6m: 330px;
+  --shelf-min-h: 520px;
+  --shelf-min-h-m: 360px;
+}
+
+/* ---- 선반: 바닥 맞춤 · 3px 간격 · 아래 괘선 · 넘치면 옆으로 스크롤 ---- */
+.shelf--02 .shelf__row {
+  display: flex;
+  align-items: flex-end;
+  min-height: var(--shelf-min-h);
+  padding-bottom: var(--space-24);
+  border-bottom: 1px solid var(--line);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+.shelf--02 .shelf__row + .shelf__row { margin-top: var(--space-24); }
+
+.shelf--02 .shelf__book {
+  position: relative;
+  flex: none;
+  margin-right: var(--book-gap);
+  overflow: hidden;
+}
+.shelf--02 .shelf__book:last-child { margin-right: 0; }
+
+.shelf--02 .shelf__book--w1 { width: var(--w-1); }
+.shelf--02 .shelf__book--w2 { width: var(--w-2); }
+.shelf--02 .shelf__book--w3 { width: var(--w-3); }
+.shelf--02 .shelf__book--w4 { width: var(--w-4); }
+.shelf--02 .shelf__book--w5 { width: var(--w-5); }
+.shelf--02 .shelf__book--w6 { width: var(--w-6); }
+.shelf--02 .shelf__book--h1 { height: var(--h-1); }
+.shelf--02 .shelf__book--h2 { height: var(--h-2); }
+.shelf--02 .shelf__book--h3 { height: var(--h-3); }
+.shelf--02 .shelf__book--h4 { height: var(--h-4); }
+.shelf--02 .shelf__book--h5 { height: var(--h-5); }
+.shelf--02 .shelf__book--h6 { height: var(--h-6); }
+
+/* ---- 책등: 세로 제목(국문은 글자가 서고 영문은 시계 방향으로 누움) + 아래 출판사 약자 ---- */
+.shelf--02 .shelf__spine {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-12) 0 var(--space-8);
+  overflow: hidden;
+}
+.shelf--02 .shelf__spine-title {
+  writing-mode: vertical-rl;
+  max-height: 85%;
+  overflow: hidden;
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  white-space: nowrap;
+}
+.shelf--02 .shelf__book--w1 .shelf__spine-title,
+.shelf--02 .shelf__book--w2 .shelf__spine-title { font-size: var(--fs-14); }
+.shelf--02 .shelf__book--w3 .shelf__spine-title,
+.shelf--02 .shelf__book--w4 .shelf__spine-title { font-size: var(--fs-18); }
+.shelf--02 .shelf__book--w5 .shelf__spine-title,
+.shelf--02 .shelf__book--w6 .shelf__spine-title { font-size: var(--fs-24); font-weight: var(--fw-bold); }
+.shelf--02 .shelf__book--caps .shelf__spine-title { text-transform: uppercase; letter-spacing: var(--ls-heading); }
+.shelf--02 .shelf__book--serif .shelf__spine-title { font-family: var(--font-serif); font-weight: var(--fw-regular); }
+.shelf--02 .shelf__spine-mark {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+}
+.shelf--02 .shelf__book--w1 .shelf__spine-mark,
+.shelf--02 .shelf__book--w2 .shelf__spine-mark { display: none; }
+
+.shelf--02 .shelf__book--orange .shelf__spine { background: var(--book-orange); color: var(--fg); }
+.shelf--02 .shelf__book--red .shelf__spine { background: var(--book-red); color: var(--fg-inverse); }
+.shelf--02 .shelf__book--blue .shelf__spine { background: var(--book-blue); color: var(--fg-inverse); }
+.shelf--02 .shelf__book--pink .shelf__spine { background: var(--book-pink); color: var(--fg); }
+.shelf--02 .shelf__book--green .shelf__spine { background: var(--book-green); color: var(--fg-inverse); }
+.shelf--02 .shelf__book--yellow .shelf__spine { background: var(--book-yellow); color: var(--fg); }
+.shelf--02 .shelf__book--teal .shelf__spine { background: var(--book-teal); color: var(--fg); }
+.shelf--02 .shelf__book--brown .shelf__spine { background: var(--book-brown); color: var(--fg-inverse); }
+.shelf--02 .shelf__book--cream .shelf__spine { background: var(--book-cream); color: var(--fg); }
+.shelf--02 .shelf__book--silver .shelf__spine { background: var(--book-silver); color: var(--fg); }
+.shelf--02 .shelf__book--ink .shelf__spine { background: var(--book-ink); color: var(--fg-inverse); }
+.shelf--02 .shelf__book--white .shelf__spine { background: var(--bg); color: var(--fg); box-shadow: inset 0 0 0 1px var(--line); }
+
+.shelf--02 .shelf__next { margin-top: var(--space-48); font-size: var(--fs-14); color: var(--fg-muted); }
+
+@media (max-width: 768px) {
+  .shelf--02 .shelf__row { min-height: var(--shelf-min-h-m); }
+  .shelf--02 .shelf__book--h1 { height: var(--h-1m); }
+  .shelf--02 .shelf__book--h2 { height: var(--h-2m); }
+  .shelf--02 .shelf__book--h3 { height: var(--h-3m); }
+  .shelf--02 .shelf__book--h4 { height: var(--h-4m); }
+  .shelf--02 .shelf__book--h5 { height: var(--h-5m); }
+  .shelf--02 .shelf__book--h6 { height: var(--h-6m); }
+
+}

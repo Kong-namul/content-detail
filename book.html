@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>책 — 레이아웃 라이브러리</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="shared/base.css?v=6">
+  <link rel="stylesheet" href="a-gallery/colors_and_type.css?v=4">
+</head>
+<body>
+  <main class="catalog">
+    <nav class="tabs" aria-label="목록">
+      <a class="tabs__item" href="index.html">상세 페이지</a>
+      <a class="tabs__item" href="blocks.html">프로젝트 상세 블록</a>
+      <a class="tabs__item" href="home.html">홈페이지 섹션</a>
+      <a class="tabs__item" href="about.html">회사 소개</a>
+      <a class="tabs__item" href="book.html" aria-current="page">책</a>
+    </nav>
+
+    <h1 class="catalog__title">책</h1>
+
+    <!-- catalog:start -->
+    <section class="catalog__group" id="shelf">
+      <h2 class="catalog__lang">책장 <span class="catalog__muted" lang="en">Bookshelf</span></h2>
+      <ul class="catalog__list">
+        <li class="catalog__item"><a href="layouts/book/shelf/01-corner-header.ko.html"><span class="catalog__name">01 책방 머리 + 첫 선반</span><span class="catalog__type">time&amp;space — Book Corner</span></a><a class="catalog__en" href="layouts/book/shelf/01-corner-header.html" hreflang="en" lang="en">EN</a></li>
+        <li class="catalog__item"><a href="layouts/book/shelf/02-spine-shelf.ko.html"><span class="catalog__name">02 책등 선반</span><span class="catalog__type">time&amp;space — Book Corner</span></a><a class="catalog__en" href="layouts/book/shelf/02-spine-shelf.html" hreflang="en" lang="en">EN</a></li>
+        <li class="catalog__item"><a href="layouts/book/shelf/03-pull-out-book.ko.html"><span class="catalog__name">03 책 빼서 펼치기</span><span class="catalog__type">time&amp;space — Book Corner</span></a><a class="catalog__en" href="layouts/book/shelf/03-pull-out-book.html" hreflang="en" lang="en">EN</a></li>
+        <li class="catalog__item"><a href="layouts/book/shelf/04-face-out-spread.ko.html"><span class="catalog__name">04 표지 진열 + 펼친 면</span><span class="catalog__type">time&amp;space — Book Corner</span></a><a class="catalog__en" href="layouts/book/shelf/04-face-out-spread.html" hreflang="en" lang="en">EN</a></li>
+        <li class="catalog__item"><a href="layouts/book/shelf/05-case-publication.ko.html"><span class="catalog__name">05 상자 케이스 펼치기</span><span class="catalog__type">time&amp;space — Book Corner</span></a><a class="catalog__en" href="layouts/book/shelf/05-case-publication.html" hreflang="en" lang="en">EN</a></li>
+        <li class="catalog__item"><a href="layouts/book/shelf/06-magazine-dividers.ko.html"><span class="catalog__name">06 잡지 묶음 + 칸막이</span><span class="catalog__type">time&amp;space — Book Corner</span></a><a class="catalog__en" href="layouts/book/shelf/06-magazine-dividers.html" hreflang="en" lang="en">EN</a></li>
+        <li class="catalog__item"><a href="layouts/book/shelf/07-library-drawer.ko.html"><span class="catalog__name">07 내 서재 담기 + 목록</span><span class="catalog__type">time&amp;space — Book Corner</span></a><a class="catalog__en" href="layouts/book/shelf/07-library-drawer.html" hreflang="en" lang="en">EN</a></li>
+        <li class="catalog__item"><a href="layouts/book/shelf/08-paged-shelf.ko.html"><span class="catalog__name">08 선반 한 줄씩 넘기기</span><span class="catalog__type">time&amp;space — Book Corner</span></a><a class="catalog__en" href="layouts/book/shelf/08-paged-shelf.html" hreflang="en" lang="en">EN</a></li>
+      </ul>
+    </section>
+    <!-- catalog:end -->
+
+    <p class="catalog__note">책방 · 출판 아카이브 페이지에서 책을 진열하는 배치를 time&amp;space Book Corner(timeand-space.co/bookcorner)를 뜯어 가상 책으로 실제 크기 그대로 재현했습니다. 마우스를 대면 책이 빠져나와 펼쳐지는 움직임도 CSS로 옮겼습니다. 각 페이지 아래에 도식, 실제 사이트 측정값, 참고 사이트 링크가 있습니다. 목록은 tools/catalog.py가 패턴 파일에서 만듭니다. 설계: docs/specs/2026-11-27-layout-library-design.md</p>
+  </main>
+</body>
+</html>

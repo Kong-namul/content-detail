@@ -14,10 +14,10 @@
 python3 -m http.server 8000
 ```
 
-첫 화면은 탭 네 개로 나뉩니다.
+첫 화면은 탭 다섯 개로 나뉩니다.
 
 - **상세 페이지** (`index.html`) — 프로젝트 상세 페이지 템플릿 5종
-- **프로젝트 상세 블록** (`blocks.html`) · **홈페이지 섹션** (`home.html`) · **회사 소개** (`about.html`) — 레이아웃 라이브러리. 섹션 종류마다 실제 사이트에서 관찰한 배치를 패턴 한 페이지씩 실제 크기로 재현하고, 도식·실제 사이트 측정값·참고 사이트 링크를 붙였습니다. 지금은 프로젝트 상세 블록 8종(패턴 142개), 홈페이지 섹션 9종(패턴 161개), 회사 소개 섹션 6종(패턴 109개)이 있습니다.
+- **프로젝트 상세 블록** (`blocks.html`) · **홈페이지 섹션** (`home.html`) · **회사 소개** (`about.html`) · **책** (`book.html`) — 레이아웃 라이브러리. 섹션 종류마다 실제 사이트에서 관찰한 배치를 패턴 한 페이지씩 실제 크기로 재현하고, 도식·실제 사이트 측정값·참고 사이트 링크를 붙였습니다. 지금은 프로젝트 상세 블록 8종(패턴 142개), 홈페이지 섹션 9종(패턴 161개), 회사 소개 섹션 6종(패턴 109개), 책장 1종(패턴 8개 — time&space Book Corner를 뜯어 만듦, 마우스를 대면 책이 빠져나와 펼쳐짐)이 있습니다.
 
 모든 페이지 안에서 상단 `KOR | ENG`로 언어를 바꿀 수 있습니다. 상세 페이지와 레이아웃 라이브러리의 패턴 페이지에서는 화면 왼쪽·오른쪽 가운데에 마우스를 가져가면 이전·다음 페이지로 가는 화살표가, 왼쪽 위 모서리에 가져가면 목록으로 돌아가는 화살표(↖)가 나타납니다.
 
@@ -38,7 +38,7 @@ shared/base.css            스타일과 무관한 리셋, 자리표시 박스, �
 <style>/colors_and_type.css 스타일 공통 토큰 (색·폰트·타입 스케일·간격)
 <style>/components.css      스타일 공통 블록 (토큰만 사용)
 <style>/*.html              상세 페이지 (영문 / .ko.html 국문, E는 .en.html 영문)
-blocks.html · home.html · about.html  레이아웃 라이브러리 목록 (tools/catalog.py 가 만듦)
+blocks.html · home.html · about.html · book.html  레이아웃 라이브러리 목록 (tools/catalog.py 가 만듦)
 layouts/colors_and_type.css 라이브러리 공통 토큰
 layouts/components.css      라이브러리 공통 틀 (상단 바, 재현 영역, 12칸 그리드 .sec, 노트, 페이저)
 layouts/<유형>/<종류>/       패턴마다 NN-slug.html 영문 / .ko.html 국문 / .css 전용 CSS
@@ -49,7 +49,7 @@ docs/                       리서치, 설계, 구현 계획, 패턴 작성 가�
 
 ## 홈페이지 섹션 · 인트로 처음 12종 (`layouts/home/intro/`)
 
-인트로는 13~17번이 더 있습니다. 다른 종류의 패턴 목록은 각 목록 페이지(`blocks.html`, `home.html`, `about.html`)에서 봅니다.
+인트로는 13~17번이 더 있습니다. 다른 종류의 패턴 목록은 각 목록 페이지(`blocks.html`, `home.html`, `about.html`, `book.html`)에서 봅니다.
 
 | # | 배치 | 참고 |
 |---|---|---|
@@ -76,7 +76,7 @@ python3 tools/check.py intro    # 한 종류만
 python3 tools/catalog.py        # 패턴을 더하거나 이름을 바꾼 뒤 목록 갱신
 ```
 
-폰트 크기는 72/48/32/24/22/18/14 스케일만(레이아웃 라이브러리만 화면 비례 디스플레이 토큰 3개 추가), 색·폰트·간격·행간은 토큰만, 링크·언어 전환·국영문 마크업 일치, 공통 CSS의 `?v=` 일치, 네 목록의 탭과 목록이 최신인지 등을 검사합니다. 실제 사이트 링크는 라이브러리 페이지의 참고 사이트 목록에서만 허용합니다. 패턴을 만드는 방법: [레이아웃 패턴 작성 가이드](docs/layout-pattern-guide.md).
+폰트 크기는 72/48/32/24/22/18/14 스케일만(레이아웃 라이브러리만 화면 비례 디스플레이 토큰 3개 추가), 색·폰트·간격·행간은 토큰만, 링크·언어 전환·국영문 마크업 일치, 공통 CSS의 `?v=` 일치, 다섯 목록의 탭과 목록이 최신인지 등을 검사합니다. 실제 사이트 링크는 라이브러리 페이지의 참고 사이트 목록에서만 허용합니다. 패턴을 만드는 방법: [레이아웃 패턴 작성 가이드](docs/layout-pattern-guide.md).
 
 ## 문서
 
@@ -92,3 +92,4 @@ python3 tools/catalog.py        # 패턴을 더하거나 이름을 바꾼 뒤 �
 - 리서치: 프로젝트 상세 블록 종류별 배치 — [커버](docs/research/layouts/cover.md) · [개요·메타](docs/research/layouts/overview.md) · [본문](docs/research/layouts/narrative.md) · [이미지 갤러리](docs/research/layouts/gallery.md) · [성과 숫자](docs/research/layouts/results.md) · [인용](docs/research/layouts/quote.md) · [크레딧·팀](docs/research/layouts/credits.md) · [다음 프로젝트](docs/research/layouts/next.md)
 - 리서치: 홈페이지 섹션 종류별 배치 — [히어로](docs/research/layouts/hero.md) · [인트로 13~17](docs/research/layouts/intro.md) · [서비스·역량](docs/research/layouts/services.md) · [작업 목록](docs/research/layouts/work.md) · [숫자·성과](docs/research/layouts/stats.md) · [클라이언트 로고](docs/research/layouts/clients.md) · [후기](docs/research/layouts/testimonials.md) · [CTA·문의](docs/research/layouts/cta.md) · [푸터](docs/research/layouts/footer.md)
 - 리서치: 회사 소개 섹션 종류별 배치 — [팀](docs/research/layouts/team.md) · [일하는 방식](docs/research/layouts/process.md) · [연혁](docs/research/layouts/history.md) · [수상·언론](docs/research/layouts/awards.md) · [채용](docs/research/layouts/careers.md) · [오피스](docs/research/layouts/office.md)
+- 리서치: 책장 — [time&space Book Corner 뜯어보기](docs/research/layouts/shelf.md)

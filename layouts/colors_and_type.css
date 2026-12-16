@@ -63,8 +63,26 @@
   --shade: rgba(17, 17, 17, 0.5); /* 좌우 이동 화살표(shared/base.css .edge-nav) 뒤 은은한 어두운 그림자 = --fg 50% (2026-12-01 사용자 요청) */
   --on-shade: #ffffff;   /* 그림자 위 화살표 색 */
 
+  /* 책 색: 책장 탭(layouts/book/)의 책등 · 표지 바탕 (2026-12-16 사용자 승인 — 책마다 색).
+     time&space Book Corner 책장의 실제 책 색감에서 고름. 글자는 밝은 책에 --fg, 어두운 책에 --fg-inverse. */
+  --book-orange: #e8772e;
+  --book-red: #c9322a;
+  --book-blue: #2f5fb3;
+  --book-pink: #e46f9b;
+  --book-green: #2f7d5b;
+  --book-yellow: #e7bf3d;
+  --book-teal: #4c9fa1;
+  --book-brown: #6f4630;
+  --book-cream: #efe6d2;
+  --book-silver: #c8c8c4;
+  --book-ink: #1d1d1d;
+
   /* 움직임 */
   --dur-fade: 300ms;     /* 은은하게 나타나고 사라지는 시간 (좌우 이동 화살표, 2026-12-01 사용자 요청) */
+  --dur-book: 760ms;     /* 책이 선반에서 빠져나오며 폭이 넓어지는 시간 (책장 탭, time&space 원본 CSS 760ms) */
+  --dur-book-open: 650ms; /* 표지가 돌아 나오고 정보 칸이 들어오는 시간 (원본 650ms) */
+  --ease-book: cubic-bezier(0.65, 0, 0.35, 1);      /* 책 넣고 빼기 (원본) */
+  --ease-book-open: cubic-bezier(0.22, 1, 0.36, 1); /* 펼칠 때 끝이 부드럽게 (원본) */
 
   /* 간격 */
   --space-4: 4px;

@@ -1,0 +1,174 @@
+/* ==========================================================================
+   책 · 책장 04 표지 진열 + 펼친 면 — 참고: time&space Book Corner
+   표지를 앞으로 세운 인쇄물 선반: 마우스를 대면 그 자리에서 펼친 면과 정보 칸이 열리며 옆 표지를 민다
+   ========================================================================== */
+.pat {
+  --book-gap: 3px;
+  --w-1: 19px;
+  --w-2: 24px;
+  --w-3: 34px;
+  --w-4: 46px;
+  --w-5: 54px;
+  --w-6: 64px;
+  --h-1: 315px;
+  --h-2: 360px;
+  --h-3: 400px;
+  --h-4: 430px;
+  --h-5: 470px;
+  --h-6: 505px;
+  --h-1m: 230px;
+  --h-2m: 250px;
+  --h-3m: 270px;
+  --h-4m: 290px;
+  --h-5m: 310px;
+  --h-6m: 330px;
+  --shelf-min-h: 520px;
+  --shelf-min-h-m: 360px;
+  --fo-w: 280px;
+  --fo-h: 420px;
+  --spread-w: 560px;
+  --fo-info-w: 320px;
+  --fo-open-w: calc(var(--spread-w) + var(--fo-info-w));
+  --fo-w-m: 150px;
+  --fo-h-m: 225px;
+  --spread-w-m: 300px;
+}
+
+/* ---- 선반: 바닥 맞춤 · 3px 간격 · 아래 괘선 · 넘치면 옆으로 스크롤 ---- */
+.shelf--04 .shelf__row {
+  display: flex;
+  align-items: flex-end;
+  min-height: var(--shelf-min-h);
+  padding-bottom: var(--space-24);
+  border-bottom: 1px solid var(--line);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+/* ---- 책등: 세로 제목(국문은 글자가 서고 영문은 시계 방향으로 누움) + 아래 출판사 약자 ---- */
+
+/* ---- 표지 진열: 표지를 앞으로 세워 가운데 맞춤, 표지 사이 24px ---- */
+.shelf--04 .shelf__row--printed { align-items: center; gap: var(--space-24); }
+.shelf--04 .shelf__item {
+  position: relative;
+  flex: none;
+  width: var(--fo-w);
+  height: var(--fo-h);
+  overflow: hidden;
+  cursor: pointer;
+  transition: width var(--dur-book) var(--ease-book) 70ms;
+}
+.shelf--04 .shelf__face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  padding: var(--space-24);
+  transition: opacity var(--dur-fade) ease 200ms;
+}
+.shelf--04 .shelf__face-no { align-self: flex-end; font-size: var(--fs-72); font-weight: var(--fw-bold); line-height: var(--lh-none); }
+.shelf--04 .shelf__face-art { flex: 1; border: 1px solid currentColor; border-radius: var(--radius-card); }
+.shelf--04 .shelf__face-title { font-size: var(--fs-24); font-weight: var(--fw-bold); line-height: var(--lh-tight); }
+.shelf--04 .shelf__item--red .shelf__face { background: var(--book-red); color: var(--fg-inverse); }
+.shelf--04 .shelf__item--blue .shelf__face { background: var(--book-blue); color: var(--fg-inverse); }
+.shelf--04 .shelf__item--green .shelf__face { background: var(--book-green); color: var(--fg-inverse); }
+.shelf--04 .shelf__item--white .shelf__face { background: var(--bg); color: var(--fg); box-shadow: inset 0 0 0 1px var(--line); }
+
+/* 펼친 면 + 정보 칸 (처음에는 투명) */
+.shelf--04 .shelf__open {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--fo-open-w);
+  height: 100%;
+  display: grid;
+  grid-template-columns: var(--spread-w) var(--fo-info-w);
+  opacity: 0;
+  transition: opacity var(--dur-fade) ease;
+}
+.shelf--04 .shelf__spread { position: relative; }
+.shelf--04 .shelf__spread::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: var(--line);
+}
+.shelf--04 .shelf__info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+  padding: var(--space-32);
+  border-left: 1px solid var(--line);
+  background: var(--bg);
+  overflow-y: auto;
+}
+.shelf--04 .shelf__info-title { font-size: var(--fs-24); font-weight: var(--fw-regular); line-height: var(--lh-tight); letter-spacing: var(--ls-heading); }
+.shelf--04 .shelf__info-by { margin-top: var(--space-4); font-size: var(--fs-14); color: var(--fg-muted); }
+.shelf--04 .shelf__info-desc { margin-top: var(--space-16); font-size: var(--fs-14); line-height: var(--lh-body); color: var(--fg-muted); }
+.shelf--04 .shelf__meta { margin: var(--space-24) 0 0; }
+.shelf--04 .shelf__meta-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-16);
+  padding: var(--space-8) 0;
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+}
+.shelf--04 .shelf__meta-row:last-child { border-bottom: 1px solid var(--line); }
+.shelf--04 .shelf__meta dt { color: var(--fg-muted); text-transform: uppercase; letter-spacing: var(--ls-label); }
+.shelf--04 .shelf__meta dd { margin: 0; }
+.shelf--04 .shelf__save {
+  align-self: flex-start;
+  margin-top: var(--space-16);
+  padding: var(--space-4) var(--space-8);
+  background: var(--surface);
+  font-size: var(--fs-14);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+/* 펼친 상태 */
+.shelf--04 .shelf__item:hover,
+.shelf--04 .shelf__item:focus-visible,
+.shelf--04 .shelf__item:focus-within,
+.shelf--04 .shelf__item--open { z-index: 2; width: var(--fo-open-w); }
+.shelf--04 .shelf__item:hover .shelf__face,
+.shelf--04 .shelf__item:focus-visible .shelf__face,
+.shelf--04 .shelf__item:focus-within .shelf__face,
+.shelf--04 .shelf__item--open .shelf__face { opacity: 0; transition: opacity var(--dur-fade) ease; }
+.shelf--04 .shelf__item:hover .shelf__open,
+.shelf--04 .shelf__item:focus-visible .shelf__open,
+.shelf--04 .shelf__item:focus-within .shelf__open,
+.shelf--04 .shelf__item--open .shelf__open { opacity: 1; transition: opacity var(--dur-book-open) var(--ease-book-open) 200ms; }
+/* 처음부터 펼쳐 둔 1호는 다른 표지에 마우스가 가면 접힌다 */
+.shelf--04 .shelf__row:has(.shelf__item:hover) .shelf__item--open:not(:hover) { z-index: 1; width: var(--fo-w); }
+.shelf--04 .shelf__row:has(.shelf__item:hover) .shelf__item--open:not(:hover) .shelf__face { opacity: 1; }
+.shelf--04 .shelf__row:has(.shelf__item:hover) .shelf__item--open:not(:hover) .shelf__open { opacity: 0; transition: opacity var(--dur-fade) ease; }
+
+.shelf--04 .shelf__next { margin-top: var(--space-48); font-size: var(--fs-14); color: var(--fg-muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .shelf--04 .shelf__item,
+  .shelf--04 .shelf__item * { transition: none; }
+}
+
+@media (max-width: 768px) {
+  .shelf--04 .shelf__row { min-height: var(--shelf-min-h-m); }
+  .shelf--04 .shelf__item { width: var(--fo-w-m); height: var(--fo-h-m); }
+  .shelf--04 .shelf__face { padding: var(--space-16); }
+  .shelf--04 .shelf__face-no { font-size: var(--fs-48); }
+  .shelf--04 .shelf__face-title { font-size: var(--fs-18); }
+  .shelf--04 .shelf__open { width: var(--spread-w-m); grid-template-columns: var(--spread-w-m); }
+  .shelf--04 .shelf__info { display: none; }
+  .shelf--04 .shelf__item--open,
+  .shelf--04 .shelf__item:focus-within { width: var(--spread-w-m); }
+  .shelf--04 .shelf__row:has(.shelf__item:hover) .shelf__item--open:not(:hover) { width: var(--fo-w-m); }
+}

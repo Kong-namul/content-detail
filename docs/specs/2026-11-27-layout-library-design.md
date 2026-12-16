@@ -11,6 +11,7 @@
 | 프로젝트 상세 블록 | `layouts/blocks/` | 커버 Cover `cover` · 개요·메타 Overview & meta `overview` · 본문 Narrative `narrative` · 이미지 갤러리 Gallery `gallery` · 성과 숫자 Results `results` · 인용 Quote `quote` · 크레딧·팀 Credits `credits` · 다음 프로젝트 Next project `next` |
 | 홈페이지 섹션 | `layouts/home/` | 히어로 Hero `hero` · 인트로 Intro `intro` · 서비스·역량 Services `services` · 작업 목록 Work list `work` · 숫자·성과 Numbers `stats` · 클라이언트 로고 Clients `clients` · 후기 Testimonials `testimonials` · CTA·문의 Contact CTA `cta` · 푸터 Footer `footer` |
 | 회사 소개 섹션 | `layouts/about/` | 팀 Team `team` · 일하는 방식 Process `process` · 연혁 History `history` · 수상·언론 Awards & press `awards` · 채용 Careers `careers` · 오피스 Offices `office` |
+| 책 (2026-12-16 추가) | `layouts/book/` | 책장 Bookshelf `shelf` — time&space Book Corner 한 곳을 뜯어 8개 (사용자 결정) |
 
 지금 있는 인트로 12개는 `layouts/home/intro/`로 옮기고 3개를 더해 15개로 맞춘다 (홈 섹션 차례에).
 

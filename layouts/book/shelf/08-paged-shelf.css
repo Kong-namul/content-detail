@@ -1,0 +1,165 @@
+/* ==========================================================================
+   책 · 책장 08 선반 한 줄씩 넘기기 — 참고: time&space Book Corner
+   선반 한 줄이 한 쪽, 아래 '이전 · 1 / 3 · 다음'으로 옆으로 밀어 넘김(라디오 단추 + label, 스크립트 없음)
+   ========================================================================== */
+.pat {
+  --book-gap: 3px;
+  --w-1: 19px;
+  --w-2: 24px;
+  --w-3: 34px;
+  --w-4: 46px;
+  --w-5: 54px;
+  --w-6: 64px;
+  --h-1: 315px;
+  --h-2: 360px;
+  --h-3: 400px;
+  --h-4: 430px;
+  --h-5: 470px;
+  --h-6: 505px;
+  --h-1m: 230px;
+  --h-2m: 250px;
+  --h-3m: 270px;
+  --h-4m: 290px;
+  --h-5m: 310px;
+  --h-6m: 330px;
+  --shelf-min-h: 520px;
+  --shelf-min-h-m: 360px;
+}
+
+/* ---- 선반: 바닥 맞춤 · 3px 간격 · 아래 괘선 · 넘치면 옆으로 스크롤 ---- */
+.shelf--08 .shelf__row {
+  display: flex;
+  align-items: flex-end;
+  min-height: var(--shelf-min-h);
+  padding-bottom: var(--space-24);
+  border-bottom: 1px solid var(--line);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+.shelf--08 .shelf__book {
+  position: relative;
+  flex: none;
+  margin-right: var(--book-gap);
+  overflow: hidden;
+}
+.shelf--08 .shelf__book:last-child { margin-right: 0; }
+
+.shelf--08 .shelf__book--w1 { width: var(--w-1); }
+.shelf--08 .shelf__book--w2 { width: var(--w-2); }
+.shelf--08 .shelf__book--w3 { width: var(--w-3); }
+.shelf--08 .shelf__book--w4 { width: var(--w-4); }
+.shelf--08 .shelf__book--w5 { width: var(--w-5); }
+.shelf--08 .shelf__book--w6 { width: var(--w-6); }
+.shelf--08 .shelf__book--h1 { height: var(--h-1); }
+.shelf--08 .shelf__book--h2 { height: var(--h-2); }
+.shelf--08 .shelf__book--h3 { height: var(--h-3); }
+.shelf--08 .shelf__book--h4 { height: var(--h-4); }
+.shelf--08 .shelf__book--h5 { height: var(--h-5); }
+.shelf--08 .shelf__book--h6 { height: var(--h-6); }
+
+/* ---- 책등: 세로 제목(국문은 글자가 서고 영문은 시계 방향으로 누움) + 아래 출판사 약자 ---- */
+.shelf--08 .shelf__spine {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-12) 0 var(--space-8);
+  overflow: hidden;
+}
+.shelf--08 .shelf__spine-title {
+  writing-mode: vertical-rl;
+  max-height: 85%;
+  overflow: hidden;
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-none);
+  white-space: nowrap;
+}
+.shelf--08 .shelf__book--w1 .shelf__spine-title,
+.shelf--08 .shelf__book--w2 .shelf__spine-title { font-size: var(--fs-14); }
+.shelf--08 .shelf__book--w3 .shelf__spine-title,
+.shelf--08 .shelf__book--w4 .shelf__spine-title { font-size: var(--fs-18); }
+.shelf--08 .shelf__book--w5 .shelf__spine-title,
+.shelf--08 .shelf__book--w6 .shelf__spine-title { font-size: var(--fs-24); font-weight: var(--fw-bold); }
+.shelf--08 .shelf__book--caps .shelf__spine-title { text-transform: uppercase; letter-spacing: var(--ls-heading); }
+.shelf--08 .shelf__book--serif .shelf__spine-title { font-family: var(--font-serif); font-weight: var(--fw-regular); }
+.shelf--08 .shelf__spine-mark {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-none);
+}
+.shelf--08 .shelf__book--w1 .shelf__spine-mark,
+.shelf--08 .shelf__book--w2 .shelf__spine-mark { display: none; }
+
+.shelf--08 .shelf__book--orange .shelf__spine { background: var(--book-orange); color: var(--fg); }
+.shelf--08 .shelf__book--red .shelf__spine { background: var(--book-red); color: var(--fg-inverse); }
+.shelf--08 .shelf__book--blue .shelf__spine { background: var(--book-blue); color: var(--fg-inverse); }
+.shelf--08 .shelf__book--pink .shelf__spine { background: var(--book-pink); color: var(--fg); }
+.shelf--08 .shelf__book--green .shelf__spine { background: var(--book-green); color: var(--fg-inverse); }
+.shelf--08 .shelf__book--yellow .shelf__spine { background: var(--book-yellow); color: var(--fg); }
+.shelf--08 .shelf__book--teal .shelf__spine { background: var(--book-teal); color: var(--fg); }
+.shelf--08 .shelf__book--brown .shelf__spine { background: var(--book-brown); color: var(--fg-inverse); }
+.shelf--08 .shelf__book--cream .shelf__spine { background: var(--book-cream); color: var(--fg); }
+.shelf--08 .shelf__book--silver .shelf__spine { background: var(--book-silver); color: var(--fg); }
+.shelf--08 .shelf__book--ink .shelf__spine { background: var(--book-ink); color: var(--fg-inverse); }
+.shelf--08 .shelf__book--white .shelf__spine { background: var(--bg); color: var(--fg); box-shadow: inset 0 0 0 1px var(--line); }
+
+/* ---- 선반 한 줄이 한 쪽: 라디오 단추 셋 + label 로 옆으로 밀어 넘긴다 (스크립트 없음) ---- */
+.shelf--08 .shelf__viewport { overflow: hidden; }
+.shelf--08 .shelf__track {
+  display: flex;
+  transition: transform var(--dur-book) var(--ease-book);
+}
+.shelf--08 .shelf__track .shelf__row { flex: 0 0 100%; }
+.shelf--08 .shelf__track .shelf__row + .shelf__row { margin-top: 0; }
+.shelf--08:has(#shelf08-2:checked) .shelf__track { transform: translateX(-100%); }
+.shelf--08:has(#shelf08-3:checked) .shelf__track { transform: translateX(-200%); }
+
+/* 넘김 줄: 양끝 이전 · 다음, 가운데 쪽수. 지금 쪽에 맞는 것만 보인다 */
+.shelf--08 .shelf__pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: var(--space-24);
+  font-size: var(--fs-14);
+}
+.shelf--08 .shelf__go,
+.shelf--08 .shelf__count { display: none; }
+.shelf--08 .shelf__go { cursor: pointer; letter-spacing: var(--ls-label); text-transform: uppercase; }
+.shelf--08 .shelf__go:hover { color: var(--fg-muted); }
+.shelf--08 .shelf__go--off { cursor: default; color: var(--line); }
+.shelf--08 .shelf__go--off:hover { color: var(--line); }
+.shelf--08 .shelf__count { color: var(--fg-muted); }
+.shelf--08:has(#shelf08-1:checked) .shelf__go--s1,
+.shelf--08:has(#shelf08-1:checked) .shelf__count--s1,
+.shelf--08:has(#shelf08-2:checked) .shelf__go--s2,
+.shelf--08:has(#shelf08-2:checked) .shelf__count--s2,
+.shelf--08:has(#shelf08-3:checked) .shelf__go--s3,
+.shelf--08:has(#shelf08-3:checked) .shelf__count--s3 { display: inline; }
+.shelf--08:has(.shelf__page-input:focus-visible) .shelf__pager { outline: 2px solid var(--fg); outline-offset: var(--space-8); }
+
+@media (prefers-reduced-motion: reduce) {
+  .shelf--08 .shelf__track { transition: none; }
+}
+
+@media (max-width: 768px) {
+  .shelf--08 .shelf__row { min-height: var(--shelf-min-h-m); }
+  .shelf--08 .shelf__book--h1 { height: var(--h-1m); }
+  .shelf--08 .shelf__book--h2 { height: var(--h-2m); }
+  .shelf--08 .shelf__book--h3 { height: var(--h-3m); }
+  .shelf--08 .shelf__book--h4 { height: var(--h-4m); }
+  .shelf--08 .shelf__book--h5 { height: var(--h-5m); }
+  .shelf--08 .shelf__book--h6 { height: var(--h-6m); }
+  /* 모바일은 원본처럼 한 쪽 안에서 책등이 여러 줄로 감긴다 */
+  .shelf--08 .shelf__track .shelf__row {
+    flex-wrap: wrap;
+    align-content: flex-end;
+    row-gap: var(--space-24);
+    overflow-x: hidden;
+  }
+}
